@@ -107,6 +107,49 @@ class MechanicsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Lever arm radius varies"):
             estimate({"mechanism": "lever", "poses": poses})
 
+    def test_photometric_pivot_recovers_true_axis_from_perturbed_init(self):
+        import numpy as np
+        from resistance_curves.photometric import refine_pivot_photometric
+
+        true_piv = (520.0, 480.0)
+        angles_deg = (0.0, 22.0, 45.0)
+        yy, xx = np.mgrid[0:1000, 0:1000].astype(np.float32)
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            views = []
+            poses = []
+            for idx, deg in enumerate(angles_deg, 1):
+                rad = math.radians(deg)
+                c, s = math.cos(rad), math.sin(rad)
+                # Inverse-rotate pixel coordinates into arm frame
+                rx = c * (xx - true_piv[0]) + s * (yy - true_piv[1])
+                ry = -s * (xx - true_piv[0]) + c * (yy - true_piv[1])
+                bg = 30.0 + 10.0 * np.sin(xx / 40.0) * np.cos(yy / 40.0)
+                # Rigid textured lever arm + circular weight plate with radial spokes
+                bar = (rx >= -20) & (rx <= 210) & (np.abs(ry) <= 14)
+                plate_r = np.hypot(rx - 170, ry)
+                plate = plate_r <= 58
+                spokes = plate & ((np.abs(ry) <= 7) | (np.abs(rx - 170) <= 7))
+                grip_bar = (rx >= -15) & (rx <= 15) & (ry >= -210) & (ry <= 10)
+                img = bg.copy()
+                img[bar] = 170.0 + 35.0 * np.sin(rx[bar] / 9.0)
+                img[grip_bar] = 185.0
+                img[plate] = 95.0
+                img[spokes] = 220.0
+                out = root / f"pose-{idx:03d}.jpg"
+                Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(out, quality=96)
+                views.append(out)
+                # Perturbed initial pivot (+30, -24) px away from true (520, 480)
+                pl = [true_piv[0] + c * 170, true_piv[1] + s * 170]
+                gr = [true_piv[0] - s * (-190), true_piv[1] + c * (-190)]
+                poses.append({"pivot": [550.0, 456.0], "plates": pl, "grip": gr})
+
+            res = refine_pivot_photometric({"mechanism": "lever", "poses": poses}, views, stabilize_camera=False)
+            err = math.hypot(res["pivot"][0] - true_piv[0], res["pivot"][1] - true_piv[1])
+            self.assertLess(err, 1.5, f"Photometric pivot {res['pivot']} missed true {true_piv} by {err:.2f} px")
+            self.assertGreater(res["improvement_pct"], 25.0)
+
     def test_unresolved(self):
         with self.assertRaisesRegex(ValueError, "hidden pivot"):
             estimate({"mechanism": "unresolved", "evidence": "hidden pivot"})

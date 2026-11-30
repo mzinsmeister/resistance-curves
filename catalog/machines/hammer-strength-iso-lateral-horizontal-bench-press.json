@@ -7,12 +7,12 @@
   "source": "Four ordered side-view frames from the official Hammer Strength Iso-Lateral Horizontal Bench Press demonstration (https://www.youtube.com/watch?v=kPi1grOKflU, 0:16.1\u20130:16.6). Near-side independent workarm loaded with one 45 lb (20.41 kg) plate.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Life Fitness / Hammer Strength side-view demonstration (YouTube kPi1grOKflU, 0:16.1\u20130:16.6) of the Plate-Loaded Iso-Lateral Horizontal Bench Press (IL-HBP). The near-side workarm (lifter's left arm) is tracked through four ordered positions of a single continuous upward press (bottom to top lockout) with one 45 lb Hammer Strength plate (20.41 kg) loaded on the arm. The camera is stationary and perpendicular to the side plane. The fixed pivot is the center of the upper two-bolt pillow-block bearing on the near upright; the plate center is the steel loading-horn center of the 45 lb plate; the grip is the hand center on the horizontal handle rigidly welded to the rotating arm. Hammer Strength's slight converging axis tilt introduces minor out-of-plane foreshortening checked via frame-to-frame rigid-lever invariants.",
+    "evidence": "Official Life Fitness / Hammer Strength side-view demonstration (YouTube kPi1grOKflU, 0:16.1\u20130:16.6) of the Plate-Loaded Iso-Lateral Horizontal Bench Press (IL-HBP). The near-side workarm (lifter's left arm) is tracked through four ordered positions of a single continuous upward press (bottom to top lockout) with one 45 lb Hammer Strength plate (20.41 kg) loaded on the arm. The camera is stationary and perpendicular to the side plane. The fixed pivot is the center of the upper two-bolt pillow-block bearing on the near upright; the plate center is the steel loading-horn center of the 45 lb plate; the grip is the hand center on the horizontal handle rigidly welded to the rotating arm. Hammer Strength's slight converging axis tilt introduces minor out-of-plane foreshortening checked via frame-to-frame rigid-lever invariants. Pivot axis refined by photometric rigid-rotation optimization to the bearing hub center [661, 422] between the upright flange bolts.",
     "poses": [
       {
         "pivot": [
-          670,
-          415
+          661.1,
+          422.3
         ],
         "plates": [
           532,
@@ -25,8 +25,8 @@
       },
       {
         "pivot": [
-          670,
-          415
+          661.0,
+          422.3
         ],
         "plates": [
           506,
@@ -39,8 +39,8 @@
       },
       {
         "pivot": [
-          670,
-          415
+          661.0,
+          422.3
         ],
         "plates": [
           495,
@@ -53,8 +53,8 @@
       },
       {
         "pivot": [
-          670,
-          415
+          660.9,
+          422.2
         ],
         "plates": [
           488,
@@ -75,9 +75,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.486766723815,
-      0.294037103794,
-      -0.128272803594
+      0.472924255515,
+      0.298447274729,
+      -0.134808059156
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -86,6 +86,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0006175
+    "max_sample_error_kgf_per_kg": 0.0006589
   }
 }

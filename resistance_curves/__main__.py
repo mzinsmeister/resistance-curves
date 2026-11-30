@@ -60,6 +60,10 @@ def main():
     fit = commands.add_parser("fit", help="Calculate a machine's polynomial or cubic spline")
     fit.add_argument("machine", type=Path)
     fit.add_argument("--write", action="store_true", help="Refresh resistance_curve in the record")
+    refine = commands.add_parser("refine-pivot", help="Optimize pivot axis by rigid-rotation photometric alignment")
+    refine.add_argument("observation", type=Path)
+    refine.add_argument("--radius", type=int, default=60, help="Coarse search radius around initial pivot (px)")
+    refine.add_argument("--write", action="store_true", help="Write refined per-pose pivots back to observation.json")
     args = parser.parse_args()
     try:
         if args.command == "prepare-model":
@@ -117,6 +121,23 @@ def main():
             with path.open("x") as file:
                 file.write(serialized)
             print(path)
+            return
+        if args.command == "refine-pivot":
+            from .photometric import refine_pivot_photometric
+
+            views = sorted(args.observation.parent.glob("pose-[0-9][0-9][0-9].jpg"))
+            obs = json.loads(args.observation.read_text())
+            res = refine_pivot_photometric(obs, views, search_radius=args.radius)
+            if args.write:
+                if not res["reliable"]:
+                    raise ValueError(
+                        f"Refusing to write unreliable photometric pivot (camera_stable={res['camera_stable']}, "
+                        f"sweep_deg={res['sweep_deg']}, max_camera_shift_px={res['max_camera_shift_px']})."
+                    )
+                for pose, piv in zip(obs["poses"], res["pivots"]):
+                    pose["pivot"] = piv
+                args.observation.write_text(json.dumps(obs, indent=2, allow_nan=False) + "\n")
+            print(json.dumps(res, indent=2))
             return
         if args.command == "estimate":
             views = sorted(args.observation.parent.glob("pose-[0-9][0-9][0-9].jpg"))

@@ -600,9 +600,23 @@ def draw_pivot_check(observation, result, views, out_path):
             except Exception:
                 pass
 
+    # Photometric rigid-rotation axis verification (cyan circle, stable cameras only)
+    photo_c = None
+    piv_drift = float(np.max(np.hypot(pivs[:, 0] - piv0[0], pivs[:, 1] - piv0[1])))
+    if piv_drift <= 5.0:
+        try:
+            from .photometric import refine_pivot_photometric
+            pres = refine_pivot_photometric(observation, views[:len(poses)], search_radius=55)
+            if pres.get("reliable"):
+                photo_c = np.asarray(pres["pivot"], dtype=float)
+        except Exception:
+            photo_c = None
+
     active = [piv0, grips[0], grips[-1], plts[0], plts[-1]]
     if opt_c is not None:
         active.append(opt_c)
+    if photo_c is not None:
+        active.append(photo_c)
     x0, x1, y0, y1 = _detect_viewport(ghost, active)
     fig = Figure(figsize=(7.2, 6.4), dpi=125)
     FigureCanvasAgg(fig)
@@ -613,11 +627,15 @@ def draw_pivot_check(observation, result, views, out_path):
     for pl, col in [(plts[0], C_LOAD), (plts[-1], "#0284c7")]:
         ax.plot([piv0[0], pl[0]], [piv0[1], pl[1]], color=col, lw=2.2, path_effects=HALO_THIN)
     ax.scatter([piv0[0]], [piv0[1]], facecolors="none", edgecolors=C_PIVOT, linewidth=2.6, s=160, zorder=8)
-    title = f"Start+Finish ghost check · rg={rg_ratio:.3f} · rp={rp_ratio:.3f}"
+    title = f"Start+Finish ghost · rg={rg_ratio:.3f} · rp={rp_ratio:.3f}"
     if opt_c is not None:
         shift = hypot(opt_c[0] - piv0[0], opt_c[1] - piv0[1])
-        ax.scatter([opt_c[0]], [opt_c[1]], facecolors="none", edgecolors="#22c55e", linewidth=2.4, s=160, zorder=9)
-        title += f" · kinematic center Δ={shift:.0f}px (green)"
+        ax.scatter([opt_c[0]], [opt_c[1]], facecolors="none", edgecolors="#22c55e", linewidth=2.2, s=160, zorder=9)
+        title += f" · circle Δ={shift:.0f}px(G)"
+    if photo_c is not None:
+        pshift = hypot(photo_c[0] - piv0[0], photo_c[1] - piv0[1])
+        ax.scatter([photo_c[0]], [photo_c[1]], facecolors="none", edgecolors="#06b6d4", linewidth=2.4, s=190, zorder=10)
+        title += f" · photo Δ={pshift:.0f}px(C)"
     ax.text(x0 + (x1 - x0) * 0.02, y0 + (y1 - y0) * 0.03, title,
             fontsize=8.8, fontweight="bold", color="#f8fafc", va="top", ha="left", zorder=12,
             bbox={"facecolor": "#0f172a", "alpha": 0.88, "edgecolor": "#334155", "boxstyle": "round,pad=0.35"})

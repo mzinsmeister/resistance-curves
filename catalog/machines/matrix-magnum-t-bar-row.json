@@ -7,7 +7,7 @@
   "source": "Official Matrix Fitness demonstration, 25.100\u201326.100 s (https://www.youtube.com/watch?v=0fVbKaEmwqY&t=25s). Unbanded bilateral row, 20 kg normalized across the single shared workarm. Force is combined across the two occupied handles.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Matrix Fitness demonstration (0fVbKaEmwqY), one stationary near-level side shot, same unbanded bilateral pull at 25.100\u201326.100 s. The low right bearing at the end of the pivot stand stays fixed. The long central beam rigidly connects it to the forward inline plate horn and dual handgrips. The plates are viewed edge-on, so the marked load center is the intersection of their thickness midpoint and the horn axis. The hand mark is centered on the nearer occupied grip, used as the sagittal projection of the two grips on the same rigid beam. The plate stack rises clockwise, and the gravity-induced handle force acts down and toward the start of the pull. The force is the combined tangential demand for both hands on one shared workarm. Per hand it is half the modeled value for an equal split. The 20 kg reference is a normalization for added plates rather than a reading of the filmed stack. The observed lift defines the endpoints. Slight parallax, the edge-on stack and the soft 360p video limit precision. Upright frames were cropped and brightened before square preparation. The measured plate-to-grip radius ratio varies by 1.35% across the four poses. Shifting the pivot by 5 px in either image axis gives fitted start ratios of 1.072\u20131.077 and finish ratios of 0.971\u20130.979 kgf per kg.",
+    "evidence": "Matrix Fitness demonstration (0fVbKaEmwqY), one stationary near-level side shot, same unbanded bilateral pull at 25.100\u201326.100 s. The low right bearing at the end of the pivot stand stays fixed. The long central beam rigidly connects it to the forward inline plate horn and dual handgrips. The plates are viewed edge-on, so the marked load center is the intersection of their thickness midpoint and the horn axis. The hand mark is centered on the nearer occupied grip, used as the sagittal projection of the two grips on the same rigid beam. The plate stack rises clockwise, and the gravity-induced handle force acts down and toward the start of the pull. The force is the combined tangential demand for both hands on one shared workarm. Per hand it is half the modeled value for an equal split. The 20 kg reference is a normalization for added plates rather than a reading of the filmed stack. The observed lift defines the endpoints. Slight parallax, the edge-on stack and the soft 360p video limit precision. Upright frames were cropped and brightened before square preparation. The measured plate-to-grip radius ratio varies by 1.35% across the four poses. Shifting the pivot by 5 px in either image axis gives fitted start ratios of 1.072\u20131.077 and finish ratios of 0.971\u20130.979 kgf per kg. Pivot axis refined by photometric rigid-rotation optimization to the floor clevis hinge pin [795, 740] (+17.3% photometric fit).",
     "image_sources": [
       "0fVbKaEmwqY @ 25.100 s",
       "0fVbKaEmwqY @ 25.400 s",
@@ -17,8 +17,8 @@
     "poses": [
       {
         "pivot": [
-          805,
-          737
+          794.8,
+          739.7
         ],
         "plates": [
           160,
@@ -31,8 +31,8 @@
       },
       {
         "pivot": [
-          805,
-          737
+          795.0,
+          739.7
         ],
         "plates": [
           173,
@@ -45,8 +45,8 @@
       },
       {
         "pivot": [
-          805,
-          737
+          795.0,
+          739.7
         ],
         "plates": [
           189,
@@ -59,8 +59,8 @@
       },
       {
         "pivot": [
-          805,
-          737
+          794.9,
+          739.7
         ],
         "plates": [
           206,
@@ -81,9 +81,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      1.07493514154,
-      -0.0522792685736,
-      -0.04764603118
+      1.07363407258,
+      -0.0551889565962,
+      -0.048767283905
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -92,6 +92,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 7.698e-05
+    "max_sample_error_kgf_per_kg": 8.216e-05
   }
 }
