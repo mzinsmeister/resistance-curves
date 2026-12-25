@@ -1,0 +1,97 @@
+{
+  "name": "Linear Hack Squat",
+  "manufacturer": "Arsenal Strength",
+  "movement": "compound",
+  "kind": "Photo estimate",
+  "plate_kg": 40,
+  "plate_basis": "total",
+  "source": "Arsenal Strength demonstration (https://www.youtube.com/watch?v=HZb9vJv0AUc), 28.13 to 29.26 s. Combined force along the rails on the shared shoulder carriage. Total reference mass 40 kg. The angle is measured relative to the floor tube. The 90 lb starting weight for the Reloaded Linear Hack Squat (https://www.myarsenalstrength.com/strength-equipment/reloaded/lower-body-reloaded/reloaded-linear-hack-squat) is an assumption for this version. Excludes rider weight.",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The shoulders push the padded sled upward to the left against gravity. The upper black plates move with the sled on two straight chrome rods. The horns below the near rod are storage. The near disc center sits just inside the sleeve base. The shoulder contact under the black cushion is partly covered by the hands. The observed low and high reversals belong to a continuous rep. The guide and hub path have nearly the same projected inclination (29.7 degrees). The floor tube slopes upward toward the right by about 3.7 degrees. Measuring the angle between them gives 33.4 degrees. A two-degree perspective allowance gives 0.52 to 0.58 kgf/kg. Body weight, friction and acceleration are excluded.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=HZb9vJv0AUc @ 28.128 s (01-frame-28.128s.jpg)",
+      "https://www.youtube.com/watch?v=HZb9vJv0AUc @ 28.662 s (02-frame-28.662s.jpg)",
+      "https://www.youtube.com/watch?v=HZb9vJv0AUc @ 29.263 s (03-frame-29.263s.jpg)"
+    ],
+    "rail_inclination": {
+      "degrees": 33.4,
+      "source": "Arsenal Strength side shot, https://www.youtube.com/watch?v=HZb9vJv0AUc at 28.13 s. The near chrome rod descends to the right at 29.7 degrees in the image. The base tube rises to the right at 3.7 degrees between [352,779] and [577,765]. Estimated incline between them is 33.4 degrees."
+    },
+    "poses": [
+      {
+        "rail_low": [
+          531,
+          675
+        ],
+        "rail_high": [
+          10,
+          378
+        ],
+        "plates": [
+          354,
+          558
+        ],
+        "grip": [
+          500,
+          506
+        ]
+      },
+      {
+        "rail_low": [
+          531,
+          675
+        ],
+        "rail_high": [
+          10,
+          378
+        ],
+        "plates": [
+          269,
+          509
+        ],
+        "grip": [
+          421,
+          460
+        ]
+      },
+      {
+        "rail_low": [
+          531,
+          675
+        ],
+        "rail_high": [
+          10,
+          378
+        ],
+        "plates": [
+          149,
+          441
+        ],
+        "grip": [
+          307,
+          396
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 40.82,
+    "source": "Arsenal Strength lists 90 lb starting weight for the Reloaded Linear Hack Squat. Assumed to mean the empty shared carriage exerts 40.82 kgf along the rails on this version. Manufacturer does not describe the measurement method.",
+    "url": "https://www.myarsenalstrength.com/strength-equipment/reloaded/lower-body-reloaded/reloaded-linear-hack-squat"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.550480740085
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

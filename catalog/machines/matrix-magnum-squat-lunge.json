@@ -2,88 +2,700 @@
   "name": "Magnum Squat / Lunge (MG-PL79)",
   "manufacturer": "Matrix Fitness",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "Two-view reconstruction",
   "plate_kg": 20.0,
-  "source": "Planet Fitness demonstration (https://vimeo.com/1037494843), lifting frames at 19.75, 20.03, 20.19, 20.53 s. Right-leg-forward lunge using the lower neutral handles and front loading horns. The reference is 20 kg total across two equally loaded independent arms. Mirrored load paths let the observed per-arm plate ratio apply to the combined force. The fitted result depends on grip and horn choice. The reference mass normalizes the force calculation.",
+  "plate_basis": "total",
+  "source": "Planet Fitness right-leg-forward lunge (https://vimeo.com/1037494843), front horns and lower neutral handles. Geometry reconstructed from two camera angles and checked against the Matrix MG-PL79 assembly drawing. The reference is 20 kg total across the equally loaded independent arms, with combined contact force split equally between the hands. The manufacturer\u2019s 16.3 kgf starting resistance is treated as a bilateral total and held constant. The side views show the reconstructed near arm.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "The near-side independent arm rotates about the silver axle bolt at the top of the rear purple frame upright. The near 25 lb plate moves with that arm on the front loading horn. The rear 45 lb plate stays fixed on the storage horn. The near hand holds the lower neutral grip on the same workarm through the rising phase of a right-leg-forward split-stance lunge. Plate gravity opposes the upward hand path. The far arm is mechanically independent and the matching grip and horn choice is used in the demonstration. The ratio is per kilogram of plates on one arm, and also applies to total load for both arms with matching geometry and symmetric plate loading. The near hand receives the modeled contact force and both legs support the body through the compound lift. The camera is near side-on with mild perspective from the front; the moving plate and hand are projected at slightly different depths. The hand center is estimated from the middle of the grasp, adjacent to the visible end of the lower grip. The force diagram shows the exerciser\u2019s effort on the machine. The machine reaction acts in the opposite direction.",
-    "photos": [
-      "frame-19.75s.jpg",
-      "frame-20.03s.jpg",
-      "frame-20.19s.jpg",
-      "frame-20.53s.jpg"
-    ],
     "poses": [
       {
         "pivot": [
-          691,
-          538
+          337.37377172498753,
+          344.15087554649426
         ],
         "plates": [
-          388,
-          742
+          798.4588324177073,
+          595.3460826328858
         ],
         "grip": [
-          303,
-          734
+          852.9093371584795,
+          576.8598038269746
         ]
       },
       {
         "pivot": [
-          692,
-          538
+          337.37317754014543,
+          344.1502813616522
         ],
         "plates": [
-          381,
-          729
+          821.4846834168933,
+          547.4613203967846
         ],
         "grip": [
-          294,
-          714
+          873.7878041384906,
+          523.5667711585191
         ]
       },
       {
         "pivot": [
-          692,
-          539
+          337.37317754014543,
+          344.1502813616522
         ],
         "plates": [
-          371,
-          686
+          836.9221997982374,
+          505.85887449569555
         ],
         "grip": [
-          281,
-          678
+          887.0214889406652,
+          477.63331194371557
         ]
       },
       {
         "pivot": [
-          692,
-          538
+          337.37317754014543,
+          344.1502813616522
         ],
         "plates": [
-          366,
-          577
+          850.1861880273566,
+          456.94201318895057
         ],
         "grip": [
-          272,
-          546
+          897.3305959502616,
+          424.01763690602604
+        ]
+      },
+      {
+        "pivot": [
+          337.37317754014543,
+          344.1502813616522
+        ],
+        "plates": [
+          858.1720323045311,
+          410.9877575046752
+        ],
+        "grip": [
+          902.2088535035057,
+          374.00985222927426
+        ]
+      },
+      {
+        "pivot": [
+          337.37317754014543,
+          344.1502813616522
+        ],
+        "plates": [
+          861.3806304516099,
+          377.5404985607452
+        ],
+        "grip": [
+          902.961685698385,
+          337.8210244241179
         ]
       }
+    ],
+    "evidence": "The silver top bolt, front 25 lb plate and lower neutral grip lie in three different planes. The rear 45 lb disc remains on the frame. The lower hand pulls up against the front plate on the same independent arm. The filmed lunge begins on the same stop seen at 0 s. The two fixed camera angles at 19.820\u201320.654 s and 14.181\u201315.449 s were fitted together using the paired feet, stops, bearing, ends of the sleeves and grips, plate centers and hands. The two arms have mirror geometry with separate angles. Matrix\u2019s MG-PL79 assembly drawing confirms the transverse shaft and inboard grips. The specified 1.702 m overall width only sets the scale. The top bolt is visible in the first view and located from the fixed frame in the second. Mapping each mark into its own plane puts the hand about 0.28 m inboard of the load. Intermediate positions are measured independently of the endpoint fit. Before imposing rigidity the plate and grip radii vary by 0.4% and 0.8%. They sweep 25.1\u00b0 and 24.8\u00b0. Integrating hand force along those measured paths gives a work estimate within 2% of the reconstructed rise. The other repetition gives ratios of 0.83 and 0.92 kgf/kg at its endpoints. The rendering is a simplified reconstruction for checking the load path. Its tube contours are illustrative. Uncertainty remains in contact depth, grip choice and camera calibration. The model uses the fitted radii and the mean of the independently tracked plate and hand angles for each pose. The two rendered center checks test this assembly only. The nearly parallel short hand and plate arcs alone cannot locate a bearing. The independent camera checks and visible frame bolt establish its position. The drawing looks out from the inside of the arm so the grip can be seen. Moving the assumed plate and hand planes by 20 mm in opposite directions changes the starting ratio to 0.80\u20130.84 and the finish to 0.90\u20130.94 kgf/kg. Projecting the fitted points back into both source views places all marked features within 2.3 units in the prepared square.",
+    "model_source": {
+      "source": "Two-view reconstruction from https://vimeo.com/1037494843 with the Matrix MG-PL79 assembly drawing at https://www.jhta.com.au/wp-content/uploads/2021/03/MG-PL79-Owners-Manual.pdf",
+      "center_m": [
+        -0.2736983597278595,
+        -0.2622896432876587,
+        0.5924654006958008
+      ],
+      "px_per_m": 594.1848420516599,
+      "right": "-x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "cedda3f9580d60a7432b0ad6dcd24442622c6bf1acccf1cdbc4cc2a82c22a685",
+          "world_geometry_sha256": "7de01d1ab21911eec50359c8c4d3c5e0f5d4f5755555bdef05a4c80cc0b1a5a4"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "c062d1790a5593a94cc1d07b59ee8b462e1390efb40c2614a0999f5748e91aae",
+          "world_geometry_sha256": "26a319e730aa43643be442f5edf5fdc0f0257824732b47757d11e1c3cc00ad4e"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "27ccf3a8479e87db72e4a7cab12048d0f96f60caaf5fa1484365f486d4dcc317",
+          "world_geometry_sha256": "7d4e1849c1dc240968e6f0cb1ccebafde6e4f9f15255bce33de5cc1ddbcb5dbe"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "609b29a8d2c768656364d58fe4b663c27aa2f3869e9ba8a437e46f958dfba341",
+          "world_geometry_sha256": "e71a95269a0568b517079bca67d9c49114dc3658d64e17f036c8e4ed3a4b1adf"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "df5bc3d20152fa5604139f2316f12ccd51aa8390fbac6fe745bdf4f92c8ab379",
+          "world_geometry_sha256": "2589dc15a7e0b3418191f5d43df1814a08faf3f91e13eca11169653d1ed2e439"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "c0d4c29bd3686a6f9c229bb85895057c36d3edfd157ceb2f60e5a066b2d2f0bf",
+          "world_geometry_sha256": "001ace02d17c6007b9d96645cbf93df479e1b6c62ece1bfc887c8ef2210fdbc6"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            -2e-06,
+            1e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.775998,
+            -0.422755,
+            0.633734
+          ],
+          "grip": [
+            -0.867637,
+            -0.391643,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.81475,
+            -0.342166,
+            0.633734
+          ],
+          "grip": [
+            -0.902775,
+            -0.301952,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.840731,
+            -0.27215,
+            0.633734
+          ],
+          "grip": [
+            -0.925047,
+            -0.224647,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.863054,
+            -0.189824,
+            0.633734
+          ],
+          "grip": [
+            -0.942397,
+            -0.134413,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.876494,
+            -0.112484,
+            0.633734
+          ],
+          "grip": [
+            -0.950607,
+            -0.050251,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.881894,
+            -0.056193,
+            0.633734
+          ],
+          "grip": [
+            -0.951874,
+            0.010654,
+            0.350174
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            -2e-06,
+            1e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.775998,
+            -0.422755,
+            0.633734
+          ],
+          "grip": [
+            -0.867637,
+            -0.391643,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.81475,
+            -0.342166,
+            0.633734
+          ],
+          "grip": [
+            -0.902775,
+            -0.301952,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.840731,
+            -0.27215,
+            0.633734
+          ],
+          "grip": [
+            -0.925047,
+            -0.224647,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.863054,
+            -0.189824,
+            0.633734
+          ],
+          "grip": [
+            -0.942397,
+            -0.134413,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.876494,
+            -0.112484,
+            0.633734
+          ],
+          "grip": [
+            -0.950607,
+            -0.050251,
+            0.350174
+          ]
+        },
+        {
+          "pivot": [
+            -1e-06,
+            2e-06,
+            0.594149
+          ],
+          "plates": [
+            -0.881894,
+            -0.056193,
+            0.633734
+          ],
+          "grip": [
+            -0.951874,
+            0.010654,
+            0.350174
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Two stationary pinhole views. For each camera multiply projection by [x_m, y_m, z_m, 1] and divide the first two coordinates by the third. Compare in the 1000-unit square after cropping the 1920 by 1080 frames to 1280 by 670 at (400, 355). Frame centers were (560, 185) in the crop. Both arms are mirror copies about z = 0, with separate rotation angles. Width across both sleeve tips sets nominal scale. World y points up. World y is up. Side renders look from inside the lever.",
+        "width_m": 1.702,
+        "width_source": "https://images.jhtassets.com/9f80155a625a9b76e709468f7b2a8decdd14d852/original/named/MagnumSquatLunge%2B54893%2B54893%2Beng%2Bus%2BProductSellSheet.pdf",
+        "drawing": "https://www.jhta.com.au/wp-content/uploads/2021/03/MG-PL79-Owners-Manual.pdf",
+        "views": [
+          {
+            "seconds": [
+              19.82,
+              20.12,
+              20.22,
+              20.32,
+              20.42,
+              20.654
+            ],
+            "projection": [
+              [
+                304.104435,
+                -2.528712,
+                100.913867,
+                545.630724
+              ],
+              [
+                18.873489,
+                -316.833972,
+                -32.593362,
+                408.863964
+              ],
+              [
+                0.068113,
+                -0.006921,
+                -0.121311,
+                1.0
+              ]
+            ],
+            "marks": [
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  428.91,
+                  581.47
+                ],
+                "grip": [
+                  353.12,
+                  560.38
+                ]
+              },
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  416.97,
+                  553.26
+                ],
+                "grip": [
+                  342.73,
+                  529.63
+                ]
+              },
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  408.89,
+                  528.25
+                ],
+                "grip": [
+                  335.8,
+                  503.36
+                ]
+              },
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  402.03,
+                  498.78
+                ],
+                "grip": [
+                  330.3,
+                  472.23
+                ]
+              },
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  398.1,
+                  470.87
+                ],
+                "grip": [
+                  327.68,
+                  442.97
+                ]
+              },
+              {
+                "pivot": [
+                  652.34,
+                  419.75
+                ],
+                "plates": [
+                  396.09,
+                  450.22
+                ],
+                "grip": [
+                  325.0,
+                  422.09
+                ]
+              }
+            ],
+            "fixed": {
+              "near_axle": [
+                652.34,
+                419.75
+              ],
+              "near_shoe": [
+                426.56,
+                681.47
+              ],
+              "far_shoe": [
+                285.16,
+                634.59
+              ],
+              "near_stop": [
+                446.88,
+                625.22
+              ],
+              "far_stop": [
+                299.22,
+                583.03
+              ],
+              "near_storage": [
+                720.31,
+                563.5
+              ],
+              "far_storage": [
+                529.69,
+                526.0
+              ],
+              "near_st_end": [
+                746.88,
+                560.38
+              ]
+            },
+            "angles_deg": [
+              0.0054,
+              5.8058,
+              10.6494,
+              16.1821,
+              21.2735,
+              24.9406
+            ]
+          },
+          {
+            "seconds": [
+              14.181,
+              15.449
+            ],
+            "projection": [
+              [
+                200.822966,
+                -10.611886,
+                227.94539,
+                501.69629
+              ],
+              [
+                31.615728,
+                -299.366613,
+                -17.551633,
+                391.122589
+              ],
+              [
+                0.161672,
+                -0.020415,
+                -0.080103,
+                1.0
+              ]
+            ],
+            "marks": [
+              {
+                "pivot": [
+                  669.53,
+                  399.44
+                ],
+                "plates": [
+                  592.97,
+                  577.56
+                ],
+                "grip": [
+                  489.84,
+                  559.59
+                ]
+              },
+              {
+                "pivot": [
+                  669.53,
+                  399.44
+                ],
+                "plates": [
+                  582.81,
+                  460.38
+                ],
+                "grip": [
+                  477.34,
+                  433.03
+                ]
+              }
+            ],
+            "fixed": {
+              "near_axle": [
+                669.53,
+                399.44
+              ],
+              "near_shoe": [
+                553.12,
+                671.31
+              ],
+              "far_shoe": [
+                280.47,
+                635.38
+              ],
+              "near_stop": [
+                565.62,
+                614.28
+              ],
+              "far_stop": [
+                282.81,
+                580.69
+              ],
+              "near_storage": [
+                680.47,
+                518.19
+              ],
+              "far_storage": [
+                396.09,
+                496.31
+              ],
+              "near_st_end": [
+                716.41,
+                514.28
+              ]
+            },
+            "world_m": [
+              {
+                "pivot": [
+                  -2e-06,
+                  1e-06,
+                  0.594149
+                ],
+                "plates": [
+                  -0.782259,
+                  -0.411053,
+                  0.633734
+                ],
+                "grip": [
+                  -0.873421,
+                  -0.378568,
+                  0.350174
+                ]
+              },
+              {
+                "pivot": [
+                  -1e-06,
+                  2e-06,
+                  0.594149
+                ],
+                "plates": [
+                  -0.881179,
+                  -0.066473,
+                  0.633734
+                ],
+                "grip": [
+                  -0.951934,
+                  -0.000447,
+                  0.350174
+                ]
+              }
+            ],
+            "angles_deg": [
+              0.8659,
+              24.2725
+            ]
+          }
+        ],
+        "fixed_world_m": {
+          "axle": [
+            -2e-06,
+            1e-06,
+            0.594149
+          ],
+          "shoe": [
+            -0.691906,
+            -0.735912,
+            0.471302
+          ],
+          "stop": [
+            -0.63492,
+            -0.574434,
+            0.488105
+          ],
+          "storage": [
+            0.280714,
+            -0.447708,
+            0.551751
+          ],
+          "st_end": [
+            0.291536,
+            -0.424982,
+            0.6715
+          ]
+        }
+      }
+    },
+    "image_sources": [
+      "https://vimeo.com/1037494843 @ 19.820 s (01-frame-19.820s.jpg)",
+      "https://vimeo.com/1037494843 @ 20.120 s (02-frame-20.120s.jpg)",
+      "https://vimeo.com/1037494843 @ 20.220 s (03-frame-20.220s.jpg)",
+      "https://vimeo.com/1037494843 @ 20.320 s (04-frame-20.320s.jpg)",
+      "https://vimeo.com/1037494843 @ 20.420 s (05-frame-20.420s.jpg)",
+      "https://vimeo.com/1037494843 @ 20.654 s (06-frame-20.654s.jpg)"
     ]
   },
   "base_resistance": {
     "starting_kgf": 16.3,
     "source": "Matrix Fitness lists 16.3 kg (36 lb) starting resistance and does not specify an independent-arm split. The published value is used as the combined bilateral baseline for this record. The unloaded finish force is unpublished.",
-    "url": "https://uk.matrixfitness.com/eng/strength/plate-loaded/mg-pl79-squat-lunge"
+    "url": "https://images.jhtassets.com/9f80155a625a9b76e709468f7b2a8decdd14d852/original/named/MagnumSquatLunge%2B54893%2B54893%2Beng%2Bus%2BProductSellSheet.pdf"
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.679017970408,
-      0.207618584709,
-      -0.0765175016239
+      0.815179700063,
+      0.19532032943,
+      -0.0840764665918
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -92,6 +704,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0002234
+    "max_sample_error_kgf_per_kg": 0.0001809
   }
 }

@@ -1,0 +1,97 @@
+{
+  "name": "Discovery Angled Leg Press (DPL0601)",
+  "manufacturer": "Precor",
+  "movement": "compound",
+  "kind": "Documented rail angle",
+  "plate_kg": 20,
+  "plate_basis": "total",
+  "source": "Club Connect demonstration (https://www.youtube.com/watch?v=oZ3f5oFNp-0), 37.12 to 38.64 s. The 20 kg reference is total added weight on the shared footboard. Combined force along the sled guides. Precor specifies a 45\u00b0 carriage and a starting weight of 62 kg (https://files.precor.com/en-US/products/DPL0601).",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The moving near disc marked 10 travels with the footboard on the near chrome rod above the PRECOR lettering. The hub is centered behind the silver loading pin. The board and disc rise to the left as both knees extend. The rear seat, handgrip and stored plates remain stationary. The selected reversal-to-reversal stroke repeats in the next descent. The projected rail, disc path and footboard path each rise about 44 degrees. The calibrated calculation uses the specified 45 degrees. The modeled load opposes the feet down the rails. Friction and acceleration are excluded.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=oZ3f5oFNp-0 @ 37.120 s (01-frame-37.120s.jpg)",
+      "https://www.youtube.com/watch?v=oZ3f5oFNp-0 @ 37.920 s (02-frame-37.920s.jpg)",
+      "https://www.youtube.com/watch?v=oZ3f5oFNp-0 @ 38.640 s (03-frame-38.640s.jpg)"
+    ],
+    "rail_inclination": {
+      "degrees": 45,
+      "source": "Precor DPL0601 product specifications, 45 degree carriage sled. https://files.precor.com/en-US/products/DPL0601"
+    },
+    "poses": [
+      {
+        "rail_low": [
+          392,
+          589
+        ],
+        "rail_high": [
+          64,
+          276
+        ],
+        "plates": [
+          308,
+          473
+        ],
+        "grip": [
+          388,
+          409
+        ]
+      },
+      {
+        "rail_low": [
+          392,
+          589
+        ],
+        "rail_high": [
+          64,
+          276
+        ],
+        "plates": [
+          230,
+          399
+        ],
+        "grip": [
+          315,
+          339
+        ]
+      },
+      {
+        "rail_low": [
+          392,
+          589
+        ],
+        "rail_high": [
+          64,
+          276
+        ],
+        "plates": [
+          168,
+          340
+        ],
+        "grip": [
+          255,
+          281
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 62,
+    "source": "Precor DPL0601 lists 136 lb / 62 kg starting weight. Treated as 62 kgf at the empty shared footboard along the rails. The measurement method is unspecified.",
+    "url": "https://files.precor.com/en-US/products/DPL0601"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.707106781187
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

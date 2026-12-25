@@ -1,0 +1,410 @@
+{
+  "name": "Magnum Seated Calf (MG-PL77)",
+  "manufacturer": "Matrix Fitness",
+  "movement": "ankle-plantarflexion",
+  "kind": "3D reconstruction",
+  "plate_kg": 20.0,
+  "plate_basis": "total",
+  "source": "Club Connect Seated Calf (https://www.youtube.com/watch?v=EAYUr9435mU), 35.00 to 36.56 s, with Proline Fitness hardware views (https://www.youtube.com/watch?v=cfPUaIMiz6A) and the Matrix manual (https://www.jhta.com.au/wp-content/uploads/2021/03/MG-PL77-Owners-Manual.pdf). Combined tangential force at the paired knee rollers of a shared workarm, with equal effort assumed. The reference is 20 kg total split between the two horns. The seat tilts with the lever. Body weight and force from the seat are excluded.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The yellow beam, seat, adjustable roller post and both horns rotate together around the silver bolt under the seat. The catch is clear during the heel raise. The empty horn at 4.48 s, far disc alone at 11.04 s and both discs at 16.30 s distinguish the plate hubs from the protruding ends. The rear fixing axle and paired rollers are visible in steps 1 and 2 of the MG-PL77 manual. The camera looks about 15\u00b0 off the axle in plan. A rigid fit uses the two ends of the roller assembly, both horns, the bolt, the disc face and the handle ends. The manual footprint and 105 mm axle set the scale. Both plate hubs are combined at their midpoint. The force is expressed at the equivalent center of the knee rollers. The four occupied views fit the near cap, bore, roller end and handle end within 0.7 pixels RMS. The obscured far horn has a 10 pixel vertical residual in the setup. The deepest reversal and the following heel peak span 10.6\u00b0. The next bottom is about 5 pixels higher. The arm is close to horizontal throughout. Unprojecting the disc and roller separately gives less than 1% radius variation. Integrated force predicts 179 mm of equivalent rise versus 187 mm observed. Varying the focal length from about 1600 to 4000 pixels gives 1.92 to 2.01 kgf/kg at the start and 1.88 to 1.98 at the finish. The small fall is less certain than the overall leverage. The 3D assembly simplifies the tubes and seat, and the raw video checks the physical shaft independently of the rendered pivot check. This force excludes the contribution of the rider and seat, hand force and friction. It cannot determine ankle torque. The image fit on the renders is within 3 units of the bearing but flagged because the sweep is short. The linear approximation differs from the rotation model by at most 0.009 kgf/kg.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=EAYUr9435mU @ 35.000 s (01-frame-35.000s.jpg)",
+      "https://www.youtube.com/watch?v=EAYUr9435mU @ 35.400 s (02-frame-35.400s.jpg)",
+      "https://www.youtube.com/watch?v=EAYUr9435mU @ 35.720 s (03-frame-35.720s.jpg)",
+      "https://www.youtube.com/watch?v=EAYUr9435mU @ 36.560 s (04-frame-36.560s.jpg)"
+    ],
+    "model_source": {
+      "source": "Rigid reconstruction using the MG-PL77 manual (https://www.jhta.com.au/wp-content/uploads/2021/03/MG-PL77-Owners-Manual.pdf), the demonstration in https://www.youtube.com/watch?v=EAYUr9435mU and hardware close-ups in https://www.youtube.com/watch?v=cfPUaIMiz6A",
+      "center_m": [
+        -0.5377802923321724,
+        0.1292775198817253,
+        0.0
+      ],
+      "px_per_m": 665.4284129029724,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "0a61780dbbb8d89c56a29025466a594fdf1ccf1fe7dbf4e2308d31eb1d0117a6",
+          "world_geometry_sha256": "3dcc19f001d23a2f2d90a17dbbf715aaf5344bbe4e6a47270ef71c590dd5bb46"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "ee756573570c31a2e872502b0d833c53a2f78d1e843bf58b6c24385d4b20ee37",
+          "world_geometry_sha256": "92dfc691a4854e551c5e81b215644d27b0ef33f5b6375b80b23d56b9fabb9f3e"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "9ae6f77c2128e37cb731a860d84aff072d958ffa4a29dce70af875781262bf1a",
+          "world_geometry_sha256": "7760e2275eec70ac96c75e3c30efa4eb8e589bf130a0013d471156346a0e8066"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "d6117045875e295446fb9ead8c91ad5e7f4801b0b7aca7f3aacac0c869fdaefb",
+          "world_geometry_sha256": "063d8151a94e82dc07cbde08100e2b06de6fd1cb0f0c83384bbedf138c45e02b"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.444912,
+            0.258696,
+            0.0
+          ],
+          "plates": [
+            -1.015578,
+            -0.002383,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.431173,
+            0.281,
+            0.0
+          ],
+          "plates": [
+            -1.014384,
+            0.049295,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.410729,
+            0.310117,
+            0.0
+          ],
+          "plates": [
+            -1.008554,
+            0.119258,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.389655,
+            0.336214,
+            0.0
+          ],
+          "plates": [
+            -0.998644,
+            0.184704,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.015578,
+            -0.002383,
+            0.0
+          ],
+          "grip": [
+            -0.444912,
+            0.258696,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.014384,
+            0.049295,
+            0.0
+          ],
+          "grip": [
+            -0.431173,
+            0.281,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.008554,
+            0.119258,
+            0.0
+          ],
+          "grip": [
+            -0.410729,
+            0.310117,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.998644,
+            0.184704,
+            0.0
+          ],
+          "grip": [
+            -0.389655,
+            0.336214,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Pinhole fit in 1280 \u00d7 720 frames registered to 11.04 s. The racked reference pose is the geometry with the safety engaged. Rotate the points clockwise in XY, Y up. Project [x, y, z, 1] and divide by depth. The equal discs and rollers are symmetric about Z = 0. Only their common midpoints enter the mechanics.",
+        "projection": [
+          [
+            466.241103,
+            -19.907636,
+            9.093786,
+            809.202766
+          ],
+          [
+            -4.543173,
+            -456.552844,
+            25.423676,
+            406.863434
+          ],
+          [
+            0.044706,
+            -0.034423,
+            -0.167555,
+            1.0
+          ]
+        ],
+        "angles_deg": [
+          -10.064301,
+          -7.147687,
+          -3.186128,
+          0.548864
+        ],
+        "reference_m": {
+          "pin_tip": [
+            -1.000367,
+            0.175129,
+            0.347998
+          ],
+          "plate_face": [
+            -1.000367,
+            0.175129,
+            0.132057
+          ],
+          "roller_cap": [
+            -0.392858,
+            0.332466,
+            0.325474
+          ],
+          "handle_cap": [
+            -0.392858,
+            0.461196,
+            0.201684
+          ]
+        },
+        "marks_px": [
+          {
+            "pin_tip": [
+              377.0,
+              470.0
+            ],
+            "plate_face": [
+              360.5,
+              446.4
+            ],
+            "roller_cap": [
+              653.5,
+              324.5
+            ],
+            "handle_cap": [
+              628.0,
+              255.7
+            ]
+          },
+          {
+            "pin_tip": [
+              378.0,
+              445.0
+            ],
+            "plate_face": [
+              361.0,
+              421.4
+            ],
+            "roller_cap": [
+              660.4,
+              313.7
+            ],
+            "handle_cap": [
+              638.4,
+              244.0
+            ]
+          },
+          {
+            "pin_tip": [
+              382.0,
+              410.0
+            ],
+            "plate_face": [
+              364.1,
+              388.1
+            ],
+            "roller_cap": [
+              670.4,
+              300.2
+            ],
+            "handle_cap": [
+              652.0,
+              229.9
+            ]
+          },
+          {
+            "pin_tip": [
+              385.0,
+              376.5
+            ],
+            "plate_face": [
+              368.0,
+              357.0
+            ],
+            "roller_cap": [
+              680.4,
+              288.3
+            ],
+            "handle_cap": [
+              666.4,
+              217.2
+            ]
+          }
+        ],
+        "near_bolt_m": [
+          0,
+          0,
+          0.0525
+        ],
+        "near_bolt_px": [
+          816.9,
+          411.7
+        ]
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          857.854286417094,
+          586.0249348789289
+        ],
+        "plates": [
+          182.05982969791904,
+          587.6106507868767
+        ],
+        "grip": [
+          561.7972003756067,
+          413.8812661745816
+        ]
+      },
+      {
+        "pivot": [
+          857.854286417094,
+          586.0249348789289
+        ],
+        "plates": [
+          182.8543512229253,
+          553.2226412648769
+        ],
+        "grip": [
+          570.9395213404807,
+          399.03955085319365
+        ]
+      },
+      {
+        "pivot": [
+          857.854286417094,
+          586.0249348789289
+        ],
+        "plates": [
+          186.73379887014966,
+          506.66727321294627
+        ],
+        "grip": [
+          584.5435398138691,
+          379.6642717546979
+        ]
+      },
+      {
+        "pivot": [
+          857.854286417094,
+          586.0249348789289
+        ],
+        "plates": [
+          193.32819444201806,
+          463.1176453020983
+        ],
+        "grip": [
+          598.5667781873863,
+          362.29858646316893
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 11.3,
+    "source": "Matrix MG-PL77 owner\u2019s manual, technical specifications, lists 11.3 kg (25 lb) starting resistance for the shared arm. The measurement direction and finish are unspecified.",
+    "url": "https://www.jhta.com.au/wp-content/uploads/2021/03/MG-PL77-Owners-Manual.pdf"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      1.97331441756,
+      0.000784199059789,
+      -0.0336892415577
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 9.881e-06
+  }
+}

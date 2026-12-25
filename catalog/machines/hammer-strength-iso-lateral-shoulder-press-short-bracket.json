@@ -1,0 +1,590 @@
+{
+  "name": "Iso-Lateral Shoulder Press (short handle bracket)",
+  "manufacturer": "Hammer Strength",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 20.0,
+  "plate_basis": "per_side",
+  "source": "Hammer Strength Iso Shoulder Press (https://www.youtube.com/watch?v=p1v2tKtWARY), 2.467 to 3.767 s. White frame with the short bracket at the horn bolt. The longer bracket in the manufacturer demonstration has a different hand radius. One near-side disc and an independent arm for each hand. The 20 kg reference is per arm. Unloaded resistance for this version is unknown.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "This white shoulder press has a short handle bracket adjacent to the through-bolt of the loading horn. The white beam, sleeve and fixed grip turn together. Each loaded arm rotates on a pair of flanged bearings above the seat. The camera moves slightly. Fixed posts and the background register the shot. One perspective fit uses the four bearing bolts, the near sleeve cap over 55 frames, and the mirrored bolt and handle on the opposite arm. In the stabilized 1920 \u00d7 1080 frames the RMS errors are 0.53 pixels at the bolts, 0.17 at the cap and 0.76 at the far arm. The moving cap locates the sleeve. Fitting the projected plate rim independently in each of eight views places its hub 58.6 to 59.8% of the way from cap to bolt. The median of 59.2% defines the loaded point. The plate partly hides the near hand. The visible opposite hand sets the grip at 32% of the bar length from its free end, assuming symmetric grasp. The grip and plate move through 41\u00b0 from the loaded stop, held until about 2.7 s, to the first high reversal. The load stays in front of the axle and opposes pressing throughout. The fitted plate radius of travel is 0.836 of the grip radius. Refitting at focal lengths of 1650\u20131900 pixels and shifting the contact across the width of the palm gives roughly 0.81\u20130.87. The assumed 450 mm disc diameter (plausibly 400\u2013460 mm) sets model scale only. The rendered arm and circular disc simplify the shape. The check against the video uses the polygonal plate outline, both bolts and the far grip. The bearing check on the model only verifies its projection. Trapezoidal integration of the hand force over the eight model poses agrees with the gravitational work to 0.3%.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 2.467 s (01-frame-2.467s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 2.900 s (02-frame-2.900s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.033 s (03-frame-3.033s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.167 s (04-frame-3.167s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.300 s (05-frame-3.300s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.433 s (06-frame-3.433s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.567 s (07-frame-3.567s.jpg)",
+      "https://www.youtube.com/watch?v=p1v2tKtWARY @ 3.767 s (08-frame-3.767s.jpg)"
+    ],
+    "model_source": {
+      "source": "Rigid reconstruction of the white short-bracket Iso Shoulder Press from https://www.youtube.com/watch?v=p1v2tKtWARY",
+      "center_m": [
+        -0.41162296384572983,
+        -0.31671838089823723,
+        0.21843088418245316
+      ],
+      "px_per_m": 945.846788876245,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "c7f16707e542537fccddb34f924fed68ef0c4658ea98c9548a60466592e99be5",
+          "world_geometry_sha256": "3970477a8c5d11c60b3ac4ddb9f07220a3c1d47867a2c02c61182f999b4d1b2b"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "d86cb05cc54a76583dd207c8b14a677e5f699f154b42488cfb81db0717640c7b",
+          "world_geometry_sha256": "3bf2d6995370e0961120f5b252c1b32e0472a92300c5cb3e200e2f1554dc587b"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "a1140ef407076fa0becb0e99fc1cbf793db027876525400b56879f39904ab8ba",
+          "world_geometry_sha256": "e1f745410a958db60f2f97522ad35550073f309a4933fc4384f5d8f0ef30bc26"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "9eaccb2fab20e86c40303aced108192fb35abc90a8c18234ba5fa928b6a748de",
+          "world_geometry_sha256": "adf928e7c17e14f29fb44c34a6356d02a768a2efb740a385f4249de96565adc2"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "47f4403463060e0af84b5d235040c9c08edf652bb17f9263a15b4d0d8af239fc",
+          "world_geometry_sha256": "c68b71ce880bcea97d91aed1a6c236c9b0734d88f61532fcc69eb0e86a60131a"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "ecfc1d0501b8659d5bcffb4db57967913aa8e4408d826be56c6f07aeab5d90f6",
+          "world_geometry_sha256": "381636aa829b393015fc752daec268c86ad6cb20c4ef9790bee87d625d30667e"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "4ce1a176ecc3f5f39cf67d35dfe10a2dae35611224e37eba3c71fb6abf001171",
+          "world_geometry_sha256": "0870ccf8613e1ee995dc299b20980f8744a13172e8ae358925e4c5bd2d5acc51"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "87f49cd01140dd7d30875c80c4b233e50a969b918c15f657c7ee0aaf7aa37089",
+          "world_geometry_sha256": "cf2ef9b8085e52383be09a42554a5eb13c81da8f910599cd71b3578b57c7a613"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.485145,
+            -0.661161,
+            0.349908
+          ],
+          "plates": [
+            -0.440439,
+            -0.525793,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.539202,
+            -0.617868,
+            0.349908
+          ],
+          "plates": [
+            -0.483233,
+            -0.486755,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.607808,
+            -0.550517,
+            0.349908
+          ],
+          "plates": [
+            -0.536879,
+            -0.426855,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.672678,
+            -0.469046,
+            0.349908
+          ],
+          "plates": [
+            -0.586648,
+            -0.355371,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.713832,
+            -0.403662,
+            0.349908
+          ],
+          "plates": [
+            -0.617487,
+            -0.298587,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.754196,
+            -0.322007,
+            0.349908
+          ],
+          "plates": [
+            -0.646792,
+            -0.228265,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.784812,
+            -0.237845,
+            0.349908
+          ],
+          "plates": [
+            -0.667826,
+            -0.156374,
+            0.057467
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.800083,
+            -0.179909,
+            0.349908
+          ],
+          "plates": [
+            -0.677461,
+            -0.107197,
+            0.057467
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.440439,
+            -0.525793,
+            0.057467
+          ],
+          "grip": [
+            -0.485145,
+            -0.661161,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.483233,
+            -0.486755,
+            0.057467
+          ],
+          "grip": [
+            -0.539202,
+            -0.617868,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.536879,
+            -0.426855,
+            0.057467
+          ],
+          "grip": [
+            -0.607808,
+            -0.550517,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.586648,
+            -0.355371,
+            0.057467
+          ],
+          "grip": [
+            -0.672678,
+            -0.469046,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.617487,
+            -0.298587,
+            0.057467
+          ],
+          "grip": [
+            -0.713832,
+            -0.403662,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.646792,
+            -0.228265,
+            0.057467
+          ],
+          "grip": [
+            -0.754196,
+            -0.322007,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.667826,
+            -0.156374,
+            0.057467
+          ],
+          "grip": [
+            -0.784812,
+            -0.237845,
+            0.349908
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.677461,
+            -0.107197,
+            0.057467
+          ],
+          "grip": [
+            -0.800083,
+            -0.179909,
+            0.349908
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Camera coordinates with x right, y down, depth one at the outer bearing. Moving coordinates are offsets from the bearing in frame 70. Rotate about axle_dir through each signed angle. The standardized pinhole has principal point [960, 540]. The sleeve cap positions below are in the stabilized frames. The plate hub is between the cap and the bolt. The grip interpolates the handle ends. The assumed disc diameter sets the scale of the simplified mesh.",
+        "focal_px": 1784,
+        "axle_point": [
+          -0.0745475,
+          -0.2282645,
+          1.0
+        ],
+        "axle_dir": [
+          0.3253918,
+          -0.0444006,
+          0.9445363
+        ],
+        "up": [
+          -0.0058599,
+          -0.9902651,
+          -0.1390707
+        ],
+        "horn_tip": [
+          -0.142039,
+          0.1570766,
+          0.0190526
+        ],
+        "horn_bolt": [
+          -0.1158087,
+          0.1554639,
+          0.1046449
+        ],
+        "plate_center": [
+          -0.1265107,
+          0.1561219,
+          0.0697232
+        ],
+        "cap_to_bolt_fraction": 0.592,
+        "disc_diameter_m": 0.45,
+        "handle_end": [
+          -0.1183793,
+          0.2001019,
+          0.1834098
+        ],
+        "handle_root": [
+          -0.0959334,
+          0.1792296,
+          0.1169139
+        ],
+        "grip": [
+          -0.1110984,
+          0.1933314,
+          0.1618402
+        ],
+        "angles_deg": [
+          0.0586967,
+          4.8988866,
+          11.6198541,
+          18.9009485,
+          24.3007438,
+          30.6680411,
+          36.9283708,
+          41.1153982
+        ],
+        "tip_px": [
+          [
+            580.43,
+            415.28
+          ],
+          [
+            560.62,
+            394.06
+          ],
+          [
+            536.13,
+            361.75
+          ],
+          [
+            513.81,
+            323.51
+          ],
+          [
+            500.03,
+            293.39
+          ],
+          [
+            486.64,
+            256.33
+          ],
+          [
+            477.59,
+            218.3
+          ],
+          [
+            473.17,
+            192.33
+          ]
+        ]
+      }
+    },
+    "axle_inclination": {
+      "degrees": 5.123,
+      "source": "Fitted angle of the bearing line to the horizontal in p1v2tKtWARY, using the fixed posts, bolt pairs and vertical lines. Alternative focal lengths give 4.9\u20135.4\u00b0."
+    },
+    "poses": [
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          472.74444473534174,
+          697.7525571129263
+        ],
+        "grip": [
+          430.45941819184037,
+          825.7899452295259
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          432.26787725217173,
+          660.8285901687755
+        ],
+        "grip": [
+          379.32977832555724,
+          784.8414001987067
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          381.5269804161167,
+          604.1723675150884
+        ],
+        "grip": [
+          314.4390135279135,
+          721.1376731211027
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          334.4531315805349,
+          536.5594556590589
+        ],
+        "grip": [
+          253.0819323335115,
+          644.0785893845662
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          305.28416245838037,
+          482.85049159951024
+        ],
+        "grip": [
+          214.1565535840985,
+          582.2353429406817
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          277.56612231036195,
+          416.33665371215494
+        ],
+        "grip": [
+          175.9783937978978,
+          505.00222339499186
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          257.671180953139,
+          348.3387822130528
+        ],
+        "grip": [
+          147.0203485096627,
+          425.39786594958935
+        ]
+      },
+      {
+        "pivot": [
+          889.3322585812062,
+          200.43293644931885
+        ],
+        "plates": [
+          248.55794714231646,
+          301.8248746764857
+        ],
+        "grip": [
+          132.57632219673354,
+          370.5992863892552
+        ]
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.53493526867,
+      0.47172215042,
+      -0.183846775126
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.001266
+  }
+}

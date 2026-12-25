@@ -2,68 +2,613 @@
   "name": "GLCE365 Seated Leg Extension",
   "manufacturer": "Body-Solid",
   "movement": "knee-extension",
-  "kind": "Photo estimate",
+  "kind": "Rectified photo estimate",
   "plate_kg": 40.0,
-  "source": "Body-Solid GLCE365 demonstration https://www.youtube.com/watch?v=rYea7FEwjq4&t=20s and owner\u2019s manual https://bodysolid.com/content/manuals/GLCE365.pdf. Bilateral knee extensions on the shared lower roller. Combined shin force at a 40 kg reference load.",
+  "plate_basis": "total",
+  "source": "Body-Solid GLCE365B demonstration https://www.youtube.com/watch?v=buNrUoBzJH0 and GLCE365 manual https://bodysolid.com/content/manuals/GLCE365.pdf. Combined shin force on the shared lower roller for the seated extension. The 40 kg total is a reference load. Use half the force per leg for equal effort.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Body-Solid GLCE365, seated knee-extension mode with both shins pushing on the shared lower roller pair. The owner's manual identifies the one pivot shaft and its pivot frame (part E), which carries the forward plate post and the lower roller adjustment frame. The upper curl rollers are part of the assembly and carry no user contact in this lift. The plate-stack center on the moving post rises to the right of the fixed shaft throughout the photographed stroke, so the plate torque opposes extension. The output point approximates the midpoint between shin contacts at the lower roller axis; the far contact is partly hidden by the load and footwear. Force is for both shins combined at an illustrative total plate mass. The fixed camera is oblique. Approximate affine correction expands horizontal coordinates 17% and removes 0.05 pixel of vertical displacement per horizontal pixel, estimated from the projected machine axes and checked against the two lever arms. The assumed plane correction is approximate. The primary contact marks with plausible projection alternatives (10% horizontal expansion without shear, or 20% with 0.06 shear) give start/mid/finish ratios of 0.789/1.124/0.762 and 0.859/1.138/0.683. This supports the mid-stroke peak while leaving the exact endpoint difference uncertain. The near knee and lower leg are visible, but depth separation from the shared force line and uncertain ankle/contact positions preclude reliable metric knee torque from this view. The manual and demo give no unloaded contact-force value.",
-    "input_photos": [
-      "rYea7FEwjq4 @ 20.02 s (lift-20.02.jpg; rectified-20.02.jpg)",
-      "rYea7FEwjq4 @ 20.49 s (lift-20.49.jpg; rectified-20.49.jpg)",
-      "rYea7FEwjq4 @ 20.86 s (lift-20.86.jpg; rectified-20.86.jpg)"
+    "evidence": "Both shins lift the lower roller on pivot frame E. The upper curl bar travels with the frame but carries no leg force here. The plate stack stays left of the bearing and rises throughout extension. The initial loaded stop at 3.403 s is 7\u00b0 deeper than the later return at 9.309 s. The remaining poses follow that last lift to the highest reversal. A single camera fit tracks the orange arm label, both roller caps, pivot bolt and exposed sleeve end. Depth corrections put all points into a level side view through the central bearing. The visible bolt head is 39 mm closer to the camera and the near roller cap is 236 mm closer. Grip marks the midpoint between the two shin contacts at the lower roller axis. The other end of the sleeve remains well beyond the three discs visible at 2.47 s. The manual drawing and the curl view give 440 mm from bearing to the main disc. Assuming similar densities, the two smaller discs shift the center about 6.5 mm out along the post. Offsets from 0 to 16 mm give 0.49\u20130.53 kgf/kg at the start and 0.83\u20130.84 at the finish. The near knee, thigh direction and shin at the sock cuff are projected from a plane 115 mm outboard. Moving that plane by 30 mm and the knee center by 15 mm changes flexion by about 5\u00b0. Allow for additional uncertainty from motion blur and soft tissue. A force perpendicular to the shin would be up to 4% larger than the tangential estimate. Integrating tangential force using the independently marked roller cap gives 656 mm equivalent rise versus 668 mm at the hub. Lever weight, leg weight, friction and foam compression are excluded. The fitted rotation center is 4 image units from the central bearing and the concentric fit is within 1. The raw projection puts the predicted lower roller cap within 4 pixels at both ends, with up to 9 pixels of error in the blurred middle.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 3.403 s (01-rectified-3.403s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 9.309 s (02-rectified-9.309s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 9.576 s (03-rectified-9.576s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 9.743 s (04-rectified-9.743s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 9.877 s (05-rectified-9.877s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 10.010 s (06-rectified-10.010s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 10.143 s (07-rectified-10.143s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 10.277 s (08-rectified-10.277s.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0 @ 10.444 s (09-rectified-10.444s.jpg)"
     ],
+    "reconstruction": {
+      "description": "Pinhole projection of pivot-relative coordinates in mm, x right, y down, z toward the near roller. Pixel marks are on 1920 \u00d7 1080 frames. Arm and leg points are corrected for depth in the observation.",
+      "camera": [
+        [
+          0.6964779723,
+          0.0232990076,
+          0.0132030555,
+          775.4783380354
+        ],
+        [
+          -0.0112834711,
+          0.6895382724,
+          0.0092724931,
+          561.5913992382
+        ],
+        [
+          2.4e-05,
+          1.46377e-05,
+          -0.0001236004,
+          1.0
+        ]
+      ],
+      "side_view_px_per_mm": 0.8,
+      "near_roller_z_mm": 235.97,
+      "bolt_z_mm": 38.92,
+      "bolt_px": [
+        778.4,
+        565.8
+      ],
+      "roller_cap_px": [
+        [
+          848.25,
+          864.96
+        ],
+        [
+          814.99,
+          864.86
+        ],
+        [
+          766.24,
+          856.82
+        ],
+        [
+          689.1,
+          837.38
+        ],
+        [
+          610.3,
+          790.01
+        ],
+        [
+          563.6,
+          741.9
+        ],
+        [
+          532.29,
+          680.25
+        ],
+        [
+          515.76,
+          615.74
+        ],
+        [
+          513.71,
+          579.4
+        ]
+      ],
+      "label_px": [
+        [
+          691.0,
+          831.7
+        ],
+        [
+          659.27,
+          820.12
+        ],
+        [
+          614.51,
+          795.11
+        ],
+        [
+          558.41,
+          742.84
+        ],
+        [
+          510.41,
+          656.71
+        ],
+        [
+          496.79,
+          586.28
+        ],
+        [
+          500.34,
+          519.63
+        ],
+        [
+          516.38,
+          462.32
+        ],
+        [
+          532.04,
+          429.18
+        ]
+      ],
+      "label_local_mm": [
+        -136.27,
+        387.77,
+        28.75
+      ],
+      "sleeve_tip_px": [
+        [
+          452.5,
+          805.6
+        ],
+        [
+          425.5,
+          766.3
+        ],
+        [
+          555.0,
+          225.0
+        ],
+        [
+          600.3,
+          197.3
+        ]
+      ],
+      "sleeve_tip_pose": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "sleeve_tip_local_mm": [
+        -479.37,
+        339.57,
+        0.0
+      ],
+      "leg_z_mm": 115,
+      "knee_px": [
+        [
+          809,
+          586
+        ],
+        [
+          813,
+          589
+        ],
+        [
+          814,
+          590
+        ],
+        [
+          812,
+          588
+        ],
+        [
+          807,
+          588
+        ],
+        [
+          802,
+          587
+        ],
+        [
+          799,
+          586
+        ],
+        [
+          796,
+          586
+        ],
+        [
+          794,
+          585
+        ]
+      ],
+      "thigh_px": [
+        [
+          1018,
+          565
+        ],
+        [
+          1018,
+          568
+        ],
+        [
+          1018,
+          568
+        ],
+        [
+          1018,
+          568
+        ],
+        [
+          1018,
+          566
+        ],
+        [
+          1018,
+          565
+        ],
+        [
+          1018,
+          565
+        ],
+        [
+          1018,
+          565
+        ],
+        [
+          1018,
+          565
+        ]
+      ],
+      "shin_px": [
+        [
+          886,
+          804
+        ],
+        [
+          856,
+          817
+        ],
+        [
+          814,
+          825
+        ],
+        [
+          743,
+          805
+        ],
+        [
+          665,
+          766
+        ],
+        [
+          615,
+          728
+        ],
+        [
+          596,
+          698
+        ],
+        [
+          585,
+          661
+        ],
+        [
+          583,
+          642
+        ]
+      ]
+    },
     "poses": [
       {
         "pivot": [
-          577,
-          490
+          552.0,
+          463.0
         ],
         "plates": [
-          700,
-          601
+          385.4,
+          774.9
         ],
         "grip": [
-          587,
-          637
-        ]
+          600.2,
+          787.2
+        ],
+        "joint": [
+          575.9,
+          481.5
+        ],
+        "proximal": [
+          821.6,
+          466.2
+        ],
+        "distal": [
+          662.0,
+          739.3
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          600.2,
+          787.2
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
       },
       {
         "pivot": [
-          577,
-          490
+          552.0,
+          463.0
         ],
         "plates": [
-          739,
-          497
+          348.9,
+          752.5
         ],
         "grip": [
-          678,
-          583
-        ]
+          560.7,
+          790.7
+        ],
+        "joint": [
+          580.5,
+          485.2
+        ],
+        "proximal": [
+          821.6,
+          469.7
+        ],
+        "distal": [
+          626.5,
+          753.0
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          560.7,
+          790.7
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
       },
       {
         "pivot": [
-          577,
-          490
+          552.0,
+          463.0
         ],
         "plates": [
-          673,
-          364
+          299.2,
+          710.3
         ],
         "grip": [
-          718,
-          470
-        ]
+          500.4,
+          786.7
+        ],
+        "joint": [
+          581.7,
+          486.4
+        ],
+        "proximal": [
+          821.6,
+          469.7
+        ],
+        "distal": [
+          577.1,
+          760.1
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          500.4,
+          786.7
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          241.4,
+          632.0
+        ],
+        "grip": [
+          414.0,
+          760.3
+        ],
+        "joint": [
+          579.4,
+          484.0
+        ],
+        "proximal": [
+          821.6,
+          469.7
+        ],
+        "distal": [
+          494.5,
+          733.0
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          414.0,
+          760.3
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          202.1,
+          514.0
+        ],
+        "grip": [
+          319.6,
+          694.1
+        ],
+        "joint": [
+          573.5,
+          483.8
+        ],
+        "proximal": [
+          821.6,
+          467.3
+        ],
+        "distal": [
+          404.8,
+          683.5
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          319.6,
+          694.1
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          200.5,
+          424.2
+        ],
+        "grip": [
+          268.9,
+          628.2
+        ],
+        "joint": [
+          567.7,
+          482.4
+        ],
+        "proximal": [
+          821.6,
+          466.2
+        ],
+        "distal": [
+          348.0,
+          637.0
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          268.9,
+          628.2
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          219.3,
+          343.3
+        ],
+        "grip": [
+          238.2,
+          557.6
+        ],
+        "joint": [
+          564.3,
+          481.1
+        ],
+        "proximal": [
+          821.6,
+          466.2
+        ],
+        "distal": [
+          326.8,
+          601.4
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          238.2,
+          557.6
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          251.3,
+          277.0
+        ],
+        "grip": [
+          225.4,
+          490.6
+        ],
+        "joint": [
+          560.8,
+          481.0
+        ],
+        "proximal": [
+          821.6,
+          466.2
+        ],
+        "distal": [
+          315.1,
+          558.2
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          225.4,
+          490.6
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
+      },
+      {
+        "pivot": [
+          552.0,
+          463.0
+        ],
+        "plates": [
+          277.5,
+          240.1
+        ],
+        "grip": [
+          224.5,
+          448.6
+        ],
+        "joint": [
+          558.5,
+          479.7
+        ],
+        "proximal": [
+          821.6,
+          466.2
+        ],
+        "distal": [
+          313.3,
+          536.2
+        ],
+        "scale_start": [
+          552.0,
+          463.0
+        ],
+        "scale_end": [
+          224.5,
+          448.6
+        ],
+        "scale_m": 0.41,
+        "scale_source": "Assumed 0.234 m from midline to roller cap from the 4 \u00d7 8 inch rollers, center tube and hardware in the GLCE365 manual. The lower roller radius of 0.410 m agrees with the assembly drawing. Allow 0.39\u20130.43 m for the filmed setting."
       }
     ]
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.845788882992,
-      1.29066930731,
-      -1.43688921112
+      0.508278166054,
+      1.76077765351,
+      -1.24691649902,
+      -0.184726188542
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -72,6 +617,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.006823
+    "max_sample_error_kgf_per_kg": 0.004744
   }
 }

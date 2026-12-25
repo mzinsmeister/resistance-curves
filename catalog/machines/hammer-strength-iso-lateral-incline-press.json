@@ -2,82 +2,3518 @@
   "name": "Iso-Lateral Incline Press (IL-IP)",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 40.82,
-  "source": "Four ordered side-view frames from the official Hammer Strength Iso-Lateral Incline Press demonstration (https://www.youtube.com/watch?v=UKPBc1BWRzw, 0:26.6\u20130:27.4). Near-side independent workarm loaded with two 45 lb (40.82 kg) plates.",
+  "plate_basis": "per_side",
+  "source": "Hammer Strength IL-IP with the diagonal grip, left arm in https://www.youtube.com/watch?v=UKPBc1BWRzw. Combined observations from the loaded rest, frontal presses at 23.565 and 22.314 s and side lift at 26.777\u201327.277 s, ordered by arm angle. Two 45 lb discs per workarm. Enter mass per side for the force at that hand. This geometry does not cover the vertical grip version.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Life Fitness / Hammer Strength side-view demonstration (YouTube UKPBc1BWRzw, 0:26.6\u20130:27.4) of the Plate-Loaded Iso-Lateral Incline Press (IL-IP). The near-side workarm (lifter's left arm) is tracked through four ordered positions of a single continuous upward press (bottom to top lockout) with two 45 lb Hammer Strength plates (40.82 kg) loaded on the arm. The pivot is the center of the upper two-bolt flange bearing housing supporting the workarm (tracked per frame to account for the slight horizontal camera dolly slide across the 0.8 s clip). The loading horn center (plate mass center) and handle grip contact are rigidly welded to the single rotating lever arm. Because Hammer Strength Iso-Lateral arms have a slight converging axis tilt (~10\u201315 deg out of the sagittal plane), this perpendicular side projection approximates the true 3D arc as a planar lever; frame-to-frame radius ratio and offset consistency verify the planar approximation.",
+    "evidence": "Two flange bearings carry each independent rigid arm. The horizontal grip with diagonal ends and the outboard sleeve rotate together. The rear stacks stay on the frame. A joint perspective fit to mirrored arms in three front and eight moving side frames locates the shaft through the bearing bolt pairs. Its 22.3\u00b0 yaw puts the disc and palm at different projected pivot locations in a side photograph. The outer end rises 3.9\u00b0. The loaded arms rest on the stops with the seat empty at 4.004 s. The first occupied view is about 4.7\u00b0 above that. The front lift reaches 42.5\u00b0 above rest with the left arm extended. The side shot reaches 39.3\u00b0. These are different lifts and the high end is the observed lockout. Five intermediate poses use bidirectional tracking of the plate sleeve end, beam end and handle bend, with each camera fitted to stationary hardware. All ten camera projections agree to 1.22 px RMS over 250 control marks, with the largest miss 4.4 px at 1920 \u00d7 1080. The two 45 lb discs share a centre 47% of the way along the 311 mm sleeve between end caps. The front repetitions have a third disc. Those frames supply angles for the same two-disc reference used throughout. Fitting projected rim outlines gives 47.4% from the front and 46.6% across the two views. The edge fit from the side alone gives 40%, raising the force by about 1%. A three-disc stack would lower the ratio about 1.2%. The palm is 74% of the way from the bar bend to its tip, based on the visible hand wrapping in the front views. The 719 mm plate and 971 mm palm radii give a 464.0 mm equivalent rise from integrated hand work versus 464.3 mm vertical travel of the plates. A second machine (https://www.youtube.com/watch?v=KNhjod56G4E) fits within 3.4 px RMS at rest and 7.3 px at lockout, where the bearings are cropped. Its stops are about 2\u00b0 lower, enough to reduce starting force around 4%. Omitting the handle tip from the main fit lowers force by about 3%. The rendered views follow the axle. The original frames control the camera fit.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 4.004 s (01-frame-4.004s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 23.565 s (02-frame-23.565s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 26.777 s (03-frame-26.777s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 26.944 s (04-frame-26.944s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 27.027 s (05-frame-27.027s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 27.069 s (06-frame-27.069s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 27.110 s (07-frame-27.110s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 27.194 s (08-frame-27.194s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 27.277 s (09-frame-27.277s.jpg)",
+      "https://www.youtube.com/watch?v=UKPBc1BWRzw @ 22.314 s (10-frame-22.314s.jpg)"
+    ],
+    "model_source": {
+      "source": "Axial reconstruction from measured bearings, bolts and plate and handle ends in the Hammer Strength IL-IP demonstration (https://www.youtube.com/watch?v=UKPBc1BWRzw). Machine scale from https://shop.lifefitness.com/products/hammer-strength-plate-loaded-iso-lateral-incline-press. The geometry shows the near arm, bearings and moving load. The stationary frame is abbreviated.",
+      "center_m": [
+        -0.4683558791875839,
+        -0.3555418476462364,
+        0.11529961228370667
+      ],
+      "px_per_m": 819.8709792343338,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "bb749ec1ed8ffba361fc6382e9a59ddc41e624cd2bec0dd4ab69c9c640b3b5ac",
+          "world_geometry_sha256": "493a875c3479a0eff3fe6b73b7856678f0afe500af0d265e59a3c6022ff90851"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "431a1e50d53286ccbd9a7ba77cb20981259ff22f40ae3bcded16d90cd7a03987",
+          "world_geometry_sha256": "eb07c8fa92bbdc210642ad976dcec63001c782d997e6070bb94602ec59b48c86"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "12df8a4b91ab37cdc83f66c90b1b47e887204163dcbec5dc64ed9d088d8e8531",
+          "world_geometry_sha256": "640254e3830e75182270c1775d01fde5c0e86b23461a3808a61a52c13bf72f5d"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "73885ff31b773cbc42df945d1fa0996336e4c07d410523082f7283e81ce26654",
+          "world_geometry_sha256": "349620f050845ebdc6c88e45e488b18565c6a02c03e5e37fc7bbb44e9e9c4836"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "8b564fbcdf47b04c973e51414954a9da725b1a89d2640d326179ca2a4c541226",
+          "world_geometry_sha256": "bf61483e0f40a3500429c3666cbbf6ebf5143fd4535805c4698f7aae22c51e2c"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "f24462693ef9875f1715937d13dcf591ce6ae36b6171a99b852c35081ae63b56",
+          "world_geometry_sha256": "dd72317342d496fe2c75408f052b9edeb52c42076d5b286267d6bc56e9538e31"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "c6b6b4857aeba0ab74ebdcb2adc977688a688c073d8a995a5f0f993c6440beac",
+          "world_geometry_sha256": "654b0e7fddedddbf9bc3917e7c205839740b3823674f5811872d5848b5b34c82"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "b09785688c30e6fbbf51906e683a13ad337e93f3c1b081ce85c0a63bbb505f06",
+          "world_geometry_sha256": "8e362cbb5fae049541cff44eddf833d925817f49fdf588b0928dbd369df0f718"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "e93763a8a26569b9fd2cadb1ffd7e5398256d63e71667e861344bd9a51a61b3e",
+          "world_geometry_sha256": "3e708b768e1776bdc321c0d79a91ed3a91f93d24a01941793e5925410fc17a75"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "24d04b9e16efa5baa5e77e80490ac5568caaf2fae1a4a6355845e778e5e7c445",
+          "world_geometry_sha256": "cb66dd9d28b48ef0bac174efc5d70152cbcdd965021e92819db3124a22df4ac7"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.481111,
+            -0.533874,
+            0.274799
+          ],
+          "grip": [
+            -0.581245,
+            -0.777759,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.523345,
+            -0.492544,
+            0.274799
+          ],
+          "grip": [
+            -0.643176,
+            -0.727378,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.54552,
+            -0.467865,
+            0.274799
+          ],
+          "grip": [
+            -0.676062,
+            -0.696918,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.581251,
+            -0.422655,
+            0.274799
+          ],
+          "grip": [
+            -0.729724,
+            -0.640513,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.62582,
+            -0.353326,
+            0.274799
+          ],
+          "grip": [
+            -0.79826,
+            -0.552752,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.651107,
+            -0.304221,
+            0.274799
+          ],
+          "grip": [
+            -0.838353,
+            -0.489814,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.672602,
+            -0.253172,
+            0.274799
+          ],
+          "grip": [
+            -0.873586,
+            -0.423794,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.697106,
+            -0.174737,
+            0.274799
+          ],
+          "grip": [
+            -0.916254,
+            -0.3213,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.710414,
+            -0.10864,
+            0.274799
+          ],
+          "grip": [
+            -0.942331,
+            -0.234022,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "plates": [
+            -0.715403,
+            -0.068471,
+            0.274799
+          ],
+          "grip": [
+            -0.954012,
+            -0.180596,
+            0.030926
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.481111,
+            -0.533874,
+            0.274799
+          ],
+          "grip": [
+            -0.581245,
+            -0.777759,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.523345,
+            -0.492544,
+            0.274799
+          ],
+          "grip": [
+            -0.643176,
+            -0.727378,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.54552,
+            -0.467865,
+            0.274799
+          ],
+          "grip": [
+            -0.676062,
+            -0.696918,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.581251,
+            -0.422655,
+            0.274799
+          ],
+          "grip": [
+            -0.729724,
+            -0.640513,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.62582,
+            -0.353326,
+            0.274799
+          ],
+          "grip": [
+            -0.79826,
+            -0.552752,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.651107,
+            -0.304221,
+            0.274799
+          ],
+          "grip": [
+            -0.838353,
+            -0.489814,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.672602,
+            -0.253172,
+            0.274799
+          ],
+          "grip": [
+            -0.873586,
+            -0.423794,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.697106,
+            -0.174737,
+            0.274799
+          ],
+          "grip": [
+            -0.916254,
+            -0.3213,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.710414,
+            -0.10864,
+            0.274799
+          ],
+          "grip": [
+            -0.942331,
+            -0.234022,
+            0.030926
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            -0.715403,
+            -0.068471,
+            0.274799
+          ],
+          "grip": [
+            -0.954012,
+            -0.180596,
+            0.030926
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Pinhole cameras for the original 1920 x 1080 frames, no lens distortion. Pixel centres are integers. Metres, origin on the axle of the lifter's left arm at machine_frame.axle_point, Z along the axle to the outer side, Y up as seen along the axle, X to the back. Rotate the moving points clockwise about Z by clockwise_deg. Multiply projection by [x, y, z, 1] and divide the first two values by the third. Names ending in _far are the same frame features on the other side of the mirror plane. Frames 642, 646, 648, 649 and 652 track fixed frame landmarks plus the sleeve end, beam end and handle bend in both directions from 638 and 654. A pinhole fit to the frame sets the camera for those intermediate poses before solving the arm rotation.",
+        "units": "m",
+        "reference_m": {
+          "sleeve_cap": [
+            -0.441952,
+            -0.494814,
+            0.430017
+          ],
+          "sleeve_inner_cap": [
+            -0.511842,
+            -0.572098,
+            0.137153
+          ],
+          "arm_bolt_upper": [
+            -0.389407,
+            -0.37683,
+            0.098181
+          ],
+          "arm_bolt_lower": [
+            -0.42832,
+            -0.42078,
+            0.118448
+          ],
+          "arm_end_outer": [
+            -0.696105,
+            -0.74259,
+            0.281871
+          ],
+          "arm_end_inner": [
+            -0.713675,
+            -0.746767,
+            0.25041
+          ],
+          "handle_bend": [
+            -0.635324,
+            -0.791145,
+            0.286022
+          ],
+          "handle_tip": [
+            -0.597231,
+            -0.756055,
+            -0.023116
+          ],
+          "handle_elbow": [
+            -0.523883,
+            -0.848361,
+            0.184739
+          ],
+          "arm_bolt_side": [
+            -0.380888,
+            -0.374456,
+            0.101251
+          ],
+          "plates": [
+            -0.478994,
+            -0.535775,
+            0.274799
+          ],
+          "grip": [
+            -0.578161,
+            -0.780054,
+            0.030926
+          ],
+          "frame_fiT": [
+            -0.786866,
+            -1.763208,
+            0.359924
+          ],
+          "frame_fiT_far": [
+            -1.228117,
+            -1.689996,
+            -0.712477
+          ],
+          "frame_ftB": [
+            -0.761482,
+            -1.843759,
+            0.376626
+          ],
+          "frame_ftB_far": [
+            -1.225617,
+            -1.76675,
+            -0.75139
+          ],
+          "frame_ftT": [
+            -0.763558,
+            -1.763002,
+            0.380124
+          ],
+          "frame_ftT_far": [
+            -1.225682,
+            -1.686327,
+            -0.743004
+          ],
+          "frame_ibB": [
+            0.003318,
+            -0.052462,
+            -0.157084
+          ],
+          "frame_ibB_far": [
+            -0.221562,
+            -0.01515,
+            -0.703624
+          ],
+          "frame_ibT": [
+            0.004464,
+            0.050298,
+            -0.159466
+          ],
+          "frame_ibT_far": [
+            -0.214159,
+            0.086572,
+            -0.6908
+          ],
+          "frame_ipBT": [
+            0.038366,
+            0.083589,
+            -0.173423
+          ],
+          "frame_ipBT_far": [
+            -0.178658,
+            0.119598,
+            -0.700871
+          ],
+          "frame_ipIB": [
+            -0.063387,
+            -0.221142,
+            -0.206292
+          ],
+          "frame_ipIB_far": [
+            -0.242605,
+            -0.191406,
+            -0.641859
+          ],
+          "frame_ipIT": [
+            -0.031713,
+            0.085512,
+            -0.212224
+          ],
+          "frame_ipIT_far": [
+            -0.201234,
+            0.113638,
+            -0.624222
+          ],
+          "frame_ipOB": [
+            -0.042986,
+            -0.224613,
+            -0.1776
+          ],
+          "frame_ipOB_far": [
+            -0.248367,
+            -0.190536,
+            -0.676752
+          ],
+          "frame_ipOT": [
+            -0.031044,
+            0.083326,
+            -0.172596
+          ],
+          "frame_ipOT_far": [
+            -0.228641,
+            0.116112,
+            -0.652829
+          ],
+          "frame_low": [
+            -0.15923,
+            -1.579616,
+            0.233823
+          ],
+          "frame_low_far": [
+            -0.684327,
+            -1.492492,
+            -1.042354
+          ],
+          "frame_mid": [
+            0.165754,
+            -1.240189,
+            0.113988
+          ],
+          "frame_mid_far": [
+            -0.352832,
+            -1.154145,
+            -1.146363
+          ],
+          "frame_obB": [
+            0.009246,
+            -0.047329,
+            0.208156
+          ],
+          "frame_obB_far": [
+            -0.473124,
+            0.032706,
+            -0.964178
+          ],
+          "frame_obBB": [
+            0.068517,
+            -0.174606,
+            0.204157
+          ],
+          "frame_obBB_far": [
+            -0.434236,
+            -0.091189,
+            -1.017715
+          ],
+          "frame_obBT": [
+            0.016925,
+            0.095824,
+            0.204313
+          ],
+          "frame_obBT_far": [
+            -0.458115,
+            0.174643,
+            -0.950207
+          ],
+          "frame_obFB": [
+            -0.004239,
+            -0.185061,
+            0.201598
+          ],
+          "frame_obFB_far": [
+            -0.484713,
+            -0.105341,
+            -0.966129
+          ],
+          "frame_obFT": [
+            -0.053433,
+            0.082998,
+            0.20247
+          ],
+          "frame_obFT_far": [
+            -0.507502,
+            0.158337,
+            -0.901083
+          ],
+          "frame_obIB": [
+            0.011078,
+            -0.184808,
+            0.164191
+          ],
+          "frame_obIB_far": [
+            -0.447581,
+            -0.108707,
+            -0.950516
+          ],
+          "frame_obIT": [
+            -0.034165,
+            0.085243,
+            0.160971
+          ],
+          "frame_obIT_far": [
+            -0.464594,
+            0.15666,
+            -0.885128
+          ],
+          "frame_obT": [
+            -0.00992,
+            0.049514,
+            0.205183
+          ],
+          "frame_obT_far": [
+            -0.480043,
+            0.127517,
+            -0.937388
+          ],
+          "frame_rb1": [
+            -0.289005,
+            -1.785814,
+            0.029633
+          ],
+          "frame_rb1_far": [
+            -0.643407,
+            -1.727012,
+            -0.831691
+          ],
+          "frame_rb2": [
+            -0.082839,
+            -1.777346,
+            -0.060019
+          ],
+          "frame_rb2_far": [
+            -0.433455,
+            -1.719172,
+            -0.912143
+          ],
+          "frame_rrB": [
+            0.23555,
+            -1.802928,
+            -0.221466
+          ],
+          "frame_rrB_far": [
+            -0.09495,
+            -1.748091,
+            -1.024703
+          ],
+          "frame_rrT": [
+            0.233989,
+            -1.730568,
+            -0.212838
+          ],
+          "frame_rrT_far": [
+            -0.098646,
+            -1.675377,
+            -1.021263
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rotating": [
+          "sleeve_cap",
+          "sleeve_inner_cap",
+          "arm_bolt_upper",
+          "arm_bolt_lower",
+          "arm_end_outer",
+          "arm_end_inner",
+          "handle_bend",
+          "handle_tip",
+          "handle_elbow",
+          "arm_bolt_side",
+          "plates",
+          "grip"
+        ],
+        "clockwise_deg": [
+          0.226839,
+          4.939259,
+          7.584579,
+          12.179922,
+          18.754377,
+          23.158943,
+          27.57595,
+          34.130799,
+          39.507995,
+          42.73553
+        ],
+        "projection": [
+          [
+            [
+              1592.347898,
+              -205.37468597,
+              2055.06008072,
+              6536.8659584
+            ],
+            [
+              315.69294566,
+              -2452.54475401,
+              -237.45466699,
+              952.51130236
+            ],
+            [
+              0.95705392,
+              -0.06974225,
+              -0.28139619,
+              5.88548463
+            ]
+          ],
+          [
+            [
+              1996.92395982,
+              -162.95134425,
+              1528.22150058,
+              7193.74320152
+            ],
+            [
+              312.65318282,
+              -2349.39811364,
+              -319.83728307,
+              1145.9773948
+            ],
+            [
+              0.8625392,
+              -0.04646881,
+              -0.50385193,
+              6.08832199
+            ]
+          ],
+          [
+            [
+              1699.38300378,
+              71.74893258,
+              -1947.2235015,
+              5361.93241591
+            ],
+            [
+              -150.77473273,
+              -2407.3434634,
+              -486.51238101,
+              375.43328067
+            ],
+            [
+              -0.45475963,
+              -0.01587131,
+              -0.89047279,
+              4.47055787
+            ]
+          ],
+          [
+            [
+              1721.95678241,
+              70.56177936,
+              -1927.33384302,
+              5306.19899713
+            ],
+            [
+              -150.00725608,
+              -2406.46011396,
+              -491.0981681,
+              377.9931167
+            ],
+            [
+              -0.44445005,
+              -0.01390205,
+              -0.89569575,
+              4.47000681
+            ]
+          ],
+          [
+            [
+              1732.30606089,
+              69.75582265,
+              -1918.06665794,
+              5279.99831005
+            ],
+            [
+              -149.95202617,
+              -2406.03290695,
+              -493.20371876,
+              380.52014242
+            ],
+            [
+              -0.43967181,
+              -0.01294297,
+              -0.89806524,
+              4.47162015
+            ]
+          ],
+          [
+            [
+              1738.1657047,
+              70.88374916,
+              -1912.71674453,
+              5269.2115988
+            ],
+            [
+              -149.26475996,
+              -2405.53816444,
+              -495.81855402,
+              381.82892791
+            ],
+            [
+              -0.43693784,
+              -0.01198713,
+              -0.89941183,
+              4.47249713
+            ]
+          ],
+          [
+            [
+              1744.31568209,
+              69.82157128,
+              -1907.14908098,
+              5257.75977604
+            ],
+            [
+              -147.20763832,
+              -2405.92800671,
+              -494.54039816,
+              384.38571255
+            ],
+            [
+              -0.4340308,
+              -0.01272746,
+              -0.90080812,
+              4.47363193
+            ]
+          ],
+          [
+            [
+              1755.86465748,
+              71.19947634,
+              -1896.47035486,
+              5234.7962247
+            ],
+            [
+              -147.91322451,
+              -2404.63652961,
+              -500.57437626,
+              388.30705077
+            ],
+            [
+              -0.42862159,
+              -0.01013403,
+              -0.90342727,
+              4.477773
+            ]
+          ],
+          [
+            [
+              1765.16109094,
+              68.57592793,
+              -1887.91777703,
+              5207.5556544
+            ],
+            [
+              -143.86276841,
+              -2405.73056167,
+              -496.48145605,
+              391.5146095
+            ],
+            [
+              -0.42414844,
+              -0.01222574,
+              -0.90551015,
+              4.476447
+            ]
+          ],
+          [
+            [
+              1946.93159974,
+              -184.18813211,
+              1589.10398485,
+              7261.91106781
+            ],
+            [
+              292.60054836,
+              -2353.93637833,
+              -305.10300329,
+              1129.40962591
+            ],
+            [
+              0.87691983,
+              -0.05856651,
+              -0.47705511,
+              6.08422146
+            ]
+          ]
+        ],
+        "marks_px": [
+          {
+            "frame_obT": [
+              1191.5,
+              134.0
+            ],
+            "frame_obT_far": [
+              673.0,
+              126.0
+            ],
+            "frame_obB": [
+              1197.0,
+              175.0
+            ],
+            "frame_obB_far": [
+              667.5,
+              169.0
+            ],
+            "frame_obFT": [
+              1187.0,
+              117.5
+            ],
+            "frame_obFT_far": [
+              682.0,
+              109.0
+            ],
+            "frame_obFB": [
+              1196.0,
+              233.0
+            ],
+            "frame_obFB_far": [
+              668.0,
+              227.0
+            ],
+            "frame_obBT": [
+              1192.5,
+              116.0
+            ],
+            "frame_obBT_far": [
+              669.0,
+              106.5
+            ],
+            "frame_obBB": [
+              1202.0,
+              229.0
+            ],
+            "frame_obBB_far": [
+              654.0,
+              222.0
+            ],
+            "frame_obIT": [
+              1171.0,
+              119.5
+            ],
+            "frame_obIT_far": [
+              695.0,
+              110.0
+            ],
+            "frame_obIB": [
+              1182.0,
+              234.0
+            ],
+            "frame_obIB_far": [
+              680.0,
+              228.0
+            ],
+            "frame_ipOT": [
+              1037.0,
+              132.0
+            ],
+            "frame_ipOT_far": [
+              824.5,
+              128.0
+            ],
+            "frame_ipBT": [
+              1043.0,
+              133.0
+            ],
+            "frame_ipBT_far": [
+              810.5,
+              131.0
+            ],
+            "frame_ipIT": [
+              1021.0,
+              133.0
+            ],
+            "frame_ipIT_far": [
+              838.0,
+              128.0
+            ],
+            "frame_ipOB": [
+              1041.0,
+              260.0
+            ],
+            "frame_ipOB_far": [
+              818.5,
+              256.0
+            ],
+            "frame_ipIB": [
+              1027.0,
+              259.0
+            ],
+            "frame_ipIB_far": [
+              833.0,
+              255.0
+            ],
+            "frame_ibT": [
+              1046.0,
+              146.0
+            ],
+            "frame_ibT_far": [
+              810.0,
+              142.0
+            ],
+            "frame_ibB": [
+              1049.0,
+              189.0
+            ],
+            "frame_ibB_far": [
+              807.0,
+              184.5
+            ],
+            "frame_mid": [
+              1197.0,
+              661.0
+            ],
+            "frame_mid_far": [
+              645.0,
+              665.0
+            ],
+            "frame_low_far": [
+              641.0,
+              828.5
+            ],
+            "frame_ftT": [
+              1250.0,
+              955.0
+            ],
+            "frame_ftT_far": [
+              672.5,
+              971.0
+            ],
+            "frame_ftB": [
+              1250.5,
+              990.0
+            ],
+            "frame_ftB_far": [
+              672.5,
+              1004.0
+            ],
+            "frame_fiT": [
+              1238.5,
+              958.0
+            ],
+            "frame_fiT_far": [
+              686.5,
+              971.5
+            ],
+            "sleeve_cap": [
+              1268.0,
+              357.0
+            ],
+            "sleeve_inner_cap": [
+              1132.0,
+              400.0
+            ],
+            "arm_bolt_upper": [
+              1124.5,
+              312.5
+            ],
+            "arm_bolt_lower": [
+              1131.0,
+              332.5
+            ],
+            "arm_end_outer": [
+              1188.0,
+              478.5
+            ],
+            "arm_end_inner": [
+              1172.0,
+              482.0
+            ],
+            "handle_tip": [
+              1057.0,
+              487.0
+            ]
+          },
+          {
+            "frame_ibT": [
+              1125.0,
+              176.0
+            ],
+            "frame_ibB": [
+              1129.0,
+              216.0
+            ],
+            "frame_ipIT": [
+              1102.0,
+              163.0
+            ],
+            "frame_ipOT": [
+              1117.0,
+              162.0
+            ],
+            "frame_ipBT": [
+              1126.0,
+              163.0
+            ],
+            "frame_obT": [
+              1253.0,
+              159.0
+            ],
+            "frame_obB": [
+              1259.0,
+              199.0
+            ],
+            "frame_obFT": [
+              1244.0,
+              146.0
+            ],
+            "frame_obFB": [
+              1256.0,
+              253.0
+            ],
+            "frame_obBT": [
+              1255.0,
+              143.0
+            ],
+            "frame_obBB": [
+              1267.0,
+              250.0
+            ],
+            "frame_obIT": [
+              1231.0,
+              148.0
+            ],
+            "frame_obIB": [
+              1245.0,
+              253.0
+            ],
+            "frame_ftT": [
+              1228.5,
+              928.0
+            ],
+            "frame_fiT": [
+              1216.0,
+              929.0
+            ],
+            "frame_ftB": [
+              1227.5,
+              960.0
+            ],
+            "frame_mid": [
+              1265.0,
+              652.0
+            ],
+            "frame_ibT_far": [
+              909.0,
+              176.0
+            ],
+            "frame_ibB_far": [
+              908.0,
+              214.5
+            ],
+            "frame_ipOT_far": [
+              922.0,
+              163.0
+            ],
+            "frame_ipIT_far": [
+              935.0,
+              163.0
+            ],
+            "frame_ftT_far": [
+              708.5,
+              906.0
+            ],
+            "frame_fiT_far": [
+              718.0,
+              906.5
+            ],
+            "frame_ftB_far": [
+              708.5,
+              938.0
+            ],
+            "frame_mid_far": [
+              768.5,
+              640.0
+            ],
+            "sleeve_cap": [
+              1271.0,
+              351.0
+            ],
+            "arm_bolt_upper": [
+              1152.0,
+              315.0
+            ]
+          },
+          {
+            "frame_obT": [
+              1153.006,
+              36.742
+            ],
+            "frame_obB": [
+              1160.234,
+              89.874
+            ],
+            "frame_obFT": [
+              1131.946,
+              19.347
+            ],
+            "frame_obFB": [
+              1152.717,
+              170.927
+            ],
+            "frame_obBT": [
+              1168.067,
+              9.705
+            ],
+            "frame_obBB": [
+              1189.922,
+              161.211
+            ],
+            "frame_ibT": [
+              1232.945,
+              71.716
+            ],
+            "frame_ibB": [
+              1230.089,
+              125.526
+            ],
+            "frame_ipBT": [
+              1252.762,
+              55.007
+            ],
+            "frame_mid": [
+              1236.193,
+              760.647
+            ],
+            "frame_low": [
+              1037.353,
+              937.251
+            ],
+            "frame_ftT": [
+              709.616,
+              1008.926
+            ],
+            "frame_ftB": [
+              709.72,
+              1052.776
+            ],
+            "frame_rrT": [
+              1320.381,
+              1006.432
+            ],
+            "frame_rrB": [
+              1321.497,
+              1043.209
+            ],
+            "frame_rb1": [
+              1017.73,
+              1021.681
+            ],
+            "frame_rb2": [
+              1135.208,
+              1023.011
+            ],
+            "sleeve_cap": [
+              840.8262706896363,
+              298.9191747088704
+            ],
+            "arm_end_outer": [
+              746.8173821467041,
+              414.4080091179705
+            ],
+            "handle_bend": [
+              768.6386891445038,
+              446.40601151457463
+            ]
+          },
+          {
+            "frame_obT": [
+              1141.246,
+              37.252
+            ],
+            "frame_obB": [
+              1148.594,
+              90.335
+            ],
+            "frame_obFT": [
+              1120.223,
+              19.878
+            ],
+            "frame_obFB": [
+              1141.869,
+              170.809
+            ],
+            "frame_obBT": [
+              1156.273,
+              10.285
+            ],
+            "frame_obBB": [
+              1178.715,
+              161.641
+            ],
+            "frame_ibT": [
+              1219.936,
+              72.288
+            ],
+            "frame_ibB": [
+              1217.376,
+              126.22
+            ],
+            "frame_ipBT": [
+              1239.685,
+              55.683
+            ],
+            "frame_mid": [
+              1225.645,
+              761.213
+            ],
+            "frame_low": [
+              1026.722,
+              938.666
+            ],
+            "frame_ftT": [
+              697.485,
+              1011.685
+            ],
+            "frame_ftB": [
+              697.686,
+              1055.603
+            ],
+            "frame_rrT": [
+              1309.222,
+              1007.095
+            ],
+            "frame_rrB": [
+              1310.455,
+              1043.814
+            ],
+            "frame_rb1": [
+              1006.304,
+              1023.235
+            ],
+            "frame_rb2": [
+              1123.982,
+              1024.257
+            ],
+            "sleeve_cap": [
+              813.6300208677926,
+              277.83884440396946
+            ],
+            "arm_end_outer": [
+              712.72385061662,
+              380.22071354800437
+            ],
+            "handle_bend": [
+              732.4388569661137,
+              415.4194563020941
+            ]
+          },
+          {
+            "frame_obT": [
+              1135.281,
+              37.758
+            ],
+            "frame_obB": [
+              1142.855,
+              90.872
+            ],
+            "frame_obFT": [
+              1114.009,
+              20.919
+            ],
+            "frame_obFB": [
+              1135.417,
+              169.871
+            ],
+            "frame_obBT": [
+              1150.219,
+              10.724
+            ],
+            "frame_obBB": [
+              1172.764,
+              161.898
+            ],
+            "frame_ibT": [
+              1213.5,
+              73.042
+            ],
+            "frame_ibB": [
+              1211.133,
+              126.698
+            ],
+            "frame_ipBT": [
+              1233.23,
+              56.213
+            ],
+            "frame_mid": [
+              1220.269,
+              761.492
+            ],
+            "frame_low": [
+              1021.407,
+              939.295
+            ],
+            "frame_ftT": [
+              691.615,
+              1013.081
+            ],
+            "frame_ftB": [
+              691.696,
+              1057.142
+            ],
+            "frame_rrT": [
+              1303.288,
+              1007.039
+            ],
+            "frame_rrB": [
+              1304.602,
+              1043.784
+            ],
+            "frame_rb1": [
+              1000.798,
+              1023.959
+            ],
+            "frame_rb2": [
+              1118.489,
+              1024.753
+            ],
+            "sleeve_cap": [
+              788.5092659074941,
+              242.40111969299377
+            ],
+            "arm_end_outer": [
+              681.6148622098651,
+              328.8757485768873
+            ],
+            "handle_bend": [
+              697.9136138444385,
+              366.2495210391203
+            ]
+          },
+          {
+            "frame_obT": [
+              1132.995,
+              38.01
+            ],
+            "frame_obB": [
+              1140.386,
+              91.099
+            ],
+            "frame_obFT": [
+              1111.741,
+              21.061
+            ],
+            "frame_obFB": [
+              1132.818,
+              169.136
+            ],
+            "frame_obBT": [
+              1147.82,
+              11.081
+            ],
+            "frame_obBB": [
+              1170.152,
+              162.079
+            ],
+            "frame_ibT": [
+              1210.724,
+              73.456
+            ],
+            "frame_ibB": [
+              1208.322,
+              127.096
+            ],
+            "frame_ipBT": [
+              1230.502,
+              56.621
+            ],
+            "frame_mid": [
+              1217.727,
+              761.753
+            ],
+            "frame_low": [
+              1018.871,
+              939.671
+            ],
+            "frame_ftT": [
+              689.011,
+              1013.748
+            ],
+            "frame_ftB": [
+              689.106,
+              1057.875
+            ],
+            "frame_rrT": [
+              1300.445,
+              1007.281
+            ],
+            "frame_rrB": [
+              1301.686,
+              1043.886
+            ],
+            "frame_rb1": [
+              997.972,
+              1024.425
+            ],
+            "frame_rb2": [
+              1115.598,
+              1025.07
+            ],
+            "sleeve_cap": [
+              775.3350115747066,
+              217.01978288458253
+            ],
+            "arm_end_outer": [
+              664.9560536519047,
+              292.3857589307329
+            ],
+            "handle_bend": [
+              678.9411210080139,
+              331.616383480673
+            ]
+          },
+          {
+            "frame_obT": [
+              1130.3741455078125,
+              38.56732940673828
+            ],
+            "frame_obB": [
+              1137.9022216796875,
+              91.6300048828125
+            ],
+            "frame_obFT": [
+              1109.192138671875,
+              21.88859748840332
+            ],
+            "frame_obFB": [
+              1129.511474609375,
+              169.8785400390625
+            ],
+            "frame_obBT": [
+              1145.2403564453125,
+              11.768621444702148
+            ],
+            "frame_obBB": [
+              1167.1490478515625,
+              162.6891326904297
+            ],
+            "frame_ibT": [
+              1207.999267578125,
+              73.76286315917969
+            ],
+            "frame_ibB": [
+              1204.913330078125,
+              127.3434829711914
+            ],
+            "frame_ipOT": [
+              1193.5123291015625,
+              58.82196807861328
+            ],
+            "frame_ipBT": [
+              1227.3448486328125,
+              57.28634262084961
+            ],
+            "frame_mid": [
+              1214.8687744140625,
+              761.8485107421875
+            ],
+            "frame_low": [
+              1016.328125,
+              940.0665283203125
+            ],
+            "frame_ftT": [
+              686.15283203125,
+              1014.2601318359375
+            ],
+            "frame_ftB": [
+              686.1791381835938,
+              1058.5919189453125
+            ],
+            "frame_rrT": [
+              1297.70703125,
+              1007.2779541015625
+            ],
+            "frame_rrB": [
+              1298.688720703125,
+              1044.1702880859375
+            ],
+            "frame_rb1": [
+              995.16015625,
+              1024.8970947265625
+            ],
+            "frame_rb2": [
+              1112.7352294921875,
+              1025.377197265625
+            ],
+            "frame_rrT_far": [
+              1267.3731689453125,
+              904.2408447265625
+            ],
+            "frame_rrB_far": [
+              1268.0263671875,
+              936.1034545898438
+            ],
+            "sleeve_cap": [
+              767.0,
+              190.0
+            ],
+            "arm_bolt_side": [
+              903.0,
+              170.0
+            ],
+            "arm_end_outer": [
+              650.5,
+              256.0
+            ],
+            "handle_bend": [
+              663.0,
+              295.0
+            ]
+          },
+          {
+            "frame_obT": [
+              1124.762,
+              39.496
+            ],
+            "frame_obB": [
+              1132.274,
+              92.322
+            ],
+            "frame_obFT": [
+              1103.564,
+              22.797
+            ],
+            "frame_obFB": [
+              1123.902,
+              169.74
+            ],
+            "frame_obBT": [
+              1139.506,
+              12.647
+            ],
+            "frame_obBB": [
+              1161.622,
+              163.249
+            ],
+            "frame_ibT": [
+              1201.339,
+              74.879
+            ],
+            "frame_ibB": [
+              1198.434,
+              128.34
+            ],
+            "frame_ipBT": [
+              1220.774,
+              58.007
+            ],
+            "frame_mid": [
+              1209.659,
+              762.128
+            ],
+            "frame_low": [
+              1010.891,
+              940.593
+            ],
+            "frame_ftT": [
+              680.131,
+              1015.467
+            ],
+            "frame_ftB": [
+              680.287,
+              1059.973
+            ],
+            "frame_rrT": [
+              1291.938,
+              1007.443
+            ],
+            "frame_rrB": [
+              1293.131,
+              1044.088
+            ],
+            "frame_rb1": [
+              989.489,
+              1025.459
+            ],
+            "frame_rb2": [
+              1107.185,
+              1025.756
+            ],
+            "sleeve_cap": [
+              749.0479109597377,
+              151.53509852196248
+            ],
+            "arm_end_outer": [
+              632.5123467439337,
+              199.46136323190171
+            ],
+            "handle_bend": [
+              640.1593282935246,
+              239.0115403271948
+            ]
+          },
+          {
+            "frame_obT": [
+              1119.5740966796875,
+              40.36941909790039
+            ],
+            "frame_obB": [
+              1126.963134765625,
+              93.19422149658203
+            ],
+            "frame_obFT": [
+              1098.1978759765625,
+              23.67487144470215
+            ],
+            "frame_obFB": [
+              1118.380126953125,
+              170.78643798828125
+            ],
+            "frame_obBT": [
+              1134.2220458984375,
+              13.551752090454102
+            ],
+            "frame_obBB": [
+              1156.213134765625,
+              164.07418823242188
+            ],
+            "frame_ibT": [
+              1195.5638427734375,
+              75.59827423095703
+            ],
+            "frame_ibB": [
+              1192.153076171875,
+              129.15530395507812
+            ],
+            "frame_ipBT": [
+              1214.79443359375,
+              58.87175750732422
+            ],
+            "frame_mid": [
+              1204.4332275390625,
+              762.3456420898438
+            ],
+            "frame_low": [
+              1005.5120239257812,
+              941.2286987304688
+            ],
+            "frame_ftT": [
+              673.8333740234375,
+              1016.7281494140625
+            ],
+            "frame_ftB": [
+              674.0624389648438,
+              1061.1842041015625
+            ],
+            "frame_rrT": [
+              1286.5220947265625,
+              1007.6536865234375
+            ],
+            "frame_rrB": [
+              1287.6585693359375,
+              1044.3858642578125
+            ],
+            "frame_rb1": [
+              983.4697265625,
+              1026.13916015625
+            ],
+            "frame_rb2": [
+              1101.482177734375,
+              1026.3336181640625
+            ],
+            "frame_rrT_far": [
+              1253.30859375,
+              904.6129760742188
+            ],
+            "frame_rrB_far": [
+              1253.9801025390625,
+              936.2311401367188
+            ],
+            "sleeve_cap": [
+              739.0,
+              118.0
+            ],
+            "arm_bolt_side": [
+              884.0,
+              115.0
+            ],
+            "arm_end_outer": [
+              620.0,
+              152.0
+            ],
+            "handle_bend": [
+              625.0,
+              192.0
+            ]
+          },
+          {
+            "frame_ibT": [
+              1136.0,
+              173.0
+            ],
+            "frame_ipIT": [
+              1113.0,
+              160.0
+            ],
+            "frame_ipOT": [
+              1126.0,
+              160.0
+            ],
+            "frame_ipBT": [
+              1137.0,
+              160.0
+            ],
+            "frame_obT": [
+              1266.0,
+              157.0
+            ],
+            "frame_obB": [
+              1272.0,
+              197.0
+            ],
+            "frame_obFT": [
+              1259.0,
+              143.0
+            ],
+            "frame_obFB": [
+              1270.0,
+              250.0
+            ],
+            "frame_obBT": [
+              1267.5,
+              140.0
+            ],
+            "frame_obBB": [
+              1280.0,
+              247.0
+            ],
+            "frame_obIT": [
+              1246.0,
+              146.0
+            ],
+            "frame_obIB": [
+              1258.0,
+              252.0
+            ],
+            "frame_ftT": [
+              1255.0,
+              926.0
+            ],
+            "frame_fiT": [
+              1242.0,
+              927.0
+            ],
+            "frame_ftB": [
+              1254.5,
+              958.0
+            ],
+            "frame_mid": [
+              1277.0,
+              650.0
+            ],
+            "frame_obT_far": [
+              789.0,
+              160.0
+            ],
+            "frame_obB_far": [
+              785.0,
+              199.0
+            ],
+            "frame_obFT_far": [
+              795.0,
+              147.0
+            ],
+            "frame_obBT_far": [
+              788.0,
+              143.0
+            ],
+            "frame_obIT_far": [
+              808.0,
+              148.0
+            ],
+            "frame_ibT_far": [
+              921.0,
+              171.0
+            ],
+            "frame_ibB_far": [
+              918.0,
+              210.5
+            ],
+            "frame_ipOT_far": [
+              928.0,
+              160.5
+            ],
+            "frame_ipIT_far": [
+              945.0,
+              161.0
+            ],
+            "frame_ipBT_far": [
+              922.5,
+              162.0
+            ],
+            "frame_ipOB_far": [
+              926.0,
+              276.0
+            ],
+            "frame_ipIB_far": [
+              938.0,
+              276.0
+            ],
+            "frame_mid_far": [
+              776.0,
+              640.0
+            ],
+            "sleeve_cap": [
+              1258.0,
+              181.0
+            ]
+          }
+        ],
+        "frames": [
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 96,
+            "seconds": 4.004
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 565,
+            "seconds": 23.565
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 642,
+            "seconds": 26.777
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 646,
+            "seconds": 26.944
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 648,
+            "seconds": 27.027
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 649,
+            "seconds": 27.069
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 650,
+            "seconds": 27.11
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 652,
+            "seconds": 27.194
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 654,
+            "seconds": 27.277
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UKPBc1BWRzw",
+            "frame": 535,
+            "seconds": 22.314
+          }
+        ],
+        "other_views": [
+          {
+            "note": "lifter's right arm; same coordinates with a mirrored camera",
+            "frame": 96,
+            "seconds": 4.004,
+            "clockwise_deg": -0.22683918736669265,
+            "projection": [
+              [
+                -317.30837293361816,
+                111.47485280264864,
+                -2586.0996266423813,
+                4341.85054147074
+              ],
+              [
+                273.72209236710825,
+                -2445.5809638760647,
+                -339.45911467835083,
+                904.2687618325909
+              ],
+              [
+                0.8749304001735924,
+                -0.05611634344765312,
+                -0.4809862272977706,
+                5.791089432777921
+              ]
+            ],
+            "marks_px": {
+              "frame_obT_far": [
+                1191.5,
+                134.0
+              ],
+              "frame_obT": [
+                673.0,
+                126.0
+              ],
+              "frame_obB_far": [
+                1197.0,
+                175.0
+              ],
+              "frame_obB": [
+                667.5,
+                169.0
+              ],
+              "frame_obFT_far": [
+                1187.0,
+                117.5
+              ],
+              "frame_obFT": [
+                682.0,
+                109.0
+              ],
+              "frame_obFB_far": [
+                1196.0,
+                233.0
+              ],
+              "frame_obFB": [
+                668.0,
+                227.0
+              ],
+              "frame_obBT_far": [
+                1192.5,
+                116.0
+              ],
+              "frame_obBT": [
+                669.0,
+                106.5
+              ],
+              "frame_obBB_far": [
+                1202.0,
+                229.0
+              ],
+              "frame_obBB": [
+                654.0,
+                222.0
+              ],
+              "frame_obIT_far": [
+                1171.0,
+                119.5
+              ],
+              "frame_obIT": [
+                695.0,
+                110.0
+              ],
+              "frame_obIB_far": [
+                1182.0,
+                234.0
+              ],
+              "frame_obIB": [
+                680.0,
+                228.0
+              ],
+              "frame_ipOT_far": [
+                1037.0,
+                132.0
+              ],
+              "frame_ipOT": [
+                824.5,
+                128.0
+              ],
+              "frame_ipBT_far": [
+                1043.0,
+                133.0
+              ],
+              "frame_ipBT": [
+                810.5,
+                131.0
+              ],
+              "frame_ipIT_far": [
+                1021.0,
+                133.0
+              ],
+              "frame_ipIT": [
+                838.0,
+                128.0
+              ],
+              "frame_ipOB_far": [
+                1041.0,
+                260.0
+              ],
+              "frame_ipOB": [
+                818.5,
+                256.0
+              ],
+              "frame_ipIB_far": [
+                1027.0,
+                259.0
+              ],
+              "frame_ipIB": [
+                833.0,
+                255.0
+              ],
+              "frame_ibT_far": [
+                1046.0,
+                146.0
+              ],
+              "frame_ibT": [
+                810.0,
+                142.0
+              ],
+              "frame_ibB_far": [
+                1049.0,
+                189.0
+              ],
+              "frame_ibB": [
+                807.0,
+                184.5
+              ],
+              "frame_mid_far": [
+                1197.0,
+                661.0
+              ],
+              "frame_mid": [
+                645.0,
+                665.0
+              ],
+              "frame_low": [
+                641.0,
+                828.5
+              ],
+              "frame_ftT_far": [
+                1250.0,
+                955.0
+              ],
+              "frame_ftT": [
+                672.5,
+                971.0
+              ],
+              "frame_ftB_far": [
+                1250.5,
+                990.0
+              ],
+              "frame_ftB": [
+                672.5,
+                1004.0
+              ],
+              "frame_fiT_far": [
+                1238.5,
+                958.0
+              ],
+              "frame_fiT": [
+                686.5,
+                971.5
+              ],
+              "sleeve_cap": [
+                634.0,
+                354.5
+              ],
+              "sleeve_inner_cap": [
+                767.5,
+                399.0
+              ],
+              "arm_bolt_upper": [
+                769.0,
+                311.0
+              ],
+              "arm_bolt_lower": [
+                767.0,
+                331.0
+              ],
+              "arm_end_outer": [
+                737.5,
+                479.5
+              ],
+              "arm_end_inner": [
+                753.0,
+                484.5
+              ],
+              "handle_tip": [
+                845.5,
+                488.0
+              ]
+            }
+          },
+          {
+            "note": "lifter's right arm; same coordinates with a mirrored camera",
+            "frame": 565,
+            "seconds": 23.565,
+            "clockwise_deg": 41.23987820569685,
+            "projection": [
+              [
+                341.9106241410828,
+                111.6479226680073,
+                -2494.0632035286208,
+                5291.4219082442
+              ],
+              [
+                334.2436968428833,
+                -2352.98040460513,
+                -267.3644766926873,
+                1170.7941704011264
+              ],
+              [
+                0.9647267277629731,
+                -0.06342373214645984,
+                -0.2554990625038782,
+                6.2057793553429486
+              ]
+            ],
+            "marks_px": {
+              "frame_ibT_far": [
+                1125.0,
+                176.0
+              ],
+              "frame_ibB_far": [
+                1129.0,
+                216.0
+              ],
+              "frame_ipIT_far": [
+                1102.0,
+                163.0
+              ],
+              "frame_ipOT_far": [
+                1117.0,
+                162.0
+              ],
+              "frame_ipBT_far": [
+                1126.0,
+                163.0
+              ],
+              "frame_obT_far": [
+                1253.0,
+                159.0
+              ],
+              "frame_obB_far": [
+                1259.0,
+                199.0
+              ],
+              "frame_obFT_far": [
+                1244.0,
+                146.0
+              ],
+              "frame_obFB_far": [
+                1256.0,
+                253.0
+              ],
+              "frame_obBT_far": [
+                1255.0,
+                143.0
+              ],
+              "frame_obBB_far": [
+                1267.0,
+                250.0
+              ],
+              "frame_obIT_far": [
+                1231.0,
+                148.0
+              ],
+              "frame_obIB_far": [
+                1245.0,
+                253.0
+              ],
+              "frame_ftT_far": [
+                1228.5,
+                928.0
+              ],
+              "frame_fiT_far": [
+                1216.0,
+                929.0
+              ],
+              "frame_ftB_far": [
+                1227.5,
+                960.0
+              ],
+              "frame_mid_far": [
+                1265.0,
+                652.0
+              ],
+              "frame_ibT": [
+                909.0,
+                176.0
+              ],
+              "frame_ibB": [
+                908.0,
+                214.5
+              ],
+              "frame_ipOT": [
+                922.0,
+                163.0
+              ],
+              "frame_ipIT": [
+                935.0,
+                163.0
+              ],
+              "frame_ftT": [
+                708.5,
+                906.0
+              ],
+              "frame_fiT": [
+                718.0,
+                906.5
+              ],
+              "frame_ftB": [
+                708.5,
+                938.0
+              ],
+              "frame_mid": [
+                768.5,
+                640.0
+              ],
+              "sleeve_cap": [
+                729.0,
+                187.0
+              ],
+              "sleeve_inner_cap": [
+                862.0,
+                205.0
+              ]
+            }
+          },
+          {
+            "note": "lifter's right arm; same coordinates with a mirrored camera",
+            "frame": 535,
+            "seconds": 22.314,
+            "clockwise_deg": 12.737102009631469,
+            "projection": [
+              [
+                262.6436941424501,
+                95.26836179642689,
+                -2504.328577862718,
+                5325.94071775517
+              ],
+              [
+                309.4291520332788,
+                -2356.7285747008355,
+                -264.2033720311044,
+                1148.7529208732717
+              ],
+              [
+                0.9555966595916187,
+                -0.07162054043392424,
+                -0.28584177855116394,
+                6.174654939775186
+              ]
+            ],
+            "marks_px": {
+              "frame_ibT_far": [
+                1136.0,
+                173.0
+              ],
+              "frame_ipIT_far": [
+                1113.0,
+                160.0
+              ],
+              "frame_ipOT_far": [
+                1126.0,
+                160.0
+              ],
+              "frame_ipBT_far": [
+                1137.0,
+                160.0
+              ],
+              "frame_obT_far": [
+                1266.0,
+                157.0
+              ],
+              "frame_obB_far": [
+                1272.0,
+                197.0
+              ],
+              "frame_obFT_far": [
+                1259.0,
+                143.0
+              ],
+              "frame_obFB_far": [
+                1270.0,
+                250.0
+              ],
+              "frame_obBT_far": [
+                1267.5,
+                140.0
+              ],
+              "frame_obBB_far": [
+                1280.0,
+                247.0
+              ],
+              "frame_obIT_far": [
+                1246.0,
+                146.0
+              ],
+              "frame_obIB_far": [
+                1258.0,
+                252.0
+              ],
+              "frame_ftT_far": [
+                1255.0,
+                926.0
+              ],
+              "frame_fiT_far": [
+                1242.0,
+                927.0
+              ],
+              "frame_ftB_far": [
+                1254.5,
+                958.0
+              ],
+              "frame_mid_far": [
+                1277.0,
+                650.0
+              ],
+              "frame_obT": [
+                789.0,
+                160.0
+              ],
+              "frame_obB": [
+                785.0,
+                199.0
+              ],
+              "frame_obFT": [
+                795.0,
+                147.0
+              ],
+              "frame_obBT": [
+                788.0,
+                143.0
+              ],
+              "frame_obIT": [
+                808.0,
+                148.0
+              ],
+              "frame_ibT": [
+                921.0,
+                171.0
+              ],
+              "frame_ibB": [
+                918.0,
+                210.5
+              ],
+              "frame_ipOT": [
+                928.0,
+                160.5
+              ],
+              "frame_ipIT": [
+                945.0,
+                161.0
+              ],
+              "frame_ipBT": [
+                922.5,
+                162.0
+              ],
+              "frame_ipOB": [
+                926.0,
+                276.0
+              ],
+              "frame_ipIB": [
+                938.0,
+                276.0
+              ],
+              "frame_mid": [
+                776.0,
+                640.0
+              ],
+              "sleeve_cap": [
+                732.0,
+                319.0
+              ],
+              "sleeve_inner_cap": [
+                854.0,
+                354.0
+              ],
+              "arm_bolt_upper": [
+                861.0,
+                287.0
+              ],
+              "arm_bolt_lower": [
+                857.0,
+                299.0
+              ],
+              "arm_end_outer": [
+                815.5,
+                405.0
+              ],
+              "arm_end_inner": [
+                832.0,
+                408.0
+              ]
+            }
+          },
+          {
+            "note": "lifter's right arm; same coordinates with a mirrored camera",
+            "frame": 626,
+            "seconds": 26.109,
+            "clockwise_deg": 39.40487918215032,
+            "projection": [
+              [
+                2565.63276332872,
+                -78.91309207976481,
+                309.8888757359436,
+                6701.716461475023
+              ],
+              [
+                106.14300662937084,
+                -2452.4917132693868,
+                169.5521340499895,
+                681.1496088435832
+              ],
+              [
+                0.2542460997987605,
+                -0.14305317255241673,
+                0.9565012862300851,
+                5.346691059971284
+              ]
+            ],
+            "marks_px": {
+              "frame_obT_far": [
+                1199.224365234375,
+                36.99659729003906
+              ],
+              "frame_obB_far": [
+                1206.0345458984375,
+                89.8067855834961
+              ],
+              "frame_obFT_far": [
+                1178.66748046875,
+                19.8602237701416
+              ],
+              "frame_obBT_far": [
+                1214.6376953125,
+                10.05134105682373
+              ],
+              "frame_obBB_far": [
+                1234.635986328125,
+                160.447021484375
+              ],
+              "frame_ibT_far": [
+                1284.0291748046875,
+                71.69119262695312
+              ],
+              "frame_ibB_far": [
+                1280.996826171875,
+                124.39191436767578
+              ],
+              "frame_ipOT_far": [
+                1270.234130859375,
+                56.40576934814453
+              ],
+              "frame_ipBT_far": [
+                1304.34814453125,
+                54.50845718383789
+              ],
+              "frame_mid_far": [
+                1278.8524169921875,
+                758.1106567382812
+              ],
+              "frame_low_far": [
+                1080.3394775390625,
+                931.9102783203125
+              ],
+              "frame_ftT_far": [
+                758.4126586914062,
+                997.99072265625
+              ],
+              "frame_ftB_far": [
+                758.4463500976562,
+                1041.3890380859375
+              ],
+              "frame_rrT_far": [
+                1366.443359375,
+                1004.8424682617188
+              ],
+              "frame_rrB_far": [
+                1367.2122802734375,
+                1041.9290771484375
+              ],
+              "frame_rb1_far": [
+                1063.697509765625,
+                1015.6168823242188
+              ],
+              "frame_rb2_far": [
+                1180.448974609375,
+                1018.9154052734375
+              ],
+              "frame_rrT": [
+                1353.152099609375,
+                902.0715942382812
+              ],
+              "frame_rrB": [
+                1353.595458984375,
+                934.2530517578125
+              ],
+              "sleeve_inner_cap": [
+                907.0,
+                170.0
+              ],
+              "arm_bolt_upper": [
+                1007.0,
+                141.0
+              ],
+              "arm_bolt_lower": [
+                980.0,
+                144.0
+              ],
+              "arm_end_inner": [
+                779.5,
+                168.0
+              ],
+              "handle_tip": [
+                839.0,
+                216.0
+              ]
+            }
+          },
+          {
+            "note": "lifter's right arm; same coordinates with a mirrored camera",
+            "frame": 630,
+            "seconds": 26.276,
+            "clockwise_deg": 35.996639896214546,
+            "projection": [
+              [
+                2568.7822903600154,
+                -75.54976037177882,
+                283.5130439905011,
+                6626.740759403752
+              ],
+              [
+                110.40271204829129,
+                -2451.935610566145,
+                174.79379417544516,
+                688.0684298647943
+              ],
+              [
+                0.2642791265417877,
+                -0.14031251736153072,
+                0.9541849614964489,
+                5.348633636876218
+              ]
+            ],
+            "marks_px": {
+              "frame_obT_far": [
+                1187.53515625,
+                36.7403564453125
+              ],
+              "frame_obB_far": [
+                1194.432861328125,
+                89.74138641357422
+              ],
+              "frame_obFT_far": [
+                1166.6669921875,
+                19.684452056884766
+              ],
+              "frame_obFB_far": [
+                1186.1072998046875,
+                168.62091064453125
+              ],
+              "frame_obBT_far": [
+                1202.917236328125,
+                9.901863098144531
+              ],
+              "frame_obBB_far": [
+                1223.3265380859375,
+                160.60385131835938
+              ],
+              "frame_ibT_far": [
+                1271.083984375,
+                71.61119079589844
+              ],
+              "frame_ibB_far": [
+                1267.9813232421875,
+                124.59986877441406
+              ],
+              "frame_ipOT_far": [
+                1257.1646728515625,
+                56.59919738769531
+              ],
+              "frame_ipBT_far": [
+                1291.3580322265625,
+                54.617889404296875
+              ],
+              "frame_mid_far": [
+                1268.1859130859375,
+                758.7139892578125
+              ],
+              "frame_low_far": [
+                1069.5592041015625,
+                933.2774047851562
+              ],
+              "frame_ftT_far": [
+                746.41162109375,
+                1000.5853881835938
+              ],
+              "frame_ftB_far": [
+                746.0975341796875,
+                1044.1031494140625
+              ],
+              "frame_rrT_far": [
+                1354.7767333984375,
+                1005.1473999023438
+              ],
+              "frame_rrB_far": [
+                1355.669677734375,
+                1042.34375
+              ],
+              "frame_rb1_far": [
+                1052.0994873046875,
+                1017.0144653320312
+              ],
+              "frame_rb2_far": [
+                1169.37890625,
+                1019.8543701171875
+              ],
+              "frame_rrT": [
+                1338.697998046875,
+                902.3645629882812
+              ],
+              "frame_rrB": [
+                1339.2998046875,
+                934.4616088867188
+              ],
+              "sleeve_inner_cap": [
+                895.0,
+                192.0
+              ],
+              "arm_bolt_upper": [
+                995.0,
+                157.0
+              ],
+              "arm_bolt_lower": [
+                967.0,
+                163.0
+              ],
+              "arm_end_inner": [
+                767.5,
+                200.0
+              ]
+            }
+          }
+        ],
+        "hand_marks_px": {
+          "565": {
+            "R": [
+              922,
+              250
+            ]
+          },
+          "535": {
+            "L": [
+              1045,
+              243
+            ],
+            "R": [
+              905,
+              440
+            ]
+          }
+        },
+        "derived": {
+          "unit_to_m": 0.873,
+          "axle_elevation_deg": 3.90549286513518,
+          "axle_yaw_deg": -22.31841966086354,
+          "rho_plate_m": 0.7186719840146222,
+          "rho_grip_m": 0.97095555649024,
+          "plate_axial_m": 0.2747991094442839,
+          "grip_axial_m": 0.030926073399150093,
+          "stack_fraction_inner_to_outer_cap": 0.47,
+          "hand_fraction_elbow_to_tip": 0.74,
+          "focal_px": {
+            "front": 2424.7520543884516,
+            "repetition": 2329.832482547205,
+            "side": 2400.651967210624
+          },
+          "plate_thickness_m": 0.04818,
+          "rim_radius_m": 0.22
+        },
+        "machine_frame": {
+          "note": "x to the lifter's left, y down, z to the back, in metres from the front foot contact on the mirror plane",
+          "axle_point": [
+            0.4365,
+            -1.8138251234950642,
+            0.8948204501775135
+          ],
+          "axle_dir": [
+            0.9229394001696545,
+            -0.06811093692961731,
+            -0.378871698448232
+          ],
+          "static": {
+            "fiT": [
+              0.5809704218247753,
+              -0.07922630813322601,
+              -0.015071047553241174
+            ],
+            "ftB": [
+              0.6110999889032979,
+              5.959909673447742e-11,
+              1.6408293401890925e-15
+            ],
+            "ftT": [
+              0.6084516243198367,
+              -0.08080793239233254,
+              -0.001156879785211634
+            ],
+            "ibB": [
+              0.2960863022473185,
+              -1.7507856344258597,
+              0.9560476603612346
+            ],
+            "ibT": [
+              0.28784881958418207,
+              -1.853145289671563,
+              0.9606680352995276
+            ],
+            "ipBT": [
+              0.2857434256111154,
+              -1.8854080366130852,
+              0.9981793314496237
+            ],
+            "ipIB": [
+              0.23596708574750058,
+              -1.57914623218057,
+              0.9086205470494767
+            ],
+            "ipIT": [
+              0.22319868150550018,
+              -1.884683280850358,
+              0.9481009662630148
+            ],
+            "ipOB": [
+              0.27041422062245724,
+              -1.5776369164983175,
+              0.916533052420113
+            ],
+            "ipOT": [
+              0.2601649210234667,
+              -1.8852023956667545,
+              0.9336488110431578
+            ],
+            "low": [
+              0.6913654351527733,
+              -0.25380341016506797,
+              0.6180724821522297
+            ],
+            "mid": [
+              0.6827918604209133,
+              -0.5842800942507479,
+              0.9728924803458776
+            ],
+            "obB": [
+              0.6351091396580982,
+              -1.780784213426395,
+              0.8232854151735389
+            ],
+            "obBB": [
+              0.6619460797987605,
+              -1.6535304111443625,
+              0.8763390538938886
+            ],
+            "obBT": [
+              0.6254581796258358,
+              -1.9233426295988256,
+              0.8355477201936455
+            ],
+            "obFB": [
+              0.6326128026674561,
+              -1.6429252028210386,
+              0.8097323775518328
+            ],
+            "obFT": [
+              0.5978469230439621,
+              -1.910420501958083,
+              0.7708267266916821
+            ],
+            "obIB": [
+              0.6038898088612632,
+              -1.64062971939248,
+              0.8380807898275191
+            ],
+            "obIT": [
+              0.5667213743977568,
+              -1.9098341459932704,
+              0.8044325398725355
+            ],
+            "obT": [
+              0.6189847614589576,
+              -1.8771998215360501,
+              0.8091861412060926
+            ],
+            "rb1": [
+              0.46661986700313146,
+              -0.03417675369036207,
+              0.5700473337214872
+            ],
+            "rb2": [
+              0.4616358488429418,
+              -0.03651895565286716,
+              0.794954379816391
+            ],
+            "rrB": [
+              0.4351516027810907,
+              -5.900839962117178e-11,
+              1.1499987780882857
+            ],
+            "rrT": [
+              0.4379623744436209,
+              -0.07277916028886472,
+              1.1471575251281767
+            ]
+          },
+          "moving_at_stop": {
+            "sleeve_cap": [
+              0.6967240549382643,
+              -1.349449149984176,
+              0.3102565233773873
+            ],
+            "sleeve_inner_cap": [
+              0.40475739400526856,
+              -1.252397135280308,
+              0.3545604368771225
+            ],
+            "arm_bolt_upper": [
+              0.40297967000772045,
+              -1.4445577905428355,
+              0.487640383770636
+            ],
+            "arm_bolt_lower": [
+              0.4096771423408661,
+              -1.402090171011943,
+              0.4428267265855496
+            ],
+            "arm_end_outer": [
+              0.4790906721537916,
+              -1.0921584223793346,
+              0.12486201169616934
+            ],
+            "arm_end_inner": [
+              0.44364534000889094,
+              -1.08584772621483,
+              0.1204192976030751
+            ],
+            "handle_bend": [
+              0.5090630752499399,
+              -1.0439981886638827,
+              0.17826109483426256
+            ],
+            "handle_tip": [
+              0.23600255634868236,
+              -1.057951577372145,
+              0.3315318451417958
+            ],
+            "handle_elbow": [
+              0.4615098814911082,
+              -0.9800167512480168,
+              0.3182469587614529
+            ],
+            "arm_bolt_side": [
+              0.4088988820701529,
+              -1.4471349762923873,
+              0.4944188370000372
+            ],
+            "plates": [
+              0.5419817246437765,
+              -1.298011582191126,
+              0.33373759753224697
+            ],
+            "grip": [
+              0.2946344608857131,
+              -1.0376885225798715,
+              0.3280777746829066
+            ]
+          }
+        },
+        "second_machine": [
+          {
+            "url": "https://www.youtube.com/watch?v=KNhjod56G4E",
+            "seconds": 9.0,
+            "focal_px": 1768.4910573764766,
+            "rotvec": [
+              0.12010548663223992,
+              -0.21965759335513038,
+              0.021434983407847084
+            ],
+            "translation_units": [
+              -0.21352907683029962,
+              1.4742205435636122,
+              2.375273701516087
+            ],
+            "angles_deg": [
+              -1.8049414366894292,
+              -2.4169871919971775
+            ],
+            "marks_px": {
+              "L": {
+                "obT": [
+                  1153.0,
+                  113.0
+                ],
+                "obB": [
+                  1156.0,
+                  176.0
+                ],
+                "obFT": [
+                  1150.0,
+                  90.0
+                ],
+                "obFB": [
+                  1157.0,
+                  267.0
+                ],
+                "obIT": [
+                  1127.0,
+                  91.0
+                ],
+                "obIB": [
+                  1135.0,
+                  267.0
+                ],
+                "ibT": [
+                  931.0,
+                  126.0
+                ],
+                "ibB": [
+                  933.0,
+                  191.0
+                ],
+                "ipIT": [
+                  896.0,
+                  102.0
+                ],
+                "ipOT": [
+                  915.0,
+                  102.0
+                ],
+                "ipBT": [
+                  926.0,
+                  108.0
+                ],
+                "ipIB": [
+                  899.0,
+                  298.0
+                ],
+                "ipOB": [
+                  920.0,
+                  300.0
+                ],
+                "mid": [
+                  1125.0,
+                  879.0
+                ]
+              },
+              "R": {
+                "obT": [
+                  324.0,
+                  60.0
+                ],
+                "obB": [
+                  316.0,
+                  128.0
+                ],
+                "obFT": [
+                  335.0,
+                  36.0
+                ],
+                "obFB": [
+                  315.0,
+                  231.0
+                ],
+                "obBT": [
+                  321.0,
+                  29.0
+                ],
+                "obBB": [
+                  299.0,
+                  221.0
+                ],
+                "obIT": [
+                  361.0,
+                  41.0
+                ],
+                "obIB": [
+                  338.0,
+                  233.0
+                ],
+                "ibT": [
+                  561.0,
+                  103.0
+                ],
+                "ibB": [
+                  558.0,
+                  168.5
+                ],
+                "ipOT": [
+                  584.0,
+                  82.0
+                ],
+                "ipIT": [
+                  606.0,
+                  82.0
+                ],
+                "ipBT": [
+                  567.0,
+                  84.0
+                ],
+                "ipOB": [
+                  573.0,
+                  285.0
+                ],
+                "ipIB": [
+                  593.0,
+                  284.0
+                ],
+                "mid": [
+                  302.0,
+                  908.0
+                ]
+              }
+            },
+            "arm_marks_px": {
+              "L": {
+                "hN": [
+                  1310.0,
+                  487.0
+                ],
+                "hR": [
+                  1097.0,
+                  556.0
+                ],
+                "b1": [
+                  1071.0,
+                  404.0
+                ],
+                "b2": [
+                  1084.0,
+                  439.0
+                ],
+                "e1": [
+                  1204.0,
+                  704.0
+                ],
+                "e2": [
+                  1175.0,
+                  711.0
+                ],
+                "hT": [
+                  962.0,
+                  702.0
+                ]
+              },
+              "R": {
+                "hN": [
+                  195.0,
+                  473.0
+                ],
+                "hR": [
+                  449.0,
+                  553.0
+                ],
+                "b1": [
+                  463.0,
+                  390.0
+                ],
+                "b2": [
+                  454.0,
+                  429.0
+                ],
+                "e1": [
+                  370.5,
+                  723.0
+                ],
+                "e2": [
+                  401.0,
+                  731.0
+                ],
+                "hT": [
+                  594.0,
+                  709.0
+                ]
+              }
+            }
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KNhjod56G4E",
+            "seconds": 37.03,
+            "focal_px": 1913.7131871352547,
+            "rotvec": [
+              0.09701772184187356,
+              -0.12496193469637858,
+              0.0037621736666400606
+            ],
+            "translation_units": [
+              0.1035756470166388,
+              1.341033441820464,
+              2.3529119197723753
+            ],
+            "angles_deg": [
+              35.62186276246052,
+              35.64195863726065
+            ],
+            "marks_px": {
+              "L": {
+                "ibT": [
+                  1145.0,
+                  27.0
+                ],
+                "ibB": [
+                  1147.0,
+                  95.0
+                ],
+                "mid": [
+                  1371.0,
+                  852.0
+                ]
+              },
+              "R": {
+                "obBB": [
+                  488.0,
+                  140.0
+                ],
+                "obFB": [
+                  509.0,
+                  147.0
+                ],
+                "obIB": [
+                  529.0,
+                  149.0
+                ],
+                "ibT": [
+                  757.0,
+                  13.0
+                ],
+                "ipOB": [
+                  767.0,
+                  203.0
+                ],
+                "ipIB": [
+                  788.0,
+                  202.0
+                ],
+                "mid": [
+                  490.0,
+                  868.0
+                ]
+              }
+            },
+            "arm_marks_px": {
+              "L": {
+                "hN": [
+                  1586.0,
+                  48.0
+                ],
+                "hR": [
+                  1301.0,
+                  92.0
+                ],
+                "hT": [
+                  1118.0,
+                  182.0
+                ]
+              },
+              "R": {
+                "hN": [
+                  466.0,
+                  15.0
+                ],
+                "hR": [
+                  785.0,
+                  74.0
+                ],
+                "hT": [
+                  985.0,
+                  178.0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "axle_inclination": {
+      "degrees": 3.905493,
+      "source": "Two pairs of bearing bolts and level floor contacts in the multi-view fit. The rear upright agrees with the reconstructed vertical to 0.25\u00b0. Omitting the bearing marks moves the estimate to 6\u00b0, with less than 1% change in force."
+    },
     "poses": [
       {
         "pivot": [
-          608,
-          253
+          883.9913932996818,
+          208.50155721149582
         ],
         "plates": [
-          454,
-          383
+          489.5424466092722,
+          646.2093563792465
         ],
         "grip": [
-          454,
-          444
+          407.4454859746214,
+          846.1635901498121
+        ],
+        "unoccupied": true
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          454.9160156722894,
+          612.3240888074915
+        ],
+        "grip": [
+          356.6700563596599,
+          804.8576703450071
         ]
       },
       {
         "pivot": [
-          598,
-          253
+          883.9913932996818,
+          208.50155721149582
         ],
         "plates": [
-          432,
-          365
+          436.73537670776795,
+          592.0904929109674
         ],
         "grip": [
-          437,
-          427
+          329.7077793365595,
+          779.8844003175293
         ]
       },
       {
         "pivot": [
-          592,
-          254
+          883.9913932996818,
+          208.50155721149582
         ],
         "plates": [
-          414,
-          328
+          407.44056674874605,
+          555.0241259397832
         ],
         "grip": [
-          402,
-          381
+          285.71186284888677,
+          733.6395777338166
         ]
       },
       {
         "pivot": [
-          585,
-          255
+          883.9913932996818,
+          208.50155721149582
         ],
         "plates": [
-          392,
-          280
+          370.899737075251,
+          498.183290820446
         ],
         "grip": [
-          373,
-          333
+          229.52118541608246,
+          661.6868807252323
+        ]
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          350.1676596233524,
+          457.9235263851441
+        ],
+        "grip": [
+          196.65009824564032,
+          610.0858410341818
+        ]
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          332.5445329247103,
+          416.06993276621057
+        ],
+        "grip": [
+          167.76358403427707,
+          555.9579589851311
+        ]
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          312.45441444955225,
+          351.7633525099656
+        ],
+        "grip": [
+          132.78132909230646,
+          471.92610283948727
+        ]
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          301.54357145790175,
+          297.57234039551383
+        ],
+        "grip": [
+          111.40155356681271,
+          400.36940351387307
+        ]
+      },
+      {
+        "pivot": [
+          883.9913932996818,
+          208.50155721149582
+        ],
+        "plates": [
+          297.4532351425016,
+          264.6389430306499
+        ],
+        "grip": [
+          101.8246406583765,
+          356.56697657729956
         ]
       }
     ]
   },
   "base_resistance": {
     "starting_kgf": 3.6,
-    "source": "Hammer Strength lists 8 lbs (3.6 kg) starting resistance per workarm for the IL-IP. Unloaded curve across the stroke is unmeasured and held constant by default.",
+    "source": "Hammer Strength lists 8 lb (3.6 kg) starting resistance. Applied to each independent workarm and held constant in the absence of a finish measurement.",
     "url": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-iso-lateral-incline-press"
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.64400716244,
-      0.298552641971,
-      -0.11072602833
+      0.494352371082,
+      0.419903795205,
+      -0.179163839122
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -86,6 +3522,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0004642
+    "max_sample_error_kgf_per_kg": 0.001147
   }
 }

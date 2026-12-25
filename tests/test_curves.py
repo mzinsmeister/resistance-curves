@@ -36,6 +36,14 @@ class CurveTests(unittest.TestCase):
         self.assertEqual(curve["type"], "pchip")
         self.assertEqual(evaluate_curve(curve, .5), 1)
 
+    def test_short_stroke_preserves_a_small_midrange_peak(self):
+        points = [[0, 1.670], [.5, 1.685], [.66, 1.686], [1, 1.682]]
+        curve = fit_curve(points)
+        self.assertGreater(evaluate_curve(curve, .66), 1.685)
+        self.assertLessEqual(curve["max_sample_error_kgf_per_kg"], .0008)
+        for x, y in (points[0], points[-1]):
+            self.assertAlmostEqual(evaluate_curve(curve, x), y)
+
     def test_bad_samples(self):
         for points in ([[0, 1], [0, 2]], [[0, 1], [1, -1]], [[0, 1], [.5, 2]]):
             with self.assertRaises(ValueError):

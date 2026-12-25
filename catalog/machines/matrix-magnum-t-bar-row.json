@@ -4,6 +4,7 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 20.0,
+  "plate_basis": "total",
   "source": "Official Matrix Fitness demonstration, 25.100\u201326.100 s (https://www.youtube.com/watch?v=0fVbKaEmwqY&t=25s). Unbanded bilateral row, 20 kg normalized across the single shared workarm. Force is combined across the two occupied handles.",
   "observation": {
     "mechanism": "lever",

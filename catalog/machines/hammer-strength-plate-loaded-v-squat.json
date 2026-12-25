@@ -4,6 +4,7 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 40.0,
+  "plate_basis": "total",
   "source": "Life Fitness / Hammer Strength PL-VSQ demonstration https://www.youtube.com/watch?v=j6bEZhsOyVc&t=18s and product specifications https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-v-squat. Forward-facing press, combined shoulder-pad force at a 40 kg reference load.",
   "observation": {
     "mechanism": "lever",

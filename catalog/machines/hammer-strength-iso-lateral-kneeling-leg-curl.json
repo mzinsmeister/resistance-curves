@@ -2,273 +2,2312 @@
   "name": "Iso-Lateral Kneeling Leg Curl (IL-KLC)",
   "manufacturer": "Hammer Strength",
   "movement": "knee-flexion",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 11.33980925,
-  "source": "Official Life Fitness / Hammer Strength exercise demonstration (https://www.youtube.com/watch?v=zFmKmtcZxB0, 21.47\u201321.78 s). One independent workarm, one 25 lb plate and one working leg. The near plate partly occludes the roller and anatomical landmarks.",
+  "plate_basis": "per_side",
+  "source": "Hammer Strength demonstration (https://www.youtube.com/watch?v=zFmKmtcZxB0). The loaded stop at 13.222 s precedes the lift at 21.438\u201321.939 s. The setup views at 6.506 and 8.508 s and the ILKLC-B05 parts drawing (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILKLC-B05_Kneeling_Leg_Curl.pdf, pages 2 and 6) locate the hidden shaft. Enter the mass on one independent arm. Plate contribution only, with one 25 lb disc in the film.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Hammer Strength footage shows the near lower leg driving the posterior tibia roller while the far knee stays on the kneeling pad. The roller and the moving 25 lb plate are carried by the same silver workarm. The axle is inside the upper mounting plate, between the side fasteners, and its approximate location is consistent with the plate-hub arc. The working plate is marked at its hub and the plates on the front upright remain stationary. The 6.5 s setup close-up exposes the roller shaft partway between the load horn and the plate-size stop at the end of the workarm. The moving plate partly hides the pad in the workout view, so the pad contact is projected at a 245 px radius from the visible stop orientation, with a 15-degree offset toward the shin. The offset and radius approximate the roller shaft and shin-side surface seen in the setup close-up. Gravity opposes the counterclockwise curl and the working leg carries the near roller force. The knee is estimated from the near thigh and shank alignment by the axle, and the thigh and ankle landmarks are approximations through clothing and intermittent occlusion. Each scale uses a vertical diameter of the moving 25 lb plate. The plate is outboard of the leg in a parallel plane, so residual perspective affects the metric joint moment. The model covers the visible lifting arc. Changing the projected contact radius by 15 px in either direction changes the fitted ratio by at most 0.040 kgf/kg and preserves the mid-stroke peak. The reported knee-angle span is approximate.",
-    "inputs": [
-      "YouTube zFmKmtcZxB0 at 21.47 s (lift-21.47.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.50 s (lift-21.50.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.53 s (lift-21.53.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.59 s (lift-21.59.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.62 s (lift-21.62.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.67 s (lift-21.67.jpg)",
-      "YouTube zFmKmtcZxB0 at 21.78 s (lift-21.78.jpg)"
+    "evidence": "On the near arm the left heel lifts the back of the lower leg against a free roller. The right knee rests on the kneeling pad. The roller spindle and the sleeve for one 25 lb plate are rigidly attached to the same lever. The small peg below the roller is empty. The discs carried on the front post do not move. The plate weight opposes the counterclockwise curl.\nThe parts drawing shows separate roller and plate shafts on a 22 in lever. In the film the two rear views show the shafts, and the empty side view exposes the spindle bolt behind the plate. The shaft rises about 4\u00b0 toward the outside. A common model fitted to those views and nine frames of the curl places the plate hub 261 mm and the roller axis 373 mm from the pivot. The first loaded position is on the stops with the user clear. The side shot starts 15\u00b0 into the 121\u00b0 stroke. Only this occupied portion has joint estimates.\nThere are 83 control marks on the two loaded views with 2.3 px RMS error. The two empty views give 3.3 and 3.5 px RMS. Another oblique view at 17.35 s confirms the exposed roller and disc outlines, though the inner bearing fastener misses by 30 px if placed on the outer face of its bracket. Integrating tangential force along the roller arc gives 449 mm of plate rise against 453 mm in the model. Omitting individual views and varying the importance of the drawing gives 0.27\u20130.31 kgf per kg at the stop, 0.69\u20130.71 at the peak and 0.38\u20130.40 at the finish.\nThe working knee is behind the bracket. Its estimated centre keeps the shin length nearly constant as the ankle moves. The thigh follows the slanted support. Joint angles are approximate to about 8\u00b0 and shifting the knee by 20 mm changes its moment arm by up to 6%. The force shown acts along the roller path. Force perpendicular to the shin would be about 4\u20135% higher over the occupied arc.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 13.222 s (01-frame-13.222s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.438 s (02-frame-21.438s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.480 s (03-frame-21.480s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.521 s (04-frame-21.521s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.563 s (05-frame-21.563s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.605 s (06-frame-21.605s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.647 s (07-frame-21.647s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.688 s (08-frame-21.688s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.730 s (09-frame-21.730s.jpg)",
+      "https://www.youtube.com/watch?v=zFmKmtcZxB0 @ 21.939 s (10-frame-21.939s.jpg)"
     ],
+    "model_source": {
+      "source": "Working arm of the IL-KLC, reconstructed from the loaded stop, lifting sequence and two setup shots in the Hammer Strength film (https://www.youtube.com/watch?v=zFmKmtcZxB0). The ILKLC-B05 drawing (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILKLC-B05_Kneeling_Leg_Curl.pdf, pages 2 and 6) identifies the separate roller and plate shafts. The newer machine has an additional lower peg. The disc is drawn in cutaway to reveal the roller centre. Its full mass acts at the sleeve. The stationary mounting plate and cushion are schematic. Only the working side is shown.",
+      "center_m": [
+        0.12178905308246613,
+        -0.016238927841186523,
+        -0.06561461091041565
+      ],
+      "px_per_m": 992.2254622015577,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "61a31205b3a6f13a52aaafd9a2df7bdb2805976642e950cedfb81b7b04021a7b",
+          "world_geometry_sha256": "3c7085b89aea4c0c1bc449bf4bceee716efa7541497a7d91eeecfd95a3da8435"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "bb55f66291142969668ad68477f52e5f7b224824acf6c6585f130a5130d97d3c",
+          "world_geometry_sha256": "7dceb2b971c0550bf9fb231750e35de90add50ef51f9b28c73c558ee10e85698"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "5be3f5f8ba883b71f26da5736b5dbdccdc8d77ba24805d6658b063a2c8ac9eae",
+          "world_geometry_sha256": "c4fee4d7282b2268737b08e9a80080454b655fb2ee6da62870d4b94a8366d240"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "adf16effce07e927961d321d2294cdef00411c92df4c56e6f8af78c5a15bb5e3",
+          "world_geometry_sha256": "880304d0833d0a60b872216a6fa4bb06731b8dc30667fda0c85b8bab4fe2419e"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "e5c090d8d9a32d96de7e9758f89f6e40e7dee760131d76f6099d47d7d90f61da",
+          "world_geometry_sha256": "b442bca08cc7138efccb43f4550b55821f7371bd05e228b0c22a2870c1098f21"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "3f97334b193c21967387532950ad8c32775a6ec4dea3ef853192575c24676b2f",
+          "world_geometry_sha256": "9d3e2f3121dc96bc8dbc26fbe01f96ae2352a93fd7d85625e6266a32a779e430"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "88778e54f99371790cb3401a40d79bb61088ab83da8c22d3c0f28090955ab0b1",
+          "world_geometry_sha256": "cbe006a41acb488f9965d17f9669c3faa5692c4a485159214150c5173e492a89"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "aaa096a04ed4d1e15c1d8361cfdffd81668cd6e2ac753bdaf6266356e2c884fe",
+          "world_geometry_sha256": "29c52024ca65e6bc15bf95ceb23c5702c90b84c7e17d053f3a298b412a4e720d"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "c3227250053f34aaa5cfed5e1d6e6744729175fa9960438d292d8f2d15c0e819",
+          "world_geometry_sha256": "8ad4b069c2fc2e6497b6a0ffafa27160699e831ea01adc33ee28795e14a073ec"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "bcef5e5970844a22ab08fc9c5bc141aafac42b124c111e9cb5a8bca688e16053",
+          "world_geometry_sha256": "ab2b42ea245012f2a13db5b3e49dc0a2e2890ae7c0c2aa1d8e0e628605f05791"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "plates": [
+            0.1124488,
+            -0.2360086,
+            0.0729172
+          ],
+          "grip": [
+            0.1474729,
+            -0.3429276,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "unoccupied": true
+        },
+        {
+          "plates": [
+            0.1695388,
+            -0.199001,
+            0.0729172
+          ],
+          "grip": [
+            0.2309655,
+            -0.2932619,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.1767773,
+            -0.4043103,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2309655,
+            -0.2932619,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.1795283,
+            -0.1900378,
+            0.0729172
+          ],
+          "grip": [
+            0.2457117,
+            -0.281022,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.1880957,
+            -0.3995102,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2457117,
+            -0.281022,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.2262444,
+            -0.1309897,
+            0.0729172
+          ],
+          "grip": [
+            0.3156138,
+            -0.1993378,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.2972559,
+            -0.3306602,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3156138,
+            -0.1993378,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.2571336,
+            -0.0471925,
+            0.0729172
+          ],
+          "grip": [
+            0.364294,
+            -0.0814707,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3971884,
+            -0.2065594,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.364294,
+            -0.0814707,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.2546323,
+            0.0592214,
+            0.0729172
+          ],
+          "grip": [
+            0.3665748,
+            0.0705023,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.4484797,
+            -0.0336948,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3665748,
+            0.0705023,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.2168321,
+            0.1460433,
+            0.0729172
+          ],
+          "grip": [
+            0.3174125,
+            0.196461,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.4320953,
+            0.1258858,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3174125,
+            0.196461,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.1764473,
+            0.1929019,
+            0.0729172
+          ],
+          "grip": [
+            0.2623657,
+            0.2655407,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3901109,
+            0.2232231,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2623657,
+            0.2655407,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.1552586,
+            0.210332,
+            0.0729172
+          ],
+          "grip": [
+            0.233091,
+            0.2915754,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3702521,
+            0.2541898,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.233091,
+            0.2915754,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        },
+        {
+          "plates": [
+            0.1441049,
+            0.2181251,
+            0.0729172
+          ],
+          "grip": [
+            0.2176048,
+            0.303308,
+            -0.2788478
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3573946,
+            0.2715746,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2176048,
+            0.303308,
+            -0.2788478
+          ],
+          "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale."
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1124488,
+            -0.2360086,
+            0.0729172
+          ],
+          "grip": [
+            0.1474729,
+            -0.3429276,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1695388,
+            -0.199001,
+            0.0729172
+          ],
+          "grip": [
+            0.2309655,
+            -0.2932619,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.1767773,
+            -0.4043103,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2309655,
+            -0.2932619,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1795283,
+            -0.1900378,
+            0.0729172
+          ],
+          "grip": [
+            0.2457117,
+            -0.281022,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.1880957,
+            -0.3995102,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2457117,
+            -0.281022,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2262444,
+            -0.1309897,
+            0.0729172
+          ],
+          "grip": [
+            0.3156138,
+            -0.1993378,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.2972559,
+            -0.3306602,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3156138,
+            -0.1993378,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2571336,
+            -0.0471925,
+            0.0729172
+          ],
+          "grip": [
+            0.364294,
+            -0.0814707,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3971884,
+            -0.2065594,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.364294,
+            -0.0814707,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2546323,
+            0.0592214,
+            0.0729172
+          ],
+          "grip": [
+            0.3665748,
+            0.0705023,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.4484797,
+            -0.0336948,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3665748,
+            0.0705023,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2168321,
+            0.1460433,
+            0.0729172
+          ],
+          "grip": [
+            0.3174125,
+            0.196461,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.4320953,
+            0.1258858,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.3174125,
+            0.196461,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1764473,
+            0.1929019,
+            0.0729172
+          ],
+          "grip": [
+            0.2623657,
+            0.2655407,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3901109,
+            0.2232231,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2623657,
+            0.2655407,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1552586,
+            0.210332,
+            0.0729172
+          ],
+          "grip": [
+            0.233091,
+            0.2915754,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3702521,
+            0.2541898,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.233091,
+            0.2915754,
+            -0.2788478
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1441049,
+            0.2181251,
+            0.0729172
+          ],
+          "grip": [
+            0.2176048,
+            0.303308,
+            -0.2788478
+          ],
+          "joint": [
+            0.0111256,
+            0.0020327,
+            -0.2788478
+          ],
+          "proximal": [
+            -0.0522781,
+            0.4312377,
+            -0.2788478
+          ],
+          "distal": [
+            0.3573946,
+            0.2715746,
+            -0.2788478
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            -0.2788478
+          ],
+          "scale_end": [
+            0.2176048,
+            0.303308,
+            -0.2788478
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres in the plane of the near arm, Y up, Z along the axle toward its outer end. Rotate each moving point about Z clockwise by the listed angle. Multiply [x,y,z,1] by its camera and divide by depth for 1920 \u00d7 1080 pixels. Frames are zero-based at 24000/1001 fps. The far arm rests on its stop. Both empty views use the same stop angle. The sleeve tip and outer plate face have separate depths.",
+        "manual": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILKLC-B05_Kneeling_Leg_Curl.pdf",
+        "plate": "https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates",
+        "projection": [
+          [
+            [
+              -219.083938744,
+              27.242702371,
+              -703.942901127,
+              442.239230816
+            ],
+            [
+              1.062720765,
+              -717.774700826,
+              -58.142374093,
+              504.472113321
+            ],
+            [
+              -0.199423403,
+              -0.031401256,
+              0.005232277,
+              0.999970487
+            ]
+          ],
+          [
+            [
+              406.302267329,
+              9.570112622,
+              -117.271566088,
+              1020.891742729
+            ],
+            [
+              8.905614975,
+              -414.150094996,
+              -41.981343758,
+              645.123730393
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.291861876,
+              9.566480833,
+              -117.430385217,
+              1022.520746051
+            ],
+            [
+              8.904977231,
+              -414.150317586,
+              -41.991077689,
+              645.223571053
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.283661792,
+              9.563618778,
+              -117.555543655,
+              1023.804492625
+            ],
+            [
+              8.906045732,
+              -414.14994465,
+              -41.974769087,
+              645.056294182
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.272808194,
+              9.559830574,
+              -117.721202849,
+              1025.503654304
+            ],
+            [
+              8.905173583,
+              -414.150249054,
+              -41.98808075,
+              645.192831533
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.25965265,
+              9.555238927,
+              -117.921996799,
+              1027.563192186
+            ],
+            [
+              8.900885273,
+              -414.151745792,
+              -42.05353352,
+              645.864178752
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.255645388,
+              9.553840283,
+              -117.983159913,
+              1028.190540519
+            ],
+            [
+              8.894421519,
+              -414.15400182,
+              -42.152190223,
+              646.876097765
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.253315601,
+              9.553027123,
+              -118.018719609,
+              1028.55527532
+            ],
+            [
+              8.893220019,
+              -414.154421176,
+              -42.170528806,
+              647.064196098
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.252968608,
+              9.552906013,
+              -118.024015792,
+              1028.60959812
+            ],
+            [
+              8.895420313,
+              -414.153653213,
+              -42.136945573,
+              646.719733824
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ],
+          [
+            [
+              406.260108646,
+              9.555398082,
+              -117.915036913,
+              1027.491804829
+            ],
+            [
+              8.895563525,
+              -414.153603228,
+              -42.134759718,
+              646.697313574
+            ],
+            [
+              -0.006142235,
+              -0.002143809,
+              -0.093749344,
+              0.961584374
+            ]
+          ]
+        ],
+        "reference_m": {
+          "axis": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "outer": [
+            0.0,
+            -0.0,
+            0.1096471
+          ],
+          "inneraxis": [
+            -0.0,
+            0.0,
+            -0.1096556
+          ],
+          "m1": [
+            -0.0507701,
+            -0.0102021,
+            0.100672
+          ],
+          "m2": [
+            0.0507701,
+            0.0102021,
+            0.100672
+          ],
+          "hole": [
+            -0.1119986,
+            -0.0225059,
+            0.100672
+          ],
+          "i2": [
+            0.0507701,
+            0.0102021,
+            -0.1096556
+          ],
+          "floor": [
+            -0.1977376,
+            -0.5579594,
+            0.0850024
+          ],
+          "seat1": [
+            0.0867585,
+            -0.0707405,
+            -0.1812176
+          ],
+          "seat2": [
+            0.195885,
+            -0.0707405,
+            -0.1812176
+          ],
+          "top": [
+            0.003302,
+            0.0341249,
+            0.0
+          ],
+          "end": [
+            0.003302,
+            -0.5222646,
+            0.0
+          ],
+          "tip": [
+            0.0021139,
+            -0.2614198,
+            0.2621049
+          ],
+          "inner": [
+            0.0021139,
+            -0.2614198,
+            -0.0434113
+          ],
+          "collar": [
+            0.0021139,
+            -0.2614198,
+            0.0430523
+          ],
+          "plates": [
+            0.0021139,
+            -0.2614198,
+            0.0729172
+          ],
+          "face": [
+            0.0021139,
+            -0.2614198,
+            0.0955339
+          ],
+          "roller": [
+            -0.0113541,
+            -0.3731202,
+            0.0308169
+          ],
+          "rod1": [
+            -0.0113541,
+            -0.3731202,
+            -0.1643615
+          ],
+          "rod2": [
+            -0.0113541,
+            -0.3731202,
+            -0.3933341
+          ],
+          "grip": [
+            -0.0113541,
+            -0.3731202,
+            -0.2788478
+          ],
+          "peg": [
+            0.00877,
+            -0.47702,
+            0.231242
+          ],
+          "pbase": [
+            0.00877,
+            -0.47702,
+            0.02159
+          ],
+          "far_axis": [
+            -0.0309114,
+            0.0579921,
+            -0.81884
+          ],
+          "far_outer": [
+            -0.0391368,
+            0.0734236,
+            -0.9270837
+          ],
+          "far_inneraxis": [
+            -0.0226853,
+            0.0425593,
+            -0.7105879
+          ],
+          "far_m1": [
+            -0.089144,
+            0.0617902,
+            -0.9158506
+          ],
+          "far_m2": [
+            0.012217,
+            0.0825306,
+            -0.9205962
+          ],
+          "far_hole": [
+            -0.1502645,
+            0.0492838,
+            -0.912989
+          ],
+          "far_i2": [
+            0.0279952,
+            0.0529295,
+            -0.7129607
+          ],
+          "far_floor": [
+            -0.23743,
+            -0.4834935,
+            -0.9664468
+          ],
+          "far_seat1": [
+            0.0688201,
+            -0.0370866,
+            -0.6564061
+          ],
+          "far_seat2": [
+            0.1776375,
+            -0.0365069,
+            -0.6645925
+          ],
+          "far_top": [
+            -0.0421436,
+            0.0899298,
+            -0.8134333
+          ],
+          "far_end": [
+            0.1897633,
+            -0.4080029,
+            -0.9020425
+          ],
+          "far_tip": [
+            0.0603027,
+            -0.1381787,
+            -1.119241
+          ],
+          "far_inner": [
+            0.0832217,
+            -0.1811764,
+            -0.8176353
+          ],
+          "far_collar": [
+            0.0767354,
+            -0.1690077,
+            -0.9029922
+          ],
+          "far_plates": [
+            0.0744951,
+            -0.1648045,
+            -0.9324748
+          ],
+          "far_face": [
+            0.0727984,
+            -0.1616215,
+            -0.954802
+          ],
+          "far_roller": [
+            0.1120102,
+            -0.2763969,
+            -0.9085883
+          ],
+          "far_rod1": [
+            0.126652,
+            -0.3038659,
+            -0.7159081
+          ],
+          "far_rod2": [
+            0.1438288,
+            -0.336091,
+            -0.4898662
+          ],
+          "far_grip": [
+            0.1352404,
+            -0.3199784,
+            -0.6028872
+          ],
+          "far_peg": [
+            0.1585114,
+            -0.3326521,
+            -1.1231655
+          ],
+          "far_pbase": [
+            0.1742389,
+            -0.3621581,
+            -0.9161969
+          ]
+        },
+        "rotating": [
+          "top",
+          "end",
+          "tip",
+          "inner",
+          "collar",
+          "plates",
+          "face",
+          "roller",
+          "rod1",
+          "rod2",
+          "grip",
+          "peg",
+          "pbase"
+        ],
+        "clockwise_deg": [
+          -25.012668,
+          -39.966036,
+          -42.907812,
+          -59.466977,
+          -79.136787,
+          -102.62958,
+          -123.498232,
+          -137.087562,
+          -143.103467,
+          -146.085871
+        ],
+        "marks_px": [
+          {
+            "tip": [
+              230.0,
+              666.0
+            ],
+            "peg": [
+              228.0,
+              821.0
+            ],
+            "pbase": [
+              380.0,
+              834.0
+            ],
+            "end": [
+              394.0,
+              868.0
+            ],
+            "far_inner": [
+              1003.0,
+              693.0
+            ],
+            "outer": [
+              364.0,
+              500.0
+            ],
+            "inneraxis": [
+              517.0,
+              515.0
+            ],
+            "top": [
+              445.0,
+              478.0
+            ],
+            "inner": [
+              448.0,
+              686.0
+            ],
+            "rod1": [
+              525.0,
+              777.0
+            ],
+            "rod2": [
+              693.0,
+              788.0
+            ],
+            "far_outer": [
+              1105.0,
+              504.0
+            ],
+            "far_inneraxis": [
+              949.0,
+              515.0
+            ],
+            "far_top": [
+              1023.0,
+              482.0
+            ],
+            "far_end": [
+              1056.0,
+              874.0
+            ],
+            "far_rod1": [
+              930.0,
+              782.0
+            ],
+            "far_rod2": [
+              760.0,
+              788.0
+            ],
+            "far_pbase": [
+              1074.0,
+              842.0
+            ],
+            "plates": [
+              363.0,
+              679.0
+            ],
+            "far_plates": [
+              1095.0,
+              693.0
+            ]
+          },
+          {
+            "hole": [
+              1010.3,
+              682.3
+            ],
+            "m1": [
+              1036.5,
+              677.5
+            ],
+            "m2": [
+              1081.8,
+              669.5
+            ],
+            "floor": [
+              966.7,
+              911.0
+            ],
+            "tip": [
+              1128.5,
+              765.1
+            ],
+            "peg": [
+              1191.0,
+              838.0
+            ],
+            "face": [
+              1131.6,
+              759.8
+            ],
+            "distal": [
+              1136.0,
+              837.0
+            ]
+          },
+          {
+            "hole": [
+              1012.33,
+              682.26
+            ],
+            "m1": [
+              1038.32,
+              677.46
+            ],
+            "m2": [
+              1084.14,
+              669.06
+            ],
+            "floor": [
+              968.66,
+              911.02
+            ],
+            "tip": [
+              1134.57,
+              761.32
+            ],
+            "peg": [
+              1201.0,
+              830.0
+            ],
+            "face": [
+              1137.77,
+              756.26
+            ],
+            "distal": [
+              1142.0,
+              834.0
+            ]
+          },
+          {
+            "hole": [
+              1014.13,
+              682.01
+            ],
+            "m1": [
+              1039.87,
+              677.14
+            ],
+            "m2": [
+              1085.8,
+              668.93
+            ],
+            "floor": [
+              970.16,
+              910.76
+            ],
+            "tip": [
+              1156.78,
+              736.89
+            ],
+            "peg": [
+              1243.0,
+              785.0
+            ],
+            "face": [
+              1159.9,
+              731.86
+            ],
+            "distal": [
+              1190.0,
+              807.0
+            ]
+          },
+          {
+            "hole": [
+              1016.01,
+              682.01
+            ],
+            "m1": [
+              1042.05,
+              677.19
+            ],
+            "m2": [
+              1087.92,
+              668.54
+            ],
+            "floor": [
+              972.16,
+              911.02
+            ],
+            "tip": [
+              1173.48,
+              701.5
+            ],
+            "peg": [
+              1270.0,
+              717.0
+            ],
+            "face": [
+              1176.37,
+              696.46
+            ],
+            "distal": [
+              1234.0,
+              756.0
+            ]
+          },
+          {
+            "hole": [
+              1018.61,
+              682.51
+            ],
+            "m1": [
+              1044.25,
+              677.68
+            ],
+            "m2": [
+              1090.48,
+              668.86
+            ],
+            "floor": [
+              974.45,
+              911.75
+            ],
+            "tip": [
+              1177.22,
+              655.51
+            ],
+            "peg": [
+              1274.0,
+              630.0
+            ],
+            "face": [
+              1179.47,
+              649.83
+            ],
+            "distal": [
+              1263.0,
+              686.0
+            ]
+          },
+          {
+            "hole": [
+              1019.78,
+              683.68
+            ],
+            "m1": [
+              1045.17,
+              678.62
+            ],
+            "m2": [
+              1091.53,
+              669.88
+            ],
+            "floor": [
+              975.29,
+              912.8
+            ],
+            "tip": [
+              1162.11,
+              617.53
+            ],
+            "peg": [
+              1242.0,
+              561.0
+            ],
+            "face": [
+              1164.5,
+              612.19
+            ],
+            "distal": [
+              1256.0,
+              620.0
+            ]
+          },
+          {
+            "hole": [
+              1020.3,
+              683.73
+            ],
+            "m1": [
+              1046.08,
+              678.79
+            ],
+            "m2": [
+              1092.39,
+              669.41
+            ],
+            "floor": [
+              975.85,
+              912.94
+            ],
+            "tip": [
+              1144.13,
+              598.35
+            ],
+            "peg": [
+              1210.0,
+              528.0
+            ],
+            "face": [
+              1146.83,
+              592.03
+            ],
+            "distal": [
+              1242.0,
+              578.0
+            ]
+          },
+          {
+            "hole": [
+              1020.56,
+              683.26
+            ],
+            "m1": [
+              1046.25,
+              678.27
+            ],
+            "m2": [
+              1092.64,
+              668.94
+            ],
+            "floor": [
+              975.9,
+              912.56
+            ],
+            "tip": [
+              1135.79,
+              590.19
+            ],
+            "peg": [
+              1190.0,
+              513.0
+            ],
+            "face": [
+              1137.91,
+              583.86
+            ],
+            "distal": [
+              1233.0,
+              565.0
+            ]
+          },
+          {
+            "hole": [
+              1019.7,
+              683.25
+            ],
+            "m1": [
+              1045.4,
+              678.01
+            ],
+            "m2": [
+              1091.62,
+              668.66
+            ],
+            "floor": [
+              974.86,
+              912.58
+            ],
+            "tip": [
+              1130.53,
+              586.44
+            ],
+            "peg": [
+              1182.0,
+              501.0
+            ],
+            "face": [
+              1132.1,
+              580.26
+            ],
+            "distal": [
+              1226.0,
+              558.0
+            ]
+          }
+        ],
+        "disc_radius_m": 0.16138,
+        "disc_thickness_m": 0.045233,
+        "frame": [
+          317,
+          514,
+          515,
+          516,
+          517,
+          518,
+          519,
+          520,
+          521,
+          526
+        ],
+        "empty_projection": [
+          [
+            [
+              860.722669995,
+              15.069890356,
+              -552.976054359,
+              849.391100831
+            ],
+            [
+              -22.111474973,
+              -968.402281945,
+              -176.170088391,
+              316.815207404
+            ],
+            [
+              -0.081803131,
+              -0.004700197,
+              -0.34108979,
+              0.859222986
+            ]
+          ],
+          [
+            [
+              -269.672326108,
+              70.762611991,
+              -860.24853268,
+              622.775282947
+            ],
+            [
+              -148.727285792,
+              -865.342070716,
+              -65.269559599,
+              501.340258091
+            ],
+            [
+              -0.25983567,
+              0.002030412,
+              0.006229551,
+              0.998475692
+            ]
+          ]
+        ],
+        "empty_frame": [
+          156,
+          204
+        ],
+        "empty_marks_px": [
+          {
+            "hole": [
+              835.0,
+              387.0
+            ],
+            "m1": [
+              905.0,
+              374.0
+            ],
+            "m2": [
+              1019.0,
+              352.0
+            ],
+            "i2": [
+              1061.0,
+              370.0
+            ],
+            "seat1": [
+              1121.0,
+              456.0
+            ],
+            "seat2": [
+              1232.0,
+              454.0
+            ],
+            "floor": [
+              738.0,
+              997.0
+            ],
+            "collar": [
+              1101.0,
+              640.0
+            ],
+            "tip": [
+              1049.0,
+              650.0
+            ],
+            "roller": [
+              1139.0,
+              763.0
+            ],
+            "peg": [
+              1169.0,
+              898.0
+            ],
+            "pbase": [
+              1209.0,
+              865.0
+            ],
+            "end": [
+              1226.0,
+              915.0
+            ],
+            "far_inner": [
+              1211.0,
+              559.0
+            ]
+          },
+          {
+            "collar": [
+              554.0,
+              704.0
+            ],
+            "tip": [
+              361.0,
+              695.0
+            ],
+            "peg": [
+              355.0,
+              872.0
+            ],
+            "pbase": [
+              545.0,
+              892.0
+            ],
+            "end": [
+              568.0,
+              933.0
+            ],
+            "far_inner": [
+              1331.0,
+              722.0
+            ],
+            "outer": [
+              528.0,
+              493.0
+            ],
+            "inneraxis": [
+              722.0,
+              508.0
+            ],
+            "top": [
+              630.0,
+              480.0
+            ],
+            "inner": [
+              631.0,
+              716.0
+            ],
+            "rod1": [
+              733.0,
+              824.0
+            ],
+            "rod2": [
+              937.0,
+              837.0
+            ],
+            "far_outer": [
+              1430.0,
+              498.0
+            ],
+            "far_inneraxis": [
+              1243.0,
+              513.0
+            ],
+            "far_top": [
+              1333.0,
+              480.0
+            ],
+            "far_end": [
+              1396.0,
+              938.0
+            ],
+            "far_collar": [
+              1404.0,
+              716.0
+            ],
+            "far_tip": [
+              1600.0,
+              703.0
+            ],
+            "far_rod1": [
+              1232.0,
+              830.0
+            ],
+            "far_rod2": [
+              1024.0,
+              838.0
+            ],
+            "far_peg": [
+              1601.0,
+              883.0
+            ],
+            "far_pbase": [
+              1418.0,
+              896.0
+            ]
+          }
+        ]
+      }
+    },
+    "axle_inclination": {
+      "degrees": 4.051049,
+      "source": "Axle directions fitted jointly to the left and right shaft bearings, spindle collars, sleeve ends and the load-disc rims in the rear and side views."
+    },
     "poses": [
       {
         "pivot": [
-          552,
-          568
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          646,
-          689
+          490.7323630681705,
+          718.0610645356635
         ],
         "grip": [
-          658,
-          789
+          525.4841668788641,
+          824.1488187287919
         ],
-        "joint": [
-          565,
-          557
-        ],
-        "proximal": [
-          544,
-          325
-        ],
-        "distal": [
-          666,
-          799
-        ],
-        "scale_start": [
-          646,
-          595
-        ],
-        "scale_end": [
-          646,
-          787
-        ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "unoccupied": true
       },
       {
         "pivot": [
-          553,
-          568
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          680,
-          655
+          547.3785147052574,
+          681.3411815206931
         ],
         "grip": [
-          718,
-          749
+          608.3276505042738,
+          774.8692465907279
         ],
         "joint": [
-          565,
-          557
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          544,
-          325
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          726,
-          762
+          554.5607387134035,
+          885.0542966074714
         ],
         "scale_start": [
-          680,
-          558
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          680,
-          753
+          608.3276505042738,
+          774.8692465907279
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.373292920080009
       },
       {
         "pivot": [
-          554,
-          569
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          702,
-          584
+          557.2903509599199,
+          672.4476662578882
         ],
         "grip": [
-          775,
-          674
+          622.9592056149905,
+          762.7245061559271
         ],
         "joint": [
-          567,
-          558
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          546,
-          326
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          798,
-          695
+          565.7911433847855,
+          880.2915151663576
         ],
         "scale_start": [
-          702,
-          486
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          702,
-          678
+          622.9592056149905,
+          762.7245061559271
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.37329291983761226
       },
       {
         "pivot": [
-          557,
-          569
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          702,
-          540
+          603.6432548746741,
+          613.8586379432643
         ],
         "grip": [
-          801,
-          595
+          692.31784909635,
+          681.6753630563626
         ],
         "joint": [
-          569,
-          558
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          548,
-          326
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          821,
-          620
+          674.1026732838,
+          811.9767920937804
         ],
         "scale_start": [
-          702,
-          441
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          702,
-          635
+          692.31784909635,
+          681.6753630563626
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.37329295366947396
       },
       {
         "pivot": [
-          558,
-          570
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          681,
-          492
+          634.2923056217105,
+          530.712922442068
         ],
         "grip": [
-          792,
-          499
+          740.6195830414142,
+          564.7246252805054
         ],
         "joint": [
-          571,
-          559
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          549,
-          326
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          818,
-          521
+          773.2582442852572,
+          688.8408184541975
         ],
         "scale_start": [
-          681,
-          391
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          681,
-          590
+          740.6195830414142,
+          564.7246252805054
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.3732929056310741
       },
       {
         "pivot": [
-          559,
-          571
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          659,
-          461
+          631.8104520731057,
+          425.1263413298976
         ],
         "grip": [
-          772,
-          450
+          742.8826508756035,
+          413.9331451133481
         ],
         "joint": [
-          572,
-          560
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          550,
-          327
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          812,
-          442
+          824.1507781346759,
+          517.32016082091
         ],
         "scale_start": [
-          659,
-          362
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          659,
-          557
+          742.8826508756035,
+          413.9331451133481
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.3732929925679425
       },
       {
         "pivot": [
-          560,
-          571
+          379.15780051416,
+          483.88732231712095
         ],
         "plates": [
-          642,
-          449
+          594.3041311567944,
+          338.97944147318026
         ],
         "grip": [
-          748,
-          413
+          694.1025650352119,
+          288.9537157875408
         ],
         "joint": [
-          573,
-          560
+          390.19690411642966,
+          481.87042562010384
         ],
         "proximal": [
-          550,
-          328
+          327.28613857864076,
+          56.00229611588429
         ],
         "distal": [
-          793,
-          405
+          807.8937592717807,
+          358.9802262275081
         ],
         "scale_start": [
-          642,
-          352
+          379.15780051416,
+          483.88732231712095
         ],
         "scale_end": [
-          642,
-          547
+          694.1025650352119,
+          288.9537157875408
         ],
-        "scale_m": 0.32004,
-        "scale_source": "12.60 in outside diameter of the matching Hammer Strength 25 lb round urethane Olympic plate, from https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates. Near plate face approximates the scale in the working leg sagittal plane."
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.37329294083500963
+      },
+      {
+        "pivot": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "plates": [
+          554.233304310877,
+          292.4851454300623
+        ],
+        "grip": [
+          639.4837284624953,
+          220.4110785262958
+        ],
+        "joint": [
+          390.19690411642966,
+          481.87042562010384
+        ],
+        "proximal": [
+          327.28613857864076,
+          56.00229611588429
+        ],
+        "distal": [
+          766.2357685765256,
+          262.39967874555646
+        ],
+        "scale_start": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "scale_end": [
+          639.4837284624953,
+          220.4110785262958
+        ],
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.3732929464816875
+      },
+      {
+        "pivot": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "plates": [
+          533.2093366599267,
+          275.190556401343
+        ],
+        "grip": [
+          610.4366257241833,
+          194.5787862855169
+        ],
+        "joint": [
+          390.19690411642966,
+          481.87042562010384
+        ],
+        "proximal": [
+          327.28613857864076,
+          56.00229611588429
+        ],
+        "distal": [
+          746.5313615677574,
+          231.67373052519946
+        ],
+        "scale_start": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "scale_end": [
+          610.4366257241833,
+          194.5787862855169
+        ],
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.3732929522053155
+      },
+      {
+        "pivot": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "plates": [
+          522.1423515221693,
+          267.45804415186
+        ],
+        "grip": [
+          595.0708237714375,
+          182.9374018276909
+        ],
+        "joint": [
+          390.19690411642966,
+          481.87042562010384
+        ],
+        "proximal": [
+          327.28613857864076,
+          56.00229611588429
+        ],
+        "distal": [
+          733.7738226875008,
+          214.4240893099178
+        ],
+        "scale_start": [
+          379.15780051416,
+          483.88732231712095
+        ],
+        "scale_end": [
+          595.0708237714375,
+          182.9374018276909
+        ],
+        "scale_source": "Axle to roller axis, using the 22 in arm in the parts drawing and a nominal 12.60 in diameter for the marked 25 lb plate (https://shop.lifefitness.com/products/hammer-strength-urethane-round-olympic-plates). Allow 0.36\u20130.39 m for manufacturing differences and camera scale.",
+        "scale_m": 0.37329290355837197
       }
     ]
   },
@@ -280,9 +2319,10 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.373816535316,
-      0.933290077531,
-      -0.934170666156
+      0.300482116215,
+      1.44592813101,
+      -1.29046318417,
+      -0.0708746368044
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -291,6 +2331,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.003091
+    "max_sample_error_kgf_per_kg": 0.006285
   }
 }

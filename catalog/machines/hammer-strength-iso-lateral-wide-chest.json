@@ -4,6 +4,7 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 20.0,
+  "plate_basis": "per_side",
   "source": "Live Lean TV Daily Exercises single-arm Wide Chest demonstration (https://www.youtube.com/watch?v=KTqfnBj6MC8, 3.16\u20133.92 s). Plate force per independent near-side workarm. Reference mass 20 kg. Hammer Strength model and starting resistance verified against the product page and owner\u2019s manual.",
   "observation": {
     "mechanism": "lever",

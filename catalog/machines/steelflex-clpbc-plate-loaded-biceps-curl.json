@@ -1,0 +1,747 @@
+{
+  "name": "CLPBC Biceps Curl (inclined pad)",
+  "manufacturer": "Steelflex",
+  "movement": "elbow-flexion",
+  "kind": "Rectified photo estimate",
+  "plate_kg": 20.0,
+  "plate_basis": "total",
+  "source": "Steelflex CLPBC demonstration https://www.youtube.com/watch?v=sWoY-QPHKAs and product dimensions https://www.steelflexfitness.com/plate-loaded-biceps-curl-clpbc.html. Inclined elbow pad and outer grips. Combined two-hand force along the free yoke at 20 kg total reference load. Split evenly for equal effort.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The clip shows a pair of green discs on one rigid pivoting arm, one on each side of its central beam. At 3\u20136 s the handle rotates while that arm stays on the stop. The close view at 18.3 s shows the free handle hinge and both plate hubs. The pull runs from that hinge to the midpoint of the palms. The load stays left of the bearing and rises against gravity. The 6.667 s frame establishes the true loaded stop with both hands on the bar during setup. It adds 2\u00b0 before the seated reversal at 14.833 s. Elbow geometry starts at the seated position. The following lift ends at 15.867 s, for a total sweep of 104\u00b0. The flat pad shown later changes the starting angle by almost 50\u00b0. Those shorter repetitions provide a check on the hardware only.\nA single camera and lever fit uses the disc rims, top edge of the arm, hinge stem, visible fasteners, handle ends and small shifts of the fixed bench. In the 19 exercise frames with the two pad settings the near hub and grip cap reproject within 1 pixel RMS per coordinate. The near disc center is used for the zoom. Force uses the common midplane of the matched discs. The palms are estimated at 93% of the hinge-to-end radius. Shifting the force line 5\u00b0 changes the starting ratio to 0.52\u20130.57 and the finish to 0.81\u20130.82. Using the filmed grip cap trajectory and pull line gives 510 mm equivalent rise versus 510 mm from the filmed hub. The fitted hand path gives 508 mm versus 512 mm. This is a geometric check using the same footage.\nThe listed 634 mm overall width is assumed to span the attachment near the outer grip ends. The inferred 311 mm axle-to-pin length could be 280\u2013350 mm. The near elbow and shoulder are estimated 0.16 m outboard, the wrist about 0.23 m. Moving the elbow center by 20 mm changes flexion by up to 11\u00b0. The elbow lifts at the finish. Arm weight, lever and handle weight, friction and acceleration are excluded. Concentric circles center on the hinge. The independent image fit is within 5 units on the 1000-unit side view but confidence is low, so the hinge and original-frame reprojection determine the axis.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 6.667 s (01-rectified-6.667s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 14.833 s (02-rectified-14.833s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.033 s (03-rectified-15.033s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.133 s (04-rectified-15.133s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.233 s (05-rectified-15.233s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.333 s (06-rectified-15.333s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.433 s (07-rectified-15.433s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.533 s (08-rectified-15.533s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.633 s (09-rectified-15.633s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.733 s (10-rectified-15.733s.jpg)",
+      "https://www.youtube.com/watch?v=sWoY-QPHKAs @ 15.867 s (11-rectified-15.867s.jpg)"
+    ],
+    "reconstruction": {
+      "description": "Pinhole projection of pivot-relative coordinates in mm, x right, y down, z toward the camera. Add frame shifts after projecting onto 1920 \u00d7 1080 frames. Side view at 1 pixel per mm. Grip cap lies on the hinge-to-hand ray.",
+      "camera": [
+        [
+          0.5420430458,
+          0.0327727765,
+          -0.0752855729,
+          829.098220678
+        ],
+        [
+          -0.0042818696,
+          0.520724924,
+          -0.0706741479,
+          567.5419873909
+        ],
+        [
+          4.10298e-05,
+          1.44353e-05,
+          -0.0001918712,
+          1.0
+        ]
+      ],
+      "side_view_px_per_mm": 1,
+      "shift_px": [
+        [
+          -3.4,
+          0.15
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "near_disc_z_mm": 68.028,
+      "disc_px": [
+        [
+          761.4,
+          728.5
+        ],
+        [
+          759.19,
+          726.99
+        ],
+        [
+          730.78,
+          708.45
+        ],
+        [
+          704.32,
+          685.58
+        ],
+        [
+          680.98,
+          650.32
+        ],
+        [
+          666.1,
+          610.14
+        ],
+        [
+          661.48,
+          571.27
+        ],
+        [
+          666.61,
+          532.98
+        ],
+        [
+          677.52,
+          501.15
+        ],
+        [
+          690.44,
+          477.01
+        ],
+        [
+          699.7,
+          464.6
+        ]
+      ],
+      "near_handle_z_mm": 297.013,
+      "handle_cap_radius_mm": 219.695,
+      "handle_cap_px": [
+        [
+          699,
+          574
+        ],
+        [
+          709,
+          566
+        ],
+        [
+          702,
+          538
+        ],
+        [
+          703,
+          504
+        ],
+        [
+          709,
+          463
+        ],
+        [
+          727,
+          425
+        ],
+        [
+          759,
+          394
+        ],
+        [
+          794,
+          374
+        ],
+        [
+          835,
+          365
+        ],
+        [
+          869,
+          364
+        ],
+        [
+          886,
+          366
+        ]
+      ],
+      "bolt_z_mm": 26.14,
+      "bolt_px": [
+        832.2,
+        565.9
+      ]
+    },
+    "poses": [
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          467.0,
+          789.0
+        ],
+        "observed_plate_center": [
+          476.1,
+          798.8
+        ],
+        "grip": [
+          367.5,
+          680.7
+        ],
+        "pull_toward": [
+          336.6,
+          478.8
+        ],
+        "setup_only": true
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          457.2,
+          783.9
+        ],
+        "observed_plate_center": [
+          466.2,
+          793.6
+        ],
+        "grip": [
+          361.4,
+          672.4
+        ],
+        "pull_toward": [
+          348.4,
+          468.5
+        ],
+        "joint": [
+          586.2,
+          382.6
+        ],
+        "proximal": [
+          741.7,
+          244.4
+        ],
+        "distal": [
+          406.6,
+          478.8
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          361.4,
+          672.4
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          403.7,
+          747.7
+        ],
+        "observed_plate_center": [
+          412.0,
+          756.9
+        ],
+        "grip": [
+          331.4,
+          619.7
+        ],
+        "pull_toward": [
+          336.6,
+          415.5
+        ],
+        "joint": [
+          586.2,
+          380.7
+        ],
+        "proximal": [
+          741.7,
+          244.4
+        ],
+        "distal": [
+          397.4,
+          434.0
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          331.4,
+          619.7
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          355.3,
+          698.0
+        ],
+        "observed_plate_center": [
+          362.9,
+          706.6
+        ],
+        "grip": [
+          311.2,
+          557.8
+        ],
+        "pull_toward": [
+          339.5,
+          355.4
+        ],
+        "joint": [
+          586.5,
+          375.1
+        ],
+        "proximal": [
+          747.5,
+          244.6
+        ],
+        "distal": [
+          397.9,
+          380.5
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          311.2,
+          557.8
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          313.7,
+          629.7
+        ],
+        "observed_plate_center": [
+          320.7,
+          637.3
+        ],
+        "grip": [
+          304.5,
+          483.0
+        ],
+        "pull_toward": [
+          351.6,
+          284.2
+        ],
+        "joint": [
+          585.0,
+          363.7
+        ],
+        "proximal": [
+          757.2,
+          243.1
+        ],
+        "distal": [
+          406.4,
+          312.7
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          304.5,
+          483.0
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          289.5,
+          552.3
+        ],
+        "observed_plate_center": [
+          296.1,
+          558.8
+        ],
+        "grip": [
+          316.3,
+          407.7
+        ],
+        "pull_toward": [
+          385.7,
+          215.5
+        ],
+        "joint": [
+          581.3,
+          361.6
+        ],
+        "proximal": [
+          757.2,
+          243.1
+        ],
+        "distal": [
+          420.3,
+          247.1
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          316.3,
+          407.7
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          284.5,
+          476.9
+        ],
+        "observed_plate_center": [
+          291.1,
+          482.4
+        ],
+        "grip": [
+          343.4,
+          342.2
+        ],
+        "pull_toward": [
+          442.4,
+          163.4
+        ],
+        "joint": [
+          579.7,
+          354.0
+        ],
+        "proximal": [
+          762.9,
+          243.4
+        ],
+        "distal": [
+          461.3,
+          197.4
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          343.4,
+          342.2
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          295.9,
+          405.6
+        ],
+        "observed_plate_center": [
+          302.6,
+          410.1
+        ],
+        "grip": [
+          382.6,
+          286.9
+        ],
+        "pull_toward": [
+          507.6,
+          125.3
+        ],
+        "joint": [
+          578.4,
+          340.8
+        ],
+        "proximal": [
+          762.9,
+          243.4
+        ],
+        "distal": [
+          509.3,
+          158.9
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          382.6,
+          286.9
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          318.6,
+          346.0
+        ],
+        "observed_plate_center": [
+          325.6,
+          349.7
+        ],
+        "grip": [
+          426.5,
+          246.1
+        ],
+        "pull_toward": [
+          579.9,
+          111.1
+        ],
+        "joint": [
+          575.0,
+          331.2
+        ],
+        "proximal": [
+          763.0,
+          241.5
+        ],
+        "distal": [
+          547.2,
+          142.0
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          426.5,
+          246.1
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          345.7,
+          300.8
+        ],
+        "observed_plate_center": [
+          353.1,
+          303.9
+        ],
+        "grip": [
+          468.1,
+          219.3
+        ],
+        "pull_toward": [
+          640.6,
+          109.8
+        ],
+        "joint": [
+          577.1,
+          325.7
+        ],
+        "proximal": [
+          764.9,
+          241.6
+        ],
+        "distal": [
+          594.3,
+          134.6
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          468.1,
+          219.3
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      },
+      {
+        "pivot": [
+          615.0,
+          493.0
+        ],
+        "plates": [
+          364.1,
+          277.3
+        ],
+        "observed_plate_center": [
+          371.8,
+          280.0
+        ],
+        "grip": [
+          493.3,
+          207.2
+        ],
+        "pull_toward": [
+          674.1,
+          111.9
+        ],
+        "joint": [
+          579.3,
+          318.2
+        ],
+        "proximal": [
+          768.9,
+          239.9
+        ],
+        "distal": [
+          624.1,
+          137.6
+        ],
+        "scale_start": [
+          615.0,
+          493.0
+        ],
+        "scale_end": [
+          493.3,
+          207.2
+        ],
+        "scale_m": 0.311,
+        "scale_source": "Assumed axle to swivel radius from the fitted CLPBC assembly. Steelflex lists a width of 0.634 m. Allowing for the ends of the grips and loading posts gives an estimated scale range of 0.28 to 0.35 m from axle to pin."
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "pchip",
+    "knots": [
+      0.0,
+      0.018249782625090423,
+      0.12585739054431863,
+      0.24142993094272985,
+      0.3748003439753008,
+      0.5101673826010685,
+      0.6360187763054632,
+      0.7563464434379044,
+      0.8626927506541742,
+      0.9504573736946825,
+      1.0
+    ],
+    "coefficients": [
+      [
+        0.542030338119,
+        3.21149452706,
+        22.4444288622,
+        -1895.19926737
+      ],
+      [
+        0.59659528482,
+        2.13709211517,
+        -11.0927832671,
+        44.7555534806
+      ],
+      [
+        0.753881728742,
+        1.30448337308,
+        -0.0345795381263,
+        -9.3891067713
+      ],
+      [
+        0.889688306779,
+        0.920259244849,
+        -1.14180120913,
+        -1.02530928287
+      ],
+      [
+        0.989681291647,
+        0.560980666614,
+        0.357608004807,
+        -8.82353193663
+      ],
+      [
+        1.05028572794,
+        0.172743917729,
+        -0.170642647602,
+        -2.73157363441
+      ],
+      [
+        1.06387819112,
+        0.0,
+        -3.72517955025,
+        11.2869776737
+      ],
+      [
+        1.02960636083,
+        -0.406220431297,
+        -4.06477203082,
+        13.3588750201
+      ],
+      [
+        0.956502714517,
+        -0.817519345304,
+        -2.91915148526,
+        10.3460773606
+      ],
+      [
+        0.869262434293,
+        -1.09083981638,
+        -2.4698771451,
+        10.7575415956
+      ]
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 11,
+    "max_sample_error_kgf_per_kg": 4.998e-12
+  }
+}

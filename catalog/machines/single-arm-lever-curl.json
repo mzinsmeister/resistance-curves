@@ -5,6 +5,7 @@
   "kind": "Synthetic model",
   "example": true,
   "plate_kg": 32,
+  "plate_basis": "per_side",
   "source": "Constructed single-arm lever with aligned elbow and machine axes. Its four pose records use a 0.30 m hand radius.",
   "observation": {
     "mechanism": "lever",

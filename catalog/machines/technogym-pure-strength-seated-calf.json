@@ -1,0 +1,494 @@
+{
+  "name": "Pure Strength Seated Calf (MG46)",
+  "manufacturer": "Technogym",
+  "movement": "ankle-plantarflexion",
+  "kind": "3D lever reconstruction",
+  "plate_kg": 40.0,
+  "plate_basis": "total",
+  "source": "Plate Seated Calf Technogym (https://www.youtube.com/watch?v=hIm9h8cuaMU), 10.062\u201311.340 s. Technogym MG46 (https://www.technogym.com/en-GB/product/pure-strength-seated-calf_MG46.html). Combined tangential force at the thigh pad of a shared workarm. The reference is 40 kg total split equally between the horns. The pad moves with both knees. The seat tilts, and the plate curve excludes body weight. Knee placement affects leverage.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The transverse bearing just under the moving seat carries the lower beam, twin plate horns and the locked thigh-pad adjustment. The catch clears the arm. The lift spans a low heel reversal through the next high reversal in a fixed view. Combined plate gravity resists the two thighs as they push the pad up and toward the seat along its arc. The disc center is midway between the two loaded hubs. The knee contact is the midpoint across the underside of the compressed pad. The rider, tilting seat and optional hand forces are outside the plate-only calculation. The external contact forces at the seat and footplate are unknown, so no ankle moment is inferred. The camera is roughly 28\u00b0 off the axle in plan. A pinhole fit tracks the silver seat bearing, forward pin, plate face, sleeve end, handles and pad edge. Two rim outlines separate the disc depths. At 1280 \u00d7 720 the seven moving landmarks fit to about 1.1 px RMS per coordinate. Rim bounds fit within 2.1 px. The MG4600 equipment image at https://goldgym.ru/catalog/power/pure-strength-seated-calf/ independently supports the shaft, horn and handle arrangement with the upper pad at a different setting. The reconstructed assembly simplifies the frame and pads. Scale is approximate, using a fitted 42 cm disc with 40\u201345 cm alternatives and the equipment dimensions in https://m.technogymkr.com/web/catalog/16_catalog_pure.pdf#page=34. After correcting for depth, the four independently tracked contact radii span 1.6% and load radii less than 0.1%. Integrating contact work predicts 250 mm of plate rise versus 256 mm observed. Varying focal length from 940 to 1350 px gives 2.41\u20132.49 kgf/kg at the start. Moving knee contact 3 cm along the pad gives about 2.29\u20132.61. The linear fit smooths a 0.019 kgf/kg midrange peak that is smaller than the uncertainty in contact position. The plate leverage is nearly level.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=hIm9h8cuaMU @ 10.062 s (01-frame-10.062s.jpg)",
+      "https://www.youtube.com/watch?v=hIm9h8cuaMU @ 10.533 s (02-frame-10.533s.jpg)",
+      "https://www.youtube.com/watch?v=hIm9h8cuaMU @ 10.835 s (03-frame-10.835s.jpg)",
+      "https://www.youtube.com/watch?v=hIm9h8cuaMU @ 11.340 s (04-frame-11.340s.jpg)"
+    ],
+    "model_source": {
+      "source": "Rigid reconstruction of the MG46 training configuration in https://www.youtube.com/watch?v=hIm9h8cuaMU, independently checked against the equipment view in https://m.technogymkr.com/web/catalog/16_catalog_pure.pdf#page=34 and https://goldgym.ru/catalog/power/pure-strength-seated-calf/",
+      "center_m": [
+        -0.5175567045807838,
+        0.047915562987327576,
+        0.0
+      ],
+      "px_per_m": 656.1997982065484,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "566b8cf205ccd696be35391dd03235e089e7f93ddac7e9b6881cdaa0b17bc7c8",
+          "world_geometry_sha256": "13b1df29296aa55df364ed25291d8085eb8c73e5a12289b120ec2b3322e35496"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "367d402bd99d5eb373b7e6d904482c290eb0598a040eb8ab2b43b2036f6a90e3",
+          "world_geometry_sha256": "8d05f5b2c52b2601fecd3a314e00f2ba74fccf9aeae0ea5e848d30fe22a2d4f9"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "59c0c49c794aa279635f4216b93c8386e90d7171c82dc40c5374fe8ff3c980be",
+          "world_geometry_sha256": "4ef136ea513b8285e3079b086d8c3b5ee86cca48c97bfa51bf2d291e01927709"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "b5cba144e5f983f1a14946d53ed7e25c4ec724ca5862dd40afae55e9dcb68184",
+          "world_geometry_sha256": "93d19e6ed6215464ee12e396bb46a359c80037c7a13ec7068cdd80c2af75e298"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.010177,
+            -0.112515,
+            0.0
+          ],
+          "grip": [
+            -0.369001,
+            0.186252,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.015614,
+            -0.040562,
+            0.0
+          ],
+          "grip": [
+            -0.354857,
+            0.211962,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.015097,
+            0.051912,
+            0.0
+          ],
+          "grip": [
+            -0.334124,
+            0.243337,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.006847,
+            0.139199,
+            0.0
+          ],
+          "grip": [
+            -0.31191,
+            0.271226,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.010177,
+            -0.112515,
+            0.0
+          ],
+          "grip": [
+            -0.369001,
+            0.186252,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.015614,
+            -0.040562,
+            0.0
+          ],
+          "grip": [
+            -0.354857,
+            0.211962,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.015097,
+            0.051912,
+            0.0
+          ],
+          "grip": [
+            -0.334124,
+            0.243337,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.006847,
+            0.139199,
+            0.0
+          ],
+          "grip": [
+            -0.31191,
+            0.271226,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Pinhole fit at 1280 \u00d7 720, with Y up. Rotate the first pose clockwise in XY about the seat bearing. Project [x, y, z, 1] and divide by depth. The plate center lies half a thickness behind each outer face. The opposite disc is its mirror. The reference pad edge is on the near side of the loaded pad. Its center in the same XY plane serves as the combined contact.",
+        "projection": [
+          [
+            490.140784,
+            -3.318663,
+            -16.233455,
+            706.074682
+          ],
+          [
+            63.731715,
+            -434.391395,
+            -80.346861,
+            496.282925
+          ],
+          [
+            0.181208,
+            -0.033324,
+            -0.336973,
+            1.0
+          ]
+        ],
+        "angles_deg": [
+          0.0,
+          4.068396,
+          9.283031,
+          14.226845
+        ],
+        "reference_m": {
+          "front_pin": [
+            -1.037535,
+            0.188727,
+            0.06355
+          ],
+          "plate_face": [
+            -1.010177,
+            -0.112515,
+            0.122269
+          ],
+          "pin_tip": [
+            -1.010177,
+            -0.112515,
+            0.307417
+          ],
+          "handle_near": [
+            -0.332985,
+            0.395114,
+            0.281379
+          ],
+          "handle_far": [
+            -0.332985,
+            0.395114,
+            -0.281379
+          ],
+          "beam_label": [
+            -0.739298,
+            0.234697,
+            0.049088
+          ],
+          "pad_edge": [
+            -0.369001,
+            0.186252,
+            0.274115
+          ]
+        },
+        "marks_px": [
+          {
+            "front_pin": [
+              249.35,
+              437.35
+            ],
+            "plate_face": [
+              268.5,
+              605.0
+            ],
+            "pin_tip": [
+              287.1,
+              636.0
+            ],
+            "handle_near": [
+              647.5,
+              336.4
+            ],
+            "handle_far": [
+              534.0,
+              316.0
+            ],
+            "beam_label": [
+              408.0,
+              408.0
+            ],
+            "pad_edge": [
+              623.0,
+              442.5
+            ]
+          },
+          {
+            "front_pin": [
+              259.15,
+              397.84
+            ],
+            "plate_face": [
+              265.94,
+              566.33
+            ],
+            "pin_tip": [
+              284.62,
+              594.82
+            ],
+            "handle_near": [
+              659.16,
+              326.05
+            ],
+            "handle_far": [
+              545.45,
+              307.03
+            ],
+            "beam_label": [
+              416.34,
+              381.81
+            ],
+            "pad_edge": [
+              628.87,
+              429.64
+            ]
+          },
+          {
+            "front_pin": [
+              275.78,
+              348.69
+            ],
+            "plate_face": [
+              266.91,
+              515.79
+            ],
+            "pin_tip": [
+              285.98,
+              540.98
+            ],
+            "handle_near": [
+              676.34,
+              314.62
+            ],
+            "handle_far": [
+              560.41,
+              296.28
+            ],
+            "beam_label": [
+              430.87,
+              349.44
+            ],
+            "pad_edge": [
+              640.3,
+              414.14
+            ]
+          },
+          {
+            "front_pin": [
+              295.78,
+              303.72
+            ],
+            "plate_face": [
+              272.47,
+              467.12
+            ],
+            "pin_tip": [
+              291.96,
+              488.92
+            ],
+            "handle_near": [
+              693.06,
+              304.53
+            ],
+            "handle_far": [
+              575.76,
+              287.71
+            ],
+            "beam_label": [
+              447.1,
+              320.12
+            ],
+            "pad_edge": [
+              651.69,
+              400.8
+            ]
+          }
+        ],
+        "near_bolt_m": [
+          0,
+          0,
+          0.081572
+        ],
+        "near_bolt_px": [
+          724.8,
+          503.6
+        ],
+        "diameter_m": 0.421137,
+        "thickness_m": 0.053397,
+        "rim_bounds_px": [
+          [
+            144.0,
+            490.0,
+            383.5,
+            716.0,
+            136.0,
+            473.0
+          ],
+          [
+            145.0,
+            355.0,
+            389.0,
+            583.0,
+            137.0,
+            346.5
+          ]
+        ],
+        "rim_order": "First and final poses, near left/top/right/bottom then far left/top."
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          839.6206051063566,
+          531.4421827632375
+        ],
+        "plates": [
+          176.74266155346004,
+          605.2745030584473
+        ],
+        "grip": [
+          597.4822233683419,
+          409.2236579476714
+        ]
+      },
+      {
+        "pivot": [
+          839.6206051063566,
+          531.4421827632375
+        ],
+        "plates": [
+          173.17490325061107,
+          558.0589589780915
+        ],
+        "grip": [
+          606.7635133141754,
+          392.35276113578107
+        ]
+      },
+      {
+        "pivot": [
+          839.6206051063566,
+          531.4421827632375
+        ],
+        "plates": [
+          173.51415854628397,
+          497.37753883873916
+        ],
+        "grip": [
+          620.3685037303918,
+          371.7644924670507
+        ]
+      },
+      {
+        "pivot": [
+          839.6206051063566,
+          531.4421827632375
+        ],
+        "plates": [
+          178.92780688148787,
+          440.0998270526842
+        ],
+        "grip": [
+          634.945326047752,
+          353.4637362948682
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 93.0,
+    "source": "Technogym MG46 specifies 93 kg (205 lb) starting resistance without plates. Treated as kgf at the shared knee pad. The measurement direction, contribution of the seat and finish value are unspecified.",
+    "url": "https://www.technogym.com/en-GB/product/pure-strength-seated-calf_MG46.html"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      2.44392589476,
+      0.0676327578506,
+      -0.075689086297
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 8.006e-06
+  }
+}

@@ -3,6 +3,40 @@ const assert = require('node:assert/strict');
 const {compare} = require('../site/static/model.js');
 const machine={points:[[0,5],[100,15]],gravity:10,plate_kg:10};
 const settings={load:10,fraction:1,share:1,strength:[[0,100],[100,100]],geometry:[[0,0,1],[100,100,1]],continuous:true};
+test('switching from hand bar to pads preserves cam torque and reverses the selected force', () => {
+  const {contactProfile, summarizeCurve, platesForTargetForce} = require('../site/static/model.js');
+  const record = {...machine, grip_radius_m:.5, pad_radius_m:.25,
+    resistance_curve:{type:'polynomial', coefficients:[.5, 1]}};
+  for (const fitted of [true, false]) {
+    for (const location of ['bar', 'pads']) {
+      const rec = contactProfile(record, location);
+      const s = {...settings, baseStart:2 * rec.contactScale};
+      const curve = summarizeCurve(rec,s,fitted);
+      assert.equal(curve.finish * rec.contactRadius, 8.5);
+      assert.equal(platesForTargetForce(rec,curve.finish,'finish',s,fitted).requiredKg,10);
+    }
+  }
+  assert.throws(() => contactProfile(record,'unknown'), /contact radius/);
+  assert.throws(() => contactProfile(machine,'pads'), /contact radius/);
+});
+test('changing loading station updates the chart, samples and reverse load together', () => {
+  const {loadingProfile, summarizeCurve, platesForTargetForce} = require('../site/static/model.js');
+  const record = {...machine, loading_options: [0.6, 0, 1].map(f => ({
+    secondary_fraction: f, resistance_curve: {type: 'polynomial', coefficients: [1, f]},
+    points: [[0, 10], [100, 10 * (1 + f)]],
+  }))};
+  for (const [i, finish] of [16, 10, 20].entries()) {
+    const option = loadingProfile(record, i);
+    for (const fitted of [true, false]) {
+      const curve = summarizeCurve(option, {...settings, baseStart: 2}, fitted);
+      assert.equal(curve.finish, finish + 2);
+      const result = platesForTargetForce(option, finish + 2, 'finish', {baseStart: 2}, fitted);
+      assert.equal(result.requiredKg, 10);
+    }
+  }
+  assert.equal(record.points.at(-1)[1], 15);
+  assert.throws(() => loadingProfile(record, 3), /placement/);
+});
 test('first crossing and highest demand differ',()=>{
   const result=compare(machine,settings);
   assert.equal(result.crossing,50);
@@ -22,6 +56,24 @@ test('no extrapolation beyond strength measurements',()=>{
   assert.equal(r.crossing,null);
   assert.equal(r.hardest.x,30);
   assert.equal(compare(machine,{...settings,strength:[[110,100],[130,100]]}).hardest,null);
+});
+test('strength matching uses only the overlapping, occupied range and applies the base once', () => {
+  const {platesForStrength} = require('../site/static/model.js');
+  const record = {...machine, resistance_curve: {type:'polynomial', coefficients:[0.5, 1]}};
+  const inputs = {...settings, geometry:[[35,30,1],[85,80,1]], share:0.5, baseStart:2};
+  assert.ok(Math.abs(platesForStrength(record, inputs) - 18/1.35) < 1e-8);
+  assert.equal(platesForStrength(record, {...inputs, baseStart:20}), 0);
+  assert.throws(() => platesForStrength(record, {...inputs, strength:[[0,100],[25,100]]}), /overlap/);
+  assert.throws(() => platesForStrength({...machine, points:[[0,0],[100,0]]}, settings), /leverage/);
+});
+test('strength comparison stays inside the occupied part of a mechanical stroke',()=>{
+  const record = {...machine, resistance_curve: {type:'polynomial', coefficients:[0.5, 1]}};
+  const result = compare(record, {...settings, geometry:[[35,30,1],[85,80,1]]});
+  assert.deepEqual(result.demand[0], [30,85]);
+  assert.deepEqual(result.demand.at(-1), [80,135]);
+  assert.equal(result.crossing, 45);
+  assert.equal(result.hardest.x, 80);
+  assert.ok(result.demand.every(([x, y])=>x >= 30 && x <= 80 && y > 0));
 });
 
 test('continuous comparison uses the polynomial peak between observations', () => {

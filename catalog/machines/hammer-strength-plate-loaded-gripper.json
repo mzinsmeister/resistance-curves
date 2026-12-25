@@ -1,0 +1,1377 @@
+{
+  "name": "Plate-Loaded Gripper (PL-GRIP)",
+  "manufacturer": "Hammer Strength",
+  "movement": "finger-flexion",
+  "kind": "3D reconstruction",
+  "plate_kg": 4.53592,
+  "plate_basis": "total",
+  "source": "Hammer Strength PL-GRIP. Mustang Fitness (https://www.youtube.com/watch?v=NeSGLgLSPMc), 18.385\u201319.019 s and 28.262\u201329.563 s. The front view at 24.124 s checks closure. The parts drawing (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLGRIP-B02++Gripper.pdf, page 3) shows both moving handles on the same arm. Enter the combined plate mass. This profile holds the stack centre at the single Troy plate marked 10, assumed to be 10 lb. Friction is excluded.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The thumbs brace the fixed handles on the seat post. The fingers of both hands pull the two forward grip branches together toward the thumbs. Both branches are welded to one arm with one forward loading sleeve. The bearing is below the seat. The plate rises as the bottom stop swings clear of the base. Gravity resists closing the grip. The force is the combined tangential force on the moving handles. Equal effort would halve it at each hand. Several finger joints share the effort, so there is no single joint moment.\nThe side elevation and top view locate the bearing, handles and inclined sleeve. The side clip starts with the plate stationary, then cuts away at 7.2\u00b0 of travel. A later close-up tracks the paired grip ends to closure, 15.5\u00b0 above rest. The forward ends are then about one grip diameter apart. A separate front view gives 15.4\u00b0. The final three poses carry the plate on the measured rigid arm outside the crop. The gap between views follows the same rigid rotation.\nThe fitted 10 lb disc sits against the collar. The force uses the middle of its hub and the middle two fingers on the angled grip. The 65 side marks agree to 2.3 px RMS. The 24 close-up marks give 6.8 px RMS, including a 20 px miss on the rounded handle bend. The finger marks in that view agree to 4 px RMS. The integrated force matches 114 mm of plate rise. Moving the pressure centre about 20 mm along the grip changes the estimate by about 3%. The small peak is within this uncertainty. A stack centred 25 mm farther along the sleeve would increase force per kg by about 5%.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 18.385 s (01-frame-18.385s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 18.652 s (02-frame-18.652s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 18.752 s (03-frame-18.752s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 18.852 s (04-frame-18.852s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 19.019 s (05-frame-19.019s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 28.262 s (06-frame-28.262s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 28.962 s (07-frame-28.962s.jpg)",
+      "https://www.youtube.com/watch?v=NeSGLgLSPMc @ 29.563 s (08-frame-29.563s.jpg)"
+    ],
+    "model_source": {
+      "source": "PL-GRIP reconstruction from the side elevation and plan (https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=45), movement arm drawing (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLGRIP-B02++Gripper.pdf, page 3) and three views in the Mustang Fitness demonstration (https://www.youtube.com/watch?v=NeSGLgLSPMc). The central sleeve tilts with the lever. Contact is midway along the forward branch on each side. The seat, curved ends of the grips and floor supports are approximate.",
+      "center_m": [
+        -0.05217164754867554,
+        0.05030988156795502,
+        0.0
+      ],
+      "px_per_m": 829.3202287490959,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "9c5913833537f588d7366ab3aa700e895bbbb4c83706d3cdcd9f18f308a496a4",
+          "world_geometry_sha256": "6c75166fec4c20338e80874d73e1287e77dbbb358a5c50ac94dac0702c18b0c7"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "4c3989a0089119f22dc15aaf5040f5e84908dbdaa386c5dc2867f8767d5c9870",
+          "world_geometry_sha256": "75a5002ffcf621e04e481363c57b4c3a68a43c98ee7abda9e142194c772df917"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "3a7dcdc8d1c576ff788a88094f35b4293842b22cc107a30040cb445d6a926d16",
+          "world_geometry_sha256": "557bcf95555395c2fafa5bb8a8da2e011a2e394bc7a40d801092fd1ae90d985c"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "a2773eeadb54eba423b462483028143771a1ad2b9173fa060911a6fc73471f1c",
+          "world_geometry_sha256": "38d7e28c98d02337a86f231093de3659f99da8470fcaad9b451b8746698437a4"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "c1730b4baf2806410a86fb1c8344eed75aa0498e5b7ad47c52889798081fafab",
+          "world_geometry_sha256": "d681714ac468cc94ed2e59f12198fba0033bc0176ff209b884c1f3662d7e541b"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "21265f910951da003037213a7ca2b8f92d9332b48bf1380b33f6710ec32e62c8",
+          "world_geometry_sha256": "4bcbc67df707d2c1de80f771e962cac2405962304fc842a1257dfa7a5024e4aa"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "23fc89a81843fc1d4da109b232efc35a552ad1356a0f5a2a211793106852a534",
+          "world_geometry_sha256": "7fc2fdee302aeb380002f9134d3f5c2cc1a7a2a32f51ae54fbfd264475041b54"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "e9f77e999f70a0e71786bc23a364f08c4854d1280e2207a544be055ced3f9b69",
+          "world_geometry_sha256": "4c7817435ba9e4fbea5f8f5d482322cd29c23b26c681c58ad6d90f07ca924eae"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.381129,
+            0.303975,
+            0.083948
+          ],
+          "plates": [
+            -0.42096,
+            -0.036659,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.370636,
+            0.316685,
+            0.083948
+          ],
+          "plates": [
+            -0.421959,
+            -0.022408,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.363134,
+            0.32526,
+            0.083948
+          ],
+          "plates": [
+            -0.422367,
+            -0.012541,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.354869,
+            0.334258,
+            0.083948
+          ],
+          "plates": [
+            -0.422549,
+            -0.001953,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.340205,
+            0.349172,
+            0.083948
+          ],
+          "plates": [
+            -0.422243,
+            0.016174,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.312776,
+            0.373941,
+            0.083948
+          ],
+          "plates": [
+            -0.419805,
+            0.048114,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.298279,
+            0.385604,
+            0.083948
+          ],
+          "plates": [
+            -0.417663,
+            0.064099,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.285736,
+            0.394988,
+            0.083948
+          ],
+          "plates": [
+            -0.415388,
+            0.077485,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.42096,
+            -0.036659,
+            0.0
+          ],
+          "grip": [
+            -0.381129,
+            0.303975,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.421959,
+            -0.022408,
+            0.0
+          ],
+          "grip": [
+            -0.370636,
+            0.316685,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.422367,
+            -0.012541,
+            0.0
+          ],
+          "grip": [
+            -0.363134,
+            0.32526,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.422549,
+            -0.001953,
+            0.0
+          ],
+          "grip": [
+            -0.354869,
+            0.334258,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.422243,
+            0.016174,
+            0.0
+          ],
+          "grip": [
+            -0.340205,
+            0.349172,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.419805,
+            0.048114,
+            0.0
+          ],
+          "grip": [
+            -0.312776,
+            0.373941,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.417663,
+            0.064099,
+            0.0
+          ],
+          "grip": [
+            -0.298279,
+            0.385604,
+            0.083948
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.415388,
+            0.077485,
+            0.0
+          ],
+          "grip": [
+            -0.285736,
+            0.394988,
+            0.083948
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres relative to the seat-post bearing, X toward the seat, Y up. Rotate the moving points clockwise around Z by the specified angle, then multiply [x,y,z,1] by the camera and divide by depth for 1280 \u00d7 720 pixels. Zero-based frames at 30000/1001 fps. The first shot shows the plate and the second shows the grip ends. The separate front view checks the closing angle. Elbow denotes the bend in the grip.",
+        "manual": "https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=45",
+        "parts": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLGRIP-B02++Gripper.pdf",
+        "projection": [
+          [
+            [
+              904.969587676,
+              -123.486235748,
+              61.140941235,
+              846.768115414
+            ],
+            [
+              -98.047957793,
+              -834.211125809,
+              304.107285743,
+              431.106251822
+            ],
+            [
+              0.096549502,
+              -0.187231061,
+              -0.313554146,
+              1.0
+            ]
+          ],
+          [
+            [
+              904.984131524,
+              -123.51443952,
+              61.093708636,
+              846.918751595
+            ],
+            [
+              -97.996287872,
+              -834.311325332,
+              303.939482518,
+              431.641416889
+            ],
+            [
+              0.096549502,
+              -0.187231061,
+              -0.313554146,
+              1.0
+            ]
+          ],
+          [
+            [
+              904.971024867,
+              -123.489022784,
+              61.136273811,
+              846.783000957
+            ],
+            [
+              -97.926564362,
+              -834.446534799,
+              303.713048459,
+              432.363569862
+            ],
+            [
+              0.096549502,
+              -0.187231061,
+              -0.313554146,
+              1.0
+            ]
+          ],
+          [
+            [
+              904.997928268,
+              -123.54119449,
+              61.048902333,
+              847.061649732
+            ],
+            [
+              -97.807889609,
+              -834.676671665,
+              303.327640354,
+              433.592729515
+            ],
+            [
+              0.096549502,
+              -0.187231061,
+              -0.313554146,
+              1.0
+            ]
+          ],
+          [
+            [
+              905.052177154,
+              -123.646395203,
+              60.87272366,
+              847.623526125
+            ],
+            [
+              -97.639645071,
+              -835.002935422,
+              302.781249422,
+              435.335302336
+            ],
+            [
+              0.096549502,
+              -0.187231061,
+              -0.313554146,
+              1.0
+            ]
+          ],
+          [
+            [
+              1602.912760785,
+              -126.407981538,
+              283.029408211,
+              958.505595489
+            ],
+            [
+              -182.524824749,
+              -1511.913125569,
+              534.482287802,
+              850.512563107
+            ],
+            [
+              0.139297148,
+              -0.207021471,
+              -0.392395444,
+              1.0
+            ]
+          ],
+          [
+            [
+              1602.756867745,
+              -126.176295485,
+              283.468553731,
+              957.386455278
+            ],
+            [
+              -180.555289865,
+              -1514.840220731,
+              528.934173394,
+              864.651652868
+            ],
+            [
+              0.139297148,
+              -0.207021471,
+              -0.392395444,
+              1.0
+            ]
+          ],
+          [
+            [
+              1602.6987839,
+              -126.089972089,
+              283.632173992,
+              956.969477293
+            ],
+            [
+              -180.258281531,
+              -1515.281630358,
+              528.097510773,
+              866.783845364
+            ],
+            [
+              0.139297148,
+              -0.207021471,
+              -0.392395444,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "lock": [
+            0.0,
+            -0.0,
+            0.0524715
+          ],
+          "thumb": [
+            -0.3119425,
+            0.4614014,
+            -0.0311888
+          ],
+          "tnear": [
+            -0.3119425,
+            0.4614014,
+            0.0311888
+          ],
+          "tfar": [
+            -0.3119425,
+            0.4614014,
+            -0.0311888
+          ],
+          "telbow": [
+            -0.2241578,
+            0.3694908,
+            0.126746
+          ],
+          "tbase": [
+            -0.1205431,
+            0.2610062,
+            0.0
+          ],
+          "post": [
+            -0.1382768,
+            0.313077,
+            0.0
+          ],
+          "tgrip": [
+            -0.2687697,
+            0.4161994,
+            0.07874
+          ],
+          "near": [
+            -0.4402363,
+            0.3324557,
+            0.0314428
+          ],
+          "far": [
+            -0.4402363,
+            0.3324557,
+            -0.0314428
+          ],
+          "elbow": [
+            -0.3246771,
+            0.2657376,
+            0.12573
+          ],
+          "elbow0": [
+            -0.3146035,
+            0.2599216,
+            0.12446
+          ],
+          "base": [
+            -0.1951587,
+            0.1909601,
+            0.00635
+          ],
+          "far_base": [
+            -0.1951587,
+            0.1909601,
+            -0.00635
+          ],
+          "grip": [
+            -0.3841901,
+            0.3000974,
+            0.0839475
+          ],
+          "rear_bend": [
+            -0.3246771,
+            0.2657376,
+            -0.12573
+          ],
+          "stop1": [
+            -0.5255505,
+            -0.2872666,
+            -0.1038808
+          ],
+          "stop2": [
+            -0.5255505,
+            -0.2872666,
+            -0.0454467
+          ],
+          "nose": [
+            -0.2989717,
+            0.0628164,
+            0.0
+          ],
+          "corner": [
+            -0.2673116,
+            0.179383,
+            0.0
+          ],
+          "hole": [
+            -0.2543598,
+            0.1851394,
+            0.0
+          ],
+          "endring": [
+            -0.2527224,
+            0.2241945,
+            0.0762
+          ],
+          "shaft": [
+            -0.3617313,
+            -0.0752662,
+            0.0
+          ],
+          "tip": [
+            -0.6011806,
+            0.0645188,
+            0.0
+          ],
+          "collar": [
+            -0.4090397,
+            -0.0476513,
+            0.0
+          ],
+          "face": [
+            -0.4320941,
+            -0.0341939,
+            0.0
+          ],
+          "plates": [
+            -0.4205669,
+            -0.0409226,
+            0.0
+          ]
+        },
+        "rotating": [
+          "near",
+          "far",
+          "elbow",
+          "elbow0",
+          "base",
+          "far_base",
+          "grip",
+          "rear_bend",
+          "stop1",
+          "stop2",
+          "nose",
+          "corner",
+          "hole",
+          "endring",
+          "shaft",
+          "tip",
+          "collar",
+          "face",
+          "plates"
+        ],
+        "clockwise_deg": [
+          0.580602,
+          2.517769,
+          3.856835,
+          5.292818,
+          7.75128,
+          12.09579,
+          14.282679,
+          16.123888
+        ],
+        "marks_px": [
+          {
+            "tip": [
+              317.8,
+              463.8
+            ],
+            "face": [
+              477.73,
+              515.49
+            ],
+            "stop1": [
+              384.85,
+              662.79
+            ],
+            "stop2": [
+              393.76,
+              692.97
+            ],
+            "near": [
+              467.6,
+              228.52
+            ],
+            "elbow": [
+              605.23,
+              316.99
+            ],
+            "post": [
+              736.69,
+              198.52
+            ],
+            "lock": [
+              864.95,
+              455.49
+            ],
+            "far": [
+              450.5,
+              201.5
+            ],
+            "tnear": [
+              582.22,
+              96.35
+            ],
+            "tfar": [
+              564.22,
+              75.35
+            ],
+            "base": [
+              687.23,
+              306.99
+            ],
+            "grip": [
+              531.0,
+              269.0
+            ]
+          },
+          {
+            "tip": [
+              319.17,
+              447.86
+            ],
+            "face": [
+              476.95,
+              504.81
+            ],
+            "stop1": [
+              376.68,
+              652.65
+            ],
+            "stop2": [
+              385.39,
+              682.84
+            ],
+            "near": [
+              477.58,
+              214.92
+            ],
+            "elbow": [
+              614.29,
+              306.81
+            ],
+            "post": [
+              736.6,
+              198.85
+            ],
+            "lock": [
+              864.99,
+              455.76
+            ],
+            "far": [
+              462.5,
+              187.5
+            ],
+            "tnear": [
+              582.72,
+              97.35
+            ],
+            "tfar": [
+              564.72,
+              76.35
+            ],
+            "base": [
+              694.29,
+              301.14
+            ],
+            "grip": [
+              543.0,
+              261.0
+            ]
+          },
+          {
+            "tip": [
+              320.23,
+              436.94
+            ],
+            "face": [
+              476.39,
+              497.8
+            ],
+            "stop1": [
+              370.58,
+              645.75
+            ],
+            "stop2": [
+              379.33,
+              675.94
+            ],
+            "near": [
+              484.64,
+              205.66
+            ],
+            "elbow": [
+              620.06,
+              299.72
+            ],
+            "post": [
+              736.42,
+              199.5
+            ],
+            "lock": [
+              864.81,
+              456.4
+            ],
+            "far": [
+              468.5,
+              178.5
+            ],
+            "tnear": [
+              582.67,
+              98.22
+            ],
+            "tfar": [
+              564.67,
+              77.22
+            ],
+            "base": [
+              699.06,
+              296.22
+            ],
+            "grip": [
+              551.0,
+              252.0
+            ]
+          },
+          {
+            "tip": [
+              321.48,
+              425.66
+            ],
+            "face": [
+              475.92,
+              490.3
+            ],
+            "stop1": [
+              364.31,
+              638.91
+            ],
+            "stop2": [
+              373.06,
+              669.0
+            ],
+            "near": [
+              492.17,
+              196.1
+            ],
+            "elbow": [
+              626.03,
+              292.66
+            ],
+            "post": [
+              735.8,
+              200.06
+            ],
+            "lock": [
+              864.15,
+              456.74
+            ],
+            "far": [
+              475.5,
+              170.5
+            ],
+            "tnear": [
+              584.79,
+              101.02
+            ],
+            "tfar": [
+              566.79,
+              80.02
+            ],
+            "base": [
+              704.03,
+              291.33
+            ],
+            "grip": [
+              560.0,
+              242.0
+            ]
+          },
+          {
+            "tip": [
+              324.53,
+              405.9
+            ],
+            "face": [
+              475.72,
+              477.39
+            ],
+            "stop1": [
+              354.52,
+              625.11
+            ],
+            "stop2": [
+              363.05,
+              655.19
+            ],
+            "near": [
+              506.34,
+              180.82
+            ],
+            "elbow": [
+              635.81,
+              280.65
+            ],
+            "post": [
+              735.53,
+              200.99
+            ],
+            "lock": [
+              863.7,
+              457.86
+            ],
+            "far": [
+              488.5,
+              154.5
+            ],
+            "tnear": [
+              587.2,
+              104.19
+            ],
+            "tfar": [
+              569.2,
+              83.19
+            ],
+            "base": [
+              711.81,
+              283.65
+            ],
+            "grip": [
+              577.0,
+              229.0
+            ]
+          },
+          {
+            "post": [
+              760.2,
+              437.69
+            ],
+            "far": [
+              363.82,
+              307.9
+            ],
+            "near": [
+              396.22,
+              352.76
+            ],
+            "tfar": [
+              445.19,
+              223.9
+            ],
+            "tnear": [
+              484.19,
+              267.1
+            ],
+            "base": [
+              742.9,
+              580.18
+            ],
+            "elbow": [
+              621.0,
+              566.0
+            ],
+            "grip": [
+              510.0,
+              459.0
+            ]
+          },
+          {
+            "post": [
+              760.61,
+              452.65
+            ],
+            "far": [
+              390.22,
+              295.32
+            ],
+            "near": [
+              424.29,
+              340.52
+            ],
+            "tfar": [
+              442.55,
+              237.22
+            ],
+            "tnear": [
+              481.55,
+              280.42
+            ],
+            "base": [
+              759.43,
+              579.86
+            ],
+            "elbow": [
+              640.0,
+              559.0
+            ],
+            "grip": [
+              534.0,
+              445.0
+            ]
+          },
+          {
+            "post": [
+              759.53,
+              456.61
+            ],
+            "far": [
+              416.72,
+              273.53
+            ],
+            "near": [
+              453.01,
+              318.96
+            ],
+            "tfar": [
+              442.79,
+              237.53
+            ],
+            "tnear": [
+              481.79,
+              280.73
+            ],
+            "base": [
+              775.88,
+              568.84
+            ],
+            "elbow": [
+              656.0,
+              548.0
+            ],
+            "grip": [
+              559.0,
+              435.0
+            ]
+          }
+        ],
+        "disc_radius_m": 0.132683,
+        "disc_thickness_m": 0.026695,
+        "frame": [
+          551,
+          559,
+          562,
+          565,
+          570,
+          847,
+          868,
+          886
+        ],
+        "front_projection": [
+          [
+            [
+              138.231216494,
+              -60.414657582,
+              875.257959977,
+              622.41284337
+            ],
+            [
+              -179.201074621,
+              -849.233988534,
+              3.07054531,
+              531.462652952
+            ],
+            [
+              0.332420382,
+              -0.123797381,
+              0.031697637,
+              1.0
+            ]
+          ],
+          [
+            [
+              358.62922936,
+              -93.055578162,
+              1082.586400572,
+              615.024206922
+            ],
+            [
+              -67.429818389,
+              -1082.582176517,
+              29.511393297,
+              668.942337637
+            ],
+            [
+              0.656105057,
+              -0.19627001,
+              0.044194959,
+              1.0
+            ]
+          ],
+          [
+            [
+              358.62922936,
+              -93.055578162,
+              1082.586400572,
+              615.024206922
+            ],
+            [
+              -67.429818389,
+              -1082.582176517,
+              29.511393297,
+              668.942337637
+            ],
+            [
+              0.656105057,
+              -0.19627001,
+              0.044194959,
+              1.0
+            ]
+          ]
+        ],
+        "front_clockwise_deg": [
+          8.492677,
+          15.972864,
+          11.183178
+        ],
+        "front_frame": [
+          571,
+          723,
+          771
+        ],
+        "front_marks_px": [
+          {
+            "tnear": [
+              695,
+              232
+            ],
+            "tfar": [
+              617,
+              232
+            ],
+            "near": [
+              706,
+              325
+            ],
+            "far": [
+              621,
+              327
+            ],
+            "post": [
+              639,
+              321
+            ],
+            "hole": [
+              643,
+              424
+            ],
+            "tip": [
+              677.0,
+              642.0
+            ],
+            "face": [
+              658.0,
+              684.0
+            ]
+          },
+          {
+            "tnear": [
+              701,
+              270
+            ],
+            "tfar": [
+              606,
+              270
+            ],
+            "near": [
+              700,
+              308
+            ],
+            "far": [
+              606,
+              308
+            ],
+            "post": [
+              633,
+              401
+            ],
+            "hole": [
+              632,
+              501
+            ]
+          },
+          {
+            "tnear": [
+              701,
+              270
+            ],
+            "tfar": [
+              606,
+              270
+            ],
+            "near": [
+              704,
+              365
+            ],
+            "far": [
+              608,
+              367
+            ],
+            "post": [
+              633,
+              401
+            ],
+            "hole": [
+              635,
+              532
+            ]
+          }
+        ]
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          194.1563591850654,
+          572.1250527559895
+        ],
+        "grip": [
+          227.18901321637065,
+          289.63038595626995
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          193.32786827654508,
+          560.3064101760862
+        ],
+        "grip": [
+          235.8910703766349,
+          279.08972584886897
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          192.9895056232154,
+          552.1235074790188
+        ],
+        "grip": [
+          242.1126307327106,
+          271.9783048873454
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          192.83856934158308,
+          543.3426648970234
+        ],
+        "grip": [
+          248.9669624233219,
+          264.5160814690611
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          193.09234133158031,
+          528.3095771104885
+        ],
+        "grip": [
+          261.12811425769866,
+          252.14759957749706
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          195.1142240492706,
+          501.82108900424237
+        ],
+        "grip": [
+          283.8755388120576,
+          231.60616683161066
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          196.89062797925118,
+          488.5644051476881
+        ],
+        "grip": [
+          295.8981941682332,
+          221.93380500371
+        ]
+      },
+      {
+        "pivot": [
+          543.2670026792848,
+          541.7230024902764
+        ],
+        "plates": [
+          198.77733149965536,
+          477.46312456565266
+        ],
+        "grip": [
+          306.30035779743315,
+          214.15146397712846
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 6.3,
+    "source": "Hammer Strength gives 14 lb (6.3 kg) starting resistance per arm. There is one shared workarm. The owner\u2019s table also gives 14 lb but pairs it with an inconsistent 3.6 kg. The product page supplies the conversion. No finish value is given.",
+    "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-gripper"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.863499935396,
+      0.0203712009283,
+      -0.0318004113078
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 8.554e-06
+  }
+}

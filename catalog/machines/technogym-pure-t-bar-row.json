@@ -2,88 +2,642 @@
   "name": "Pure Strength T-Bar Row (PG12)",
   "manufacturer": "Technogym",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 20.0,
-  "source": "Starium Life Club, Pure Strength T-Bar Row, https://www.youtube.com/watch?v=zN3h4SmexR0 (4.530\u20135.260 s). Neutral handles on one shared workarm, total force at the two-hand midpoint. Product identification https://www.technogym.com/en-US/product/t-bar-row_PG12.html. Camera yaw and far-hand visibility limit precision.",
+  "plate_basis": "total",
+  "source": "Starium Life Club demonstration (https://www.youtube.com/watch?v=zN3h4SmexR0), 4.567 to 5.400 s. Reconstructed side views from a calibrated oblique shot, checked against the UZED hardware close-up (https://www.youtube.com/watch?v=nu6kTObbaCk). Combined tangential force on the angled handles of a shared workarm. The reference is 20 kg total on the central sleeve with the hub at the first disc. Grip choice and stack depth affect leverage. Empty beam and friction excluded. Product dimensions from Technogym (https://www.technogym.com/en-GB/product/t-bar-row_PG12.html).",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Starium Life Club live demonstration zN3h4SmexR0, 4.530\u20135.260 s. The yellow T-bar rotates around the transverse bearing in the fixed foot-platform bracket; the chest pad and footplate stay on the black frame. The moving bar carries the front loading sleeve and both neutral grips as one steel assembly. The plate point is the center of the blue disc at the bore, accounting for its visible thickness. The grip point is the side projection of the midpoint of the two hand contacts, using the far handle mount to locate the partially obscured far hand near the top. The grip midpoint and plate lie in the bar's central plane. This represents the total tangential force shared by both hands, approximately equally for a symmetric pull. The plate rises to the left of the bearing under clockwise rotation in the image, and gravity opposes this motion. The camera is level and fixed on the near side; perspective from remaining yaw and partial occlusion of the far hand limit the endpoint accuracy. The 20 kg reference is total added mass on the single sleeve. The observed row is a compound shoulder and elbow movement. Shifting the estimated contact midpoint 8 pixels toward the lifter and 2 pixels down gives fitted endpoints of 1.136 and 0.806 kgf/kg, compared with 1.117 and 0.799. The projected plate and hand sweeps are 36 and 33 degrees. The individual pose ratios change more than the fitted curve (about 1.17 to 0.71 kgf/kg), consistent with residual foreshortening. The shape follows the shortening horizontal plate moment arm; the solver uses one rigid-arm radius ratio for the full stroke.",
-    "photo_ids": [
-      "frame-4.530s.jpg",
-      "frame-4.755s.jpg",
-      "frame-4.925s.jpg",
-      "frame-5.080s.jpg",
-      "frame-5.260s.jpg"
+    "evidence": "The blue disc seats on the single central sleeve, collinear with the yellow beam. Both hands pull on the angled lower grips. The transverse grips are visible just above the knuckles. The two grip sets and central hinge are clear in the UZED detail views at 7.3 and 12 s (https://www.youtube.com/watch?v=nu6kTObbaCk). The chest support, feet and bearing stay fixed. Motion into the rack at the side is excluded. The low hold with both arms extended ends near 4.6 s. The plate peaks at 5.40 s. Gravity opposes the pull at every pose. The camera is about 37 degrees off the axle. A 3D pinhole fit tracks the bar, sleeve tip, plate bore, both handle mounts and tips, and near hand together. Reprojection error across 45 moving marks is 1.64 px RMS with a maximum below 4 px. Holding out all marks except the tip one pose at a time gives less than 5 px error on the other landmarks. The width of 0.90 m is a scale prior only. Fitting the disc outlines suggests a thickness near 30 mm at that scale. Varying thickness from 20 to 60 mm changes the start by less than 0.02 kgf/kg. The independently unprojected plate and hand radii vary by 0.9% and 1.4%. Integrating the measured hand path gives 470 mm equivalent rise versus 472 mm observed at this scale. Alternative focal lengths of 1200 to 2400 pixels and contacts a quarter to halfway down the angled grip give start 1.10\u20131.17 and finish 0.79\u20130.84 kgf/kg. The rendered tubes are a simplified reconstruction. The source-frame projections check the geometry independently of the rendered pivot check. The reconstructed sweep is 31.9 degrees. Both centers on the rendering are within 2 image units of the bearing. The fitted curve differs from the marked ratios by under 0.001 kgf/kg.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 4.567 s (01-frame-4.567s.jpg)",
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 4.800 s (02-frame-4.800s.jpg)",
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 4.933 s (03-frame-4.933s.jpg)",
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 5.033 s (04-frame-5.033s.jpg)",
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 5.167 s (05-frame-5.167s.jpg)",
+      "https://www.youtube.com/watch?v=zN3h4SmexR0 @ 5.400 s (06-frame-5.400s.jpg)"
     ],
+    "model_source": {
+      "source": "Rigid reconstruction from https://www.youtube.com/watch?v=zN3h4SmexR0 with grip and bearing detail from https://www.youtube.com/watch?v=nu6kTObbaCk and nominal width from https://www.technogym.com/en-GB/product/t-bar-row_PG12.html",
+      "center_m": [
+        -0.540344838052988,
+        0.3942914493381977,
+        0.0
+      ],
+      "px_per_m": 704.1775373906055,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "d0384d71fb3b679fcdd2fda39907b48129dc73ed38bd0cfbc794b61ffd17313e",
+          "world_geometry_sha256": "63eb13c2c7c83d8f964b58708c102a8bb5a1cd242736a7d86a789308fb2fbfe9"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "cfba94b5b8743fd8619f2f79ed550002c329752a2034d80f3d161ca3687e0e1e",
+          "world_geometry_sha256": "5271e67d81fd22bdd7a453f9d1401d2a31b9540fa59c9e3a318ecf45ecbc4ab7"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "dde3a54834b74aae0e6341108f57ed80b8268d7f084e6743b91da4d21cc14646",
+          "world_geometry_sha256": "981356c6d880a16be63e9453ddd617cecdc822fcf10946b8a1e0f87457377cf3"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "2f3f07680e4b78d4c4446c0a8845f8261222b8ebe8d9d84a7f7bb1dcc46dd4ef",
+          "world_geometry_sha256": "2b1255b00ecd0e99566268f3d3d31f06e4bb2604001d51d2543e6ef9a6a9db76"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "c87e683e5c15f9668e80fc20a3298e75ea0381099d53eb71c4a2dfdc27a97a8f",
+          "world_geometry_sha256": "b725c8f7e91a2b45fdc0fb3366b57ac0c428c8d1de9090e570a8dff403f5fb59"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "7540ba13e34399db93bcf6d934d37bd0ab2fbc13f6536cc9bbfb69f0395a7955",
+          "world_geometry_sha256": "75c1d8d0eb47580197bcfdc638bea31b3ed598ea2da2afa4c44d0f3c6cdf2131"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.952638,
+            0.238237,
+            0.0
+          ],
+          "grip": [
+            -0.723228,
+            0.411173,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.936445,
+            0.295545,
+            0.0
+          ],
+          "grip": [
+            -0.696974,
+            0.454257,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.892886,
+            0.408693,
+            0.0
+          ],
+          "grip": [
+            -0.635682,
+            0.536684,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.839531,
+            0.509376,
+            0.0
+          ],
+          "grip": [
+            -0.569231,
+            0.60671,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.755907,
+            0.626802,
+            0.0
+          ],
+          "grip": [
+            -0.474269,
+            0.683513,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.683041,
+            0.7055,
+            0.0
+          ],
+          "grip": [
+            -0.396899,
+            0.731158,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.952638,
+            0.238237,
+            0.0
+          ],
+          "grip": [
+            -0.723228,
+            0.411173,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.936445,
+            0.295545,
+            0.0
+          ],
+          "grip": [
+            -0.696974,
+            0.454257,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.892886,
+            0.408693,
+            0.0
+          ],
+          "grip": [
+            -0.635682,
+            0.536684,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.839531,
+            0.509376,
+            0.0
+          ],
+          "grip": [
+            -0.569231,
+            0.60671,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.755907,
+            0.626802,
+            0.0
+          ],
+          "grip": [
+            -0.474269,
+            0.683513,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.683041,
+            0.7055,
+            0.0
+          ],
+          "grip": [
+            -0.396899,
+            0.731158,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Fit a single pinhole camera to the 1280 \u00d7 720 frames. X runs towards the hinge, Y up, Z towards the near side. Rotate the points of the horizontal bar clockwise through each listed angle in the XY plane. Multiply projection by [x, y, z, 1] and divide the first two coordinates by the third. The transverse ends are a mirror pair. The hinge bolt is on the near side. Move inward half a disc thickness from outer_bore for the plate center. Reflect the near hand through the central plane and average to obtain the equivalent contact for both grips.",
+        "width_source": "https://www.technogym.com/en-GB/product/t-bar-row_PG12.html",
+        "nominal_width_m": 0.9,
+        "plate_thickness_m": 0.03,
+        "plate_diameter_m": 0.36,
+        "projection": [
+          [
+            301.457833,
+            0.155933,
+            94.064092,
+            701.052431
+          ],
+          [
+            37.068959,
+            -296.683037,
+            -48.629625,
+            550.333019
+          ],
+          [
+            0.102247,
+            0.000244,
+            -0.134135,
+            1.0
+          ]
+        ],
+        "horizontal_m": {
+          "sleeve_tip": [
+            -1.231664,
+            -0.0,
+            0.0
+          ],
+          "outer_bore": [
+            -0.996976,
+            -0.0,
+            0.0
+          ],
+          "far_end": [
+            -0.870059,
+            0.264077,
+            -0.447226
+          ],
+          "near_end": [
+            -0.870059,
+            0.264077,
+            0.447226
+          ],
+          "angled_end": [
+            -0.701138,
+            0.223426,
+            0.372421
+          ],
+          "far_mount": [
+            -0.870059,
+            0.264077,
+            -0.215365
+          ],
+          "near_mount": [
+            -0.870059,
+            0.264077,
+            0.215365
+          ],
+          "hand": [
+            -0.801375,
+            0.223426,
+            0.279225
+          ]
+        },
+        "angles_deg": [
+          14.04065,
+          17.51586,
+          24.59458,
+          31.24682,
+          39.66573,
+          45.92664
+        ],
+        "fixed_bolt_m": [
+          0,
+          0,
+          0.048
+        ],
+        "fixed_bolt_px": [
+          713,
+          550
+        ],
+        "marks_px": [
+          {
+            "sleeve_tip": [
+              387,
+              475
+            ],
+            "outer_bore": [
+              453,
+              492
+            ],
+            "far_end": [
+              432,
+              413
+            ],
+            "near_end": [
+              589,
+              418
+            ],
+            "angled_end": [
+              617,
+              446
+            ],
+            "far_mount": [
+              469,
+              413
+            ],
+            "near_mount": [
+              546,
+              417
+            ],
+            "hand": [
+              572,
+              435
+            ]
+          },
+          {
+            "sleeve_tip": [
+              394,
+              452
+            ],
+            "outer_bore": [
+              459,
+              472
+            ],
+            "far_end": [
+              438,
+              399
+            ],
+            "near_end": [
+              598,
+              402
+            ],
+            "angled_end": [
+              626,
+              432
+            ],
+            "far_mount": [
+              477,
+              399
+            ],
+            "near_mount": [
+              555,
+              402
+            ],
+            "hand": [
+              580,
+              420
+            ]
+          },
+          {
+            "sleeve_tip": [
+              411,
+              403
+            ],
+            "outer_bore": [
+              472,
+              434
+            ],
+            "far_end": [
+              458,
+              373
+            ],
+            "near_end": [
+              618,
+              373
+            ],
+            "angled_end": [
+              641,
+              409
+            ],
+            "far_mount": [
+              496,
+              371
+            ],
+            "near_mount": [
+              573,
+              374
+            ],
+            "hand": [
+              598,
+              393
+            ]
+          },
+          {
+            "sleeve_tip": [
+              430,
+              362
+            ],
+            "outer_bore": [
+              488,
+              400
+            ],
+            "far_end": [
+              477,
+              349
+            ],
+            "near_end": [
+              640,
+              348
+            ],
+            "angled_end": [
+              656,
+              388
+            ],
+            "far_mount": [
+              516,
+              347
+            ],
+            "near_mount": [
+              591,
+              351
+            ],
+            "hand": [
+              615,
+              370
+            ]
+          },
+          {
+            "sleeve_tip": [
+              460,
+              311
+            ],
+            "outer_bore": [
+              510,
+              362
+            ],
+            "far_end": [
+              504,
+              325
+            ],
+            "near_end": [
+              666,
+              321
+            ],
+            "angled_end": [
+              677,
+              367
+            ],
+            "near_mount": [
+              619,
+              325
+            ],
+            "hand": [
+              643,
+              345
+            ]
+          },
+          {
+            "sleeve_tip": [
+              487,
+              280
+            ],
+            "outer_bore": [
+              529,
+              335
+            ],
+            "near_end": [
+              688,
+              305
+            ],
+            "angled_end": [
+              693,
+              353
+            ],
+            "near_mount": [
+              641,
+              308
+            ],
+            "hand": [
+              660,
+              329
+            ]
+          }
+        ]
+      }
+    },
     "poses": [
       {
         "pivot": [
-          708,
-          767
+          880.4986974018786,
+          777.6511818091448
         ],
         "plates": [
-          259,
-          666
+          209.67241653716707,
+          609.8900378338191
         ],
         "grip": [
-          390,
-          550
+          371.21778538994585,
+          488.1123912276373
         ]
       },
       {
         "pivot": [
-          708,
-          767
+          880.4986974018786,
+          777.6511818091448
         ],
         "plates": [
-          268,
-          645
+          221.07516340013314,
+          569.5350315210383
         ],
         "grip": [
-          399,
-          532
+          389.7052624565988,
+          457.77360620670044
         ]
       },
       {
         "pivot": [
-          708,
-          767
+          880.4986974018786,
+          777.6511818091448
         ],
         "plates": [
-          290,
-          558
+          251.7484327513305,
+          489.858751520366
         ],
         "grip": [
-          439,
-          470
+          432.8657120783438,
+          399.730364332205
         ]
       },
       {
         "pivot": [
-          708,
-          767
+          880.4986974018786,
+          777.6511818091448
         ],
         "plates": [
-          341,
-          465
+          289.3198252588062,
+          418.96004452326764
         ],
         "grip": [
-          491,
-          400
+          479.65901361548686,
+          350.4196280988905
         ]
       },
       {
         "pivot": [
-          708,
-          767
+          880.4986974018786,
+          777.6511818091448
         ],
         "plates": [
-          387,
-          405
+          348.20596764555825,
+          336.27129301763847
         ],
         "grip": [
-          535,
-          351
+          546.5291209211736,
+          296.3366806946798
+        ]
+      },
+      {
+        "pivot": [
+          880.4986974018786,
+          777.6511818091448
+        ],
+        "plates": [
+          399.5165680850621,
+          280.85392918007256
+        ],
+        "grip": [
+          601.0113369890847,
+          262.78614192570444
         ]
       }
     ]
@@ -91,9 +645,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      1.11737964654,
-      -0.15317929409,
-      -0.165555959023
+      1.1450823582,
+      -0.166902175278,
+      -0.157155866077
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -102,6 +656,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0008988
+    "max_sample_error_kgf_per_kg": 0.0008445
   }
 }

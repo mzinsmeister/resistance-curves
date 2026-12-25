@@ -1,0 +1,2086 @@
+{
+  "name": "Pure Strength Row (MG30, outer grip)",
+  "manufacturer": "Technogym",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 20.0,
+  "plate_basis": "per_side",
+  "source": "Technogym Pure Strength Row MG30, overhand grip in the walk-around demonstration (https://www.youtube.com/watch?v=pKlHNKFGpXw). Tangential force at the right hand per kg on that arm. One black disc on each arm. The 20 kg reference is illustrative because its marking is unclear. The plate curve excludes arm weight and friction.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "Each independent arm is a rigid L-shaped lever. Both grips move with the plate. Pulling back lifts the disc on the lower channel while the base stays still. Its centre sits 465 mm from the shaft, halfway through one disc against the sleeve root. The projecting chrome tip lies about 267 mm farther out. The arm is reconstructed along the axle, which turns 11.4\u00b0 in plan. Ten oblique photos and two video sequences constrain the mirrored arms, bearings and grip ends. Scale assumes a 450 mm disc and a thickness of 45 mm. Moving the disc 20 mm outward changes the ratio by less than 0.003 kgf/kg. The scale cancels from the force ratio.\nThe demonstrator changes to the transverse bars at 25\u201327 s. The hand centre sits about 54% of the way from the outer bend to the free end. Its radius is 724 mm. A shift of 23 mm along the bar changes this by less than 1 mm. A moving-camera fit to both arms and both disc outlines gives 3.1 px RMS error on 156 measured and tracked marks. The far grip is blurred in the early pull, with a worst miss of 11 px. The base storage horns stay still.\nThe loaded rest at 16.650 s is visible before the lifter takes the seat. The full span to the held pull at 35.000 s is 65.6\u00b0. The first 15.2\u00b0 are reconstructed between the stop and the low reversal at 33.350 s. Varying the plate size and relative weight of rim measurements moves the rest estimate by about 2\u00b0 and finish by about 2\u00b0. Allowing 4\u00b0 at the stop gives 0.49\u20130.54 kgf/kg there. Integrating the pose forces along the arc gives 503 mm versus 504 mm of plate rise. No mechanical top stop is established.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 16.650 s (01-frame-16.650s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.350 s (02-frame-33.350s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.500 s (03-frame-33.500s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.633 s (04-frame-33.633s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.733 s (05-frame-33.733s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.833 s (06-frame-33.833s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 33.933 s (07-frame-33.933s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 34.033 s (08-frame-34.033s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 34.167 s (09-frame-34.167s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 34.300 s (10-frame-34.300s.jpg)",
+      "https://www.youtube.com/watch?v=pKlHNKFGpXw @ 35.000 s (11-frame-35.000s.jpg)"
+    ],
+    "model_source": {
+      "source": "Technogym MG30. One arm reconstructed from ten views of the machine at rest (https://www.olimpus-shop.com/technogym-pure-strength-seated-row.html), the COMBI demonstration (https://www.youtube.com/watch?v=hKJt7oHsLi0) and a walk around a second machine (https://www.youtube.com/watch?v=pKlHNKFGpXw). Axle views show the inferred centre of the loaded plate behind the exposed sleeve.",
+      "center_m": [
+        0.12483508884906769,
+        0.1750606894493103,
+        0.0712837502360344
+      ],
+      "px_per_m": 688.4263238568225,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "c753fee79073863115b76a9586ff339c6efca97ee5a451e757b544990c03e3ea",
+          "world_geometry_sha256": "25f17e0477f5507136166c410ad864ae127a2e20c1a243885988fcddbc289866"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "a9b92928d6bd464c4a14de1359502265c93b54e029dbc2d876f2ae60159c6968",
+          "world_geometry_sha256": "af9b1e8052f67a9a5459bace09048e77b396ddaf0572a5d09cad3d9c541426cb"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "ee392ebe8f243be353d2f589f9df9ff207801ff45c5543ea5f801f6ff1922b3f",
+          "world_geometry_sha256": "44ce67e74f733ba9ab442368cc81ff9a54b11694d4fc1723e752bda2365efd8f"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "68352c088b9e1e76467a4a902aad3e539de7796b41512153b3ae2703f1ea6271",
+          "world_geometry_sha256": "70db211d3187f446b683c900dcb465f6177abfca036ba994ee7bfeb8ba05640a"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "c1b70599e15d3941556ddf048f25a0d7245ddd82daacf4751205906ac8d24388",
+          "world_geometry_sha256": "74fdac166e8ef1f1979da1112421720bebddb51d9115ef12f9662bd8e85bde96"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "be0ca5554c5d108e1a8986d431ae86cc23fe6264d805d0868b2612403a53e32d",
+          "world_geometry_sha256": "dc3a08da3a8d4865dc44d427b3bd28f864dc2f4539f40aac728a29df1b3aa8a2"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "590773f42161067f19d1640ccbc2d1c6e01dd49c76637a73f58cf076506abcdf",
+          "world_geometry_sha256": "396255b582b9c628daa07a4c85e1e2bd1ed15dd42266f884c67e78732d744424"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "3eb1702db2ac751973029b2c2f2a7bf60f185c677202571809f1c68b1748dfba",
+          "world_geometry_sha256": "eeb3dae6812f0e409a609656174134d0fa960613a5eecc500d6356e62f420fc3"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "1edced9d0b5c5204e419f3bdf5a4746d9341998781332bc185cfa5a8a599bf4c",
+          "world_geometry_sha256": "809cdebe05bb445dbe504395c447b477175ad6eb9eb6e66028b6182f4235ad46"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "62e3cfc1323a07a967734d6a81cee4e5eabbb8a4c9bc36156984ff80a56e79b7",
+          "world_geometry_sha256": "8a947adefc7f1aafa00af3632eeacc9d25c5339390b79e9abd70c7c3df8028a4"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "161bb4800f6f2a88662eda286c298de92f4d0806f2fcb834a6823cdac45845c8",
+          "world_geometry_sha256": "cbd0ea601127d928a03fd67a2ff5d35e09d6897bba179ef9f26899db632d7976"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.3757494,
+            -0.27470626,
+            0.1052
+          ],
+          "grip": [
+            0.40308901,
+            0.60126762,
+            -0.004964
+          ],
+          "unoccupied": true
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43449544,
+            -0.16692768,
+            0.1052
+          ],
+          "grip": [
+            0.23189253,
+            0.68573271,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43901923,
+            -0.15463911,
+            0.1052
+          ],
+          "grip": [
+            0.21251085,
+            0.69198456,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.45077304,
+            -0.11599487,
+            0.1052
+          ],
+          "grip": [
+            0.15171719,
+            0.70780322,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46060252,
+            -0.06705565,
+            0.1052
+          ],
+          "grip": [
+            0.07504781,
+            0.71998009,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46543963,
+            -0.00413385,
+            0.1052
+          ],
+          "grip": [
+            -0.02303333,
+            0.72351432,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46081705,
+            0.06556515,
+            0.1052
+          ],
+          "grip": [
+            -0.13104696,
+            0.71192008,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.45054252,
+            0.11688704,
+            0.1052
+          ],
+          "grip": [
+            -0.21014646,
+            0.69270626,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43193351,
+            0.17344907,
+            0.1052
+          ],
+          "grip": [
+            -0.29686119,
+            0.66020976,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.41824098,
+            0.2042685,
+            0.1052
+          ],
+          "grip": [
+            -0.34388533,
+            0.63698225,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.40524376,
+            0.22897299,
+            0.1052
+          ],
+          "grip": [
+            -0.38145138,
+            0.61522219,
+            -0.004964
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.3757494,
+            -0.27470626,
+            0.1052
+          ],
+          "grip": [
+            0.40308901,
+            0.60126762,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43449544,
+            -0.16692768,
+            0.1052
+          ],
+          "grip": [
+            0.23189253,
+            0.68573271,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43901923,
+            -0.15463911,
+            0.1052
+          ],
+          "grip": [
+            0.21251085,
+            0.69198456,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.45077304,
+            -0.11599487,
+            0.1052
+          ],
+          "grip": [
+            0.15171719,
+            0.70780322,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46060252,
+            -0.06705565,
+            0.1052
+          ],
+          "grip": [
+            0.07504781,
+            0.71998009,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46543963,
+            -0.00413385,
+            0.1052
+          ],
+          "grip": [
+            -0.02303333,
+            0.72351432,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.46081705,
+            0.06556515,
+            0.1052
+          ],
+          "grip": [
+            -0.13104696,
+            0.71192008,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.45054252,
+            0.11688704,
+            0.1052
+          ],
+          "grip": [
+            -0.21014646,
+            0.69270626,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.43193351,
+            0.17344907,
+            0.1052
+          ],
+          "grip": [
+            -0.29686119,
+            0.66020976,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.41824098,
+            0.2042685,
+            0.1052
+          ],
+          "grip": [
+            -0.34388533,
+            0.63698225,
+            -0.004964
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plates": [
+            0.40524376,
+            0.22897299,
+            0.1052
+          ],
+          "grip": [
+            -0.38145138,
+            0.61522219,
+            -0.004964
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Shaft coordinates in metres, Y up. Rotate the moving points about Z by the appropriate arm angle, counterclockwise from the empty reference. Multiply by basis_m then add origin_m. Mirror Z for L. Apply the 3 \u00d7 4 camera to [X,Y,Z,1], divide by depth, multiply both coordinates by 1+k1 r\u00b2+k2 r\u2074 and apply the intrinsics. R and L are the final letters of the landmark names. Video size 1280 \u00d7 720, zero-based frames.",
+        "reference_m": {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "CO": [
+            0.0,
+            0.0,
+            0.0945
+          ],
+          "CI": [
+            -0.0,
+            -0.0,
+            -0.0945
+          ],
+          "EO": [
+            0.0862,
+            0.0239,
+            0.0615
+          ],
+          "EI": [
+            0.0892,
+            0.0236,
+            -0.0636
+          ],
+          "HB": [
+            0.3818,
+            -0.2628,
+            -0.0541
+          ],
+          "HS": [
+            0.4038,
+            -0.2386,
+            0.3504
+          ],
+          "AP": [
+            0.4024,
+            -0.2371,
+            0.3709
+          ],
+          "TO": [
+            0.2457,
+            0.5356,
+            0.0639
+          ],
+          "TI": [
+            0.2426,
+            0.5367,
+            -0.0666
+          ],
+          "GIj": [
+            0.2821,
+            0.5651,
+            -0.1713
+          ],
+          "GIt": [
+            0.4512,
+            0.7144,
+            -0.2135
+          ],
+          "GOj": [
+            0.3528,
+            0.6298,
+            0.1201
+          ],
+          "GOt": [
+            0.3826,
+            0.6169,
+            -0.1115
+          ],
+          "plate_centre": [
+            0.3905,
+            -0.2533,
+            0.1052
+          ],
+          "BOuf": [
+            -0.00551213,
+            -0.14951904,
+            0.09156013
+          ],
+          "BOlf": [
+            -0.02059238,
+            -0.17512401,
+            0.09124001
+          ],
+          "BOur": [
+            -0.07020924,
+            -0.11013134,
+            0.0902094
+          ],
+          "BOlr": [
+            -0.08497754,
+            -0.13472576,
+            0.09085957
+          ],
+          "BIuf": [
+            -0.00347386,
+            -0.14974131,
+            -0.08626276
+          ],
+          "BIlf": [
+            -0.01834017,
+            -0.17483592,
+            -0.08562698
+          ],
+          "BIur": [
+            -0.06932934,
+            -0.10974624,
+            -0.08693578
+          ],
+          "BIlr": [
+            -0.08484221,
+            -0.13414451,
+            -0.08664215
+          ],
+          "Eto": [
+            0.59256109,
+            -0.49531774,
+            0.06579963
+          ],
+          "Eti": [
+            0.59289886,
+            -0.4975918,
+            -0.05204798
+          ],
+          "Ebo": [
+            0.56315831,
+            -0.54378648,
+            0.06895566
+          ],
+          "Ebi": [
+            0.56202576,
+            -0.54976354,
+            -0.04914886
+          ],
+          "FD": [
+            -0.85034761,
+            -0.45848768,
+            0.08690938
+          ],
+          "RV": [
+            -0.88953728,
+            -0.45846883,
+            0.07940275
+          ],
+          "TJo": [
+            0.16848035,
+            -0.45647019,
+            0.03299161
+          ],
+          "TJi": [
+            0.18153989,
+            -0.46202699,
+            -0.01848594
+          ],
+          "FBf": [
+            0.4541927,
+            -0.51830968,
+            0.03892031
+          ],
+          "FBr": [
+            0.42305009,
+            -0.5185137,
+            0.03855056
+          ],
+          "PFL": [
+            0.440974,
+            -0.5601903,
+            -0.95813817
+          ],
+          "PRL": [
+            -0.34637137,
+            -0.55267449,
+            -1.08621165
+          ]
+        },
+        "rotating": [
+          "EO",
+          "EI",
+          "HB",
+          "HS",
+          "AP",
+          "TO",
+          "TI",
+          "GIj",
+          "GIt",
+          "GOj",
+          "GOt",
+          "plate_centre"
+        ],
+        "basis_m": [
+          [
+            0.980213,
+            0.00214,
+            0.197935
+          ],
+          [
+            0.0,
+            0.999942,
+            -0.01081
+          ],
+          [
+            -0.197947,
+            0.010596,
+            0.980155
+          ]
+        ],
+        "origin_m": [
+          0.0,
+          -0.0,
+          0.33615
+        ],
+        "labels": {
+          "CO": "outer axle cap centre",
+          "CI": "inner axle cap centre",
+          "EO": "outer elbow corner",
+          "EI": "inner elbow corner",
+          "HB": "inner cap of horn boss",
+          "HS": "centre of the spherical horn end",
+          "AP": "tip of horn end",
+          "TO": "handle bar at outer side of boss",
+          "TI": "handle bar at inner side of boss",
+          "GIj": "lower end of silver inner grip",
+          "GIt": "upper end of inner grip",
+          "GOj": "outer grip at the bend",
+          "GOt": "free end of outer grip",
+          "BO": "outer bracket bolts",
+          "BI": "inner bracket bolts",
+          "Et": "support beam top corners",
+          "Eb": "support beam bottom corners",
+          "FD": "rear foot plug",
+          "RV": "rear foot rivet",
+          "TJ": "base tube weld corners",
+          "FB": "front foot bolts",
+          "P": "pallet corners"
+        },
+        "plate_diameter_m": 0.45,
+        "disc_thickness_m": 0.045,
+        "contact": [
+          "GOj",
+          "GOt",
+          0.54
+        ],
+        "frame": [
+          999,
+          2001,
+          2010,
+          2018,
+          2024,
+          2030,
+          2036,
+          2042,
+          2050,
+          2058,
+          2100
+        ],
+        "fps": 60,
+        "views": [
+          {
+            "camera_m": [
+              [
+                0.73363297,
+                -0.0746926,
+                0.67542851,
+                0.13934066
+              ],
+              [
+                -0.28155787,
+                -0.93802191,
+                0.20208925,
+                0.19406026
+              ],
+              [
+                0.61847217,
+                -0.33843155,
+                -0.70919409,
+                2.11364132
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": -3.200445,
+            "left_deg": -2.8875993,
+            "marks_px": {
+              "CIL": [
+                631.0,
+                396.5
+              ],
+              "COR": [
+                780.2,
+                445.9
+              ],
+              "GOjR": [
+                834.0,
+                236.6
+              ],
+              "GOtR": [
+                772.5,
+                236.0
+              ],
+              "TOR": [
+                805.0,
+                268.2
+              ],
+              "TIR": [
+                765.9,
+                264.7
+              ],
+              "GItR": [
+                758.3,
+                206.0
+              ],
+              "GIjR": [
+                747.0,
+                252.5
+              ],
+              "HSR": [
+                887.0,
+                478.7
+              ],
+              "APR": [
+                892.7,
+                479.9
+              ],
+              "GItL": [
+                739.0,
+                206.2
+              ],
+              "GIjL": [
+                699.0,
+                248.8
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.57346986,
+                -0.01348201,
+                -0.81911572,
+                0.10920367
+              ],
+              [
+                0.21528123,
+                -0.96224343,
+                0.166558,
+                0.38805559
+              ],
+              [
+                -0.79043426,
+                -0.27185623,
+                -0.54891518,
+                1.69688599
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 11.9535361,
+            "left_deg": 12.5005334,
+            "marks_px": {
+              "COR": [
+                549.911,
+                539.985
+              ],
+              "CIL": [
+                730.704,
+                464.203
+              ],
+              "EOR": [
+                579.774,
+                536.24
+              ],
+              "EIR": [
+                615.171,
+                513.335
+              ],
+              "EIL": [
+                753.363,
+                459.772
+              ],
+              "EOL": [
+                786.816,
+                453.774
+              ],
+              "TOR": [
+                581.486,
+                326.254
+              ],
+              "TIL": [
+                772.963,
+                292.223
+              ],
+              "TOL": [
+                812.366,
+                289.07
+              ],
+              "GOjR": [
+                586.545,
+                279.44
+              ],
+              "GOtR": [
+                675.267,
+                274.986
+              ],
+              "GIjR": [
+                655.939,
+                295.653
+              ],
+              "GItR": [
+                714.607,
+                221.281
+              ],
+              "GItL": [
+                762.123,
+                214.663
+              ],
+              "GIjL": [
+                745.241,
+                277.171
+              ],
+              "GOjL": [
+                851.107,
+                253.928
+              ],
+              "HSL": [
+                936.21,
+                542.523
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.57452237,
+                -0.01481289,
+                -0.81835483,
+                0.10744408
+              ],
+              [
+                0.21264785,
+                -0.96280147,
+                0.16671597,
+                0.39179239
+              ],
+              [
+                -0.79038278,
+                -0.26980345,
+                -0.55000105,
+                1.69569552
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 13.5654995,
+            "left_deg": 13.8142238,
+            "marks_px": {
+              "COR": [
+                549.0,
+                542.0
+              ],
+              "CIL": [
+                730.0,
+                466.0
+              ],
+              "EOR": [
+                578.3,
+                537.0
+              ],
+              "EIR": [
+                613.7,
+                514.3
+              ],
+              "EIL": [
+                752.3,
+                460.3
+              ],
+              "EOL": [
+                786.0,
+                453.7
+              ],
+              "TOR": [
+                575.0,
+                325.3
+              ],
+              "TIL": [
+                768.3,
+                292.0
+              ],
+              "TOL": [
+                808.3,
+                289.3
+              ],
+              "GOjR": [
+                578.3,
+                277.0
+              ],
+              "GOtR": [
+                668.3,
+                272.0
+              ],
+              "GIjR": [
+                651.7,
+                293.7
+              ],
+              "GItR": [
+                706.7,
+                220.3
+              ],
+              "GItL": [
+                759.3,
+                213.7
+              ],
+              "GIjL": [
+                741.7,
+                278.7
+              ],
+              "GOjL": [
+                846.7,
+                253.7
+              ],
+              "HSL": [
+                938.3,
+                540.3
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.57747556,
+                -0.02153405,
+                -0.81612392,
+                0.10573473
+              ],
+              [
+                0.21270992,
+                -0.96115761,
+                0.17587083,
+                0.39028102
+              ],
+              [
+                -0.78821093,
+                -0.27515876,
+                -0.55046452,
+                1.70337942
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 18.5391574,
+            "left_deg": 16.3305267,
+            "marks_px": {
+              "COR": [
+                547.639,
+                543.569
+              ],
+              "CIL": [
+                728.919,
+                467.18
+              ],
+              "EOR": [
+                575.444,
+                534.46
+              ],
+              "EIR": [
+                610.572,
+                511.327
+              ],
+              "EIL": [
+                750.55,
+                459.065
+              ],
+              "EOL": [
+                784.41,
+                451.572
+              ],
+              "TOR": [
+                556.78,
+                320.478
+              ],
+              "TIL": [
+                754.5,
+                289.0
+              ],
+              "TOL": [
+                798.251,
+                286.459
+              ],
+              "GOjR": [
+                553.82,
+                268.969
+              ],
+              "GOtR": [
+                645.814,
+                263.664
+              ],
+              "GIjR": [
+                639.5,
+                288.4
+              ],
+              "GItR": [
+                681.0,
+                208.0
+              ],
+              "GItL": [
+                755.391,
+                212.259
+              ],
+              "GIjL": [
+                734.764,
+                278.61
+              ],
+              "GOjL": [
+                838.764,
+                250.721
+              ],
+              "HSL": [
+                945.0,
+                529.1
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.5736179,
+                -0.01501153,
+                -0.81898544,
+                0.10172583
+              ],
+              [
+                0.21179107,
+                -0.96311537,
+                0.16599194,
+                0.39840688
+              ],
+              [
+                -0.79126926,
+                -0.26866975,
+                -0.54928091,
+                1.69828835
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 24.6866126,
+            "left_deg": 26.1676341,
+            "marks_px": {
+              "COR": [
+                546.367,
+                544.355
+              ],
+              "CIL": [
+                727.851,
+                468.141
+              ],
+              "EOR": [
+                572.7,
+                531.636
+              ],
+              "EIR": [
+                607.418,
+                507.498
+              ],
+              "EIL": [
+                748.202,
+                456.869
+              ],
+              "EOL": [
+                781.907,
+                447.995
+              ],
+              "TOR": [
+                538.624,
+                317.536
+              ],
+              "TIL": [
+                741.5,
+                286.3
+              ],
+              "TOL": [
+                780.5,
+                283.5
+              ],
+              "GOjR": [
+                529.228,
+                263.771
+              ],
+              "GOtR": [
+                622.569,
+                256.87
+              ],
+              "GIjR": [
+                617.0,
+                284.0
+              ],
+              "GIjL": [
+                706.0,
+                279.5
+              ],
+              "HSL": [
+                951.0,
+                511.2
+              ],
+              "GItR": [
+                656.1,
+                203.5
+              ],
+              "GItL": [
+                721.4,
+                204.0
+              ],
+              "GOjL": [
+                797.0,
+                239.0
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.58036678,
+                -0.01447705,
+                -0.81422651,
+                0.09830349
+              ],
+              [
+                0.20393308,
+                -0.96539988,
+                0.16252495,
+                0.40648111
+              ],
+              [
+                -0.78840706,
+                -0.26037181,
+                -0.55733367,
+                1.69635887
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 32.4608175,
+            "left_deg": 33.8171675,
+            "marks_px": {
+              "COR": [
+                548.0,
+                548.0
+              ],
+              "CIL": [
+                727.0,
+                469.5
+              ],
+              "GOjR": [
+                502.0,
+                264.5
+              ],
+              "GOtR": [
+                593.0,
+                253.0
+              ],
+              "TOR": [
+                519.0,
+                318.0
+              ],
+              "EOR": [
+                570.0,
+                527.2
+              ],
+              "EIR": [
+                607.0,
+                510.4
+              ],
+              "EIL": [
+                745.5,
+                459.0
+              ],
+              "TIL": [
+                724.0,
+                289.0
+              ],
+              "TOL": [
+                762.5,
+                285.0
+              ],
+              "GItR": [
+                620.8,
+                201.4
+              ],
+              "GIjR": [
+                595.0,
+                286.8
+              ],
+              "GIjL": [
+                696.0,
+                276.5
+              ],
+              "GItL": [
+                695.0,
+                201.0
+              ],
+              "GOjL": [
+                780.0,
+                243.2
+              ],
+              "GOtL": [
+                725.0,
+                242.0
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.58385902,
+                0.00279096,
+                -0.81185027,
+                0.09848801
+              ],
+              [
+                0.22860014,
+                -0.96009798,
+                0.16110195,
+                0.40659801
+              ],
+              [
+                -0.77900618,
+                -0.27964991,
+                -0.56119988,
+                1.70561367
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 41.0673886,
+            "left_deg": 40.999634,
+            "marks_px": {
+              "COR": [
+                544.774,
+                546.934
+              ],
+              "CIL": [
+                726.33,
+                470.454
+              ],
+              "GOjR": [
+                482.546,
+                267.233
+              ],
+              "GOtR": [
+                568.189,
+                255.608
+              ],
+              "TOR": [
+                503.096,
+                321.093
+              ],
+              "EOR": [
+                566.785,
+                523.96
+              ],
+              "EIR": [
+                602.7,
+                506.548
+              ],
+              "EIL": [
+                743.701,
+                457.567
+              ],
+              "TIL": [
+                714.695,
+                291.319
+              ],
+              "TOL": [
+                751.941,
+                288.299
+              ],
+              "GItR": [
+                592.0,
+                207.0
+              ],
+              "GIjR": [
+                575.736,
+                289.979
+              ],
+              "GIjL": [
+                688.048,
+                278.616
+              ],
+              "GItL": [
+                689.573,
+                201.422
+              ],
+              "GOjL": [
+                771.932,
+                245.166
+              ],
+              "GOtL": [
+                714.075,
+                245.043
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.582787,
+                0.00494297,
+                -0.81260992,
+                0.0965303
+              ],
+              [
+                0.23956946,
+                -0.95658349,
+                0.16599551,
+                0.40595889
+              ],
+              [
+                -0.77650871,
+                -0.29141654,
+                -0.55866861,
+                1.70663875
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 47.5136379,
+            "left_deg": 47.6388538,
+            "marks_px": {
+              "COR": [
+                544.332,
+                548.045
+              ],
+              "CIL": [
+                725.898,
+                471.532
+              ],
+              "GOjR": [
+                463.0,
+                271.0
+              ],
+              "GOtR": [
+                548.0,
+                260.0
+              ],
+              "TOR": [
+                491.278,
+                326.899
+              ],
+              "EOR": [
+                563.675,
+                520.819
+              ],
+              "EIL": [
+                742.419,
+                456.191
+              ],
+              "TIL": [
+                708.015,
+                295.961
+              ],
+              "TOL": [
+                740.2,
+                285.2
+              ],
+              "GIjR": [
+                559.0,
+                294.0
+              ],
+              "GItR": [
+                568.0,
+                212.5
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.5860755,
+                -0.00095337,
+                -0.81025588,
+                0.09286949
+              ],
+              [
+                0.23658598,
+                -0.95621966,
+                0.17225284,
+                0.41430843
+              ],
+              [
+                -0.77494682,
+                -0.29264836,
+                -0.56019136,
+                1.72322954
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 54.8483156,
+            "left_deg": 54.4688,
+            "marks_px": {
+              "COR": [
+                544.027,
+                549.606
+              ],
+              "HSR": [
+                577.773,
+                628.051
+              ],
+              "EOR": [
+                562.457,
+                522.181
+              ],
+              "EIL": [
+                739.887,
+                449.606
+              ],
+              "EOL": [
+                773.181,
+                444.773
+              ],
+              "GIjR": [
+                540.889,
+                307.428
+              ],
+              "GItR": [
+                544.964,
+                228.417
+              ],
+              "GOtR": [
+                527.484,
+                272.872
+              ],
+              "GOjR": [
+                442.264,
+                288.482
+              ],
+              "TOR": [
+                475.055,
+                337.946
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.58367926,
+                -0.00342304,
+                -0.81197709,
+                0.0918661
+              ],
+              [
+                0.2403999,
+                -0.9544309,
+                0.17683195,
+                0.41746191
+              ],
+              [
+                -0.77558133,
+                -0.29841236,
+                -0.55625863,
+                1.72813455
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 59.0005228,
+            "left_deg": 59.0250114,
+            "marks_px": {
+              "COR": [
+                543.741,
+                551.349
+              ],
+              "HSR": [
+                571.069,
+                609.464
+              ],
+              "EOR": [
+                560.202,
+                522.207
+              ],
+              "EIL": [
+                738.637,
+                449.23
+              ],
+              "EOL": [
+                770.531,
+                442.849
+              ],
+              "GIjR": [
+                532.266,
+                314.677
+              ],
+              "GItR": [
+                532.312,
+                238.267
+              ],
+              "GOtR": [
+                516.468,
+                281.055
+              ],
+              "GOjR": [
+                435.539,
+                296.651
+              ],
+              "TOR": [
+                468.273,
+                344.371
+              ]
+            }
+          },
+          {
+            "camera_m": [
+              [
+                0.58274431,
+                0.0220379,
+                -0.81235669,
+                0.08634442
+              ],
+              [
+                0.27180977,
+                -0.94734511,
+                0.1692829,
+                0.43591554
+              ],
+              [
+                -0.7658515,
+                -0.31945513,
+                -0.55805009,
+                1.72437063
+              ]
+            ],
+            "intrinsics": [
+              [
+                570.1052,
+                0.0,
+                640.0
+              ],
+              [
+                0.0,
+                570.1052,
+                360.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "radial_k1_k2": [
+              -0.020774,
+              -0.0
+            ],
+            "right_deg": 62.4372318,
+            "left_deg": 64.2597412,
+            "marks_px": {
+              "COR": [
+                542.3,
+                558.7
+              ],
+              "CIL": [
+                727.7,
+                477.0
+              ],
+              "HSR": [
+                565.7,
+                612.7
+              ],
+              "EOR": [
+                556.7,
+                528.7
+              ],
+              "EIL": [
+                736.0,
+                454.3
+              ],
+              "EOL": [
+                767.7,
+                447.7
+              ],
+              "GIjR": [
+                527.0,
+                322.0
+              ],
+              "GItR": [
+                526.3,
+                246.0
+              ],
+              "GOtR": [
+                510.7,
+                288.7
+              ],
+              "GOjR": [
+                430.0,
+                304.7
+              ],
+              "TOR": [
+                464.3,
+                351.3
+              ],
+              "HBL": [
+                825.0,
+                470.3
+              ],
+              "GOjL": [
+                728.3,
+                277.0
+              ]
+            }
+          }
+        ],
+        "fist_centres_x_px": [
+          null,
+          634,
+          627,
+          606,
+          579,
+          552,
+          528,
+          508,
+          487,
+          480,
+          473
+        ],
+        "geometry": "Same machine dimensions as the inner grip. Here each camera was fitted to the orbit clip. Frames 2010 and 2100 were also used to estimate the machine dimensions."
+      }
+    },
+    "axle_inclination": {
+      "degrees": 0.62,
+      "source": "Joint fit of the inboard and outboard bearings on both sides, relative to the level base. The outboard end is lower."
+    },
+    "poses": [
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          672.7360168287032,
+          809.631407601686
+        ],
+        "grip": [
+          691.5573240366825,
+          206.58792959868867
+        ],
+        "unoccupied": true
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          713.1783371870491,
+          735.4337959817776
+        ],
+        "grip": [
+          573.7011606530544,
+          148.43993819575297
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          716.2926333066493,
+          726.9740209112204
+        ],
+        "grip": [
+          560.3583019404851,
+          144.13600008294873
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          724.3842655162609,
+          700.3703088297796
+        ],
+        "grip": [
+          518.5063460728836,
+          133.24601813080778
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          731.151138298085,
+          666.6792615127592
+        ],
+        "grip": [
+          465.7251266471018,
+          124.86314028062537
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          734.4811321534762,
+          623.362238048305
+        ],
+        "grip": [
+          398.20348799721546,
+          122.43008331406082
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          731.298826397342,
+          575.3796117018084
+        ],
+        "grip": [
+          323.84406176988443,
+          130.4118633351746
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          724.2255694800854,
+          540.0482716357242
+        ],
+        "grip": [
+          269.3898837659717,
+          143.63916280502121
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          711.4146371351706,
+          501.1094812529448
+        ],
+        "grip": [
+          209.6931809678348,
+          166.01060883823448
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          701.9883390429713,
+          479.8925743546822
+        ],
+        "grip": [
+          177.32052513510627,
+          182.00103815988206
+        ]
+      },
+      {
+        "pivot": [
+          414.0602386952965,
+          620.5163868894296
+        ],
+        "plates": [
+          693.0407106580129,
+          462.88535312122457
+        ],
+        "grip": [
+          151.45906743178466,
+          196.98123627258593
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 4.3,
+    "source": "Technogym lists 4.3 kg without plates. The specification does not identify a grip or say whether the value applies to one arm or the pair. Resistance at the finish is unknown.",
+    "url": "https://www.technogym.com/en-INT/product/pure-strength-row_MG30.html",
+    "reference_only": true
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.519045909767,
+      0.448918265017,
+      -0.408175873835
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.0009112
+  }
+}

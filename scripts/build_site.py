@@ -51,10 +51,13 @@ def is_example_record(raw, data=None):
         return True
     src = data or raw
     kind = str(src.get("kind", "")).lower()
-    meta = f"{src.get('manufacturer', '')} {kind} {src.get('source', '')}".lower()
+    identity = f"{src.get('manufacturer', '')} {kind}".lower()
+    meta = f"{identity} {src.get('source', '')}".lower()
     return (
         kind.startswith("synthetic")
-        or any(tok in meta for tok in ("example", "cad library", "layout model", "unbranded"))
+        # A real machine can specify an example plate mass in the source.
+        or "example" in identity
+        or any(tok in meta for tok in ("cad library", "layout model", "unbranded"))
     )
 
 
@@ -80,12 +83,14 @@ def discover_evidence(slug, raw):
         return []
     pose_travel = []
     if "observation" in raw:
-        try:
-            prof = estimate_mechanics(raw["observation"], raw["plate_kg"])
-            pose_travel = [p.get("travel_pct") for p in prof.get("poses", [])]
-        except Exception:
-            pose_travel = []
+        prof = estimate_mechanics(raw["observation"], raw["plate_kg"])
+        pose_travel = [p.get("travel_pct") for p in prof["poses"]]
+        if any(f.stem.startswith("pose-") for f in files):
+            expected = [f"pose-{i + 1:03}" for i in range(len(pose_travel))]
+            if [f.stem for f in files] != expected:
+                raise ValueError(f"{slug} has stale pose diagrams. Rebuild the evidence for its {len(expected)} poses.")
     images = []
+    poses = raw.get("observation", {}).get("poses", [])
     n = len(files)
     for idx, img in enumerate(files):
         pct = pose_travel[idx] if idx < len(pose_travel) and pose_travel[idx] is not None else None
@@ -99,6 +104,10 @@ def discover_evidence(slug, raw):
             label = f"Finish ({pct:.0f}%)" if pct is not None else "Finish (100%)"
         else:
             label = f"Pose {idx + 1} ({pct:.0f}%)" if pct is not None else f"Pose {idx + 1}"
+        if idx < len(poses) and poses[idx].get("unoccupied"):
+            label += " · Unoccupied"
+        elif idx < len(poses) and poses[idx].get("setup_only"):
+            label += " · Setup only"
         images.append({"src": f"evidence/{slug}/{img.name}", "label": label})
     return images
 
@@ -185,14 +194,7 @@ def build(out):
             data["default_min_kgf"] = min_val
             data["default_mean_kgf"] = mean_val
             data["is_example"] = is_example_record(raw, data)
-            src_low = (data["source"] + " " + raw.get("observation", {}).get("evidence", "")).lower()
-            is_unilateral = any(
-                k in src_low for k in (
-                    "single-arm", "one arm", "one independent", "per-side", "per arm",
-                    "independent arm", "one workarm", "iso-lateral", "unilateral",
-                )
-            ) and not any(k in src_low for k in ("both hands on one", "both legs on one", "shared workarm", "combined tangential", "combined contact"))
-            data["default_share"] = 100 if is_unilateral else 50
+            data["default_share"] = 100 if data["plate_basis"] == "per_side" else 50
             data["evidence_images"] = discover_evidence(path.stem, raw)
 
             if data["mechanism"] == "motion_intervals":

@@ -1,0 +1,3570 @@
+{
+  "name": "Discovery Biceps Curl (DPL0520)",
+  "manufacturer": "Precor",
+  "movement": "elbow-flexion",
+  "kind": "3D reconstruction",
+  "plate_kg": 10.0,
+  "plate_basis": "total",
+  "source": "Discovery DPL0520, first full repetition at 7.88\u201310.16 s in https://www.youtube.com/watch?v=spSNHaRthkc. Precor product image in https://www.precor.com/en-US/strength/plate-loaded/discovery/all and specifications in https://static.precor.com/sell-sheet/all/DPL/DPL0520-Biceps-Curl-ENA.pdf. Use total plate mass. The 10 kg example is illustrative. Force is the sum at the two swiveling grips for the filmed hold. Both hands act on one loaded assembly. Divide equally only for symmetric effort.",
+  "observation": {
+    "mechanism": "belt_cam",
+    "evidence": "One three-spoke disc lifts off the rubber stop. The next three descents reverse about 10 pixels higher. Both hands rotate the same upper arm via the silver crossbar. Between 2.4 and 3.8 s the black grips turn while the bar stays down. The force line therefore runs from the crossbar axis through the palms. The straight belt spans the lower arm and the upper winding drum. Each marked belt pair lies on the visible centerline, which shortens to 12 vertical pixels at the end. The lower anchor is behind the disc. Extending the measured spans back into the moving arm places it within 2 mm of one common point.\nThe video looks across the shafts at about 38\u00b0. Two pinhole views constrain the axial offsets. The upper shaft sits about 145 mm behind the lower one in side view. The camera fit uses the visible crest of the winding drum, the plate rim, belt lines, stationary bolts, grip and sleeve caps. The load point is halfway between the faces of the single disc. Reprojection error across its front hub, the moving mount and the near grip cap is 1.1 px RMS, worst 2.6 px. The sleeve tip misses by up to 4 px and the palms by 7.3 px. Some frame feet differ by 10 px in the product view. The model renders illustrate the measured geometry.\nThe belt moment arms predict 42.3\u00b0 load rotation during 140.1\u00b0 cam rotation. The fitted plate path gives 41.8\u00b0. Integrating grip force along the moving cap, projected onto the swivel line, gives 333 mm of equivalent rise versus 337 mm from the independently traced hub. Resolving force along the entire hand path instead gives an average of about 0.39 kgf/kg. Moving the estimated drum edge by 1.5 px changes leverage by about 4%. The small upturn in the last two samples is within this uncertainty.\nNear-arm elbow, shoulder and wrist positions are estimated from the outline and watch band with approximately constant segment lengths. Shifting the elbow mark 5 px changes flexion up to 9\u00b0 and the elbow moment arm by about 2 cm. The gray counterbalance, moving lever and handle mass, friction and acceleration are outside the added-plate calculation.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 7.880 s (01-frame-7.880s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 8.160 s (02-frame-8.160s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 8.360 s (03-frame-8.360s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 8.560 s (04-frame-8.560s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 8.760 s (05-frame-8.760s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 8.920 s (06-frame-8.920s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.040 s (07-frame-9.040s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.160 s (08-frame-9.160s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.280 s (09-frame-9.280s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.400 s (10-frame-9.400s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.520 s (11-frame-9.520s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.680 s (12-frame-9.680s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 9.840 s (13-frame-9.840s.jpg)",
+      "https://www.youtube.com/watch?v=spSNHaRthkc @ 10.160 s (14-frame-10.160s.jpg)"
+    ],
+    "model_source": {
+      "source": "Perspective reconstruction of the DPL0520 filmed at https://www.youtube.com/watch?v=spSNHaRthkc. Scale constrained by the frame length and checked against the height in https://static.precor.com/sell-sheet/all/DPL/DPL0520-Biceps-Curl-ENA.pdf. This kinematic model uses a simplified frame, drum and counterbalance.",
+      "center_m": [
+        -0.07741743326187134,
+        0.41360702365636826,
+        0.28905951976776123
+      ],
+      "px_per_m": 711.9177507159873,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "b745b453f3ca1be3f77da846b510975c472e305cbad8f320e48f621f3904b998",
+          "world_geometry_sha256": "75bb04c6bf8303fc00d2fc245bc75184a6c3d01d8557ba5f4a66d70e5c85e13b"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "08dbaaefdece5eba883faafc5b10777e418cf8a7e84d11c8dea4353cc508e802",
+          "world_geometry_sha256": "c583535d0e49105a85ff7e4f77a71f8a975e0ddaef830952d00efbfb4cb96353"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "b4ba204a45223392017e4e7af4350fa1c477022abbada87f31456e48a338e7ae",
+          "world_geometry_sha256": "50d6943ab30d7a5f179081b0949a3cc204f761720f6797488f3cf3bd866c8dd9"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "7845187233d3930df6d6ac7aaccb49a7fa059580ae54e17629b58ec3407765d6",
+          "world_geometry_sha256": "a7afd8cbab4c7aef8a789d1ef18da9a1750fb4738d5abd00565f471a43ff7d78"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "66e61029e921aef1c0d5b225219470c39ec3b621f7a7c343f3ad3a42987aa8f4",
+          "world_geometry_sha256": "d7b7df99163a0b739730a6c689c16e68b386957b193a14809a4e8f25981c9f8a"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "62222a0296fa0fd02e1e51a01a4a0b3928cde88641bc655bebc6659784631876",
+          "world_geometry_sha256": "84265dd591586072367621772195da0b654b4891bb77e97c1711da7e032fd3d1"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "81b5178b9964836219f58c913651c9d5b29f98aa347790498d37bf24e14ac0f1",
+          "world_geometry_sha256": "d57e2793ea02bb3f7feae465e8f1055eff1e9056dfb85139245e9deeb93a1d63"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "96df7f09a1b61900ffd2098bdd05c2c927bc7ef87b0551b6b4f7a6626298d4e9",
+          "world_geometry_sha256": "ca9d62a55a1b43b54d3e37f10fe23acead8444a856ab801b290862cf5ae35fd0"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "81ce02ac8cf88cd011526be1fb2fe4d9eea48b4276b661b93df54166328893a1",
+          "world_geometry_sha256": "11903b698c0a00e3f36cec07c587ddba479a037558c9f1af02a87fea1918bd1d"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "f683f4fc1adc40622fb0fb3648a8fa8e56e6138dfd62bedaefc63c6809561618",
+          "world_geometry_sha256": "2ab638ad45642ec1dbc7e544b4cf1f38ea5c09cd8e14cdf688e61fd45a030030"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "839d1a53c902b1254cb77a7728218e7de6c84b2fa2d3363ae65be2770e44eb0e",
+          "world_geometry_sha256": "344708bd54369a0207cd5a99ece6cf09453e08845116710b9a2612b3a0c49938"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "e93fd2b8d7776376e5984bdfa33ff3edf6053f461e0d010aa40756139fca6302",
+          "world_geometry_sha256": "2f21a3307ea4b337912ca5182cb5849756175b72666051cdfd7b9d1c1e71ee0a"
+        },
+        {
+          "file": "measured-013.glb",
+          "units": "m",
+          "sha256": "b03f20557f84c3f1ff8cbf4ab4e1ef7320f1a2c3601eb07f438e968c81afd6e0",
+          "world_geometry_sha256": "c958091e7570375dbc651989ccc49e89991cb5a783cf4583fde1bcfa86caf6e9"
+        },
+        {
+          "file": "measured-014.glb",
+          "units": "m",
+          "sha256": "a9fa2bc9127f2006b12282c3f777367451dd306d9bd4399fed536f71c81ae564",
+          "world_geometry_sha256": "ce7f55d86cde7f55bb6a2d8e8e4a01faf530282dc463cb6c1a23b8c95d253a38"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.562743,
+            0.1639915,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3559019,
+            0.2907221,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0679464,
+            0.6449445,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0201289,
+            0.4043666,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1358967,
+            0.4598553,
+            0.6478322
+          ],
+          "joint": [
+            0.0815499,
+            0.6948913,
+            0.6147741
+          ],
+          "proximal": [
+            0.2245792,
+            0.9227136,
+            0.5971339
+          ],
+          "distal": [
+            -0.0385968,
+            0.5212864,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0201289,
+            0.4043666,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5584504,
+            0.1780619,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3490734,
+            0.3008842,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0685394,
+            0.6449733,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0047657,
+            0.4167206,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1530449,
+            0.4904515,
+            0.6478322
+          ],
+          "joint": [
+            0.0847729,
+            0.7007031,
+            0.6147741
+          ],
+          "proximal": [
+            0.2287276,
+            0.9267908,
+            0.5971339
+          ],
+          "distal": [
+            -0.0571447,
+            0.546426,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0047657,
+            0.4167206,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5468323,
+            0.2110625,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3339316,
+            0.3282469,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0701871,
+            0.6450533,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0525238,
+            0.4493737,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1781563,
+            0.5572601,
+            0.6478322
+          ],
+          "joint": [
+            0.0987365,
+            0.7041756,
+            0.6147741
+          ],
+          "proximal": [
+            0.2383263,
+            0.9315963,
+            0.5971339
+          ],
+          "distal": [
+            -0.0811207,
+            0.6014942,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0525238,
+            0.4493737,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5326251,
+            0.2447109,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3103074,
+            0.3621735,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0721321,
+            0.6451478,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0967799,
+            0.4946273,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1922032,
+            0.629969,
+            0.6478322
+          ],
+          "joint": [
+            0.106722,
+            0.7018053,
+            0.6147741
+          ],
+          "proximal": [
+            0.2464658,
+            0.9281523,
+            0.5971339
+          ],
+          "distal": [
+            -0.0938358,
+            0.6477778,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0967799,
+            0.4946273,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.517085,
+            0.2760362,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.293322,
+            0.3859441,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0730523,
+            0.6451924,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1317957,
+            0.5498439,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1996737,
+            0.7008921,
+            0.6478322
+          ],
+          "joint": [
+            0.108361,
+            0.700597,
+            0.6147741
+          ],
+          "proximal": [
+            0.2573489,
+            0.9217096,
+            0.5971339
+          ],
+          "distal": [
+            -0.0992357,
+            0.6952487,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1317957,
+            0.5498439,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5018108,
+            0.3029172,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.274523,
+            0.409638,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0735459,
+            0.6452164,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1518207,
+            0.6016814,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1919186,
+            0.7623523,
+            0.6478322
+          ],
+          "joint": [
+            0.1092438,
+            0.6999749,
+            0.6147741
+          ],
+          "proximal": [
+            0.2621499,
+            0.9183359,
+            0.5971339
+          ],
+          "distal": [
+            -0.0953439,
+            0.7354872,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1518207,
+            0.6016814,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4864179,
+            0.3270635,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2573667,
+            0.4299201,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0737799,
+            0.6452278,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1615033,
+            0.6497523,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1734165,
+            0.8149221,
+            0.6478322
+          ],
+          "joint": [
+            0.1140755,
+            0.7005993,
+            0.6147741
+          ],
+          "proximal": [
+            0.26998,
+            0.9171169,
+            0.5971339
+          ],
+          "distal": [
+            -0.0814655,
+            0.7692456,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1615033,
+            0.6497523,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4716116,
+            0.3480739,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2395443,
+            0.4502013,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0740373,
+            0.6452403,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.163436,
+            0.6988667,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1478022,
+            0.863726,
+            0.6478322
+          ],
+          "joint": [
+            0.1132821,
+            0.7039993,
+            0.6147741
+          ],
+          "proximal": [
+            0.2742788,
+            0.916808,
+            0.5971339
+          ],
+          "distal": [
+            -0.067545,
+            0.8071443,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.163436,
+            0.6988667,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4462008,
+            0.3801022,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2112763,
+            0.4806109,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0731761,
+            0.6451985,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.152808,
+            0.7675693,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.0965099,
+            0.9233047,
+            0.6478322
+          ],
+          "joint": [
+            0.1155563,
+            0.7055822,
+            0.6147741
+          ],
+          "proximal": [
+            0.2877689,
+            0.9094465,
+            0.5971339
+          ],
+          "distal": [
+            -0.0328882,
+            0.8516957,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.152808,
+            0.7675693,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.423185,
+            0.4055704,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1859659,
+            0.5041378,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0704907,
+            0.6450681,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1309752,
+            0.824589,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.0424504,
+            0.9645403,
+            0.6478322
+          ],
+          "joint": [
+            0.1167813,
+            0.7072966,
+            0.6147741
+          ],
+          "proximal": [
+            0.2917276,
+            0.9089469,
+            0.5971339
+          ],
+          "distal": [
+            0.0052799,
+            0.8832201,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1309752,
+            0.824589,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.388752,
+            0.4386853,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1497091,
+            0.5378751,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0644439,
+            0.6447744,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0839651,
+            0.8932628,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.0428449,
+            0.9997626,
+            0.6478322
+          ],
+          "joint": [
+            0.1140232,
+            0.7079418,
+            0.6147741
+          ],
+          "proximal": [
+            0.2926931,
+            0.9060875,
+            0.5971339
+          ],
+          "distal": [
+            0.0389202,
+            0.9024408,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0839651,
+            0.8932628,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3495756,
+            0.4704996,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1159238,
+            0.56831,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0590717,
+            0.6445136,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0147749,
+            0.9502732,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.1401428,
+            1.0087839,
+            0.6478322
+          ],
+          "joint": [
+            0.1086656,
+            0.7093002,
+            0.6147741
+          ],
+          "proximal": [
+            0.2907039,
+            0.9048325,
+            0.5971339
+          ],
+          "distal": [
+            0.0876614,
+            0.9158238,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0147749,
+            0.9502732,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3231833,
+            0.4890046,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.0902915,
+            0.5921071,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0530386,
+            0.6442206,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0353108,
+            0.9746397,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.1992857,
+            0.9977742,
+            0.6478322
+          ],
+          "joint": [
+            0.0984839,
+            0.7163628,
+            0.6147741
+          ],
+          "proximal": [
+            0.2870139,
+            0.9054524,
+            0.5971339
+          ],
+          "distal": [
+            0.120271,
+            0.9233168,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0353108,
+            0.9746397,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3104906,
+            0.4971605,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.0784108,
+            0.6022833,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.049916,
+            0.644069,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0591364,
+            0.982577,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.2247222,
+            0.9846589,
+            0.6478322
+          ],
+          "joint": [
+            0.0912354,
+            0.7177946,
+            0.6147741
+          ],
+          "proximal": [
+            0.2836215,
+            0.9027198,
+            0.5971339
+          ],
+          "distal": [
+            0.1343685,
+            0.9217482,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0591364,
+            0.982577,
+            0.6037583
+          ],
+          "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius."
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.562743,
+            0.1639915,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3559019,
+            0.2907221,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0679464,
+            0.6449445,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0201289,
+            0.4043666,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1358967,
+            0.4598553,
+            0.6478322
+          ],
+          "joint": [
+            0.0815499,
+            0.6948913,
+            0.6147741
+          ],
+          "proximal": [
+            0.2245792,
+            0.9227136,
+            0.5971339
+          ],
+          "distal": [
+            -0.0385968,
+            0.5212864,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0201289,
+            0.4043666,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5584504,
+            0.1780619,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3490734,
+            0.3008842,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0685394,
+            0.6449733,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0047657,
+            0.4167206,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1530449,
+            0.4904515,
+            0.6478322
+          ],
+          "joint": [
+            0.0847729,
+            0.7007031,
+            0.6147741
+          ],
+          "proximal": [
+            0.2287276,
+            0.9267908,
+            0.5971339
+          ],
+          "distal": [
+            -0.0571447,
+            0.546426,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0047657,
+            0.4167206,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5468323,
+            0.2110625,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3339316,
+            0.3282469,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0701871,
+            0.6450533,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0525238,
+            0.4493737,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1781563,
+            0.5572601,
+            0.6478322
+          ],
+          "joint": [
+            0.0987365,
+            0.7041756,
+            0.6147741
+          ],
+          "proximal": [
+            0.2383263,
+            0.9315963,
+            0.5971339
+          ],
+          "distal": [
+            -0.0811207,
+            0.6014942,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0525238,
+            0.4493737,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5326251,
+            0.2447109,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.3103074,
+            0.3621735,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0721321,
+            0.6451478,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0967799,
+            0.4946273,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1922032,
+            0.629969,
+            0.6478322
+          ],
+          "joint": [
+            0.106722,
+            0.7018053,
+            0.6147741
+          ],
+          "proximal": [
+            0.2464658,
+            0.9281523,
+            0.5971339
+          ],
+          "distal": [
+            -0.0938358,
+            0.6477778,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0967799,
+            0.4946273,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.517085,
+            0.2760362,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.293322,
+            0.3859441,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0730523,
+            0.6451924,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1317957,
+            0.5498439,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1996737,
+            0.7008921,
+            0.6478322
+          ],
+          "joint": [
+            0.108361,
+            0.700597,
+            0.6147741
+          ],
+          "proximal": [
+            0.2573489,
+            0.9217096,
+            0.5971339
+          ],
+          "distal": [
+            -0.0992357,
+            0.6952487,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1317957,
+            0.5498439,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.5018108,
+            0.3029172,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.274523,
+            0.409638,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0735459,
+            0.6452164,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1518207,
+            0.6016814,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1919186,
+            0.7623523,
+            0.6478322
+          ],
+          "joint": [
+            0.1092438,
+            0.6999749,
+            0.6147741
+          ],
+          "proximal": [
+            0.2621499,
+            0.9183359,
+            0.5971339
+          ],
+          "distal": [
+            -0.0953439,
+            0.7354872,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1518207,
+            0.6016814,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4864179,
+            0.3270635,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2573667,
+            0.4299201,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0737799,
+            0.6452278,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1615033,
+            0.6497523,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1734165,
+            0.8149221,
+            0.6478322
+          ],
+          "joint": [
+            0.1140755,
+            0.7005993,
+            0.6147741
+          ],
+          "proximal": [
+            0.26998,
+            0.9171169,
+            0.5971339
+          ],
+          "distal": [
+            -0.0814655,
+            0.7692456,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1615033,
+            0.6497523,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4716116,
+            0.3480739,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2395443,
+            0.4502013,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0740373,
+            0.6452403,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.163436,
+            0.6988667,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.1478022,
+            0.863726,
+            0.6478322
+          ],
+          "joint": [
+            0.1132821,
+            0.7039993,
+            0.6147741
+          ],
+          "proximal": [
+            0.2742788,
+            0.916808,
+            0.5971339
+          ],
+          "distal": [
+            -0.067545,
+            0.8071443,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.163436,
+            0.6988667,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.4462008,
+            0.3801022,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.2112763,
+            0.4806109,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0731761,
+            0.6451985,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.152808,
+            0.7675693,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.0965099,
+            0.9233047,
+            0.6478322
+          ],
+          "joint": [
+            0.1155563,
+            0.7055822,
+            0.6147741
+          ],
+          "proximal": [
+            0.2877689,
+            0.9094465,
+            0.5971339
+          ],
+          "distal": [
+            -0.0328882,
+            0.8516957,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.152808,
+            0.7675693,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.423185,
+            0.4055704,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1859659,
+            0.5041378,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0704907,
+            0.6450681,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.1309752,
+            0.824589,
+            0.6037583
+          ],
+          "pull_toward": [
+            -0.0424504,
+            0.9645403,
+            0.6478322
+          ],
+          "joint": [
+            0.1167813,
+            0.7072966,
+            0.6147741
+          ],
+          "proximal": [
+            0.2917276,
+            0.9089469,
+            0.5971339
+          ],
+          "distal": [
+            0.0052799,
+            0.8832201,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.1309752,
+            0.824589,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.388752,
+            0.4386853,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1497091,
+            0.5378751,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0644439,
+            0.6447744,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0839651,
+            0.8932628,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.0428449,
+            0.9997626,
+            0.6478322
+          ],
+          "joint": [
+            0.1140232,
+            0.7079418,
+            0.6147741
+          ],
+          "proximal": [
+            0.2926931,
+            0.9060875,
+            0.5971339
+          ],
+          "distal": [
+            0.0389202,
+            0.9024408,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0839651,
+            0.8932628,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3495756,
+            0.4704996,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.1159238,
+            0.56831,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0590717,
+            0.6445136,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            -0.0147749,
+            0.9502732,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.1401428,
+            1.0087839,
+            0.6478322
+          ],
+          "joint": [
+            0.1086656,
+            0.7093002,
+            0.6147741
+          ],
+          "proximal": [
+            0.2907039,
+            0.9048325,
+            0.5971339
+          ],
+          "distal": [
+            0.0876614,
+            0.9158238,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            -0.0147749,
+            0.9502732,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3231833,
+            0.4890046,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.0902915,
+            0.5921071,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.0530386,
+            0.6442206,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0353108,
+            0.9746397,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.1992857,
+            0.9977742,
+            0.6478322
+          ],
+          "joint": [
+            0.0984839,
+            0.7163628,
+            0.6147741
+          ],
+          "proximal": [
+            0.2870139,
+            0.9054524,
+            0.5971339
+          ],
+          "distal": [
+            0.120271,
+            0.9233168,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0353108,
+            0.9746397,
+            0.6037583
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.3104906,
+            0.4971605,
+            -0.006261
+          ],
+          "belt_load": [
+            -0.0784108,
+            0.6022833,
+            -0.1097227
+          ],
+          "belt_cam": [
+            -0.049916,
+            0.644069,
+            -0.1097227
+          ],
+          "cam_pivot": [
+            0.1445721,
+            0.6863923,
+            0.08912
+          ],
+          "grip": [
+            0.0591364,
+            0.982577,
+            0.6037583
+          ],
+          "pull_toward": [
+            0.2247222,
+            0.9846589,
+            0.6478322
+          ],
+          "joint": [
+            0.0912354,
+            0.7177946,
+            0.6147741
+          ],
+          "proximal": [
+            0.2836215,
+            0.9027198,
+            0.5971339
+          ],
+          "distal": [
+            0.1343685,
+            0.9217482,
+            0.654314
+          ],
+          "scale_start": [
+            0.1445721,
+            0.6863923,
+            0.6037583
+          ],
+          "scale_end": [
+            0.0591364,
+            0.982577,
+            0.6037583
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres from the visible lower bearing cap. X points toward the seat, Y up, Z along the shafts toward the camera. Project [x,y,z,1] and divide by depth for 1280 \u00d7 720 video pixels. The two belt points come from separate rows of the exposed straight span. The near grip cap lies farther from the pivoting bar than the palm. The sleeve tip and front hub are separate controls.",
+        "projection": [
+          [
+            266.097564414,
+            -7.350066239,
+            110.526899627,
+            548.902016441
+          ],
+          [
+            6.888242609,
+            -280.887535504,
+            -4.655454463,
+            453.849376535
+          ],
+          [
+            0.074169187,
+            -0.015432041,
+            -0.094570902,
+            1.0
+          ]
+        ],
+        "load_clockwise_deg": [
+          0.0,
+          1.438,
+          4.85835,
+          8.4292,
+          11.84781,
+          14.87032,
+          17.66969,
+          20.18237,
+          24.17958,
+          27.53552,
+          32.20655,
+          37.14121,
+          40.29239,
+          41.76719
+        ],
+        "cam_clockwise_deg": [
+          0.0,
+          5.16728,
+          15.9363,
+          27.72192,
+          39.89748,
+          50.24038,
+          59.3643,
+          68.50987,
+          81.45891,
+          92.82603,
+          108.34185,
+          125.06458,
+          135.43124,
+          140.10022
+        ],
+        "plate_radius_m": 0.16784,
+        "plate_thickness_m": 0.033764,
+        "tip_z_m": 0.285083,
+        "grip_cap_radius_m": 0.18081,
+        "grip_cap_z_m": 0.744142,
+        "anchor_rest_m": [
+          -0.433733,
+          0.1936112,
+          -0.1097227
+        ],
+        "fixed_px": {
+          "pivot": [
+            549.0,
+            453.6
+          ],
+          "cam_pivot": [
+            597.3,
+            263.1
+          ]
+        },
+        "marks_px": [
+          {
+            "face": [
+              417.726,
+              422.904
+            ],
+            "tip": [
+              460.9,
+              429.8
+            ],
+            "grip": [
+              658.42,
+              360.518
+            ],
+            "grip_cap": [
+              645.108,
+              349.527
+            ],
+            "pull_toward": [
+              628.0,
+              351.0
+            ],
+            "far_palm": [
+              563.0,
+              335.0
+            ],
+            "belt_load": [
+              449.144,
+              378.0
+            ],
+            "belt_cam": [
+              516.337,
+              274.0
+            ],
+            "joint": [
+              681.0,
+              269.0
+            ],
+            "proximal": [
+              708.0,
+              202.0
+            ],
+            "distal": [
+              655.0,
+              329.0
+            ]
+          },
+          {
+            "face": [
+              418.859,
+              418.648
+            ],
+            "tip": [
+              462.1,
+              425.5
+            ],
+            "grip": [
+              653.02,
+              357.674
+            ],
+            "grip_cap": [
+              641.091,
+              339.501
+            ],
+            "pull_toward": [
+              624.0,
+              342.0
+            ],
+            "far_palm": [
+              558.0,
+              330.0
+            ],
+            "belt_load": [
+              450.762,
+              375.0
+            ],
+            "belt_cam": [
+              516.202,
+              274.0
+            ],
+            "joint": [
+              681.0,
+              269.0
+            ],
+            "proximal": [
+              708.0,
+              202.0
+            ],
+            "distal": [
+              651.0,
+              321.0
+            ]
+          },
+          {
+            "face": [
+              421.828,
+              408.832
+            ],
+            "tip": [
+              465.5,
+              415.6
+            ],
+            "grip": [
+              642.3,
+              348.6
+            ],
+            "grip_cap": [
+              635.539,
+              318.553
+            ],
+            "pull_toward": [
+              617.0,
+              323.0
+            ],
+            "far_palm": [
+              554.0,
+              310.0
+            ],
+            "belt_load": [
+              454.344,
+              367.0
+            ],
+            "belt_cam": [
+              515.824,
+              274.0
+            ],
+            "joint": [
+              681.0,
+              270.0
+            ],
+            "proximal": [
+              709.0,
+              202.0
+            ],
+            "distal": [
+              647.0,
+              304.0
+            ]
+          },
+          {
+            "face": [
+              425.359,
+              398.765
+            ],
+            "tip": [
+              468.9,
+              405.8
+            ],
+            "grip": [
+              631.1,
+              336.4
+            ],
+            "grip_cap": [
+              633.269,
+              296.001
+            ],
+            "pull_toward": [
+              614.0,
+              298.5
+            ],
+            "far_palm": [
+              551.0,
+              291.5
+            ],
+            "belt_load": [
+              459.924,
+              357.0
+            ],
+            "belt_cam": [
+              515.379,
+              274.0
+            ],
+            "joint": [
+              682.0,
+              270.0
+            ],
+            "proximal": [
+              710.0,
+              204.0
+            ],
+            "distal": [
+              643.0,
+              291.0
+            ]
+          },
+          {
+            "face": [
+              429.251,
+              389.297
+            ],
+            "tip": [
+              472.5,
+              396.6
+            ],
+            "grip": [
+              622.2,
+              319.8
+            ],
+            "grip_cap": [
+              632.85,
+              274.751
+            ],
+            "pull_toward": [
+              613.0,
+              278.0
+            ],
+            "far_palm": [
+              549.0,
+              270.0
+            ],
+            "belt_load": [
+              463.928,
+              350.0
+            ],
+            "belt_cam": [
+              515.168,
+              274.0
+            ],
+            "joint": [
+              682.0,
+              271.0
+            ],
+            "proximal": [
+              713.0,
+              205.0
+            ],
+            "distal": [
+              642.0,
+              277.0
+            ]
+          },
+          {
+            "face": [
+              432.983,
+              381.129
+            ],
+            "tip": [
+              479.324,
+              388.225
+            ],
+            "grip": [
+              616.464,
+              304.482
+            ],
+            "grip_cap": [
+              635.475,
+              256.06
+            ],
+            "pull_toward": [
+              616.0,
+              257.0
+            ],
+            "far_palm": [
+              550.0,
+              252.0
+            ],
+            "belt_load": [
+              468.351,
+              343.0
+            ],
+            "belt_cam": [
+              515.055,
+              274.0
+            ],
+            "joint": [
+              682.0,
+              271.0
+            ],
+            "proximal": [
+              714.0,
+              206.0
+            ],
+            "distal": [
+              643.0,
+              265.0
+            ]
+          },
+          {
+            "face": [
+              436.879,
+              373.791
+            ],
+            "tip": [
+              482.923,
+              380.826
+            ],
+            "grip": [
+              615.791,
+              290.45
+            ],
+            "grip_cap": [
+              640.482,
+              239.085
+            ],
+            "pull_toward": [
+              621.0,
+              239.0
+            ],
+            "far_palm": [
+              554.0,
+              237.0
+            ],
+            "belt_load": [
+              472.38,
+              337.0
+            ],
+            "belt_cam": [
+              515.002,
+              274.0
+            ],
+            "joint": [
+              683.0,
+              271.0
+            ],
+            "proximal": [
+              716.0,
+              206.0
+            ],
+            "distal": [
+              647.0,
+              255.0
+            ]
+          },
+          {
+            "face": [
+              440.475,
+              367.396
+            ],
+            "tip": [
+              486.55,
+              374.318
+            ],
+            "grip": [
+              615.916,
+              276.203
+            ],
+            "grip_cap": [
+              647.375,
+              223.037
+            ],
+            "pull_toward": [
+              628.0,
+              222.0
+            ],
+            "far_palm": [
+              560.0,
+              225.0
+            ],
+            "belt_load": [
+              476.556,
+              331.0
+            ],
+            "belt_cam": [
+              514.943,
+              274.0
+            ],
+            "joint": [
+              683.0,
+              270.0
+            ],
+            "proximal": [
+              717.0,
+              206.0
+            ],
+            "distal": [
+              649.0,
+              243.0
+            ]
+          },
+          {
+            "face": [
+              446.826,
+              357.602
+            ],
+            "tip": [
+              492.921,
+              364.463
+            ],
+            "grip": [
+              619.493,
+              254.554
+            ],
+            "grip_cap": [
+              660.43,
+              205.231
+            ],
+            "pull_toward": [
+              642.0,
+              206.0
+            ],
+            "far_palm": [
+              571.0,
+              209.0
+            ],
+            "belt_load": [
+              483.163,
+              322.0
+            ],
+            "belt_cam": [
+              515.14,
+              274.0
+            ],
+            "joint": [
+              683.0,
+              269.0
+            ],
+            "proximal": [
+              720.0,
+              208.0
+            ],
+            "distal": [
+              657.0,
+              229.0
+            ]
+          },
+          {
+            "face": [
+              452.514,
+              349.749
+            ],
+            "tip": [
+              498.429,
+              356.31
+            ],
+            "grip": [
+              625.097,
+              237.498
+            ],
+            "grip_cap": [
+              674.127,
+              192.76
+            ],
+            "pull_toward": [
+              655.0,
+              192.0
+            ],
+            "far_palm": [
+              584.0,
+              193.0
+            ],
+            "belt_load": [
+              489.06,
+              315.0
+            ],
+            "belt_cam": [
+              515.755,
+              274.0
+            ],
+            "joint": [
+              683.0,
+              268.0
+            ],
+            "proximal": [
+              721.0,
+              208.0
+            ],
+            "distal": [
+              666.0,
+              219.0
+            ]
+          },
+          {
+            "face": [
+              460.789,
+              339.531
+            ],
+            "tip": [
+              506.903,
+              345.882
+            ],
+            "grip": [
+              637.667,
+              217.64
+            ],
+            "grip_cap": [
+              695.17,
+              181.577
+            ],
+            "pull_toward": [
+              676.0,
+              184.0
+            ],
+            "far_palm": [
+              605.0,
+              182.0
+            ],
+            "belt_load": [
+              497.475,
+              305.0
+            ],
+            "belt_cam": [
+              517.139,
+              274.0
+            ],
+            "joint": [
+              683.0,
+              267.0
+            ],
+            "proximal": [
+              721.0,
+              209.0
+            ],
+            "distal": [
+              674.0,
+              213.0
+            ]
+          },
+          {
+            "face": [
+              470.158,
+              329.356
+            ],
+            "tip": [
+              516.202,
+              335.881
+            ],
+            "grip": [
+              653.203,
+              200.205
+            ],
+            "grip_cap": [
+              718.435,
+              179.508
+            ],
+            "pull_toward": [
+              698.0,
+              182.0
+            ],
+            "far_palm": [
+              628.0,
+              177.0
+            ],
+            "belt_load": [
+              505.283,
+              296.0
+            ],
+            "belt_cam": [
+              518.367,
+              274.0
+            ],
+            "joint": [
+              682.0,
+              266.0
+            ],
+            "proximal": [
+              721.0,
+              209.0
+            ],
+            "distal": [
+              685.0,
+              210.0
+            ]
+          },
+          {
+            "face": [
+              476.195,
+              323.785
+            ],
+            "tip": [
+              522.55,
+              330.028
+            ],
+            "grip": [
+              664.783,
+              193.269
+            ],
+            "grip_cap": [
+              731.64,
+              183.356
+            ],
+            "pull_toward": [
+              714.0,
+              186.0
+            ],
+            "far_palm": [
+              642.0,
+              179.0
+            ],
+            "belt_load": [
+              511.186,
+              289.0
+            ],
+            "belt_cam": [
+              519.745,
+              274.0
+            ],
+            "joint": [
+              681.0,
+              264.0
+            ],
+            "proximal": [
+              720.0,
+              209.0
+            ],
+            "distal": [
+              692.0,
+              207.0
+            ]
+          },
+          {
+            "face": [
+              479.238,
+              321.03
+            ],
+            "tip": [
+              525.511,
+              327.502
+            ],
+            "grip": [
+              670.429,
+              190.673
+            ],
+            "grip_cap": [
+              737.474,
+              187.983
+            ],
+            "pull_toward": [
+              718.0,
+              190.0
+            ],
+            "far_palm": [
+              646.0,
+              180.0
+            ],
+            "belt_load": [
+              513.916,
+              286.0
+            ],
+            "belt_cam": [
+              520.458,
+              274.0
+            ],
+            "joint": [
+              680.0,
+              264.0
+            ],
+            "proximal": [
+              719.0,
+              210.0
+            ],
+            "distal": [
+              695.0,
+              207.0
+            ]
+          }
+        ],
+        "product_view": {
+          "reference": "Precor DPL0520.png on a 1090 \u00d7 757 canvas. The bar is down with the grips hanging. The product shows multiple discs on the same horn.",
+          "projection": [
+            [
+              351.673947796,
+              -31.437948303,
+              119.227998765,
+              504.399091786
+            ],
+            [
+              24.5996019,
+              -353.978124822,
+              -31.845977104,
+              446.212598389
+            ],
+            [
+              0.184210821,
+              -0.051836225,
+              -0.202386601,
+              1.0
+            ]
+          ],
+          "reference_m": [
+            [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            [
+              0.1445721,
+              0.6863923,
+              0.08912
+            ],
+            [
+              -0.7279172,
+              -0.1581085,
+              -0.0507363
+            ],
+            [
+              -0.7279172,
+              -0.1581085,
+              0.6352996
+            ],
+            [
+              0.5757479,
+              -0.1581085,
+              0.6352996
+            ],
+            [
+              -0.565738,
+              0.1533408,
+              0.2850827
+            ],
+            [
+              0.0059851,
+              0.4110412,
+              0.6037583
+            ],
+            [
+              0.2680582,
+              0.9416131,
+              0.0722708
+            ],
+            [
+              0.0059851,
+              0.5113481,
+              0.0722708
+            ],
+            [
+              -0.1691664,
+              0.3661602,
+              0.1742315
+            ],
+            [
+              -0.1691664,
+              0.3661602,
+              0.7441415
+            ]
+          ],
+          "marks_px": [
+            [
+              505.0,
+              447.0
+            ],
+            [
+              559.0,
+              208.0
+            ],
+            [
+              278.0,
+              543.0
+            ],
+            [
+              443.0,
+              625.0
+            ],
+            [
+              795.0,
+              494.0
+            ],
+            [
+              403.5,
+              445.0
+            ],
+            [
+              658.5,
+              329.5
+            ],
+            [
+              586.0,
+              117.0
+            ],
+            [
+              519.0,
+              273.0
+            ],
+            [
+              496.5,
+              338.0
+            ],
+            [
+              653.5,
+              359.4
+            ]
+          ]
+        }
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          154.48811416282967,
+          677.705722145235
+        ],
+        "belt_load": [
+          301.7419648304503,
+          587.4839584463475
+        ],
+        "belt_cam": [
+          506.74259669674774,
+          335.30674418512876
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          569.4449661663836,
+          506.57842162510445
+        ],
+        "pull_toward": [
+          458.36757196027116,
+          467.07503113095026
+        ],
+        "joint": [
+          613.1716663331102,
+          299.7487306736675
+        ],
+        "proximal": [
+          714.9967638755924,
+          137.55799129472462
+        ],
+        "distal": [
+          527.6370979131617,
+          423.34114059494135
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          569.4449661663836,
+          506.57842162510445
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606129344616
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          157.54409229955314,
+          667.6887546255607
+        ],
+        "belt_load": [
+          306.60329519121444,
+          580.2493790717965
+        ],
+        "belt_cam": [
+          506.3204294705732,
+          335.2862409539082
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          551.7220585294093,
+          497.7833897327592
+        ],
+        "pull_toward": [
+          446.1594639874433,
+          445.2930532464938
+        ],
+        "joint": [
+          615.4661772436677,
+          295.61120709005627
+        ],
+        "proximal": [
+          717.9500834726625,
+          134.65536024150538
+        ],
+        "distal": [
+          514.4325186646566,
+          405.4438131090418
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          551.7220585294093,
+          497.7833897327592
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606109929227
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          165.8152239191465,
+          644.1950417012828
+        ],
+        "belt_load": [
+          317.38301138900573,
+          560.7693872342802
+        ],
+        "belt_cam": [
+          505.14740259271844,
+          335.2292875338509
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          517.7222193989401,
+          474.537068226855
+        ],
+        "pull_toward": [
+          428.28221258211386,
+          397.7308250060097
+        ],
+        "joint": [
+          625.4071119475656,
+          293.139072700695
+        ],
+        "proximal": [
+          724.78356838646,
+          131.23423949043968
+        ],
+        "distal": [
+          497.3635786734901,
+          366.2397840290637
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          517.7222193989401,
+          474.537068226855
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606211353795
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          175.92958178711876,
+          620.240148458091
+        ],
+        "belt_load": [
+          334.20149871547034,
+          536.6164384728393
+        ],
+        "belt_cam": [
+          503.76272256757585,
+          335.1620113064082
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          486.2155162314783,
+          442.320227103054
+        ],
+        "pull_toward": [
+          418.2819751295815,
+          345.96806846097604
+        ],
+        "joint": [
+          631.0921311459081,
+          294.8265313452172
+        ],
+        "proximal": [
+          730.5782229184128,
+          133.68608422390554
+        ],
+        "distal": [
+          488.31147328136126,
+          333.2896676220252
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          486.2155162314783,
+          442.320227103054
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826060911021375
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          186.99285482502023,
+          597.9391113415875
+        ],
+        "belt_load": [
+          346.2937064784817,
+          519.6937263876698
+        ],
+        "belt_cam": [
+          503.107615853367,
+          335.13025977472626
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          461.2871466559575,
+          403.0105494288696
+        ],
+        "pull_toward": [
+          412.9635935728577,
+          295.47665463517103
+        ],
+        "joint": [
+          632.2589643393316,
+          295.6867415634073
+        ],
+        "proximal": [
+          738.3260949912301,
+          138.2727567164435
+        ],
+        "distal": [
+          484.46718861927,
+          299.4942912695616
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          461.2871466559575,
+          403.0105494288696
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826064688733784
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          197.86682893300633,
+          578.8020502845909
+        ],
+        "belt_load": [
+          359.6770482741915,
+          502.8256183939802
+        ],
+        "belt_cam": [
+          502.7562132516136,
+          335.1131737487091
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          447.0309936978698,
+          366.1065130261296
+        ],
+        "pull_toward": [
+          418.4845869214352,
+          251.7220472926163
+        ],
+        "joint": [
+          632.8874453296637,
+          296.12962559612777
+        ],
+        "proximal": [
+          741.7440121124175,
+          140.67455363203402
+        ],
+        "distal": [
+          487.2378301215065,
+          270.8477888573764
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          447.0309936978698,
+          366.1065130261296
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606502144735
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          208.82530767800245,
+          561.6118707004775
+        ],
+        "belt_load": [
+          371.8909227808002,
+          488.3864313821835
+        ],
+        "belt_cam": [
+          502.58962449794603,
+          335.1050578863509
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          440.1377788847872,
+          331.8839860232365
+        ],
+        "pull_toward": [
+          431.6565603369575,
+          214.296673521027
+        ],
+        "joint": [
+          636.3272183257981,
+          295.6851041525806
+        ],
+        "proximal": [
+          747.3183992922987,
+          141.54238137015682
+        ],
+        "distal": [
+          497.11810943304323,
+          246.81458466160578
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          440.1377788847872,
+          331.8839860232365
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826066905325433
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          219.36617547042857,
+          546.6541939908343
+        ],
+        "belt_load": [
+          384.57900570116084,
+          473.9478850963624
+        ],
+        "belt_cam": [
+          502.40637686891176,
+          335.09615891446697
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          438.7618554479784,
+          296.9185728474712
+        ],
+        "pull_toward": [
+          449.89183517912204,
+          179.552310806859
+        ],
+        "joint": [
+          635.76238278238,
+          293.2645838001463
+        ],
+        "proximal": [
+          750.3787913190766,
+          141.762292763353
+        ],
+        "distal": [
+          507.02836048188516,
+          219.83382740254575
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          438.7618554479784,
+          296.9185728474712
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606045555773
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          237.45657505032239,
+          523.8526786955775
+        ],
+        "belt_load": [
+          404.70349667840037,
+          452.29875106418956
+        ],
+        "belt_cam": [
+          503.01948043582837,
+          335.1259170764469
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          446.32811730258794,
+          248.00797238713096
+        ],
+        "pull_toward": [
+          486.40773402417165,
+          137.1371767122764
+        ],
+        "joint": [
+          637.3814261310583,
+          292.1376891925379
+        ],
+        "proximal": [
+          759.9826329680104,
+          147.00307528524866
+        ],
+        "distal": [
+          531.701151584899,
+          188.11689492329748
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          446.32811730258794,
+          248.00797238713096
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826065140560843
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          253.84193161725145,
+          505.72141503679256
+        ],
+        "belt_load": [
+          422.7224197161223,
+          435.5495333348696
+        ],
+        "belt_cam": [
+          504.93126436360103,
+          335.2187511511403
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          461.8712751704199,
+          207.4146358166306
+        ],
+        "pull_toward": [
+          524.8936516690026,
+          107.78082111085223
+        ],
+        "joint": [
+          638.2535253756854,
+          290.91717740071044
+        ],
+        "proximal": [
+          762.8009017677698,
+          147.3587493935064
+        ],
+        "distal": [
+          558.8736994860019,
+          165.67411498262652
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          461.8712751704199,
+          207.4146358166306
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082606728536419
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          278.355395527655,
+          482.14632991360776
+        ],
+        "belt_load": [
+          448.5342792202817,
+          411.53135060363905
+        ],
+        "belt_cam": [
+          509.2360886186305,
+          335.42784139452556
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          495.33859982335355,
+          158.52453858751102
+        ],
+        "pull_toward": [
+          585.6168897916478,
+          82.70544051980858
+        ],
+        "joint": [
+          636.2899850274357,
+          290.45784806794853
+        ],
+        "proximal": [
+          763.488258356086,
+          149.39440700990366
+        ],
+        "distal": [
+          582.8228261954129,
+          151.99055747143967
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          495.33859982335355,
+          158.52453858751102
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826069414391777
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          306.2457700968048,
+          459.4971650170041
+        ],
+        "belt_load": [
+          472.5866340035465,
+          389.8642050523731
+        ],
+        "belt_cam": [
+          513.060653159027,
+          335.6135095439123
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          544.5963313789429,
+          117.93782285209227
+        ],
+        "pull_toward": [
+          654.8849919090369,
+          76.28301691527435
+        ],
+        "joint": [
+          632.4758144861996,
+          289.4907789953759
+        ],
+        "proximal": [
+          762.0721115663619,
+          150.28786378705223
+        ],
+        "distal": [
+          617.522551666611,
+          142.46296221360768
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          544.5963313789429,
+          117.93782285209227
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.3082605972125047
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          325.03491694902635,
+          446.32312704000475
+        ],
+        "belt_load": [
+          490.83472336522397,
+          372.9226271468097
+        ],
+        "belt_cam": [
+          517.3557241408715,
+          335.82210144487203
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          580.2532302659786,
+          100.59087897927122
+        ],
+        "pull_toward": [
+          696.9898722478575,
+          84.12101777533218
+        ],
+        "joint": [
+          625.2272815237347,
+          284.4627886891692
+        ],
+        "proximal": [
+          759.4451350662198,
+          149.8465459733834
+        ],
+        "distal": [
+          640.737904750359,
+          137.12856250749275
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          580.2532302659786,
+          100.59087897927122
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826059638632053
+      },
+      {
+        "pivot": [
+          555.1148449539965,
+          794.4541819617758
+        ],
+        "plates": [
+          334.0710753835392,
+          440.5167970569402
+        ],
+        "belt_load": [
+          499.29280458615534,
+          365.6780097319737
+        ],
+        "belt_cam": [
+          519.5787585092572,
+          335.9300281758806
+        ],
+        "cam_pivot": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "grip": [
+          597.2150978274374,
+          94.94017421651319
+        ],
+        "pull_toward": [
+          715.0985681139447,
+          93.45803265129757
+        ],
+        "joint": [
+          620.0669457076699,
+          283.4434648536941
+        ],
+        "proximal": [
+          757.0300252886909,
+          151.79193241898997
+        ],
+        "distal": [
+          650.7741652410776,
+          138.24527669126581
+        ],
+        "scale_start": [
+          658.0382892022833,
+          305.79931963700267
+        ],
+        "scale_end": [
+          597.2150978274374,
+          94.94017421651319
+        ],
+        "scale_source": "Upper shaft to handle mount in the plane of the bar end. The 1.36 m published length is assumed to include the feet and the 1.21 m height the raised counterbalance. Allow 0.28\u20130.34 m for this radius.",
+        "scale_m": 0.30826066137050323
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 6.5,
+    "source": "The Biceps Curl placard at 38.2 s gives 14 lb (6.5 kg) for the linked grips together. Precor\u2019s product page (https://files.precor.com/en-US/products/DPL0520) lists 12 lb (5.4 kg). This record follows the filmed placard. No finish value is shown.",
+    "url": "https://www.youtube.com/watch?v=pHtZyEwlNvM&t=38s"
+  },
+  "resistance_curve": {
+    "type": "pchip",
+    "knots": [
+      0.0,
+      0.03688277219905125,
+      0.11374926377624509,
+      0.19787207667155052,
+      0.2847781725437797,
+      0.358603121778708,
+      0.42372739405699433,
+      0.4890061313947865,
+      0.5814331443049253,
+      0.662568723247594,
+      0.773316759642125,
+      0.8926792869005563,
+      0.9666739710373513,
+      1.0
+    ],
+    "coefficients": [
+      [
+        0.552726095895,
+        -0.114735467501,
+        -1.0209988653,
+        0.994869104959
+      ],
+      [
+        0.547155344962,
+        -0.185989927242,
+        -2.6611901866,
+        21.5864962423
+      ],
+      [
+        0.526939197554,
+        -0.21247394473,
+        1.03081393801,
+        -7.29163502697
+      ],
+      [
+        0.512019233624,
+        -0.193845004279,
+        -0.464801076084,
+        2.68652180017
+      ],
+      [
+        0.493425792614,
+        -0.213761864257,
+        -0.0172606609202,
+        0.266209834229
+      ],
+      [
+        0.477657871984,
+        -0.211957769964,
+        -0.284999996713,
+        4.73883752281
+      ],
+      [
+        0.463954424706,
+        -0.188783946186,
+        0.820986097158,
+        -8.44313085934
+      ],
+      [
+        0.452780673791,
+        -0.189534558364,
+        -0.69948834913,
+        4.53247716555
+      ],
+      [
+        0.4328657631,
+        -0.202678300873,
+        0.668878682329,
+        -6.58832665785
+      ],
+      [
+        0.417305640297,
+        -0.22425109337,
+        -1.62726059922,
+        10.468975722
+      ],
+      [
+        0.386732129072,
+        -0.199472957377,
+        1.04384732237,
+        -5.64464608529
+      ],
+      [
+        0.368195330737,
+        -0.19154525902,
+        -4.52454892921,
+        52.4259879728
+      ],
+      [
+        0.350488819983,
+        0.0,
+        2.68505960599,
+        6.72140269654
+      ]
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 14,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

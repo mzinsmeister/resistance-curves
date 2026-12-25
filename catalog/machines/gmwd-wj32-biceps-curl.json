@@ -1,0 +1,234 @@
+{
+  "name": "WJ32 Biceps Curl",
+  "manufacturer": "GMWD",
+  "movement": "elbow-flexion",
+  "kind": "Photo estimate",
+  "plate_kg": 20,
+  "plate_basis": "total",
+  "source": "GMWD WJ32 product overview (https://www.youtube.com/watch?v=yQmoH1K4huQ), biceps setting at 11.48 to 12.20 s. The 20 kg reference is total added weight on a shared workarm. The curve gives the combined pull of both hands. The default assumes an equal split. Product and settings at https://gmwdfitness.com/products/bicep-curl-and-tricep-extension-machine-wj32.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The low turn and high pause bound the biceps setting. Both hands pull on the same swiveling handle. Its crossbar is visible at 6 and 9.4 s. The mount is where the black yoke meets the indexed flat arm, partly covered by the white plates. The hand mark is at the center of the outer grip. The hub is centered on the stack inside its spring clip. The axle is the stationary silver bolt on the perforated sector. Gravity on the left side opposes the upward curl. The sector hides the elbow. The triceps setup at 13.4 to 14.2 s shows the free swivel with the indexed arm stationary. The radius to the hand varies by 16%, versus 3.4% to the mount. The marked hub radius varies by about 7%. Integrating force along the moving hand gives 110 image units of equivalent rise versus 107 measured. Moving the hand by 5 units in each coordinate gives a finish between 1.42 and 1.60 kgf/kg. The elbow is still bent at the filmed low stop for this setting. The estimate does not extend to other handle indices or full elbow extension.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.480 s (01-frame-11.480s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.640 s (02-frame-11.640s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.720 s (03-frame-11.720s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.800 s (04-frame-11.800s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.880 s (05-frame-11.880s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 11.960 s (06-frame-11.960s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 12.080 s (07-frame-12.080s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 12.200 s (08-frame-12.200s.jpg)"
+    ],
+    "poses": [
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          466,
+          574
+        ],
+        "grip": [
+          421,
+          524
+        ],
+        "pull_toward": [
+          396,
+          463
+        ]
+      },
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          448,
+          569
+        ],
+        "grip": [
+          410,
+          510
+        ],
+        "pull_toward": [
+          398,
+          448
+        ]
+      },
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          430,
+          560
+        ],
+        "grip": [
+          405,
+          493
+        ],
+        "pull_toward": [
+          403,
+          432
+        ]
+      },
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          403,
+          542
+        ],
+        "grip": [
+          400,
+          471
+        ],
+        "pull_toward": [
+          420,
+          408
+        ]
+      },
+      {
+        "pivot": [
+          492,
+          461
+        ],
+        "plates": [
+          387,
+          523
+        ],
+        "grip": [
+          397,
+          448
+        ],
+        "pull_toward": [
+          432,
+          395
+        ]
+      },
+      {
+        "pivot": [
+          492,
+          461
+        ],
+        "plates": [
+          376,
+          498
+        ],
+        "grip": [
+          404,
+          429
+        ],
+        "pull_toward": [
+          452,
+          386
+        ]
+      },
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          371,
+          475
+        ],
+        "grip": [
+          409,
+          413
+        ],
+        "pull_toward": [
+          466,
+          381
+        ]
+      },
+      {
+        "pivot": [
+          493,
+          461
+        ],
+        "plates": [
+          369,
+          467
+        ],
+        "grip": [
+          414,
+          407
+        ],
+        "pull_toward": [
+          471,
+          380
+        ]
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "pchip",
+    "knots": [
+      0.0,
+      0.14071914279865594,
+      0.2806823557763431,
+      0.46397336164408853,
+      0.6483695192922254,
+      0.8097540333227674,
+      0.9389801511538933,
+      1.0
+    ],
+    "coefficients": [
+      [
+        0.298299542513,
+        1.34474349231,
+        0.424227907039,
+        -0.118408281156
+      ],
+      [
+        0.495601257881,
+        1.45710334845,
+        -0.235893657326,
+        4.71703629902
+      ],
+      [
+        0.707854384933,
+        1.66828647198,
+        5.88813570372,
+        -26.0209719616
+      ],
+      [
+        1.05122053951,
+        1.20420116628,
+        -4.14192028527,
+        13.1274929832
+      ],
+      [
+        1.21474438861,
+        1.01577359719,
+        5.03242199564,
+        -24.8804311542
+      ],
+      [
+        1.40516499575,
+        0.69605394876,
+        -2.95552786269,
+        11.3736607734
+      ],
+      [
+        1.4703021633,
+        0.501990739988,
+        -0.0335155118834,
+        0.116243707871
+      ]
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 8,
+    "max_sample_error_kgf_per_kg": 4.504e-12
+  }
+}

@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 from PIL import Image, ImageDraw
 
+from .anatomy import LANDMARKS
 from .mechanics import FIELDS, estimate
 
 AXES = dict(zip("xyz", np.eye(3)))
@@ -119,7 +120,7 @@ def _world_point(point, asset):
 def model_observation(manifest, landmarks):
     kind = landmarks.get("mechanism")
     if kind not in FIELDS:
-        raise ValueError("Choose lever, belt_cam or sled for a supported load path.")
+        raise ValueError(f"Choose a supported load path from {', '.join(FIELDS)}.")
     poses = landmarks.get("poses")
     if not isinstance(poses, list) or len(poses) != len(manifest["assets"]):
         raise ValueError("Mark one pose per prepared mesh scene.")
@@ -130,30 +131,57 @@ def model_observation(manifest, landmarks):
     if space not in ("world_m", "side_pixels"):
         raise ValueError("Choose world_m or side_pixels for landmark coordinates.")
     screen = np.stack((AXES[manifest["right"]], -AXES[manifest["up"]]))
-    projected = []
+    # Keep optional load stations and contact lines through both projections.
+    # Dropping one here silently turns a counterbalanced lever into a simple arm.
+    fields = FIELDS[kind] + tuple(
+        name for name in ("secondary_plates", "pull_toward", "arm_pad", "plates", "grip")
+        if name not in FIELDS[kind] and any(isinstance(p, dict) and name in p for p in poses)
+    )
+    projected, metric = [], []
     for pose, asset in zip(poses, manifest["assets"]):
-        if not isinstance(pose, dict) or any(k not in pose for k in FIELDS[kind]):
-            raise ValueError(f"Required {kind} landmarks: {', '.join(FIELDS[kind])}")
-        points = {}
-        for name in FIELDS[kind]:
+        if not isinstance(pose, dict) or any(k not in pose for k in fields):
+            raise ValueError(f"Required {kind} landmarks: {', '.join(fields)}")
+        # A rest view may lack a lifter. Project anatomy only in the views
+        # where it was measured and retain the endpoint flags for estimate().
+        anatomy = any(k in pose for k in (*LANDMARKS, "scale_m", "scale_source"))
+        if anatomy and any(k not in pose for k in LANDMARKS):
+            raise ValueError("Supply the joint, both segment landmarks and both scale points.")
+        points, world = {}, {}
+        for name in fields + (LANDMARKS if anatomy else ()):
             point = pose[name]
             if space == "world_m":
-                delta = _world_point(point, asset) - manifest["center_m"]
+                position = _world_point(point, asset)
+                world[name] = position.tolist()
+                delta = position - manifest["center_m"]
                 point = (500 + manifest["px_per_m"] * (screen @ delta)).tolist()
             points[name] = point
+        for name in ("unoccupied", "setup_only", "scale_m", "scale_source"):
+            if name in pose:
+                points[name] = pose[name]
+        if anatomy and space == "world_m":
+            # Use only the length in the plane of motion. A depth offset
+            # between the endpoints must not inflate the joint moment arm.
+            span = np.subtract(world["scale_start"], world["scale_end"])
+            length = float(np.linalg.norm(screen @ span))
+            if "scale_m" in points and (
+                type(points["scale_m"]) not in (int, float)
+                or not np.isclose(points["scale_m"], length, rtol=0.005, atol=1e-6)
+            ):
+                raise ValueError("scale_m disagrees with the in-plane metric landmarks.")
+            points["scale_m"] = length
+            points.setdefault("scale_source", manifest["source"])
         projected.append(points)
+        metric.append(world)
     # Keep the record self-contained. The full scene graph stays in the work directory.
     provenance = {k: manifest[k] for k in ("source", "center_m", "px_per_m", "right", "up")}
     provenance["assets"] = [{k: v for k, v in a.items() if k != "parts"} for a in manifest["assets"]]
     provenance["space"] = space
     provenance["landmarks"] = poses
     if space == "world_m":
-        provenance["world_m"] = [
-            {name: _world_point(p[name], a).tolist() for name in FIELDS[kind]}
-            for p, a in zip(poses, manifest["assets"])
-        ]
+        provenance["world_m"] = metric
     result = {"mechanism": kind, "poses": projected, "evidence": evidence, "model_source": provenance}
-    if "sweep_deg" in landmarks:
-        result["sweep_deg"] = landmarks["sweep_deg"]
+    for key in ("sweep_deg", "secondary_plate_fraction", "axle_inclination", "mount_only", "spatial_pull"):
+        if key in landmarks:
+            result[key] = landmarks[key]
     estimate(result)
     return result

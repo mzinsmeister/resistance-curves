@@ -4,6 +4,7 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 20.0,
+  "plate_basis": "per_side",
   "source": "One-arm decline press, 20.10\u201320.85 s (https://www.youtube.com/watch?v=X2ayrv7mSP8&t=20s). The near hand works against the rear loaded horn of one workarm. The 20 kg per workarm is illustrative because the filmed plate markings are unreadable. Bearing location was checked against page 7 of the Hammer Strength GB-CD parts manual (https://s3-us-west-2.amazonaws.com/files-hydra/Life%20Fitness/Diagrams/Manuals/PM+GB-CD+Ground+Base+Combo+Decline.pdf).",
   "observation": {
     "mechanism": "lever",

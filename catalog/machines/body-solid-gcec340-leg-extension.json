@@ -1,0 +1,555 @@
+{
+  "name": "GCEC340 Leg Extension",
+  "manufacturer": "Body-Solid",
+  "movement": "knee-extension",
+  "kind": "3D lever reconstruction",
+  "plate_kg": 20.0,
+  "plate_basis": "total",
+  "source": "FITMAX GCEC340 (https://www.youtube.com/watch?v=ujEiNBSMLB4), 46.033 to 47.267 s, lowest reversal through the higher of two full extensions. Body-Solid assembly manual (https://bodysolid.com/content/manuals/GCEC340.pdf) and equipment sheet (https://bodysolid.com/content/GCEC340_PDS.pdf). Combined tangential force at the common shin roller for both legs. The reference is 20 kg total on the single horn. The stretch and finish depend on the selected pin and stop positions.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The selector wheel G and the plate arm F turn together on a keyed shaft through the upright. A pop pin locks the roller arm D to that wheel. There is no belt. The user resets the stop and roller between exercises. The plate hub and the ankle roller are in different depth planes. Both arms share one horizontal axis, seen from about 5\u00b0 off-axis and 6\u00b0 above. The lower shins push the foam roller up and away from the seat. The load arm travels from 14.4\u00b0 to 100.2\u00b0 forward of downward vertical. The roller behind the plates is located from the locking pin and the arm length. Its far edge reappears near the top. The plate rise is 420 mm versus 403 mm inferred from the independently marked red pin path. In the manual, the four isometric views on page 3 put the sleeve and roller axes at radii of 47.57 and 50.06 common drawing units. The nominal 6 inch pad diameter sets an approximate scale of 0.129 drawing units/mm after isometric foreshortening. The two radii are about 370 and 389 mm. The dimensionless force uses their ratio. Assembly step 3 and parts 18, 24 and 28 confirm the stop, roller and key. A joint fit to both settings uses 13 registered frames, with the two settings about seven holes apart. At 640 \u00d7 480, RMS coordinate errors are about 1.2 px for the outer plate outline across both exercises, 1.3 px for the knob, 1.6 px for the visible curl roller and 0.8 px for the exposed far end in extension. The modeled stack midpoint is 80 mm outboard of the cap. The bright projecting pin is only a secondary tracking cue. Moving the stack center to 44 or 125 mm or holding out the bright pin changes starting force by under 0.01 kgf/kg. Changing camera level by 1.5\u00b0 can shift it by about 0.02. The roller and pin obscure the knee axis. No knee moment, unloaded lever torque or friction is included.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 46.033 s (01-frame-46.033s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 46.433 s (02-frame-46.433s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 46.600 s (03-frame-46.600s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 46.767 s (04-frame-46.767s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 46.900 s (05-frame-46.900s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 47.067 s (06-frame-47.067s.jpg)",
+      "https://www.youtube.com/watch?v=ujEiNBSMLB4 @ 47.267 s (07-frame-47.267s.jpg)"
+    ],
+    "model_source": {
+      "source": "Reconstruction from the GCEC340 manual (https://bodysolid.com/content/manuals/GCEC340.pdf#page=3) and operation in https://www.youtube.com/watch?v=ujEiNBSMLB4",
+      "center_m": [
+        0.22818808257579803,
+        -0.25330986827611923,
+        -0.30649998784065247
+      ],
+      "px_per_m": 662.5706741595005,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "0eada06c97aa94fb2d9c32b81c64381ba2a6819735af4f676d68960c33ed7f31",
+          "world_geometry_sha256": "5b0ef23970975fdf21f52c61bbc87c35af2f984bb9f888f19735ee8ba7f21b11"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "350a68e381e80abaa7fed34189d21377ce50dd4a72b424faaebaeff00ea8b358",
+          "world_geometry_sha256": "48f5effcd71488b4b73434190f83bb37d94d0b555cbb0a581b0a1a85e1160ee2"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "c054fd70769383ea55079cf9c02fe43b744fb4225ac98892fef0eb78162946c0",
+          "world_geometry_sha256": "059133f41d30f19a8ae98a5330f19c35ed7b5dc8bf706b541aa05281d24f75ec"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "9f756bfa1078279d311126d5bf7db53bca0f2a06c12f38a4117c43fc9a12e5a1",
+          "world_geometry_sha256": "5fb875318f17da3570e3834d7fc51782d368f687cb4ff929ddf3247c25c9da99"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "c0487eca6e40337084de70ea61ea77a0b8528bacab6f989eff32b3813138acae",
+          "world_geometry_sha256": "cd94886868f3d89f1ef4a7899f1030dacdd9a04314782a598b89014282fa7a9a"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "b4b9bbbf20415b50dfcadb55b17620c1af74f82cb4b0f01eaaa383eee23eadb0",
+          "world_geometry_sha256": "1c6f24eb3d1634e2609d42042cb36a434585ca14a9a4dd53541820f93a872a30"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "c487b3d9002fbe94deef0205b65fbd6b0c9cca0e999fb626f417b651a6441b91",
+          "world_geometry_sha256": "6c87b55f981c23b25bc1db9422173598afcb13e848deabee012c65dc64cd9c31"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "grip": [
+            -0.065116,
+            -0.383373,
+            -0.609821
+          ],
+          "plates": [
+            -0.092121,
+            -0.357701,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.193785,
+            -0.337139,
+            -0.609821
+          ],
+          "plates": [
+            -0.210235,
+            -0.303706,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.285098,
+            -0.26445,
+            -0.609821
+          ],
+          "plates": [
+            -0.290887,
+            -0.227642,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.349637,
+            -0.170203,
+            -0.609821
+          ],
+          "plates": [
+            -0.344481,
+            -0.133301,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.379443,
+            -0.085077,
+            -0.609821
+          ],
+          "plates": [
+            -0.365924,
+            -0.050355,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.388828,
+            0.005262,
+            -0.609821
+          ],
+          "plates": [
+            -0.367624,
+            0.035901,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "grip": [
+            -0.387142,
+            0.036548,
+            -0.609821
+          ],
+          "plates": [
+            -0.36354,
+            0.06538,
+            0.079758
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.092121,
+            -0.357701,
+            0.079758
+          ],
+          "grip": [
+            -0.065116,
+            -0.383373,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.210235,
+            -0.303706,
+            0.079758
+          ],
+          "grip": [
+            -0.193785,
+            -0.337139,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.290887,
+            -0.227642,
+            0.079758
+          ],
+          "grip": [
+            -0.285098,
+            -0.26445,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.344481,
+            -0.133301,
+            0.079758
+          ],
+          "grip": [
+            -0.349637,
+            -0.170203,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.365924,
+            -0.050355,
+            0.079758
+          ],
+          "grip": [
+            -0.379443,
+            -0.085077,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.367624,
+            0.035901,
+            0.079758
+          ],
+          "grip": [
+            -0.388828,
+            0.005262,
+            -0.609821
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.36354,
+            0.06538,
+            0.079758
+          ],
+          "grip": [
+            -0.387142,
+            0.036548,
+            -0.609821
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Two settings on the same machine. Reproject [x,y,z,1] into the 640 \u00d7 480 video, divide by depth and add the registration offset. For the adjustment knob, multiply the XY coordinates of the roller by the signed factor. For the pad cap use the listed depth with the roller XY.",
+        "projection": [
+          [
+            220.715665,
+            -1.0589216,
+            -74.4578677,
+            285.3291527
+          ],
+          [
+            3.105847,
+            -221.6441315,
+            -17.0514895,
+            253.1009537
+          ],
+          [
+            -0.0151483,
+            -0.018225,
+            -0.1671879,
+            1.0
+          ]
+        ],
+        "registration_px": [
+          0.59,
+          -0.13
+        ],
+        "cap_z_m": -0.812821,
+        "knob_z_m": -0.188576,
+        "knob_factor": -0.2585126,
+        "marks_px": [
+          {
+            "plates": [
+              262.57,
+              333.13
+            ],
+            "knob": [
+              296.0,
+              227.0
+            ]
+          },
+          {
+            "plates": [
+              234.65,
+              320.68
+            ],
+            "knob": [
+              303.0,
+              229.0
+            ]
+          },
+          {
+            "plates": [
+              217.59,
+              303.34
+            ],
+            "knob": [
+              307.5,
+              232.0
+            ]
+          },
+          {
+            "plates": [
+              206.46,
+              283.25
+            ],
+            "knob": [
+              311.0,
+              237.0
+            ],
+            "cap": [
+              235.0,
+              263.5
+            ]
+          },
+          {
+            "plates": [
+              202.37,
+              265.54
+            ],
+            "knob": [
+              313.0,
+              241.0
+            ],
+            "cap": [
+              230.0,
+              249.5
+            ]
+          },
+          {
+            "plates": [
+              200.85,
+              245.88
+            ],
+            "knob": [
+              313.0,
+              247.0
+            ],
+            "cap": [
+              228.5,
+              231.5
+            ]
+          },
+          {
+            "plates": [
+              201.33,
+              239.59
+            ],
+            "knob": [
+              312.0,
+              250.0
+            ],
+            "cap": [
+              228.5,
+              224.5
+            ]
+          }
+        ]
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          287.77259521834236,
+          569.1665025225649
+        ],
+        "grip": [
+          305.6653162740197,
+          586.1760168695876
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          209.51372261066712,
+          533.3909989713227
+        ],
+        "grip": [
+          220.41301020059092,
+          555.5427243204973
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          156.0760725983551,
+          482.99322321205443
+        ],
+        "grip": [
+          159.91169423106442,
+          507.38112458651733
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          120.56625988745077,
+          420.48564324117297
+        ],
+        "grip": [
+          117.15004549148443,
+          444.9358262590069
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          106.35875692144862,
+          365.52805610233906
+        ],
+        "grip": [
+          97.4014639774864,
+          388.5338350505052
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          105.2323867753775,
+          308.37736003203713
+        ],
+        "grip": [
+          91.18323820049949,
+          328.6778629176101
+        ]
+      },
+      {
+        "pivot": [
+          348.8092682925897,
+          332.1643098050374
+        ],
+        "plates": [
+          107.93832540864491,
+          288.84543912848926
+        ],
+        "grip": [
+          92.30033235713239,
+          307.94867680585594
+        ]
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.236897803986,
+      1.40857025275,
+      -0.434536633261,
+      -0.276052691467
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.001937
+  }
+}

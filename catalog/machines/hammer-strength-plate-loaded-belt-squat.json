@@ -2,129 +2,5966 @@
   "name": "Hammer Strength Plate-Loaded Belt Squat",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 81.6466266,
-  "source": "Hammer Strength side-view demonstration and attachment close-up, https://www.youtube.com/watch?v=z4EPh7rwzfY (19\u201320 s and 27.20\u201328.35 s). Life Fitness NZ workarm and pivot detail, https://www.youtube.com/watch?v=9VkyyiEuJkc (32.35 s). Anchor 3, approximately 180 lb distributed equally across the two moving loading stations, total force along the waist-belt chain shared by the lifter\u2019s legs. The near shin partly obscures the anchor and pull line.",
+  "plate_basis": "total",
+  "loading_stations": [
+    "Front",
+    "Rear"
+  ],
+  "source": "Hammer Strength PL-BSQ (https://www.youtube.com/watch?v=z4EPh7rwzfY), anchor 3. Use total added plate mass across both sides. The reference has four 45 lb discs, one per moving horn. Force is total tension in the chain at the waist. The empty machine, friction and optional bands are excluded.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "The waist belt tensions a chain clipped directly to the workarm. The close-up at 20 s of z4EPh7rwzfY shows the hook in the second hole from the free end (anchor 3, counting from the pivot). The chain lifts the black cross-connected workarm and both fore-aft loading stations about one fixed transverse axle. The upper rear mounting center is identified by following the bare workarm to its axle in Life Fitness NZ 9VkyyiEuJkc at 32.35 s. The upper and lower 45 lb plates on the rear frame are storage and remain stationary. The loading close-up at 19 s shows the long and short horns loaded on both sides. The two points mark the near-side hub centers at those stations, with one 45 lb plate per horn assumed from the visible thickness. The curve uses the combined plate mass shared equally between stations. All chain tension reaches the same bilateral waist belt. The lower legs partly cover the clip in the side view, so the anchor center is located using the neighboring holes and the setup close-up. The pull line follows the projected belt-to-anchor span, estimated where the shin blocks the taut segment and where unloaded links hang alongside it. Tilting the estimated pull directions by 10 degrees either way changes sampled belt tension by up to 3.2 kgf at 180 lb and can erase the slight start-to-finish increase. Mild side-view perspective and an unmeasured lateral chain component limit precision.",
-    "secondary_plate_fraction": 0.5,
-    "inputs": [
-      "https://www.youtube.com/watch?v=z4EPh7rwzfY#t=27.20s (z4EPh7rwzfY-27.20.jpg)",
-      "https://www.youtube.com/watch?v=z4EPh7rwzfY#t=27.76s (z4EPh7rwzfY-27.76.jpg)",
-      "https://www.youtube.com/watch?v=z4EPh7rwzfY#t=27.90s (z4EPh7rwzfY-27.90.jpg)",
-      "https://www.youtube.com/watch?v=z4EPh7rwzfY#t=28.02s (z4EPh7rwzfY-28.02.jpg)",
-      "https://www.youtube.com/watch?v=z4EPh7rwzfY#t=28.35s (z4EPh7rwzfY-28.35.jpg)"
+    "evidence": "One central arm carries both pairs of plate sleeves. Each moving hub sits just outside its collar. The two higher and lower stacks on the rear posts are stationary. The shaft runs between the bolts on the rear bearing flange. A bare-arm view at 32.36 s (https://www.youtube.com/watch?v=9VkyyiEuJkc) and the parked loaded arm at 38.70 s show all four holes. The hook at 19.8\u201320.4 s is in the second hole from the free end, anchor 3 counting from the shaft. Its radius is 1.586 m. The front and rear plate centres travel on radii of 1.010 and 0.706 m.\nThe lift runs from the low reversal at 26.735 s to the held top at 28.320 s, turning 15.62\u00b0. The preceding repetition ended within 0.6\u00b0 of both limits. These are demonstrated positions. Reprojection gives 1.23 px RMS over 254 marks on the selected lift and 1.34 px across 737 marks including adjacent positions. The median rim residual is 0.75 px at both working stations. Reconstructing the hub faces at their respective depths gives 272 and 191 mm of rise against 268 and 187 mm from the fitted lever. The two parked views give 2.05 px RMS and the three manual projections give 1.56 px RMS.\nThe waist chain is treated as a taut 349 mm span to the belt ring, ignoring slack links hanging from the carabiner. The shin obscures the ring at the bottom. A smooth direction fitted to 19 visible edge marks across both repetitions gives 3.91 px RMS and changes from about 23\u00b0 away from the axle to 13\u00b0 towards it, measured from vertical. The rear view at 30.24 s supports a central pull. Any lateral component remains unknown. Tilting the line by another 10\u00b0 each way changes the start by up to 3% and finish by up to 7%. Integrated chain work matches the mean fitted rise of 228 mm to within 1 mm.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 26.735 s (01-frame-26.735s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 26.944 s (02-frame-26.944s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.110 s (03-frame-27.110s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.277 s (04-frame-27.277s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.444 s (05-frame-27.444s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.694 s (06-frame-27.694s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.778 s (07-frame-27.778s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.861 s (08-frame-27.861s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 27.945 s (09-frame-27.945s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 28.028 s (10-frame-28.028s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 28.111 s (11-frame-28.111s.jpg)",
+      "https://www.youtube.com/watch?v=z4EPh7rwzfY @ 28.320 s (12-frame-28.320s.jpg)"
     ],
+    "model_source": {
+      "source": "Hammer Strength PL-BSQ. The moving assembly follows the manufacturer\u2019s drawing on pp. 12 and 41 (https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf), the four attachment points in the unoccupied view (https://www.youtube.com/watch?v=9VkyyiEuJkc at 32.36 s) and the loaded demonstration (https://www.youtube.com/watch?v=z4EPh7rwzfY). The straight link follows the effective tension line between the hook and belt. The fixed platform and storage posts are omitted.",
+      "center_m": [
+        -0.8524689571931958,
+        -0.15514275431632996,
+        0.0
+      ],
+      "px_per_m": 531.5373343600163,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "eba6aba0e61a14c513887b7289b56d37861ff949c33e6c85cfd1f4d451c55ce9",
+          "world_geometry_sha256": "b51ce21ac1f5f2a69ffa7a6cb156d99ec8dd42c8dcadd24cfc9bf6a8566b22e3"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "04c8700f8b6e02ef154dc661a0142823dfe2c884f065b68a8335d7457faf3b0d",
+          "world_geometry_sha256": "bebe88b630b956f9751365ac0261b1393be08f5e02c65d69354512e67e8f6294"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "4332b13fdfd09c85492a4cef0b667aed89d6736b470c537e009482b4ca5d8de1",
+          "world_geometry_sha256": "c89f5876e688df8fb35d55460f361b854bff116e3317c434ab4b3fbe396948ee"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "417391b8be198c9cfeaa14174a687e240fcc7263d4cf5c10940d307abb616d18",
+          "world_geometry_sha256": "9a5bd941d6cc0d8e7d0558195323eb4d11bb78275eb2257490735e5433bb31da"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "cfcdcb910c07b5f704677a29da5b4b97c05ece77960ca2542fe62e66bf93f477",
+          "world_geometry_sha256": "5c4a55124863af4b7e95745d718539178576cf0bfb5f22934ff1de6fa928394c"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "d8be8f5e09c2f8bbcef6b48a905d0937a518cfcc68f739739ae885f3aa6600ea",
+          "world_geometry_sha256": "1ea2af6f9720ef09e0ec47264144d261f77247e5a427b9d786f4c8ac1aefa0a3"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "baad10d12dc947aa6dc34821dca57170d8c400441d14a3d61ac67dfacc506e09",
+          "world_geometry_sha256": "b2810971830fae49907c8ca787b9a02afeb67f7b43c2c136f7d34e4688b69c5f"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "41b94d4bf63a5fb028f558438c1c3cae8f01b6ddb1a4ca7e12af46da00768694",
+          "world_geometry_sha256": "1ddb011cdf3a480962c3b12b0b762e48ed17908375c9fee5a2b006fd1f4c300f"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "51b1ecf0d8572e1530680ee6c35f705d91fb9e3cf02ff98caa99150c8c765b23",
+          "world_geometry_sha256": "7e4621e4bb8e9536a51d8f2dc0dba2dd00b95381404f52c26cb824a306fd98af"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "6c21e38fcda8f51cf9d7ae39f3e2b6a5f89ea465c47a514d3f6549a251e8935e",
+          "world_geometry_sha256": "d9b9eba63d0f39d906905c768674d0301cc4e670038e3e789ac8c7b312f9ff53"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "d478586ea80b46838eb39e1a61eb8318ea15396d759a7b04160fd2ead7efb0bb",
+          "world_geometry_sha256": "3489dd61c245045271ea22167f31b2b8989304f51d4c434ac045a07c9e945368"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "864c062d007cceac000acb09c57a7c3e587251d05d92d950e7eb75aedc755a76",
+          "world_geometry_sha256": "d2cd8233db247345ccd8d4657c74ee745efd865b60811b8becf2977da331b066"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9464663,
+            -0.3537114,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6622267,
+            -0.2441514,
+            0.2781824
+          ],
+          "grip": [
+            -1.4997146,
+            -0.5155675,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6356291,
+            -0.1945332,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9556851,
+            -0.327988,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6685868,
+            -0.2261544,
+            0.2781824
+          ],
+          "grip": [
+            -1.513108,
+            -0.4748241,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6362979,
+            -0.1486952,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9638694,
+            -0.303094,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6742268,
+            -0.2087399,
+            0.2781824
+          ],
+          "grip": [
+            -1.5249127,
+            -0.4354252,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6344855,
+            -0.1044727,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9709412,
+            -0.2796128,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.679094,
+            -0.1923158,
+            0.2781824
+          ],
+          "grip": [
+            -1.5350308,
+            -0.3982891,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6304761,
+            -0.0629893,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9766932,
+            -0.2588062,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6830476,
+            -0.177764,
+            0.2781824
+          ],
+          "grip": [
+            -1.5431893,
+            -0.3654044,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6249968,
+            -0.0265191,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9865249,
+            -0.2183548,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6897903,
+            -0.1494772,
+            0.2781824
+          ],
+          "grip": [
+            -1.5569312,
+            -0.3015276,
+            0.0
+          ],
+          "pull_toward": [
+            -1.6089791,
+            0.043185,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9902564,
+            -0.2007547,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6923424,
+            -0.1371715,
+            0.2781824
+          ],
+          "grip": [
+            -1.5620532,
+            -0.273758,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5997381,
+            0.072819,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.994331,
+            -0.1794881,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.695123,
+            -0.1223035,
+            0.2781824
+          ],
+          "grip": [
+            -1.567561,
+            -0.2402214,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5866988,
+            0.1078727,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9979267,
+            -0.1582799,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.697569,
+            -0.1074779,
+            0.2781824
+          ],
+          "grip": [
+            -1.5723196,
+            -0.2067964,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5716414,
+            0.1418227,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0013754,
+            -0.1347499,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.6999053,
+            -0.0910309,
+            0.2781824
+          ],
+          "grip": [
+            -1.5767511,
+            -0.1697346,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5525427,
+            0.1780436,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0040362,
+            -0.1132317,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.7016975,
+            -0.0759916,
+            0.2781824
+          ],
+          "grip": [
+            -1.5800301,
+            -0.1358622,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5329102,
+            0.2095586,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0067469,
+            -0.0858534,
+            0.4052317
+          ],
+          "secondary_plates": [
+            -0.7035063,
+            -0.0568587,
+            0.2781824
+          ],
+          "grip": [
+            -1.5831434,
+            -0.0927933,
+            0.0
+          ],
+          "pull_toward": [
+            -1.5050561,
+            0.2469686,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9464663,
+            -0.3537114,
+            0.4052317
+          ],
+          "grip": [
+            -1.4997146,
+            -0.5155675,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6622267,
+            -0.2441514,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6356291,
+            -0.1945332,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9556851,
+            -0.327988,
+            0.4052317
+          ],
+          "grip": [
+            -1.513108,
+            -0.4748241,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6685868,
+            -0.2261544,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6362979,
+            -0.1486952,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9638694,
+            -0.303094,
+            0.4052317
+          ],
+          "grip": [
+            -1.5249127,
+            -0.4354252,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6742268,
+            -0.2087399,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6344855,
+            -0.1044727,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9709412,
+            -0.2796128,
+            0.4052317
+          ],
+          "grip": [
+            -1.5350308,
+            -0.3982891,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.679094,
+            -0.1923158,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6304761,
+            -0.0629893,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9766932,
+            -0.2588062,
+            0.4052317
+          ],
+          "grip": [
+            -1.5431893,
+            -0.3654044,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6830476,
+            -0.177764,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6249968,
+            -0.0265191,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9865249,
+            -0.2183548,
+            0.4052317
+          ],
+          "grip": [
+            -1.5569312,
+            -0.3015276,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6897903,
+            -0.1494772,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.6089791,
+            0.043185,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9902564,
+            -0.2007547,
+            0.4052317
+          ],
+          "grip": [
+            -1.5620532,
+            -0.273758,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6923424,
+            -0.1371715,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5997381,
+            0.072819,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.994331,
+            -0.1794881,
+            0.4052317
+          ],
+          "grip": [
+            -1.567561,
+            -0.2402214,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.695123,
+            -0.1223035,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5866988,
+            0.1078727,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.9979267,
+            -0.1582799,
+            0.4052317
+          ],
+          "grip": [
+            -1.5723196,
+            -0.2067964,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.697569,
+            -0.1074779,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5716414,
+            0.1418227,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0013754,
+            -0.1347499,
+            0.4052317
+          ],
+          "grip": [
+            -1.5767511,
+            -0.1697346,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.6999053,
+            -0.0910309,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5525427,
+            0.1780436,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0040362,
+            -0.1132317,
+            0.4052317
+          ],
+          "grip": [
+            -1.5800301,
+            -0.1358622,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.7016975,
+            -0.0759916,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5329102,
+            0.2095586,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -1.0067469,
+            -0.0858534,
+            0.4052317
+          ],
+          "grip": [
+            -1.5831434,
+            -0.0927933,
+            0.0
+          ],
+          "secondary_plates": [
+            -0.7035063,
+            -0.0568587,
+            0.2781824
+          ],
+          "pull_toward": [
+            -1.5050561,
+            0.2469686,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres about the midpoint of the two bearings, Y up. Rotate the listed points clockwise about Z then project with the corresponding camera and divide by depth. The plate names refer to the middle of one disc per horn and the face names to the exposed hub surfaces. Video frames start at zero at 24000/1001 fps, 1920 \u00d7 1080. The NZ clip is 1280 \u00d7 720 at 25 fps. The drawings use the embedded images at 2998 \u00d7 1302 on p. 12 and 735 \u00d7 375 on p. 41. Ring marks measure the visible edge. Use side \u22121 for the left edge and +1 for the right. The lateral offset from ring centre is estimated jointly. Angle from vertical towards the bearing varies with lever angle along a cubic B\u00e9zier with the four given ordinates and evenly spaced abscissae over the stroke.",
+        "projection": [
+          [
+            [
+              368.688947273,
+              -5.068046949,
+              -159.586346112,
+              1306.267680606
+            ],
+            [
+              3.059554106,
+              -365.645116188,
+              -86.058534853,
+              680.717194776
+            ],
+            [
+              0.006239588,
+              -0.005347903,
+              -0.179375893,
+              1.0
+            ]
+          ],
+          [
+            [
+              368.059633748,
+              -4.999872904,
+              -162.385298048,
+              1310.846606775
+            ],
+            [
+              2.56732986,
+              -366.118372703,
+              -86.195191196,
+              681.425968716
+            ],
+            [
+              0.005023109,
+              -0.005372884,
+              -0.179721699,
+              1.0
+            ]
+          ],
+          [
+            [
+              367.68072219,
+              -4.882028428,
+              -164.261522415,
+              1313.935164315
+            ],
+            [
+              2.332647686,
+              -366.479022695,
+              -86.274900958,
+              682.00008244
+            ],
+            [
+              0.00422568,
+              -0.005405144,
+              -0.179988828,
+              1.0
+            ]
+          ],
+          [
+            [
+              367.395685224,
+              -4.746977098,
+              -165.867982595,
+              1316.514013801
+            ],
+            [
+              2.181218201,
+              -366.82444495,
+              -86.341820327,
+              682.637072902
+            ],
+            [
+              0.003556893,
+              -0.005441724,
+              -0.180246056,
+              1.0
+            ]
+          ],
+          [
+            [
+              367.182988511,
+              -4.613701769,
+              -167.21807492,
+              1318.753243715
+            ],
+            [
+              2.086203887,
+              -367.139883823,
+              -86.395108574,
+              683.438751397
+            ],
+            [
+              0.003005011,
+              -0.005480266,
+              -0.180483243,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.931998932,
+              -4.436838645,
+              -168.940342881,
+              1321.29152183
+            ],
+            [
+              1.98419293,
+              -367.564337188,
+              -86.457483169,
+              684.58132107
+            ],
+            [
+              0.00230896,
+              -0.005537954,
+              -0.180803152,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.861486544,
+              -4.386510152,
+              -169.481459354,
+              1321.937054092
+            ],
+            [
+              1.94954932,
+              -367.706520118,
+              -86.47600309,
+              685.032773282
+            ],
+            [
+              0.002091914,
+              -0.005557904,
+              -0.180907563,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.79390838,
+              -4.340154632,
+              -170.02287429,
+              1322.495759242
+            ],
+            [
+              1.910941942,
+              -367.852206072,
+              -86.495062457,
+              685.470973765
+            ],
+            [
+              0.001874812,
+              -0.005577812,
+              -0.181012487,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.723527034,
+              -4.298386831,
+              -170.569825887,
+              1323.00422144
+            ],
+            [
+              1.866159483,
+              -367.99892124,
+              -86.513584123,
+              685.941522969
+            ],
+            [
+              0.001654212,
+              -0.005597731,
+              -0.181116175,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.641789529,
+              -4.260934263,
+              -171.126501819,
+              1323.48891034
+            ],
+            [
+              1.813141228,
+              -368.141349389,
+              -86.530883141,
+              686.382758815
+            ],
+            [
+              0.001426408,
+              -0.005617065,
+              -0.181215225,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.543635917,
+              -4.228222072,
+              -171.695721161,
+              1323.930231073
+            ],
+            [
+              1.749641577,
+              -368.276431781,
+              -86.547210131,
+              686.768775883
+            ],
+            [
+              0.001188983,
+              -0.005635111,
+              -0.181307546,
+              1.0
+            ]
+          ],
+          [
+            [
+              366.225136862,
+              -4.172125188,
+              -173.161403816,
+              1324.873491703
+            ],
+            [
+              1.534886128,
+              -368.574396667,
+              -86.595277556,
+              687.286880595
+            ],
+            [
+              0.000556872,
+              -0.0056674,
+              -0.181503924,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "axis": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "pivotCap": [
+            0.0,
+            -0.0,
+            0.3402683
+          ],
+          "bearing": [
+            0.0,
+            -0.0,
+            0.2604564
+          ],
+          "U": [
+            0.0276742,
+            0.040639,
+            0.3406201
+          ],
+          "L": [
+            -0.0276742,
+            -0.040639,
+            0.3406201
+          ],
+          "A": [
+            -0.9653685,
+            0.8019472,
+            0.3939772
+          ],
+          "B": [
+            -0.9653685,
+            0.7003472,
+            0.3939772
+          ],
+          "F1": [
+            -1.1109704,
+            0.2904789,
+            0.338346
+          ],
+          "F2": [
+            -0.9966704,
+            0.2904789,
+            0.338346
+          ],
+          "F3": [
+            -0.9204704,
+            0.2904789,
+            0.338346
+          ],
+          "mount": [
+            -0.8696704,
+            0.2904789,
+            0.338346
+          ],
+          "F4": [
+            -0.8188704,
+            0.2904789,
+            0.338346
+          ],
+          "b1": [
+            -0.8796654,
+            -0.6446037,
+            0.3412664
+          ],
+          "b2": [
+            -0.9939654,
+            -0.6446037,
+            0.3412664
+          ],
+          "b3": [
+            -1.2543154,
+            -0.6446037,
+            0.3412664
+          ],
+          "b4": [
+            -1.3686154,
+            -0.6446037,
+            0.3412664
+          ],
+          "hcap": [
+            -0.2153346,
+            0.1163407,
+            0.5550093
+          ],
+          "hface": [
+            -0.2153346,
+            0.1087733,
+            0.4094832
+          ],
+          "hhub": [
+            -0.2153346,
+            0.1075064,
+            0.3851192
+          ],
+          "lcap": [
+            -0.1626331,
+            -0.4045122,
+            0.5550093
+          ],
+          "lface": [
+            -0.1626331,
+            -0.4118426,
+            0.4140383
+          ],
+          "lhub": [
+            -0.1626331,
+            -0.4131096,
+            0.3896743
+          ],
+          "pivotCapFar": [
+            0.0,
+            -0.0,
+            -0.3402683
+          ],
+          "bearingFar": [
+            0.0,
+            -0.0,
+            -0.2604564
+          ],
+          "UFar": [
+            0.0276742,
+            0.040639,
+            -0.3406201
+          ],
+          "LFar": [
+            -0.0276742,
+            -0.040639,
+            -0.3406201
+          ],
+          "AFar": [
+            -0.9653685,
+            0.8019472,
+            -0.3928031
+          ],
+          "BFar": [
+            -0.9653685,
+            0.7003472,
+            -0.3928031
+          ],
+          "F1Far": [
+            -1.1109704,
+            0.2904789,
+            -0.338346
+          ],
+          "F2Far": [
+            -0.9966704,
+            0.2904789,
+            -0.338346
+          ],
+          "F3Far": [
+            -0.9204704,
+            0.2904789,
+            -0.338346
+          ],
+          "mountFar": [
+            -0.8696704,
+            0.2904789,
+            -0.338346
+          ],
+          "F4Far": [
+            -0.8188704,
+            0.2904789,
+            -0.338346
+          ],
+          "b1Far": [
+            -0.8796654,
+            -0.6446037,
+            -0.3412664
+          ],
+          "b2Far": [
+            -0.9939654,
+            -0.6446037,
+            -0.3412664
+          ],
+          "b3Far": [
+            -1.2543154,
+            -0.6446037,
+            -0.3412664
+          ],
+          "b4Far": [
+            -1.3686154,
+            -0.6446037,
+            -0.3412664
+          ],
+          "hcapFar": [
+            -0.2153346,
+            0.1163407,
+            -0.5550093
+          ],
+          "hfaceFar": [
+            -0.2153346,
+            0.1087733,
+            -0.4094832
+          ],
+          "hhubFar": [
+            -0.2153346,
+            0.1075064,
+            -0.3851192
+          ],
+          "lcapFar": [
+            -0.1626331,
+            -0.4045122,
+            -0.5550093
+          ],
+          "lfaceFar": [
+            -0.1626331,
+            -0.4118426,
+            -0.4140383
+          ],
+          "lhubFar": [
+            -0.1626331,
+            -0.4131096,
+            -0.3896743
+          ],
+          "hold": [
+            -1.2359194,
+            -0.0619495,
+            0.0634474
+          ],
+          "a1": [
+            -1.3585686,
+            -0.2665126,
+            0.0
+          ],
+          "a2": [
+            -1.4608534,
+            -0.2670029,
+            0.0
+          ],
+          "a3": [
+            -1.5631382,
+            -0.2674932,
+            0.0
+          ],
+          "a4": [
+            -1.665423,
+            -0.2679835,
+            0.0
+          ],
+          "tip": [
+            -0.9910533,
+            -0.196783,
+            0.7875577
+          ],
+          "collar": [
+            -0.9910533,
+            -0.196783,
+            0.3808677
+          ],
+          "face": [
+            -0.9910533,
+            -0.196783,
+            0.4295957
+          ],
+          "plates": [
+            -0.9910533,
+            -0.196783,
+            0.4052317
+          ],
+          "end": [
+            -0.9910533,
+            -0.196783,
+            0.7672377
+          ],
+          "rearTip": [
+            -0.6928868,
+            -0.1343946,
+            0.3840059
+          ],
+          "rearCollar": [
+            -0.6928868,
+            -0.1343946,
+            0.2538184
+          ],
+          "rearFace": [
+            -0.6928868,
+            -0.1343946,
+            0.3025464
+          ],
+          "rearPlates": [
+            -0.6928868,
+            -0.1343946,
+            0.2781824
+          ],
+          "rearEnd": [
+            -0.6928868,
+            -0.1343946,
+            0.3636859
+          ],
+          "holdFar": [
+            -1.2359194,
+            -0.0619495,
+            -0.0634474
+          ],
+          "tipFar": [
+            -0.9910533,
+            -0.196783,
+            -0.7875577
+          ],
+          "collarFar": [
+            -0.9910533,
+            -0.196783,
+            -0.3808677
+          ],
+          "faceFar": [
+            -0.9910533,
+            -0.196783,
+            -0.4295957
+          ],
+          "platesFar": [
+            -0.9910533,
+            -0.196783,
+            -0.4052317
+          ],
+          "endFar": [
+            -0.9910533,
+            -0.196783,
+            -0.7672377
+          ],
+          "rearTipFar": [
+            -0.6928868,
+            -0.1343946,
+            -0.3840059
+          ],
+          "rearCollarFar": [
+            -0.6928868,
+            -0.1343946,
+            -0.2538184
+          ],
+          "rearFaceFar": [
+            -0.6928868,
+            -0.1343946,
+            -0.3025464
+          ],
+          "rearPlatesFar": [
+            -0.6928868,
+            -0.1343946,
+            -0.2781824
+          ],
+          "rearEndFar": [
+            -0.6928868,
+            -0.1343946,
+            -0.3636859
+          ],
+          "a1Front": [
+            -1.3585686,
+            -0.2665126,
+            0.00635
+          ],
+          "a2Front": [
+            -1.4608534,
+            -0.2670029,
+            0.00635
+          ],
+          "a3Front": [
+            -1.5631382,
+            -0.2674932,
+            0.00635
+          ],
+          "a4Front": [
+            -1.665423,
+            -0.2679835,
+            0.00635
+          ]
+        },
+        "rotating": [
+          "hold",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "tip",
+          "collar",
+          "face",
+          "plates",
+          "end",
+          "rearTip",
+          "rearCollar",
+          "rearFace",
+          "rearPlates",
+          "rearEnd",
+          "holdFar",
+          "tipFar",
+          "collarFar",
+          "faceFar",
+          "platesFar",
+          "endFar",
+          "rearTipFar",
+          "rearCollarFar",
+          "rearFaceFar",
+          "rearPlatesFar",
+          "rearEndFar",
+          "a1Front",
+          "a2Front",
+          "a3Front",
+          "a4Front"
+        ],
+        "clockwise_deg": [
+          -9.26107,
+          -7.711505,
+          -6.225495,
+          -4.834858,
+          -3.610722,
+          -1.24994,
+          -0.229712,
+          0.998194,
+          2.218009,
+          3.566588,
+          4.796116,
+          6.356266
+        ],
+        "marks_px": [
+          {
+            "F1": [
+              903.5575,
+              582.4193
+            ],
+            "F2": [
+              947.5569,
+              582.1517
+            ],
+            "F3": [
+              977.2429,
+              582.3741
+            ],
+            "F4": [
+              1016.6687,
+              582.4958
+            ],
+            "mount": [
+              996.9232,
+              581.7028
+            ],
+            "A": [
+              960.7416,
+              380.9642
+            ],
+            "B": [
+              960.3155,
+              421.3039
+            ],
+            "b1": [
+              995.1493,
+              943.7714
+            ],
+            "b2": [
+              949.7826,
+              944.1533
+            ],
+            "b3": [
+              849.3015,
+              945.2333
+            ],
+            "b4": [
+              803.7753,
+              944.9687
+            ],
+            "U": [
+              1343.8177,
+              678.5979
+            ],
+            "L": [
+              1323.1434,
+              710.4753
+            ],
+            "hface": [
+              1255.7125,
+              653.785
+            ],
+            "hcap": [
+              1266.845,
+              656.8656
+            ],
+            "lface": [
+              1276.3775,
+              858.5939
+            ],
+            "lcap": [
+              1286.435,
+              865.922
+            ],
+            "face": [
+              969.1906,
+              839.4326
+            ],
+            "tip": [
+              976.407,
+              862.9692
+            ],
+            "rearFace": [
+              1073.5259,
+              785.9089
+            ],
+            "rearTip": [
+              1079.7774,
+              789.2371
+            ]
+          },
+          {
+            "F1": [
+              907.338,
+              582.6598
+            ],
+            "F2": [
+              951.239,
+              582.3714
+            ],
+            "F3": [
+              980.8456,
+              582.7558
+            ],
+            "F4": [
+              1020.221,
+              582.9493
+            ],
+            "mount": [
+              1000.5398,
+              582.0923
+            ],
+            "A": [
+              964.0895,
+              381.3918
+            ],
+            "B": [
+              963.7052,
+              421.5364
+            ],
+            "b1": [
+              998.2305,
+              944.3886
+            ],
+            "b2": [
+              953.3255,
+              944.7023
+            ],
+            "b3": [
+              852.6856,
+              945.6364
+            ],
+            "b4": [
+              807.115,
+              945.2716
+            ],
+            "U": [
+              1348.0236,
+              679.3476
+            ],
+            "L": [
+              1327.2012,
+              711.4437
+            ],
+            "hface": [
+              1259.4606,
+              654.5067
+            ],
+            "hcap": [
+              1270.5202,
+              657.6172
+            ],
+            "lface": [
+              1280.1883,
+              859.5016
+            ],
+            "lcap": [
+              1290.19,
+              866.7889
+            ],
+            "face": [
+              969.0948,
+              829.9247
+            ],
+            "tip": [
+              975.3872,
+              853.3955
+            ],
+            "rearFace": [
+              1075.0504,
+              779.7753
+            ],
+            "rearTip": [
+              1081.1922,
+              782.9866
+            ]
+          },
+          {
+            "F1": [
+              910.0054,
+              582.9
+            ],
+            "F2": [
+              953.9227,
+              582.692
+            ],
+            "F3": [
+              983.4462,
+              583.1111
+            ],
+            "F4": [
+              1022.809,
+              583.3162
+            ],
+            "mount": [
+              1003.139,
+              582.4133
+            ],
+            "A": [
+              966.6872,
+              381.7548
+            ],
+            "B": [
+              966.3281,
+              421.7086
+            ],
+            "b1": [
+              999.2948,
+              944.7306
+            ],
+            "b2": [
+              955.3763,
+              944.9005
+            ],
+            "b3": [
+              854.837,
+              945.8074
+            ],
+            "b4": [
+              809.5099,
+              945.2736
+            ],
+            "U": [
+              1350.8232,
+              679.8978
+            ],
+            "L": [
+              1329.9606,
+              711.9215
+            ],
+            "hface": [
+              1261.9948,
+              654.9259
+            ],
+            "hcap": [
+              1273.0167,
+              658.1281
+            ],
+            "lface": [
+              1282.5631,
+              860.4218
+            ],
+            "lcap": [
+              1292.5219,
+              867.7452
+            ],
+            "face": [
+              967.5435,
+              819.9302
+            ],
+            "tip": [
+              972.8625,
+              843.304
+            ],
+            "rearFace": [
+              1075.1733,
+              773.09
+            ],
+            "rearTip": [
+              1081.1982,
+              776.4137
+            ]
+          },
+          {
+            "F1": [
+              912.0148,
+              583.3607
+            ],
+            "F2": [
+              955.9698,
+              583.1329
+            ],
+            "F3": [
+              985.4806,
+              583.4484
+            ],
+            "F4": [
+              1024.8393,
+              583.7076
+            ],
+            "mount": [
+              1005.1639,
+              582.7572
+            ],
+            "A": [
+              968.9516,
+              382.1889
+            ],
+            "B": [
+              968.5115,
+              422.0433
+            ],
+            "b1": [
+              1000.5636,
+              945.3818
+            ],
+            "b2": [
+              956.9822,
+              945.3739
+            ],
+            "b3": [
+              856.7077,
+              945.905
+            ],
+            "b4": [
+              811.0536,
+              945.4211
+            ],
+            "U": [
+              1353.1922,
+              680.4333
+            ],
+            "L": [
+              1332.1334,
+              712.4496
+            ],
+            "hface": [
+              1264.112,
+              655.4801
+            ],
+            "hcap": [
+              1275.0412,
+              658.662
+            ],
+            "lface": [
+              1284.4784,
+              861.3172
+            ],
+            "lcap": [
+              1294.4397,
+              868.683
+            ],
+            "face": [
+              966.3195,
+              811.2544
+            ],
+            "tip": [
+              970.8851,
+              834.5611
+            ],
+            "rearFace": [
+              1075.2608,
+              767.3365
+            ],
+            "rearTip": [
+              1081.2523,
+              770.7577
+            ]
+          },
+          {
+            "F1": [
+              913.9009,
+              583.9583
+            ],
+            "F2": [
+              957.9232,
+              583.7753
+            ],
+            "F3": [
+              987.2103,
+              584.2267
+            ],
+            "F4": [
+              1026.6037,
+              584.3748
+            ],
+            "mount": [
+              1006.9401,
+              583.5194
+            ],
+            "A": [
+              970.9503,
+              382.8676
+            ],
+            "B": [
+              970.3855,
+              422.5404
+            ],
+            "b1": [
+              1001.8835,
+              946.1463
+            ],
+            "b2": [
+              958.09,
+              946.3009
+            ],
+            "b3": [
+              858.054,
+              946.4552
+            ],
+            "b4": [
+              812.2087,
+              946.0647
+            ],
+            "U": [
+              1355.3889,
+              681.4784
+            ],
+            "L": [
+              1334.1722,
+              713.5056
+            ],
+            "hface": [
+              1266.0756,
+              656.2475
+            ],
+            "hcap": [
+              1277.044,
+              659.4837
+            ],
+            "lface": [
+              1286.2375,
+              862.3495
+            ],
+            "lcap": [
+              1296.1626,
+              869.7074
+            ],
+            "face": [
+              965.3922,
+              803.6333
+            ],
+            "tip": [
+              969.4151,
+              826.8582
+            ],
+            "rearFace": [
+              1075.3135,
+              762.2821
+            ],
+            "rearTip": [
+              1081.1194,
+              765.764
+            ]
+          },
+          {
+            "F1": [
+              915.855,
+              584.9158
+            ],
+            "F2": [
+              959.8742,
+              584.68
+            ],
+            "F3": [
+              989.1515,
+              585.1002
+            ],
+            "F4": [
+              1028.5378,
+              585.2607
+            ],
+            "mount": [
+              1008.8902,
+              584.3767
+            ],
+            "A": [
+              973.0187,
+              383.7343
+            ],
+            "B": [
+              972.4237,
+              423.1258
+            ],
+            "b1": [
+              1003.401,
+              947.3077
+            ],
+            "b2": [
+              959.8046,
+              947.2808
+            ],
+            "b3": [
+              859.4237,
+              947.3826
+            ],
+            "b4": [
+              813.8092,
+              946.8948
+            ],
+            "U": [
+              1357.3504,
+              682.607
+            ],
+            "L": [
+              1336.1606,
+              714.5549
+            ],
+            "hface": [
+              1267.892,
+              657.3159
+            ],
+            "hcap": [
+              1278.8124,
+              660.5126
+            ],
+            "lface": [
+              1287.9857,
+              863.6249
+            ],
+            "lcap": [
+              1297.856,
+              870.973
+            ],
+            "face": [
+              963.1033,
+              787.935
+            ],
+            "tip": [
+              966.356,
+              810.8178
+            ],
+            "rearFace": [
+              1074.4417,
+              751.8706
+            ],
+            "rearTip": [
+              1080.0734,
+              755.5062
+            ]
+          },
+          {
+            "F1": [
+              916.4003,
+              585.2703
+            ],
+            "F2": [
+              960.3374,
+              585.0603
+            ],
+            "F3": [
+              989.5246,
+              585.4946
+            ],
+            "F4": [
+              1028.8966,
+              585.6077
+            ],
+            "mount": [
+              1009.2369,
+              584.7492
+            ],
+            "A": [
+              973.518,
+              384.0905
+            ],
+            "B": [
+              972.8813,
+              423.5954
+            ],
+            "b1": [
+              1003.5908,
+              947.7444
+            ],
+            "b2": [
+              960.111,
+              947.6533
+            ],
+            "b3": [
+              859.6644,
+              947.7743
+            ],
+            "b4": [
+              814.0539,
+              947.2318
+            ],
+            "U": [
+              1358.0445,
+              683.207
+            ],
+            "L": [
+              1336.7336,
+              715.0512
+            ],
+            "hface": [
+              1268.3762,
+              657.8522
+            ],
+            "hcap": [
+              1279.2768,
+              661.0544
+            ],
+            "lface": [
+              1288.3855,
+              864.2547
+            ],
+            "lcap": [
+              1298.2139,
+              871.6518
+            ],
+            "face": [
+              961.8546,
+              781.0992
+            ],
+            "tip": [
+              964.6843,
+              803.8658
+            ],
+            "rearFace": [
+              1073.8569,
+              747.4426
+            ],
+            "rearTip": [
+              1079.4453,
+              751.1548
+            ]
+          },
+          {
+            "F1": [
+              916.5523,
+              585.541
+            ],
+            "F2": [
+              960.6009,
+              585.3978
+            ],
+            "F3": [
+              989.8443,
+              585.8932
+            ],
+            "F4": [
+              1029.2282,
+              585.9912
+            ],
+            "mount": [
+              1009.5635,
+              585.1645
+            ],
+            "A": [
+              973.8085,
+              384.3834
+            ],
+            "B": [
+              973.0753,
+              423.813
+            ],
+            "b1": [
+              1003.8083,
+              948.1557
+            ],
+            "b2": [
+              960.2743,
+              947.9555
+            ],
+            "b3": [
+              859.7845,
+              947.9636
+            ],
+            "b4": [
+              814.3826,
+              947.6482
+            ],
+            "U": [
+              1358.4164,
+              683.5489
+            ],
+            "L": [
+              1337.1649,
+              715.4416
+            ],
+            "hface": [
+              1268.7353,
+              658.2113
+            ],
+            "hcap": [
+              1279.6456,
+              661.378
+            ],
+            "lface": [
+              1288.792,
+              864.6275
+            ],
+            "lcap": [
+              1298.6327,
+              872.0703
+            ],
+            "face": [
+              960.6352,
+              773.3079
+            ],
+            "tip": [
+              963.0891,
+              795.7846
+            ],
+            "rearFace": [
+              1073.1768,
+              742.1656
+            ],
+            "rearTip": [
+              1078.6986,
+              745.9155
+            ]
+          },
+          {
+            "F1": [
+              916.9223,
+              586.0867
+            ],
+            "F2": [
+              960.9535,
+              585.8733
+            ],
+            "F3": [
+              990.1532,
+              586.3201
+            ],
+            "F4": [
+              1029.5262,
+              586.5115
+            ],
+            "mount": [
+              1009.869,
+              585.6072
+            ],
+            "A": [
+              974.1628,
+              384.8282
+            ],
+            "B": [
+              973.4747,
+              424.1854
+            ],
+            "b1": [
+              1003.744,
+              948.7529
+            ],
+            "b2": [
+              960.2391,
+              948.5973
+            ],
+            "b3": [
+              859.7599,
+              948.4217
+            ],
+            "b4": [
+              814.5345,
+              948.0444
+            ],
+            "U": [
+              1358.8998,
+              684.0244
+            ],
+            "L": [
+              1337.5792,
+              716.0154
+            ],
+            "hface": [
+              1269.1249,
+              658.6983
+            ],
+            "hcap": [
+              1280.0309,
+              661.9138
+            ],
+            "lface": [
+              1289.085,
+              865.3294
+            ],
+            "lcap": [
+              1298.9229,
+              872.7006
+            ],
+            "face": [
+              959.2947,
+              764.7683
+            ],
+            "tip": [
+              961.2826,
+              787.132
+            ],
+            "rearFace": [
+              1072.4003,
+              736.4201
+            ],
+            "rearTip": [
+              1077.8869,
+              740.2829
+            ]
+          },
+          {
+            "F1": [
+              917.2303,
+              586.428
+            ],
+            "F2": [
+              961.2288,
+              586.2146
+            ],
+            "F3": [
+              990.4147,
+              586.6869
+            ],
+            "F4": [
+              1029.7471,
+              586.9036
+            ],
+            "mount": [
+              1010.1071,
+              585.9884
+            ],
+            "A": [
+              974.5092,
+              385.2055
+            ],
+            "B": [
+              973.806,
+              424.5226
+            ],
+            "b1": [
+              1003.9353,
+              949.2326
+            ],
+            "b2": [
+              960.4499,
+              949.0723
+            ],
+            "b3": [
+              859.8593,
+              948.7603
+            ],
+            "b4": [
+              814.6376,
+              948.2562
+            ],
+            "U": [
+              1359.3465,
+              684.574
+            ],
+            "L": [
+              1338.0209,
+              716.4916
+            ],
+            "hface": [
+              1269.5032,
+              659.1969
+            ],
+            "hcap": [
+              1280.398,
+              662.4458
+            ],
+            "lface": [
+              1289.4458,
+              865.8783
+            ],
+            "lcap": [
+              1299.2829,
+              873.3094
+            ],
+            "face": [
+              958.1889,
+              756.063
+            ],
+            "tip": [
+              959.6942,
+              778.1576
+            ],
+            "rearFace": [
+              1071.8051,
+              730.6557
+            ],
+            "rearTip": [
+              1077.2153,
+              734.5256
+            ]
+          },
+          {
+            "F1": [
+              917.3552,
+              586.8988
+            ],
+            "F2": [
+              961.46,
+              586.6469
+            ],
+            "F3": [
+              990.714,
+              587.1287
+            ],
+            "F4": [
+              1029.9489,
+              587.2147
+            ],
+            "mount": [
+              1010.3699,
+              586.3938
+            ],
+            "A": [
+              974.7875,
+              385.5863
+            ],
+            "B": [
+              973.9528,
+              425.0198
+            ],
+            "b1": [
+              1003.9072,
+              949.4773
+            ],
+            "b2": [
+              960.5221,
+              949.3644
+            ],
+            "b3": [
+              859.7031,
+              948.9446
+            ],
+            "b4": [
+              814.5943,
+              948.5191
+            ],
+            "U": [
+              1359.7798,
+              685.0087
+            ],
+            "L": [
+              1338.4396,
+              716.8402
+            ],
+            "hface": [
+              1269.9032,
+              659.6713
+            ],
+            "hcap": [
+              1280.8124,
+              662.9641
+            ],
+            "lface": [
+              1289.707,
+              866.4611
+            ],
+            "lcap": [
+              1299.5214,
+              873.902
+            ],
+            "face": [
+              957.2412,
+              747.9577
+            ],
+            "tip": [
+              958.2406,
+              769.8623
+            ],
+            "rearFace": [
+              1071.3087,
+              725.2205
+            ],
+            "rearTip": [
+              1076.6446,
+              729.1312
+            ]
+          },
+          {
+            "F1": [
+              917.8417,
+              587.2157
+            ],
+            "F2": [
+              961.8915,
+              586.8573
+            ],
+            "F3": [
+              991.0407,
+              587.3223
+            ],
+            "F4": [
+              1030.1757,
+              587.4524
+            ],
+            "mount": [
+              1010.666,
+              586.6023
+            ],
+            "A": [
+              975.1625,
+              385.8724
+            ],
+            "B": [
+              974.2915,
+              425.1473
+            ],
+            "b1": [
+              1004.1899,
+              949.9406
+            ],
+            "b2": [
+              960.8182,
+              949.7644
+            ],
+            "b3": [
+              860.1203,
+              949.1055
+            ],
+            "b4": [
+              815.0868,
+              948.7666
+            ],
+            "U": [
+              1360.1207,
+              685.5365
+            ],
+            "L": [
+              1338.6561,
+              717.3184
+            ],
+            "hface": [
+              1269.9511,
+              659.9994
+            ],
+            "hcap": [
+              1280.7788,
+              663.2866
+            ],
+            "lface": [
+              1289.8255,
+              867.1034
+            ],
+            "lcap": [
+              1299.6419,
+              874.5681
+            ],
+            "face": [
+              956.2741,
+              737.4274
+            ],
+            "tip": [
+              956.0782,
+              759.0562
+            ],
+            "rearFace": [
+              1070.8235,
+              718.1377
+            ],
+            "rearTip": [
+              1075.9846,
+              722.1193
+            ],
+            "a1": [
+              821.1,
+              727.1
+            ],
+            "a2": [
+              782.0,
+              723.6
+            ]
+          }
+        ],
+        "frame": [
+          641,
+          646,
+          650,
+          654,
+          658,
+          664,
+          666,
+          668,
+          670,
+          672,
+          674,
+          679
+        ],
+        "controls": [
+          {
+            "frame": 604,
+            "clockwise_deg": -7.93261,
+            "projection": [
+              [
+                373.787769978,
+                -4.575901094,
+                -128.41624126,
+                1250.445283938
+              ],
+              [
+                9.809944473,
+                -359.965034787,
+                -83.79855336,
+                674.306364579
+              ],
+              [
+                0.019476849,
+                -0.005263245,
+                -0.174934305,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                860.725,
+                578.7494
+              ],
+              "F2": [
+                904.1687,
+                577.9934
+              ],
+              "F3": [
+                934.8061,
+                578.0715
+              ],
+              "F4": [
+                974.4538,
+                577.9527
+              ],
+              "mount": [
+                954.4437,
+                577.2642
+              ],
+              "A": [
+                921.914,
+                377.5717
+              ],
+              "B": [
+                920.7989,
+                418.3427
+              ],
+              "b1": [
+                951.5653,
+                938.2041
+              ],
+              "b2": [
+                906.149,
+                939.1503
+              ],
+              "b3": [
+                806.3595,
+                942.112
+              ],
+              "b4": [
+                761.4077,
+                942.8175
+              ],
+              "U": [
+                1293.6134,
+                670.7633
+              ],
+              "L": [
+                1274.2816,
+                702.3327
+              ],
+              "hface": [
+                1210.1807,
+                646.9676
+              ],
+              "hcap": [
+                1222.0224,
+                649.7576
+              ],
+              "lface": [
+                1229.3667,
+                848.8411
+              ],
+              "lcap": [
+                1239.6988,
+                855.9241
+              ],
+              "face": [
+                925.8246,
+                826.1415
+              ],
+              "tip": [
+                938.281,
+                848.4667
+              ],
+              "rearFace": [
+                1026.0129,
+                774.2765
+              ],
+              "rearTip": [
+                1032.6642,
+                777.1898
+              ]
+            }
+          },
+          {
+            "frame": 606,
+            "clockwise_deg": -8.673128,
+            "projection": [
+              [
+                373.65258169,
+                -4.577720462,
+                -130.254262666,
+                1253.914536743
+              ],
+              [
+                9.453988833,
+                -360.385907782,
+                -83.955044544,
+                674.414822695
+              ],
+              [
+                0.01872423,
+                -0.005269595,
+                -0.175251204,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                863.338,
+                578.5649
+              ],
+              "F2": [
+                906.9858,
+                577.8985
+              ],
+              "F3": [
+                937.5477,
+                578.0262
+              ],
+              "F4": [
+                977.1519,
+                577.8332
+              ],
+              "mount": [
+                957.1523,
+                577.15
+              ],
+              "A": [
+                924.6095,
+                377.295
+              ],
+              "B": [
+                923.5701,
+                418.2514
+              ],
+              "b1": [
+                954.2473,
+                938.2122
+              ],
+              "b2": [
+                908.5451,
+                939.0083
+              ],
+              "b3": [
+                808.7235,
+                941.8446
+              ],
+              "b4": [
+                763.7802,
+                942.565
+              ],
+              "U": [
+                1296.4476,
+                670.7566
+              ],
+              "L": [
+                1277.0246,
+                702.3933
+              ],
+              "hface": [
+                1212.8394,
+                646.9959
+              ],
+              "hcap": [
+                1224.6619,
+                649.7907
+              ],
+              "lface": [
+                1231.9275,
+                849.062
+              ],
+              "lcap": [
+                1242.2328,
+                856.2076
+              ],
+              "face": [
+                929.6835,
+                830.818
+              ],
+              "tip": [
+                942.3112,
+                853.1783
+              ],
+              "rearFace": [
+                1029.6325,
+                777.3884
+              ],
+              "rearTip": [
+                1036.2602,
+                780.3584
+              ]
+            }
+          },
+          {
+            "frame": 607,
+            "clockwise_deg": -8.621384,
+            "projection": [
+              [
+                373.58514103,
+                -4.580475269,
+                -131.172099006,
+                1255.697212572
+              ],
+              [
+                9.275230363,
+                -360.598629658,
+                -84.032788029,
+                674.577837036
+              ],
+              [
+                0.018349037,
+                -0.00527345,
+                -0.175410693,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                864.8123,
+                578.8066
+              ],
+              "F2": [
+                908.413,
+                577.9652
+              ],
+              "F3": [
+                938.9626,
+                578.084
+              ],
+              "F4": [
+                978.5837,
+                578.0073
+              ],
+              "mount": [
+                958.5828,
+                577.2604
+              ],
+              "A": [
+                926.3563,
+                377.3757
+              ],
+              "B": [
+                925.1939,
+                418.3808
+              ],
+              "b1": [
+                955.4671,
+                938.2528
+              ],
+              "b2": [
+                909.8233,
+                939.0063
+              ],
+              "b3": [
+                810.0447,
+                941.9836
+              ],
+              "b4": [
+                765.0675,
+                942.5987
+              ],
+              "U": [
+                1298.2258,
+                671.0938
+              ],
+              "L": [
+                1278.6696,
+                702.6837
+              ],
+              "hface": [
+                1214.4477,
+                647.2242
+              ],
+              "hcap": [
+                1226.1986,
+                650.0241
+              ],
+              "lface": [
+                1233.3888,
+                849.3351
+              ],
+              "lcap": [
+                1243.6711,
+                856.4874
+              ],
+              "face": [
+                930.8979,
+                830.7239
+              ],
+              "tip": [
+                943.5166,
+                853.0941
+              ],
+              "rearFace": [
+                1031.0648,
+                777.3265
+              ],
+              "rearTip": [
+                1037.6837,
+                780.2502
+              ]
+            }
+          },
+          {
+            "frame": 610,
+            "clockwise_deg": -7.111272,
+            "projection": [
+              [
+                373.381907141,
+                -4.596223262,
+                -133.928317194,
+                1261.116357928
+              ],
+              [
+                8.734872709,
+                -361.246080506,
+                -84.265002999,
+                675.454299889
+              ],
+              [
+                0.017225633,
+                -0.005287958,
+                -0.17589588,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                869.1563,
+                579.2515
+              ],
+              "F2": [
+                912.8062,
+                578.616
+              ],
+              "F3": [
+                943.2616,
+                578.7099
+              ],
+              "F4": [
+                982.7331,
+                578.5414
+              ],
+              "mount": [
+                962.7635,
+                577.8237
+              ],
+              "A": [
+                930.1441,
+                377.775
+              ],
+              "B": [
+                929.1832,
+                418.8071
+              ],
+              "b1": [
+                959.1598,
+                939.3363
+              ],
+              "b2": [
+                914.3105,
+                940.3721
+              ],
+              "b3": [
+                814.3829,
+                942.8963
+              ],
+              "b4": [
+                769.4109,
+                943.4851
+              ],
+              "U": [
+                1302.778,
+                671.9427
+              ],
+              "L": [
+                1283.132,
+                703.6078
+              ],
+              "hface": [
+                1218.6826,
+                647.9835
+              ],
+              "hcap": [
+                1230.4337,
+                650.78
+              ],
+              "lface": [
+                1237.9604,
+                850.5959
+              ],
+              "lcap": [
+                1248.2137,
+                857.7249
+              ],
+              "face": [
+                931.5402,
+                821.4507
+              ],
+              "tip": [
+                943.189,
+                843.7881
+              ],
+              "rearFace": [
+                1033.1384,
+                771.4174
+              ],
+              "rearTip": [
+                1039.6518,
+                774.4328
+              ]
+            }
+          },
+          {
+            "frame": 614,
+            "clockwise_deg": -3.072679,
+            "projection": [
+              [
+                373.078648401,
+                -4.627657857,
+                -137.603537504,
+                1268.240391101
+              ],
+              [
+                8.005158659,
+                -362.104668151,
+                -84.568788257,
+                676.890558776
+              ],
+              [
+                0.015725404,
+                -0.005310075,
+                -0.176538668,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                874.6213,
+                580.5009
+              ],
+              "F2": [
+                918.1907,
+                579.7036
+              ],
+              "F3": [
+                948.751,
+                579.9508
+              ],
+              "F4": [
+                988.195,
+                579.8008
+              ],
+              "mount": [
+                968.2007,
+                579.0643
+              ],
+              "A": [
+                935.0968,
+                378.43
+              ],
+              "B": [
+                934.2406,
+                419.6629
+              ],
+              "b1": [
+                963.903,
+                940.971
+              ],
+              "b2": [
+                919.7044,
+                942.1236
+              ],
+              "b3": [
+                819.2573,
+                944.3075
+              ],
+              "b4": [
+                774.201,
+                944.7218
+              ],
+              "U": [
+                1309.8422,
+                673.5098
+              ],
+              "L": [
+                1289.9917,
+                705.1423
+              ],
+              "hface": [
+                1224.8673,
+                649.5031
+              ],
+              "hcap": [
+                1236.5777,
+                652.3947
+              ],
+              "lface": [
+                1244.3457,
+                852.7044
+              ],
+              "lcap": [
+                1254.6051,
+                859.8341
+              ],
+              "face": [
+                928.5851,
+                795.3504
+              ],
+              "tip": [
+                938.273,
+                817.6879
+              ],
+              "rearFace": [
+                1033.6135,
+                754.2418
+              ],
+              "rearTip": [
+                1040.0737,
+                757.5005
+              ]
+            }
+          },
+          {
+            "frame": 617,
+            "clockwise_deg": 1.880576,
+            "projection": [
+              [
+                372.783922297,
+                -4.65935757,
+                -140.316677677,
+                1273.523313981
+              ],
+              [
+                7.451887407,
+                -362.696212938,
+                -84.779701164,
+                677.998494299
+              ],
+              [
+                0.014604744,
+                -0.005326655,
+                -0.176987166,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                878.5731,
+                581.2508
+              ],
+              "F2": [
+                922.3701,
+                580.6137
+              ],
+              "F3": [
+                952.7101,
+                580.7281
+              ],
+              "F4": [
+                992.145,
+                580.6779
+              ],
+              "mount": [
+                972.2185,
+                579.9005
+              ],
+              "A": [
+                939.0658,
+                378.9878
+              ],
+              "B": [
+                938.3088,
+                420.2527
+              ],
+              "b1": [
+                968.0102,
+                942.4586
+              ],
+              "b2": [
+                923.6983,
+                943.4359
+              ],
+              "b3": [
+                823.4784,
+                945.4247
+              ],
+              "b4": [
+                778.2716,
+                945.6186
+              ],
+              "U": [
+                1314.5112,
+                674.6737
+              ],
+              "L": [
+                1294.5101,
+                706.4786
+              ],
+              "hface": [
+                1229.1729,
+                650.5754
+              ],
+              "hcap": [
+                1240.8343,
+                653.5044
+              ],
+              "lface": [
+                1248.8776,
+                854.3096
+              ],
+              "lcap": [
+                1259.0974,
+                861.4577
+              ],
+              "face": [
+                925.648,
+                762.2262
+              ],
+              "tip": [
+                933.7179,
+                784.2416
+              ],
+              "rearFace": [
+                1033.3241,
+                731.9863
+              ],
+              "rearTip": [
+                1039.5931,
+                735.5646
+              ]
+            }
+          },
+          {
+            "frame": 620,
+            "clockwise_deg": 5.854392,
+            "projection": [
+              [
+                372.402717056,
+                -4.701384422,
+                -142.958774171,
+                1278.660835017
+              ],
+              [
+                6.891917287,
+                -363.207382794,
+                -84.968806182,
+                679.052262086
+              ],
+              [
+                0.01349482,
+                -0.005341471,
+                -0.177386647,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                882.8057,
+                582.1731
+              ],
+              "F2": [
+                926.6015,
+                581.4708
+              ],
+              "F3": [
+                956.9013,
+                581.6661
+              ],
+              "F4": [
+                996.3807,
+                581.5845
+              ],
+              "mount": [
+                976.4807,
+                580.8042
+              ],
+              "A": [
+                943.0787,
+                379.7071
+              ],
+              "B": [
+                942.3005,
+                421.1372
+              ],
+              "b1": [
+                972.2277,
+                943.5432
+              ],
+              "b2": [
+                927.8509,
+                944.3747
+              ],
+              "b3": [
+                827.4256,
+                946.2756
+              ],
+              "b4": [
+                782.3163,
+                946.5323
+              ],
+              "U": [
+                1319.4366,
+                676.0729
+              ],
+              "L": [
+                1299.2852,
+                707.8412
+              ],
+              "hface": [
+                1233.6404,
+                651.7457
+              ],
+              "hcap": [
+                1245.2729,
+                654.6056
+              ],
+              "lface": [
+                1253.3945,
+                855.7568
+              ],
+              "lcap": [
+                1263.5829,
+                862.9184
+              ],
+              "face": [
+                925.7704,
+                735.5083
+              ],
+              "tip": [
+                931.8664,
+                757.5583
+              ],
+              "rearFace": [
+                1035.291,
+                714.1933
+              ],
+              "rearTip": [
+                1041.3588,
+                718.1555
+              ]
+            }
+          },
+          {
+            "frame": 624,
+            "clockwise_deg": 5.020961,
+            "projection": [
+              [
+                371.772649387,
+                -4.77344146,
+                -146.355182306,
+                1284.939000697
+              ],
+              [
+                6.134034934,
+                -363.766139405,
+                -85.198763885,
+                680.031067885
+              ],
+              [
+                0.01203968,
+                -0.005352795,
+                -0.17784377,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                887.8662,
+                583.0383
+              ],
+              "F2": [
+                931.6242,
+                582.3652
+              ],
+              "F3": [
+                961.8924,
+                582.6468
+              ],
+              "F4": [
+                1001.339,
+                582.5043
+              ],
+              "mount": [
+                981.451,
+                581.7628
+              ],
+              "A": [
+                947.424,
+                380.5782
+              ],
+              "B": [
+                946.8868,
+                421.7917
+              ],
+              "b1": [
+                977.5401,
+                944.3308
+              ],
+              "b2": [
+                932.9024,
+                945.1458
+              ],
+              "b3": [
+                832.4599,
+                946.7098
+              ],
+              "b4": [
+                787.2998,
+                946.8612
+              ],
+              "U": [
+                1325.0569,
+                677.2635
+              ],
+              "L": [
+                1304.8493,
+                709.1246
+              ],
+              "hface": [
+                1238.9655,
+                652.9828
+              ],
+              "hcap": [
+                1250.5189,
+                655.923
+              ],
+              "lface": [
+                1258.7294,
+                856.9547
+              ],
+              "lcap": [
+                1268.9302,
+                864.1611
+              ],
+              "face": [
+                931.0188,
+                741.9275
+              ],
+              "tip": [
+                934.6867,
+                764.3602
+              ],
+              "rearFace": [
+                1041.0335,
+                719.1207
+              ],
+              "rearTip": [
+                1046.8797,
+                723.3116
+              ]
+            }
+          },
+          {
+            "frame": 634,
+            "clockwise_deg": -4.293984,
+            "projection": [
+              [
+                369.938683685,
+                -4.989593841,
+                -154.428207302,
+                1298.427353318
+              ],
+              [
+                4.22485798,
+                -364.901907499,
+                -85.745080855,
+                680.400578196
+              ],
+              [
+                0.008512196,
+                -0.00534594,
+                -0.178798785,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                898.0423,
+                582.4551
+              ],
+              "F2": [
+                942.0868,
+                582.2856
+              ],
+              "F3": [
+                971.955,
+                582.4997
+              ],
+              "F4": [
+                1011.3783,
+                582.5732
+              ],
+              "mount": [
+                991.5663,
+                581.7179
+              ],
+              "A": [
+                955.9547,
+                380.6851
+              ],
+              "B": [
+                955.5243,
+                421.3795
+              ],
+              "b1": [
+                988.6916,
+                943.619
+              ],
+              "b2": [
+                944.2412,
+                944.4037
+              ],
+              "b3": [
+                843.5665,
+                945.804
+              ],
+              "b4": [
+                797.9419,
+                945.5982
+              ],
+              "U": [
+                1337.2032,
+                678.0857
+              ],
+              "L": [
+                1316.493,
+                710.0933
+              ],
+              "hface": [
+                1249.6744,
+                653.3972
+              ],
+              "hcap": [
+                1260.9019,
+                656.3566
+              ],
+              "lface": [
+                1270.1443,
+                857.7644
+              ],
+              "lcap": [
+                1280.2262,
+                865.0075
+              ],
+              "face": [
+                952.951,
+                805.8563
+              ],
+              "tip": [
+                958.0808,
+                829.5692
+              ],
+              "rearFace": [
+                1059.9753,
+                762.9304
+              ],
+              "rearTip": [
+                1066.1133,
+                766.6316
+              ]
+            }
+          },
+          {
+            "frame": 639,
+            "clockwise_deg": -8.773187,
+            "projection": [
+              [
+                369.024402506,
+                -5.061783517,
+                -158.206943215,
+                1304.186905581
+              ],
+              [
+                3.354715334,
+                -365.439859528,
+                -85.981405917,
+                680.606738745
+              ],
+              [
+                0.006848151,
+                -0.005344845,
+                -0.179223096,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                902.0464,
+                582.3019
+              ],
+              "F2": [
+                946.0066,
+                582.2028
+              ],
+              "F3": [
+                975.8068,
+                582.2744
+              ],
+              "F4": [
+                1015.2682,
+                582.5033
+              ],
+              "mount": [
+                995.5037,
+                581.6137
+              ],
+              "A": [
+                959.3883,
+                380.8315
+              ],
+              "B": [
+                958.945,
+                421.4121
+              ],
+              "b1": [
+                993.5789,
+                943.7863
+              ],
+              "b2": [
+                948.4286,
+                944.1975
+              ],
+              "b3": [
+                847.7348,
+                945.3725
+              ],
+              "b4": [
+                802.2066,
+                945.3774
+              ],
+              "U": [
+                1342.2653,
+                678.3562
+              ],
+              "L": [
+                1321.7204,
+                710.3
+              ],
+              "hface": [
+                1254.2559,
+                653.6083
+              ],
+              "hcap": [
+                1265.4784,
+                656.6801
+              ],
+              "lface": [
+                1274.9711,
+                858.2696
+              ],
+              "lcap": [
+                1285.0614,
+                865.5304
+              ],
+              "face": [
+                966.8196,
+                836.394
+              ],
+              "tip": [
+                973.9011,
+                859.9648
+              ],
+              "rearFace": [
+                1071.2678,
+                783.8543
+              ],
+              "rearTip": [
+                1077.5652,
+                787.1029
+              ]
+            }
+          },
+          {
+            "frame": 640,
+            "clockwise_deg": -9.191527,
+            "projection": [
+              [
+                368.850291157,
+                -5.067737474,
+                -158.917851263,
+                1305.259930343
+              ],
+              [
+                3.199312211,
+                -365.5438718,
+                -86.022003237,
+                680.653272421
+              ],
+              [
+                0.006534263,
+                -0.005345923,
+                -0.179301362,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                902.7911,
+                582.3955
+              ],
+              "F2": [
+                946.8029,
+                582.1237
+              ],
+              "F3": [
+                976.4877,
+                582.3489
+              ],
+              "F4": [
+                1015.9272,
+                582.4778
+              ],
+              "mount": [
+                996.1755,
+                581.6655
+              ],
+              "A": [
+                959.8999,
+                380.9042
+              ],
+              "B": [
+                959.4941,
+                421.2974
+              ],
+              "b1": [
+                994.6822,
+                943.7278
+              ],
+              "b2": [
+                949.2705,
+                944.1489
+              ],
+              "b3": [
+                848.6737,
+                945.3708
+              ],
+              "b4": [
+                803.1542,
+                945.1136
+              ],
+              "U": [
+                1342.9434,
+                678.4664
+              ],
+              "L": [
+                1322.2795,
+                710.3341
+              ],
+              "hface": [
+                1254.9005,
+                653.6971
+              ],
+              "hcap": [
+                1266.0769,
+                656.723
+              ],
+              "lface": [
+                1275.7004,
+                858.3341
+              ],
+              "lcap": [
+                1285.7862,
+                865.5953
+              ],
+              "face": [
+                968.4913,
+                838.8117
+              ],
+              "tip": [
+                975.7217,
+                862.3867
+              ],
+              "rearFace": [
+                1072.7568,
+                785.4112
+              ],
+              "rearTip": [
+                1079.0137,
+                788.7527
+              ]
+            }
+          },
+          {
+            "frame": 642,
+            "clockwise_deg": -9.245835,
+            "projection": [
+              [
+                368.540846624,
+                -5.064134478,
+                -160.213040665,
+                1307.247242452
+              ],
+              [
+                2.934027197,
+                -365.743682158,
+                -86.09183331,
+                680.813714427
+              ],
+              [
+                0.00596429,
+                -0.005350688,
+                -0.179447647,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                904.3421,
+                582.4448
+              ],
+              "F2": [
+                948.2906,
+                582.1689
+              ],
+              "F3": [
+                977.9863,
+                582.3848
+              ],
+              "F4": [
+                1017.4123,
+                582.5253
+              ],
+              "mount": [
+                997.6811,
+                581.71
+              ],
+              "A": [
+                961.4249,
+                381.0512
+              ],
+              "B": [
+                961.0357,
+                421.3231
+              ],
+              "b1": [
+                995.893,
+                943.7677
+              ],
+              "b2": [
+                950.5027,
+                944.0215
+              ],
+              "b3": [
+                849.92,
+                945.0991
+              ],
+              "b4": [
+                804.3896,
+                944.8365
+              ],
+              "U": [
+                1344.9076,
+                678.7051
+              ],
+              "L": [
+                1324.1352,
+                710.6854
+              ],
+              "hface": [
+                1256.6179,
+                653.8452
+              ],
+              "hcap": [
+                1267.7528,
+                656.895
+              ],
+              "lface": [
+                1277.2701,
+                858.8272
+              ],
+              "lcap": [
+                1287.3569,
+                866.1037
+              ],
+              "face": [
+                969.8189,
+                839.226
+              ],
+              "tip": [
+                976.956,
+                862.7639
+              ],
+              "rearFace": [
+                1074.2891,
+                785.7952
+              ],
+              "rearTip": [
+                1080.5302,
+                789.1662
+              ]
+            }
+          },
+          {
+            "frame": 643,
+            "clockwise_deg": -8.96953,
+            "projection": [
+              [
+                368.405679681,
+                -5.056414862,
+                -160.800175888,
+                1308.197727318
+              ],
+              [
+                2.822223694,
+                -365.839837767,
+                -86.121852754,
+                680.963471823
+              ],
+              [
+                0.00570766,
+                -0.005354542,
+                -0.179517417,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                905.2076,
+                582.6101
+              ],
+              "F2": [
+                949.1393,
+                582.3179
+              ],
+              "F3": [
+                978.7141,
+                582.5098
+              ],
+              "F4": [
+                1018.1255,
+                582.6276
+              ],
+              "mount": [
+                998.395,
+                581.8116
+              ],
+              "A": [
+                962.0176,
+                381.1039
+              ],
+              "B": [
+                961.6913,
+                421.2672
+              ],
+              "b1": [
+                996.7196,
+                944.0537
+              ],
+              "b2": [
+                951.207,
+                944.4348
+              ],
+              "b3": [
+                850.806,
+                945.3796
+              ],
+              "b4": [
+                805.3694,
+                945.1011
+              ],
+              "U": [
+                1345.4705,
+                678.8322
+              ],
+              "L": [
+                1324.7473,
+                710.7301
+              ],
+              "hface": [
+                1257.1757,
+                654.0222
+              ],
+              "hcap": [
+                1268.3139,
+                657.0738
+              ],
+              "lface": [
+                1277.9132,
+                859.0028
+              ],
+              "lcap": [
+                1287.9426,
+                866.2915
+              ],
+              "face": [
+                969.9155,
+                837.5036
+              ],
+              "tip": [
+                976.9548,
+                861.1197
+              ],
+              "rearFace": [
+                1074.6205,
+                784.6362
+              ],
+              "rearTip": [
+                1080.8955,
+                787.973
+              ]
+            }
+          },
+          {
+            "frame": 644,
+            "clockwise_deg": -8.650172,
+            "projection": [
+              [
+                368.282636306,
+                -5.043140396,
+                -161.351170861,
+                1309.108052699
+              ],
+              [
+                2.725273568,
+                -365.933776021,
+                -86.148980718,
+                681.118917486
+              ],
+              [
+                0.005468395,
+                -0.005359462,
+                -0.179585927,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                905.8939,
+                582.6052
+              ],
+              "F2": [
+                949.897,
+                582.3256
+              ],
+              "F3": [
+                979.4758,
+                582.6436
+              ],
+              "F4": [
+                1018.8708,
+                582.8255
+              ],
+              "mount": [
+                999.1638,
+                581.9824
+              ],
+              "A": [
+                962.8241,
+                381.233
+              ],
+              "B": [
+                962.4352,
+                421.3773
+              ],
+              "b1": [
+                996.9701,
+                944.065
+              ],
+              "b2": [
+                951.8385,
+                944.4091
+              ],
+              "b3": [
+                851.3227,
+                945.5427
+              ],
+              "b4": [
+                805.8614,
+                945.2084
+              ],
+              "U": [
+                1346.4439,
+                679.0177
+              ],
+              "L": [
+                1325.608,
+                710.9739
+              ],
+              "hface": [
+                1258.0059,
+                654.1647
+              ],
+              "hcap": [
+                1269.0749,
+                657.2255
+              ],
+              "lface": [
+                1278.6642,
+                859.1043
+              ],
+              "lcap": [
+                1288.682,
+                866.3823
+              ],
+              "face": [
+                969.7951,
+                835.5602
+              ],
+              "tip": [
+                976.5254,
+                858.9856
+              ],
+              "rearFace": [
+                1074.8905,
+                783.4202
+              ],
+              "rearTip": [
+                1081.0914,
+                786.6947
+              ]
+            }
+          },
+          {
+            "frame": 648,
+            "clockwise_deg": -6.960264,
+            "projection": [
+              [
+                367.858331065,
+                -4.944333846,
+                -163.355183693,
+                1312.475638761
+              ],
+              [
+                2.438352955,
+                -366.299569141,
+                -86.236931432,
+                681.690816302
+              ],
+              [
+                0.00460893,
+                -0.005388154,
+                -0.17985582,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                908.7447,
+                582.6903
+              ],
+              "F2": [
+                952.6772,
+                582.4012
+              ],
+              "F3": [
+                982.2352,
+                582.8095
+              ],
+              "F4": [
+                1021.6378,
+                583.0034
+              ],
+              "mount": [
+                1001.9297,
+                582.1137
+              ],
+              "A": [
+                965.4423,
+                381.5692
+              ],
+              "B": [
+                965.1203,
+                421.5568
+              ],
+              "b1": [
+                998.7848,
+                944.4429
+              ],
+              "b2": [
+                954.422,
+                944.6983
+              ],
+              "b3": [
+                854.1473,
+                945.5765
+              ],
+              "b4": [
+                808.3506,
+                945.2457
+              ],
+              "U": [
+                1349.3369,
+                679.6803
+              ],
+              "L": [
+                1328.5636,
+                711.6707
+              ],
+              "hface": [
+                1260.7614,
+                654.7412
+              ],
+              "hcap": [
+                1271.7914,
+                657.9013
+              ],
+              "lface": [
+                1281.4454,
+                860.0062
+              ],
+              "lcap": [
+                1291.4466,
+                867.3193
+              ],
+              "face": [
+                968.4826,
+                825.0133
+              ],
+              "tip": [
+                974.3364,
+                848.4972
+              ],
+              "rearFace": [
+                1075.3257,
+                776.445
+              ],
+              "rearTip": [
+                1081.4288,
+                779.7051
+              ]
+            }
+          },
+          {
+            "frame": 652,
+            "clockwise_deg": -5.404933,
+            "projection": [
+              [
+                367.526663289,
+                -4.815762477,
+                -165.101358473,
+                1315.232190377
+              ],
+              [
+                2.247371281,
+                -366.65516285,
+                -86.309495004,
+                682.331804918
+              ],
+              [
+                0.003874213,
+                -0.005423359,
+                -0.180119556,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                911.0,
+                583.2
+              ],
+              "F2": [
+                954.9,
+                583.0
+              ],
+              "F3": [
+                984.3,
+                583.4
+              ],
+              "F4": [
+                1023.7,
+                583.6
+              ],
+              "mount": [
+                1004.0,
+                582.7
+              ],
+              "A": [
+                967.7,
+                382.1
+              ],
+              "B": [
+                967.3,
+                422.0
+              ],
+              "b1": [
+                999.8,
+                944.9
+              ],
+              "b2": [
+                956.2,
+                945.1
+              ],
+              "b3": [
+                855.7,
+                945.8
+              ],
+              "b4": [
+                810.2,
+                945.3
+              ],
+              "U": [
+                1352.0,
+                680.3
+              ],
+              "L": [
+                1331.0,
+                712.3
+              ],
+              "hface": [
+                1263.0,
+                655.3
+              ],
+              "hcap": [
+                1274.0,
+                658.5
+              ],
+              "lface": [
+                1283.5,
+                860.9
+              ],
+              "lcap": [
+                1293.5,
+                868.2
+              ],
+              "face": [
+                966.6,
+                814.7
+              ],
+              "tip": [
+                971.5,
+                838.1
+              ],
+              "rearFace": [
+                1075.0,
+                769.6
+              ],
+              "rearTip": [
+                1081.0,
+                773.0
+              ]
+            }
+          },
+          {
+            "frame": 656,
+            "clockwise_deg": -4.256655,
+            "projection": [
+              [
+                367.282925427,
+                -4.679224419,
+                -166.570367357,
+                1317.692353122
+              ],
+              [
+                2.128856594,
+                -366.986403084,
+                -86.370210566,
+                683.01766758
+              ],
+              [
+                0.003268868,
+                -0.005460845,
+                -0.18036755,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                913.0243,
+                583.6535
+              ],
+              "F2": [
+                956.9535,
+                583.4297
+              ],
+              "F3": [
+                986.2983,
+                583.8435
+              ],
+              "F4": [
+                1025.7083,
+                584.0424
+              ],
+              "mount": [
+                1006.0352,
+                583.1212
+              ],
+              "A": [
+                970.0563,
+                382.43
+              ],
+              "B": [
+                969.4894,
+                422.164
+              ],
+              "b1": [
+                1001.1982,
+                945.6919
+              ],
+              "b2": [
+                957.6657,
+                945.8238
+              ],
+              "b3": [
+                857.3792,
+                946.1846
+              ],
+              "b4": [
+                811.6491,
+                945.7476
+              ],
+              "U": [
+                1354.4095,
+                681.0664
+              ],
+              "L": [
+                1333.149,
+                713.0056
+              ],
+              "hface": [
+                1265.0979,
+                655.8634
+              ],
+              "hcap": [
+                1276.0424,
+                659.0737
+              ],
+              "lface": [
+                1285.3067,
+                861.7681
+              ],
+              "lcap": [
+                1295.1918,
+                869.0787
+              ],
+              "face": [
+                965.9687,
+                807.6183
+              ],
+              "tip": [
+                970.2448,
+                830.8723
+              ],
+              "rearFace": [
+                1075.2609,
+                764.9109
+              ],
+              "rearTip": [
+                1081.0951,
+                768.3645
+              ]
+            }
+          },
+          {
+            "frame": 660,
+            "clockwise_deg": -2.907638,
+            "projection": [
+              [
+                367.091508746,
+                -4.550806919,
+                -167.821813513,
+                1319.691241105
+              ],
+              [
+                2.049839419,
+                -367.28500838,
+                -86.417461123,
+                683.820300754
+              ],
+              [
+                0.002759999,
+                -0.005499488,
+                -0.180593101,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                914.5769,
+                584.3381
+              ],
+              "F2": [
+                958.5886,
+                584.0825
+              ],
+              "F3": [
+                987.9051,
+                584.4614
+              ],
+              "F4": [
+                1027.2711,
+                584.6045
+              ],
+              "mount": [
+                1007.6327,
+                583.7484
+              ],
+              "A": [
+                971.7157,
+                383.1475
+              ],
+              "B": [
+                971.1624,
+                422.7456
+              ],
+              "b1": [
+                1002.4022,
+                946.4481
+              ],
+              "b2": [
+                958.7867,
+                946.5682
+              ],
+              "b3": [
+                858.5885,
+                946.717
+              ],
+              "b4": [
+                812.8161,
+                946.2254
+              ],
+              "U": [
+                1356.0575,
+                681.8262
+              ],
+              "L": [
+                1334.7855,
+                713.8218
+              ],
+              "hface": [
+                1266.629,
+                656.5757
+              ],
+              "hcap": [
+                1277.556,
+                659.7949
+              ],
+              "lface": [
+                1286.7916,
+                862.7436
+              ],
+              "lcap": [
+                1296.6807,
+                870.1391
+              ],
+              "face": [
+                964.6948,
+                799.0728
+              ],
+              "tip": [
+                968.4513,
+                822.1032
+              ],
+              "rearFace": [
+                1075.0719,
+                759.2843
+              ],
+              "rearTip": [
+                1080.8083,
+                762.7964
+              ]
+            }
+          },
+          {
+            "frame": 662,
+            "clockwise_deg": -2.127234,
+            "projection": [
+              [
+                367.00846564,
+                -4.491544064,
+                -168.39097801,
+                1320.549268809
+              ],
+              [
+                2.017017845,
+                -367.425117802,
+                -86.438163601,
+                684.180723895
+              ],
+              [
+                0.002530085,
+                -0.005518573,
+                -0.180699032,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                915.2344,
+                584.4897
+              ],
+              "F2": [
+                959.2642,
+                584.2563
+              ],
+              "F3": [
+                988.5865,
+                584.6959
+              ],
+              "F4": [
+                1028.0105,
+                584.859
+              ],
+              "mount": [
+                1008.3391,
+                583.9822
+              ],
+              "A": [
+                972.4616,
+                383.3932
+              ],
+              "B": [
+                971.8519,
+                422.9441
+              ],
+              "b1": [
+                1002.875,
+                946.8668
+              ],
+              "b2": [
+                959.3775,
+                946.8729
+              ],
+              "b3": [
+                859.0788,
+                947.0628
+              ],
+              "b4": [
+                813.3656,
+                946.5356
+              ],
+              "U": [
+                1356.7224,
+                682.1849
+              ],
+              "L": [
+                1335.5805,
+                714.0031
+              ],
+              "hface": [
+                1267.3807,
+                656.8728
+              ],
+              "hcap": [
+                1278.3167,
+                660.1003
+              ],
+              "lface": [
+                1287.4263,
+                863.194
+              ],
+              "lcap": [
+                1297.3287,
+                870.5561
+              ],
+              "face": [
+                963.9358,
+                793.8651
+              ],
+              "tip": [
+                967.4594,
+                816.8434
+              ],
+              "rearFace": [
+                1074.7639,
+                755.7835
+              ],
+              "rearTip": [
+                1080.4818,
+                759.3533
+              ]
+            }
+          },
+          {
+            "frame": 676,
+            "clockwise_deg": 5.72403,
+            "projection": [
+              [
+                366.427040957,
+                -4.200072849,
+                -172.276934643,
+                1324.322341917
+              ],
+              [
+                1.674322074,
+                -368.401938064,
+                -86.564567114,
+                687.018264236
+              ],
+              [
+                0.000941535,
+                -0.00565048,
+                -0.181391756,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                917.5123,
+                586.9965
+              ],
+              "F2": [
+                961.6282,
+                586.6707
+              ],
+              "F3": [
+                990.8389,
+                587.1492
+              ],
+              "F4": [
+                1030.0896,
+                587.3116
+              ],
+              "mount": [
+                1010.4771,
+                586.4171
+              ],
+              "A": [
+                975.0106,
+                385.7015
+              ],
+              "B": [
+                974.1907,
+                425.0271
+              ],
+              "b1": [
+                1003.9104,
+                949.8139
+              ],
+              "b2": [
+                960.5818,
+                949.5873
+              ],
+              "b3": [
+                859.6596,
+                949.1091
+              ],
+              "b4": [
+                814.798,
+                948.6737
+              ],
+              "U": [
+                1359.9888,
+                685.1914
+              ],
+              "L": [
+                1338.5329,
+                717.0765
+              ],
+              "hface": [
+                1269.9562,
+                659.7713
+              ],
+              "hcap": [
+                1280.7859,
+                663.0367
+              ],
+              "lface": [
+                1289.8105,
+                866.7832
+              ],
+              "lcap": [
+                1299.6069,
+                874.2284
+              ],
+              "face": [
+                956.6756,
+                741.554
+              ],
+              "tip": [
+                957.1363,
+                763.299
+              ],
+              "rearFace": [
+                1071.0353,
+                720.7718
+              ],
+              "rearTip": [
+                1076.2609,
+                724.7226
+              ]
+            }
+          },
+          {
+            "frame": 678,
+            "clockwise_deg": 6.230978,
+            "projection": [
+              [
+                366.294935974,
+                -4.178784048,
+                -172.865549518,
+                1324.696212152
+              ],
+              [
+                1.585938442,
+                -368.518547301,
+                -86.583269735,
+                687.210728604
+              ],
+              [
+                0.000686472,
+                -0.005663091,
+                -0.181468182,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                917.7652,
+                587.2734
+              ],
+              "F2": [
+                961.8244,
+                586.9583
+              ],
+              "F3": [
+                990.9689,
+                587.448
+              ],
+              "F4": [
+                1030.1936,
+                587.4669
+              ],
+              "mount": [
+                1010.6157,
+                586.686
+              ],
+              "A": [
+                975.1654,
+                385.8328
+              ],
+              "B": [
+                974.3139,
+                425.0809
+              ],
+              "b1": [
+                1004.055,
+                949.8838
+              ],
+              "b2": [
+                960.7002,
+                949.679
+              ],
+              "b3": [
+                859.8938,
+                949.1058
+              ],
+              "b4": [
+                814.827,
+                948.6704
+              ],
+              "U": [
+                1360.065,
+                685.4172
+              ],
+              "L": [
+                1338.6416,
+                717.2561
+              ],
+              "hface": [
+                1270.0267,
+                659.9584
+              ],
+              "hcap": [
+                1280.9108,
+                663.2972
+              ],
+              "lface": [
+                1289.8163,
+                867.0199
+              ],
+              "lcap": [
+                1299.6398,
+                874.4358
+              ],
+              "face": [
+                956.2096,
+                738.0387
+              ],
+              "tip": [
+                956.2131,
+                759.687
+              ],
+              "rearFace": [
+                1070.8311,
+                718.5121
+              ],
+              "rearTip": [
+                1076.0308,
+                722.4937
+              ]
+            }
+          },
+          {
+            "frame": 680,
+            "clockwise_deg": 6.275924,
+            "projection": [
+              [
+                366.153438657,
+                -4.167649087,
+                -173.458398379,
+                1325.038343332
+              ],
+              [
+                1.479927965,
+                -368.629215318,
+                -86.608848023,
+                687.351486613
+              ],
+              [
+                0.000425975,
+                -0.005670548,
+                -0.18153828,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                917.842,
+                587.1443
+              ],
+              "F2": [
+                962.0056,
+                586.9087
+              ],
+              "F3": [
+                991.1566,
+                587.4622
+              ],
+              "F4": [
+                1030.2162,
+                587.6721
+              ],
+              "mount": [
+                1010.7553,
+                586.7782
+              ],
+              "A": [
+                975.1375,
+                385.9017
+              ],
+              "B": [
+                974.3006,
+                425.1637
+              ],
+              "b1": [
+                1004.1967,
+                950.1026
+              ],
+              "b2": [
+                960.8867,
+                949.9199
+              ],
+              "b3": [
+                860.2978,
+                949.2351
+              ],
+              "b4": [
+                814.9563,
+                948.7165
+              ],
+              "U": [
+                1360.0741,
+                685.7605
+              ],
+              "L": [
+                1338.6377,
+                717.4433
+              ],
+              "hface": [
+                1269.9514,
+                660.225
+              ],
+              "hcap": [
+                1280.7726,
+                663.5236
+              ],
+              "lface": [
+                1289.849,
+                867.2538
+              ],
+              "lcap": [
+                1299.6606,
+                874.7077
+              ],
+              "face": [
+                956.2039,
+                737.8049
+              ],
+              "tip": [
+                955.7124,
+                759.4681
+              ],
+              "rearFace": [
+                1070.8753,
+                718.467
+              ],
+              "rearTip": [
+                1076.0018,
+                722.4557
+              ]
+            }
+          },
+          {
+            "frame": 681,
+            "clockwise_deg": 6.161693,
+            "projection": [
+              [
+                366.080984771,
+                -4.16394913,
+                -173.755783015,
+                1325.200210654
+              ],
+              [
+                1.423165271,
+                -368.683608912,
+                -86.623667935,
+                687.383592424
+              ],
+              [
+                0.00029453,
+                -0.00567289,
+                -0.181571973,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                917.8468,
+                587.0721
+              ],
+              "F2": [
+                962.0877,
+                586.8022
+              ],
+              "F3": [
+                991.2659,
+                587.3278
+              ],
+              "F4": [
+                1030.3078,
+                587.4305
+              ],
+              "mount": [
+                1010.8585,
+                586.6195
+              ],
+              "A": [
+                975.2952,
+                385.9408
+              ],
+              "B": [
+                974.4216,
+                425.1473
+              ],
+              "b1": [
+                1004.0429,
+                949.9467
+              ],
+              "b2": [
+                960.717,
+                949.7902
+              ],
+              "b3": [
+                860.0366,
+                949.2264
+              ],
+              "b4": [
+                814.8326,
+                948.6764
+              ],
+              "U": [
+                1360.2535,
+                685.7535
+              ],
+              "L": [
+                1338.7434,
+                717.4794
+              ],
+              "hface": [
+                1269.9387,
+                660.0471
+              ],
+              "hcap": [
+                1280.7855,
+                663.3353
+              ],
+              "lface": [
+                1289.8655,
+                867.2751
+              ],
+              "lcap": [
+                1299.6657,
+                874.71
+              ],
+              "face": [
+                956.1981,
+                738.6993
+              ],
+              "tip": [
+                955.5254,
+                760.346
+              ],
+              "rearFace": [
+                1070.9177,
+                719.1019
+              ],
+              "rearTip": [
+                1076.0282,
+                723.1089
+              ]
+            }
+          }
+        ],
+        "yaw_deg": 0.0,
+        "auxiliary": [
+          {
+            "frame": 809,
+            "clockwise_deg": 0.446418,
+            "projection": [
+              [
+                301.501190932,
+                1.71498702,
+                -193.338038962,
+                878.631942013
+              ],
+              [
+                5.709663723,
+                -302.568024161,
+                -103.982526787,
+                409.150943562
+              ],
+              [
+                0.001360972,
+                -0.00551299,
+                -0.304044772,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                536.0,
+                313.5
+              ],
+              "F2": [
+                574.3,
+                313.5
+              ],
+              "F3": [
+                600.45,
+                313.3
+              ],
+              "mount": [
+                617.3,
+                313.6
+              ],
+              "F4": [
+                633.0,
+                313.5
+              ],
+              "U": [
+                916.0,
+                402.8
+              ],
+              "L": [
+                897.0,
+                431.6
+              ],
+              "hcap": [
+                846.0,
+                381.8
+              ],
+              "lcap": [
+                870.0,
+                565.8
+              ],
+              "b1": [
+                607.0,
+                627.0
+              ],
+              "b2": [
+                568.4,
+                627.0
+              ],
+              "b3": [
+                483.1,
+                626.1
+              ],
+              "b4": [
+                444.4,
+                625.0
+              ],
+              "tip": [
+                561.0,
+                499.0
+              ],
+              "collar": [
+                575.0,
+                470.7
+              ],
+              "rearTip": [
+                674.4,
+                459.7
+              ],
+              "rearCollar": [
+                669.0,
+                449.5
+              ],
+              "a4": [
+                375.0,
+                478.5
+              ],
+              "a3": [
+                406.7,
+                477.6
+              ],
+              "a2": [
+                438.9,
+                478.0
+              ],
+              "a1": [
+                468.0,
+                478.5
+              ]
+            },
+            "source": "https://www.youtube.com/watch?v=9VkyyiEuJkc"
+          },
+          {
+            "frame": 928,
+            "clockwise_deg": 0.671277,
+            "projection": [
+              [
+                367.897671011,
+                -5.453039546,
+                -150.083403075,
+                1232.716286681
+              ],
+              [
+                7.809681157,
+                -358.206974522,
+                -87.637270122,
+                642.419230991
+              ],
+              [
+                0.014715505,
+                -0.006571451,
+                -0.185533598,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "F1": [
+                839.3,
+                544.0
+              ],
+              "F2": [
+                884.1,
+                544.0
+              ],
+              "F3": [
+                913.8,
+                544.0
+              ],
+              "mount": [
+                933.1,
+                544.0
+              ],
+              "F4": [
+                952.2,
+                544.0
+              ],
+              "A": [
+                897.0,
+                346.6
+              ],
+              "B": [
+                897.0,
+                384.5
+              ],
+              "b1": [
+                927.0,
+                901.4
+              ],
+              "b2": [
+                884.0,
+                902.0
+              ],
+              "b3": [
+                784.5,
+                904.6
+              ],
+              "b4": [
+                740.0,
+                904.5
+              ],
+              "U": [
+                1273.0,
+                638.0
+              ],
+              "L": [
+                1250.0,
+                669.2
+              ],
+              "hface": [
+                1187.0,
+                615.0
+              ],
+              "hcap": [
+                1198.4,
+                618.0
+              ],
+              "lface": [
+                1206.5,
+                811.6
+              ],
+              "lcap": [
+                1216.5,
+                819.0
+              ],
+              "face": [
+                884.0,
+                733.0
+              ],
+              "tip": [
+                892.3,
+                751.5
+              ],
+              "rearFace": [
+                998.6,
+                700.5
+              ],
+              "rearTip": [
+                1003.0,
+                702.0
+              ],
+              "a4": [
+                635.0,
+                735.3
+              ],
+              "a3": [
+                672.8,
+                735.3
+              ],
+              "a2": [
+                709.5,
+                735.0
+              ],
+              "a1": [
+                746.5,
+                735.0
+              ]
+            },
+            "source": "https://www.youtube.com/watch?v=z4EPh7rwzfY"
+          }
+        ],
+        "drawings": [
+          {
+            "image": "https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=12",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                417.415701101,
+                0.0,
+                417.415701101,
+                1117.923827191
+              ],
+              [
+                -240.995067395,
+                -481.990134789,
+                240.995067395,
+                346.734066143
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivotCap": [
+                1259.5,
+                429.4
+              ],
+              "bearingFar": [
+                1008.0,
+                284.1
+              ],
+              "U": [
+                1272.5,
+                402.5
+              ],
+              "L": [
+                1248.0,
+                451.8
+              ],
+              "lcap": [
+                1282.0,
+                716.0
+              ],
+              "hcap": [
+                1260.0,
+                475.0
+              ],
+              "F1": [
+                795.0,
+                555.7
+              ],
+              "F2": [
+                843.5,
+                528.2
+              ],
+              "F3": [
+                875.1,
+                510.1
+              ],
+              "mount": [
+                896.1,
+                497.5
+              ],
+              "F4": [
+                917.7,
+                485.8
+              ],
+              "A": [
+                879.8,
+                289.6
+              ],
+              "B": [
+                878.8,
+                336.6
+              ],
+              "tip": [
+                1033.5,
+                868.2
+              ],
+              "tipFar": [
+                375.4,
+                490.6
+              ],
+              "rearTip": [
+                989.6,
+                671.5
+              ],
+              "rearTipFar": [
+                671.4,
+                487.2
+              ],
+              "holdFar": [
+                575.5,
+                659.0
+              ],
+              "hold": [
+                628.4,
+                689.8
+              ],
+              "collar": [
+                860.0,
+                775.6
+              ],
+              "rearCollar": [
+                931.2,
+                643.6
+              ],
+              "a1Front": [
+                553.6,
+                804.4
+              ],
+              "a2Front": [
+                510.8,
+                829.1
+              ],
+              "a3Front": [
+                467.95,
+                853.6
+              ],
+              "a4Front": [
+                425.0,
+                878.7
+              ]
+            }
+          },
+          {
+            "image": "https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=41",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                0.0,
+                0.0,
+                124.015748031,
+                553.48
+              ],
+              [
+                124.803149606,
+                0.0,
+                0.0,
+                364.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "tipFar": [
+                455.0,
+                240.5
+              ],
+              "tip": [
+                651.6,
+                240.5
+              ],
+              "rearTipFar": [
+                506.0,
+                277.9
+              ],
+              "rearTip": [
+                601.1,
+                277.9
+              ],
+              "lcap": [
+                621.9,
+                341.7
+              ],
+              "lcapFar": [
+                485.4,
+                341.7
+              ],
+              "hcapFar": [
+                485.4,
+                334.85
+              ],
+              "hcap": [
+                622.0,
+                334.85
+              ],
+              "pivotCap": [
+                596.0,
+                364.9
+              ],
+              "pivotCapFar": [
+                511.2,
+                364.9
+              ],
+              "A": [
+                601.6,
+                242.6
+              ],
+              "AFar": [
+                505.5,
+                242.6
+              ]
+            }
+          },
+          {
+            "image": "https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=41",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                0.0,
+                0.0,
+                124.015748031,
+                98.74
+              ],
+              [
+                0.0,
+                -124.015748031,
+                0.0,
+                286.06
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "tip": [
+                196.6,
+                310.5
+              ],
+              "tipFar": [
+                0.8,
+                310.5
+              ],
+              "rearTip": [
+                146.0,
+                302.8
+              ],
+              "rearTipFar": [
+                51.3,
+                302.8
+              ],
+              "hcap": [
+                166.8,
+                272.3
+              ],
+              "hcapFar": [
+                30.3,
+                272.3
+              ],
+              "pivotCap": [
+                141.0,
+                286.1
+              ],
+              "pivotCapFar": [
+                56.0,
+                286.1
+              ],
+              "holdFar": [
+                91.1,
+                293.9
+              ],
+              "hold": [
+                106.8,
+                293.9
+              ],
+              "A": [
+                146.1,
+                187.4
+              ],
+              "AFar": [
+                50.1,
+                187.4
+              ]
+            }
+          }
+        ],
+        "working_radius_m": 0.2163696,
+        "disc_thickness_m": 0.048728,
+        "chain": {
+          "span_m": 0.3486198,
+          "edge_offset_px": 5.65681,
+          "bezier_deg": [
+            -22.944587,
+            -15.732692,
+            -5.035171,
+            12.956402
+          ],
+          "marks": [
+            {
+              "frame": 606,
+              "edge_px": [
+                661,
+                746
+              ],
+              "side": -1
+            },
+            {
+              "frame": 610,
+              "edge_px": [
+                667,
+                730
+              ],
+              "side": -1
+            },
+            {
+              "frame": 620,
+              "edge_px": [
+                737,
+                591
+              ],
+              "side": 1
+            },
+            {
+              "frame": 624,
+              "edge_px": [
+                735,
+                597
+              ],
+              "side": 1
+            },
+            {
+              "frame": 634,
+              "edge_px": [
+                698,
+                701
+              ],
+              "side": -1
+            },
+            {
+              "frame": 648,
+              "edge_px": [
+                711,
+                731
+              ],
+              "side": -1
+            },
+            {
+              "frame": 650,
+              "edge_px": [
+                712,
+                724
+              ],
+              "side": -1
+            },
+            {
+              "frame": 652,
+              "edge_px": [
+                714,
+                714
+              ],
+              "side": -1
+            },
+            {
+              "frame": 654,
+              "edge_px": [
+                716,
+                708
+              ],
+              "side": -1
+            },
+            {
+              "frame": 656,
+              "edge_px": [
+                719,
+                701
+              ],
+              "side": -1
+            },
+            {
+              "frame": 658,
+              "edge_px": [
+                721,
+                695
+              ],
+              "side": -1
+            },
+            {
+              "frame": 660,
+              "edge_px": [
+                724,
+                687
+              ],
+              "side": -1
+            },
+            {
+              "frame": 662,
+              "edge_px": [
+                726,
+                679
+              ],
+              "side": -1
+            },
+            {
+              "frame": 664,
+              "edge_px": [
+                729,
+                669
+              ],
+              "side": -1
+            },
+            {
+              "frame": 666,
+              "edge_px": [
+                732,
+                658
+              ],
+              "side": -1
+            },
+            {
+              "frame": 674,
+              "edge_px": [
+                768,
+                603
+              ],
+              "side": 1
+            },
+            {
+              "frame": 676,
+              "edge_px": [
+                773,
+                595
+              ],
+              "side": 1
+            },
+            {
+              "frame": 679,
+              "edge_px": [
+                782,
+                591
+              ],
+              "side": 1
+            },
+            {
+              "frame": 680,
+              "edge_px": [
+                784,
+                591
+              ],
+              "side": 1
+            }
+          ],
+          "angle_range_deg": [
+            -9.26,
+            6.36
+          ]
+        }
+      }
+    },
+    "secondary_plate_fraction": 0.5,
     "poses": [
       {
         "pivot": [
-          873,
-          628
+          953.1190771311342,
+          417.535833925427
         ],
         "plates": [
-          485,
-          759
-        ],
-        "secondary_plates": [
-          598,
-          718
+          450.03690296754667,
+          605.5466486141765
         ],
         "grip": [
-          273,
-          750
+          155.96477634633612,
+          691.5792085580847
+        ],
+        "secondary_plates": [
+          601.120862271104,
+          547.3114182616931
         ],
         "pull_toward": [
-          236,
-          655
+          83.72114531546157,
+          520.937492497951
         ]
       },
       {
         "pivot": [
-          877,
-          631
+          953.1190771311342,
+          417.535833925427
         ],
         "plates": [
-          482,
-          728
-        ],
-        "secondary_plates": [
-          598,
-          696
+          445.13676658954853,
+          591.8737011475001
         ],
         "grip": [
-          272,
-          723
+          148.84568421231864,
+          669.9225703293209
+        ],
+        "secondary_plates": [
+          597.7402316708408,
+          537.7453408552159
         ],
         "pull_toward": [
-          252,
-          610
+          83.36565314624164,
+          496.57288416555656
         ]
       },
       {
         "pivot": [
-          878,
-          632
+          953.1190771311342,
+          417.535833925427
         ],
         "plates": [
-          480,
-          714
-        ],
-        "secondary_plates": [
-          598,
-          685
+          440.7865055839459,
+          578.6416107459419
         ],
         "grip": [
-          270,
-          711
+          142.5710454413989,
+          648.980584046604
+        ],
+        "secondary_plates": [
+          594.7423611050503,
+          528.4888839460034
         ],
         "pull_toward": [
-          264,
-          620
+          84.32901141103571,
+          473.06697439682074
         ]
       },
       {
         "pivot": [
-          880,
-          633
+          953.1190771311342,
+          417.535833925427
         ],
         "plates": [
-          477,
-          701
-        ],
-        "secondary_plates": [
-          597,
-          674
+          437.0275798628187,
+          566.1604762903675
         ],
         "grip": [
-          269,
-          693
+          137.1928975386109,
+          629.241360444077
+        ],
+        "secondary_plates": [
+          592.1552625912533,
+          519.758861612741
         ],
         "pull_toward": [
-          284,
-          605
+          86.46015719941875,
+          451.0169985406304
         ]
       },
       {
         "pivot": [
-          880,
-          635
+          953.1190771311342,
+          417.535833925427
         ],
         "plates": [
-          475,
-          688
-        ],
-        "secondary_plates": [
-          596,
-          665
+          433.9701771155799,
+          555.1009915892723
         ],
         "grip": [
-          268,
-          665
+          132.8563501962346,
+          611.7619146648482
+        ],
+        "secondary_plates": [
+          590.0537765861275,
+          512.024036630601
         ],
         "pull_toward": [
-          285,
-          580
+          89.37260971557765,
+          431.63172564905375
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          428.7442615053525,
+          533.5995622621415
+        ],
+        "grip": [
+          125.55201730119273,
+          577.8090106654004
+        ],
+        "secondary_plates": [
+          586.4697798017382,
+          496.98854636102607
+        ],
+        "pull_toward": [
+          97.88661527615602,
+          394.58139414108973
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          426.7608299421881,
+          524.2444520236718
+        ],
+        "grip": [
+          122.82948307460072,
+          563.0484315051564
+        ],
+        "secondary_plates": [
+          585.113243370718,
+          490.44760738559205
+        ],
+        "pull_toward": [
+          102.79855178297697,
+          378.829816774665
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          424.59502791960483,
+          512.9404601487711
+        ],
+        "grip": [
+          119.90188174441266,
+          545.2224765376583
+        ],
+        "secondary_plates": [
+          583.6352506587965,
+          482.5447102983273
+        ],
+        "pull_toward": [
+          109.72942654689751,
+          360.19746651720936
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          422.68377912644644,
+          501.667510054197
+        ],
+        "grip": [
+          117.37250818512712,
+          527.4558411366747
+        ],
+        "secondary_plates": [
+          582.335110338952,
+          474.66435039403945
+        ],
+        "pull_toward": [
+          117.73299680528999,
+          342.1517740156868
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          420.8506663214391,
+          489.1604365767058
+        ],
+        "grip": [
+          115.0170004879106,
+          507.7561107580907
+        ],
+        "secondary_plates": [
+          581.0932796646866,
+          465.9221558558203
+        ],
+        "pull_toward": [
+          127.88466889303163,
+          322.8990133815661
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          419.4363517821739,
+          477.7227099084801
+        ],
+        "grip": [
+          113.27408956854413,
+          489.7516655537145
+        ],
+        "secondary_plates": [
+          580.1406584540466,
+          457.9282064231797
+        ],
+        "pull_toward": [
+          138.32007560985477,
+          306.14761428921014
+        ]
+      },
+      {
+        "pivot": [
+          953.1190771311342,
+          417.535833925427
+        ],
+        "plates": [
+          417.99551352992427,
+          463.17012130717126
+        ],
+        "grip": [
+          111.61925438548116,
+          466.85893725389633
+        ],
+        "secondary_plates": [
+          579.1792137236562,
+          447.75835575860293
+        ],
+        "pull_toward": [
+          153.125569674852,
+          286.26280261080194
         ]
       }
     ]
@@ -135,39 +5972,12 @@
     "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hammer-strength-plate-loaded-belt-squat"
   },
   "resistance_curve": {
-    "type": "pchip",
-    "knots": [
-      0.0,
-      0.3277220853987093,
-      0.47084258789155053,
-      0.6774435657145851,
-      1.0
-    ],
+    "type": "polynomial",
     "coefficients": [
-      [
-        0.549415516685,
-        0.0,
-        0.0157071810132,
-        -0.00699693703437
-      ],
-      [
-        0.55085621795,
-        0.00804073006808,
-        0.100883954239,
-        -0.0148255214584
-      ],
-      [
-        0.554030002975,
-        0.0360068197782,
-        1.39983231008,
-        -4.7687341585
-      ],
-      [
-        0.579166124682,
-        0.00377483590338,
-        -0.00685821660913,
-        0.0020808385344
-      ]
+      0.508421369302,
+      0.0552859618931,
+      -0.0619382672501,
+      0.0600257512471
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -175,7 +5985,7 @@
       1
     ],
     "output": "kgf_per_kg",
-    "sample_count": 5,
-    "max_sample_error_kgf_per_kg": 0.0
+    "sample_count": 12,
+    "max_sample_error_kgf_per_kg": 0.0005327
   }
 }

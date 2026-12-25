@@ -2,156 +2,3914 @@
   "name": "Plate-Loaded Lateral Raise (PL-LR)",
   "manufacturer": "Hammer Strength",
   "movement": "shoulder-abduction",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 4.54,
-  "source": "Four ordered front-plane frames (perpendicular to the arm abduction plane) from the official Hammer Strength Plate-Loaded Lateral Raise demonstration (https://www.youtube.com/watch?v=4t2faIKsmr8, 0:09.1\u20130:09.9). Independent arm loaded with one 10 lb (4.54 kg) plate.",
+  "plate_basis": "per_side",
+  "source": "Hammer Strength Plate-Loaded Lateral Raise, PL-LR (https://www.youtube.com/watch?v=4t2faIKsmr8). The left forearm raises one independent workarm with one 10 lb disc (4.54 kg). Force is tangential at the pad. The added-plate curve excludes the counterbalance, arm weight and friction.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Life Fitness / Hammer Strength front-plane demonstration (YouTube 4t2faIKsmr8, 0:09.1\u20130:09.9) of the Plate-Loaded Lateral Raise (PL-LR), cross-checked with the side view in the same video (0:03.5 and 0:15.0\u20130:18.0) showing each arm is a single rigid lever rotating in the frontal plane about an upper front-to-back bearing behind the shoulder (directly beneath the angled grey counterweight block), with the weight horn and forearm/elbow pad rigidly welded to the lower end of that same arm. The viewer's right workarm (lifter's left arm) is tracked across four ordered poses from bottom (~20 deg abduction) to top (~85 deg abduction) with one 10 lb Hammer Strength round urethane Olympic plate (4.54 kg) loaded on the arm. Slight forward camera dolly (~5% zoom across the 0.8 s clip) is tracked per pose and cancels in the lever force ratios. Rigid-lever invariants hold tightly across all four poses (radius ratio spread ~1.5%, angular offset spread <6 deg). Anatomical landmarks mark the left glenohumeral joint center, vertical trunk axis (proximal straight above joint so 0 deg = arm at side), and distal elbow pad contact; scale uses the visible Hammer Strength 10 lb round urethane plate outer diameter (10.04 in = 0.255 m per Life Fitness spec). Because the plate sits ~0.35 m behind the arm plane (~10% perspective foreshortening at ~3.5 m camera distance), the estimated joint moment arm carries ~10% systematic uncertainty (~0.25\u20130.31 m plausible range). Pivot verified by 50/50 motion overlay and concentric-circle fit at the rear shoulder-level bearing housing (near [590, 398]), reducing plate-radius spread from 26% to 2.1% and grip-radius spread from 24% to 7.7%. Axis refined via Cauchy photometric rigid-rotation optimization to [569.44, 398.26] (loss improved 11.9% across 3000 moving rigid-arm pixels).",
+    "evidence": "The pad bolts, steel arm, weight sleeve and upper counterbalance turn together on a nearly horizontal shaft aimed about 7\u00b0 inward. One small plate rises on the rear sleeve, its centre 135 mm in from the tip. The heavier plates on the frame stay still. The diagrams look along the shaft.\nNine positions follow one continuous left-arm lift from the loaded stop at 15.682 s to the reversal at 17.267 s, a 112.4\u00b0 sweep. The arm is 32.7\u00b0 from vertical at the start. The earlier unoccupied frame at 3.545 s gives 32.8\u00b0, the empty product photograph 33.4\u00b0 and the drawing 32.8\u00b0. The first frame of the separate front shot is already 13\u00b0 into the stroke. That lift finishes within 1\u00b0 of this one.\nI fitted both arms, the stationary hardware, the rims and the pad screws across the two camera angles. The far sleeve visible behind the upright constrains the side camera tilt. The fit gives 1.6 px RMS on 144 video marks and 1.9 px on 24 product marks. The sleeve axis agrees with the PL-LR C02 drawing within 5 mm. The visible pad support and counterbalance required offsets of about 29 mm each from their nominal locations. The nine measured forces integrated over pad travel give 543 mm of equivalent rise versus 547 mm at the hub.\nThe lifter presses the lower half of the cushion with her forearm. I used the midpoint of the supported forearm projected to the pad face at a 294 mm radius. Pressure distribution is unknown. Moving contact 25 mm up the cushion raises force by 9%, and 17 mm down lowers it by 5%. A push perpendicular to the pad needs about 9% more force than a tangential push.\nShoulder abduction is measured in the shaft view from the upper arm hanging at the side. The torso is treated as upright in this plane. The shoulder and elbow are inferred from the outlines and consistent limb lengths, with the separate two-arm lift used to constrain depth at matched angles. The pad hides part of the forearm. Allow roughly 20 mm on the shoulder centre and 10\u00b0 on these projected angles.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 15.682 s (01-frame-15.682s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 16.308 s (02-frame-16.308s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 16.516 s (03-frame-16.516s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 16.642 s (04-frame-16.642s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 16.767 s (05-frame-16.767s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 16.892 s (06-frame-16.892s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 17.017 s (07-frame-17.017s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 17.142 s (08-frame-17.142s.jpg)",
+      "https://www.youtube.com/watch?v=4t2faIKsmr8 @ 17.267 s (09-frame-17.267s.jpg)"
+    ],
+    "model_source": {
+      "source": "Hammer Strength PL-LR. One workarm viewed along its shaft, reconstructed from the assembly and arm drawings on pp. 1, 6 and 7 (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLLR-C02++Lateral+Raise.pdf), two product photographs (https://shop.lifefitness.com/products/hammer-strength-plate-loaded-lateral-raise) and two camera angles in the demonstration (https://www.youtube.com/watch?v=4t2faIKsmr8).",
+      "center_m": [
+        0.13169150799512863,
+        -0.0008878111839294434,
+        0.1964038610458374
+      ],
+      "px_per_m": 1131.0074402533348,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "f13918494b529d0f9fd19226fec04036f061334504613dcafb1ebf8ab5cd376f",
+          "world_geometry_sha256": "f5d2c1e57f07c5cd36c8be3382655021c817d409657181785259eb0695c4042d"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "6db6c62835203e0e839f7f9e357e52308b37c0eaa5576be95002f1981d61a681",
+          "world_geometry_sha256": "7af11f001d0009affb3989d310fdb362d6a5e421a0201fb2f99ebe7951ce6d08"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "efbc171c1989e344a5f228bb220c3e7669548d58acc266fa945af369a95a0570",
+          "world_geometry_sha256": "8bac89f5721096be835c15f5263cf45bab54f6efdcbcb9c62a2f63e4671c67de"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "ebcfdd08487561b1836110018f00773b3219428b2d4f37404bcac0cc35e6d9dc",
+          "world_geometry_sha256": "13963f7f6a5fd51504d96c5a139349ab2dfc73004dae9bbb5092e1da056dd550"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "b4b804a4cc054952d0ce66446eaa57927350969d84d7f185079409fb54008d53",
+          "world_geometry_sha256": "f52e2f3d1cccc65592f2bde45eeeb0498cadd916349175abf57a8bdea819cd19"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "944062861bb0707e9b0d558f397c803970ac11bab67709bf19746bf6777a38aa",
+          "world_geometry_sha256": "c4b289933da6a58a87ab385078d7bee345e1c62d00d97ed4f3fabf298b35187d"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "9a38fdd9b19f3268ec29bbae7fbbbceb429c4689fac53513918f3dd4dc9c45b6",
+          "world_geometry_sha256": "df6df37f497807db5fcbe8173d99511fc1f6adc1230fd5a34d626379fe7c4a3e"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "9b5b722de32dc026baf40935223ef2854ec19f835e9c018c1d22dc0c5d004f42",
+          "world_geometry_sha256": "466649d4890b7343ef8f53e5bdba2787afab1b2280de96d86a3d9774a85296b2"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "dd6e9a42b89bd4f0885aafb4385b35405f15b8ce01730f11ab195e7d67039d28",
+          "world_geometry_sha256": "122f80ba941a82613baa5eb10ee0e894ec0c0b2727a0f065b7ab29b2e8083a5c"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.0719084,
+            -0.2850462,
+            0.3957414
+          ],
+          "plates": [
+            0.1815978,
+            -0.2742065,
+            -0.0802011
+          ],
+          "joint": [
+            -0.010411,
+            -0.0132326,
+            0.2866612
+          ],
+          "distal": [
+            0.0513808,
+            -0.2788336,
+            0.2908739
+          ],
+          "proximal": [
+            -0.010411,
+            0.1188474,
+            0.2866612
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.1815978,
+            -0.2742065,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.082048,
+            -0.2822946,
+            0.3957414
+          ],
+          "plates": [
+            0.19128,
+            -0.2675424,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0108156,
+            -0.0142821,
+            0.2855193
+          ],
+          "distal": [
+            0.0614407,
+            -0.2770337,
+            0.2900085
+          ],
+          "proximal": [
+            -0.0108156,
+            0.1177979,
+            0.2855193
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.19128,
+            -0.2675424,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.1687583,
+            -0.2407131,
+            0.3957414
+          ],
+          "plates": [
+            0.2673853,
+            -0.1914995,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0114058,
+            -0.018207,
+            0.2815311
+          ],
+          "distal": [
+            0.146258,
+            -0.2405765,
+            0.2874503
+          ],
+          "proximal": [
+            -0.0114058,
+            0.113873,
+            0.2815311
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2673853,
+            -0.1914995,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2340139,
+            -0.1779315,
+            0.3957414
+          ],
+          "plates": [
+            0.3129837,
+            -0.1010353,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0096304,
+            -0.02153,
+            0.2785895
+          ],
+          "distal": [
+            0.2077949,
+            -0.1872696,
+            0.2847302
+          ],
+          "proximal": [
+            -0.0096304,
+            0.11055,
+            0.2785895
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3129837,
+            -0.1010353,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2788393,
+            -0.0931172,
+            0.3957414
+          ],
+          "plates": [
+            0.3288478,
+            0.0051091,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0103246,
+            -0.017816,
+            0.276541
+          ],
+          "distal": [
+            0.2476703,
+            -0.1084646,
+            0.2787226
+          ],
+          "proximal": [
+            -0.0103246,
+            0.114264,
+            0.276541
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3288478,
+            0.0051091,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2939729,
+            -0.0014413,
+            0.3957414
+          ],
+          "plates": [
+            0.3108274,
+            0.1074861,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0137482,
+            -0.007092,
+            0.2748608
+          ],
+          "distal": [
+            0.2589724,
+            -0.0239088,
+            0.2755465
+          ],
+          "proximal": [
+            -0.0137482,
+            0.124988,
+            0.2748608
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3108274,
+            0.1074861,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2841809,
+            0.0752554,
+            0.3957414
+          ],
+          "plates": [
+            0.2720521,
+            0.1848097,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0186279,
+            0.0023618,
+            0.2741247
+          ],
+          "distal": [
+            0.2505544,
+            0.0466359,
+            0.2719169
+          ],
+          "proximal": [
+            -0.0186279,
+            0.1344418,
+            0.2741247
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2720521,
+            0.1848097,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2561736,
+            0.1442125,
+            0.3957414
+          ],
+          "plates": [
+            0.2169201,
+            0.2472097,
+            -0.0802011
+          ],
+          "joint": [
+            -0.0233096,
+            0.0141725,
+            0.2726549
+          ],
+          "distal": [
+            0.2312364,
+            0.1116389,
+            0.2684391
+          ],
+          "proximal": [
+            -0.0233096,
+            0.1462525,
+            0.2726549
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2169201,
+            0.2472097,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.2360949,
+            0.1751609,
+            0.3957414
+          ],
+          "plates": [
+            0.1842509,
+            0.2724309,
+            -0.0802011
+          ],
+          "joint": [
+            -0.026483,
+            0.020607,
+            0.2716256
+          ],
+          "distal": [
+            0.2172733,
+            0.1413088,
+            0.2660835
+          ],
+          "proximal": [
+            -0.026483,
+            0.152687,
+            0.2716256
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.1842509,
+            0.2724309,
+            0.0010224
+          ],
+          "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation."
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1815978,
+            -0.2742065,
+            -0.0802011
+          ],
+          "grip": [
+            0.0719084,
+            -0.2850462,
+            0.3957414
+          ],
+          "joint": [
+            -0.010411,
+            -0.0132326,
+            0.2866612
+          ],
+          "proximal": [
+            -0.010411,
+            0.1188474,
+            0.2866612
+          ],
+          "distal": [
+            0.0513808,
+            -0.2788336,
+            0.2908739
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.1815978,
+            -0.2742065,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.19128,
+            -0.2675424,
+            -0.0802011
+          ],
+          "grip": [
+            0.082048,
+            -0.2822946,
+            0.3957414
+          ],
+          "joint": [
+            -0.0108156,
+            -0.0142821,
+            0.2855193
+          ],
+          "proximal": [
+            -0.0108156,
+            0.1177979,
+            0.2855193
+          ],
+          "distal": [
+            0.0614407,
+            -0.2770337,
+            0.2900085
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.19128,
+            -0.2675424,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2673853,
+            -0.1914995,
+            -0.0802011
+          ],
+          "grip": [
+            0.1687583,
+            -0.2407131,
+            0.3957414
+          ],
+          "joint": [
+            -0.0114058,
+            -0.018207,
+            0.2815311
+          ],
+          "proximal": [
+            -0.0114058,
+            0.113873,
+            0.2815311
+          ],
+          "distal": [
+            0.146258,
+            -0.2405765,
+            0.2874503
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2673853,
+            -0.1914995,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3129837,
+            -0.1010353,
+            -0.0802011
+          ],
+          "grip": [
+            0.2340139,
+            -0.1779315,
+            0.3957414
+          ],
+          "joint": [
+            -0.0096304,
+            -0.02153,
+            0.2785895
+          ],
+          "proximal": [
+            -0.0096304,
+            0.11055,
+            0.2785895
+          ],
+          "distal": [
+            0.2077949,
+            -0.1872696,
+            0.2847302
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3129837,
+            -0.1010353,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3288478,
+            0.0051091,
+            -0.0802011
+          ],
+          "grip": [
+            0.2788393,
+            -0.0931172,
+            0.3957414
+          ],
+          "joint": [
+            -0.0103246,
+            -0.017816,
+            0.276541
+          ],
+          "proximal": [
+            -0.0103246,
+            0.114264,
+            0.276541
+          ],
+          "distal": [
+            0.2476703,
+            -0.1084646,
+            0.2787226
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3288478,
+            0.0051091,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3108274,
+            0.1074861,
+            -0.0802011
+          ],
+          "grip": [
+            0.2939729,
+            -0.0014413,
+            0.3957414
+          ],
+          "joint": [
+            -0.0137482,
+            -0.007092,
+            0.2748608
+          ],
+          "proximal": [
+            -0.0137482,
+            0.124988,
+            0.2748608
+          ],
+          "distal": [
+            0.2589724,
+            -0.0239088,
+            0.2755465
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.3108274,
+            0.1074861,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2720521,
+            0.1848097,
+            -0.0802011
+          ],
+          "grip": [
+            0.2841809,
+            0.0752554,
+            0.3957414
+          ],
+          "joint": [
+            -0.0186279,
+            0.0023618,
+            0.2741247
+          ],
+          "proximal": [
+            -0.0186279,
+            0.1344418,
+            0.2741247
+          ],
+          "distal": [
+            0.2505544,
+            0.0466359,
+            0.2719169
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2720521,
+            0.1848097,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2169201,
+            0.2472097,
+            -0.0802011
+          ],
+          "grip": [
+            0.2561736,
+            0.1442125,
+            0.3957414
+          ],
+          "joint": [
+            -0.0233096,
+            0.0141725,
+            0.2726549
+          ],
+          "proximal": [
+            -0.0233096,
+            0.1462525,
+            0.2726549
+          ],
+          "distal": [
+            0.2312364,
+            0.1116389,
+            0.2684391
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.2169201,
+            0.2472097,
+            0.0010224
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1842509,
+            0.2724309,
+            -0.0802011
+          ],
+          "grip": [
+            0.2360949,
+            0.1751609,
+            0.3957414
+          ],
+          "joint": [
+            -0.026483,
+            0.020607,
+            0.2716256
+          ],
+          "proximal": [
+            -0.026483,
+            0.152687,
+            0.2716256
+          ],
+          "distal": [
+            0.2172733,
+            0.1413088,
+            0.2660835
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "scale_end": [
+            0.1842509,
+            0.2724309,
+            0.0010224
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres in the shaft frame, Y up. Rotate the moving points clockwise about Z. Multiply [x,y,z,1] by each 3 \u00d7 4 matrix and divide by depth for video pixels, 1920 \u00d7 1080 at 24000/1001 fps, zero-based frames. The control matrices include a reflection for the opposite arm. Product photographs are 1000 \u00d7 1000. The drawing has its own nominal dimensions and uses PDF points from the upper left.",
+        "projection": [
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ],
+          [
+            [
+              -303.665001356,
+              -63.130298061,
+              -467.822368177,
+              1014.703328391
+            ],
+            [
+              -44.905613421,
+              -523.507186997,
+              33.16679044,
+              335.093008164
+            ],
+            [
+              -0.239191103,
+              -0.039148382,
+              0.037160603,
+              0.946849005
+            ]
+          ]
+        ],
+        "reference_m": {
+          "axis": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "axle": [
+            0.0,
+            -0.0,
+            0.05461
+          ],
+          "axlerear": [
+            -0.0,
+            0.0,
+            -0.05461
+          ],
+          "bracket": [
+            0.0480503,
+            0.0053101,
+            0.1080282
+          ],
+          "groove": [
+            0.047498,
+            0.082931,
+            0.1128014
+          ],
+          "UOA": [
+            0.0859567,
+            0.1591689,
+            0.0369367
+          ],
+          "UOB": [
+            0.0859567,
+            0.0575689,
+            0.0369367
+          ],
+          "UIA": [
+            -0.1029558,
+            0.1591689,
+            0.0369367
+          ],
+          "UIB": [
+            -0.1505173,
+            0.0575689,
+            0.0369367
+          ],
+          "VOA": [
+            0.0859567,
+            0.1591689,
+            -0.0392633
+          ],
+          "VOB": [
+            0.0859567,
+            0.0575689,
+            -0.0392633
+          ],
+          "VIA": [
+            -0.1029558,
+            0.1591689,
+            -0.0392633
+          ],
+          "VIB": [
+            -0.1505173,
+            0.0575689,
+            -0.0392633
+          ],
+          "bolt": [
+            0.0,
+            -0.0,
+            0.066675
+          ],
+          "cap": [
+            0.0044168,
+            -0.3288578,
+            0.0264224
+          ],
+          "peg": [
+            0.0044168,
+            -0.3288578,
+            0.0010224
+          ],
+          "root": [
+            0.0044168,
+            -0.3288578,
+            -0.0243776
+          ],
+          "stub": [
+            -0.0346567,
+            -0.274099,
+            0.5440353
+          ],
+          "knee": [
+            0.0052698,
+            -0.2834991,
+            0.335423
+          ],
+          "base": [
+            0.0153236,
+            -0.2654279,
+            0.0024484
+          ],
+          "u1": [
+            -0.0074384,
+            -0.2778897,
+            0.5232868
+          ],
+          "u2": [
+            0.0140497,
+            -0.2829487,
+            0.4110135
+          ],
+          "u3": [
+            -0.0230572,
+            -0.2970767,
+            0.521162
+          ],
+          "u4": [
+            -0.0015691,
+            -0.3021357,
+            0.4088888
+          ],
+          "bolt1": [
+            -0.0152478,
+            -0.2874832,
+            0.5222244
+          ],
+          "bolt2": [
+            0.0062403,
+            -0.2925422,
+            0.4099512
+          ],
+          "tip": [
+            0.0044168,
+            -0.3288578,
+            -0.214734
+          ],
+          "plates": [
+            0.0044168,
+            -0.3288578,
+            -0.0802011
+          ],
+          "face": [
+            0.0044168,
+            -0.3288578,
+            -0.0644875
+          ],
+          "inner": [
+            0.0044168,
+            -0.3288578,
+            -0.0959147
+          ],
+          "edge": [
+            0.0044168,
+            -0.3288578,
+            0.0278699
+          ],
+          "grip": [
+            -0.093704,
+            -0.2786426,
+            0.3957414
+          ],
+          "inside": [
+            -0.0619439,
+            -0.2253121,
+            0.4524839
+          ],
+          "fti": [
+            -0.0361723,
+            -0.1542003,
+            0.6004699
+          ],
+          "fto": [
+            0.0002345,
+            -0.1847606,
+            0.6088148
+          ],
+          "fli": [
+            -0.1416165,
+            -0.2837338,
+            0.5861256
+          ],
+          "flo": [
+            -0.1052097,
+            -0.3142941,
+            0.5944705
+          ],
+          "bti": [
+            0.0177287,
+            -0.1668904,
+            0.3188422
+          ],
+          "bto": [
+            0.0541355,
+            -0.1974507,
+            0.3271872
+          ],
+          "bli": [
+            -0.0877155,
+            -0.2964239,
+            0.3044979
+          ],
+          "blo": [
+            -0.0513087,
+            -0.3269842,
+            0.3128429
+          ],
+          "corner": [
+            -0.0356584,
+            -0.2738632,
+            0.5492691
+          ]
+        },
+        "rotating": [
+          "UOA",
+          "UOB",
+          "UIA",
+          "UIB",
+          "VOA",
+          "VOB",
+          "VIA",
+          "VIB",
+          "bolt",
+          "axis",
+          "cap",
+          "peg",
+          "root",
+          "stub",
+          "knee",
+          "base",
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "bolt1",
+          "bolt2",
+          "tip",
+          "plates",
+          "face",
+          "inner",
+          "edge",
+          "grip",
+          "inside",
+          "fti",
+          "fto",
+          "fli",
+          "flo",
+          "bti",
+          "bto",
+          "bli",
+          "blo",
+          "corner"
+        ],
+        "clockwise_deg": [
+          -32.745709,
+          -34.793486,
+          -53.620556,
+          -71.339756,
+          -90.120632,
+          -108.306238,
+          -123.419477,
+          -137.964406,
+          -145.159194
+        ],
+        "marks_px": [
+          {
+            "cap": [
+              1055.5,
+              514.2
+            ],
+            "u3": [
+              790.0,
+              513.0
+            ],
+            "u4": [
+              848.0,
+              510.0
+            ],
+            "tip": [
+              1190.0,
+              513.0
+            ],
+            "UOA": [
+              1050.0,
+              256.0
+            ],
+            "VOA": [
+              1093.0,
+              256.0
+            ],
+            "axle": [
+              1043.0,
+              356.0
+            ],
+            "axlerear": [
+              1100.5,
+              353.0
+            ],
+            "plates": [
+              1114.0,
+              513.0
+            ]
+          },
+          {
+            "cap": [
+              1054.5722,
+              510.449
+            ],
+            "u3": [
+              788.2958,
+              510.4012
+            ],
+            "u4": [
+              847.0,
+              507.0
+            ],
+            "tip": [
+              1189.0,
+              509.0
+            ]
+          },
+          {
+            "cap": [
+              1048.1474,
+              474.5992
+            ],
+            "u3": [
+              777.0466,
+              482.916
+            ],
+            "u4": [
+              837.0,
+              477.0
+            ],
+            "tip": [
+              1185.0,
+              473.0
+            ]
+          },
+          {
+            "cap": [
+              1042.2803,
+              426.0432
+            ],
+            "u3": [
+              767.2356,
+              441.8981
+            ],
+            "u4": [
+              828.5,
+              432.0
+            ],
+            "tip": [
+              1183.0,
+              423.0
+            ]
+          },
+          {
+            "cap": [
+              1038.7894,
+              366.1821
+            ],
+            "u3": [
+              760.6924,
+              390.5788
+            ],
+            "u4": [
+              822.5,
+              378.0
+            ],
+            "tip": [
+              1180.0,
+              360.5
+            ],
+            "plates": [
+              1099.0,
+              363.0
+            ]
+          },
+          {
+            "cap": [
+              1036.7367,
+              306.196
+            ],
+            "u3": [
+              758.3875,
+              336.9251
+            ],
+            "u4": [
+              821.0,
+              324.0
+            ],
+            "tip": [
+              1178.0,
+              299.0
+            ]
+          },
+          {
+            "cap": [
+              1036.4104,
+              259.4404
+            ],
+            "u3": [
+              759.5416,
+              294.6369
+            ],
+            "u4": [
+              823.0,
+              280.0
+            ],
+            "tip": [
+              1177.0,
+              252.0
+            ]
+          },
+          {
+            "cap": [
+              1037.6199,
+              222.1782
+            ],
+            "u3": [
+              763.2527,
+              259.02
+            ],
+            "u4": [
+              827.0,
+              246.0
+            ],
+            "tip": [
+              1178.0,
+              215.0
+            ]
+          },
+          {
+            "cap": [
+              1038.8509,
+              207.1667
+            ],
+            "u3": [
+              765.781,
+              244.2773
+            ],
+            "u4": [
+              829.0,
+              231.0
+            ],
+            "tip": [
+              1179.0,
+              199.5
+            ],
+            "plates": [
+              1098.0,
+              203.0
+            ]
+          }
+        ],
+        "frame": [
+          376,
+          391,
+          396,
+          399,
+          402,
+          405,
+          408,
+          411,
+          414
+        ],
+        "controls": [
+          {
+            "frame": 218,
+            "clockwise_deg": -45.614073,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1116.598215539
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                336.69150578
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1232.0,
+                506.0
+              ],
+              "u4": [
+                1237.0,
+                484.0
+              ],
+              "UOA": [
+                1085.0,
+                246.0
+              ],
+              "UOB": [
+                1125.0,
+                284.0
+              ],
+              "bracket": [
+                1138.0,
+                341.0
+              ],
+              "edge": [
+                1237.0,
+                449.0
+              ]
+            }
+          },
+          {
+            "frame": 218,
+            "clockwise_deg": -45.358746,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                884.38500598
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                338.665504976
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                914.0,
+                248.0
+              ],
+              "UOB": [
+                878.0,
+                286.0
+              ],
+              "bracket": [
+                869.0,
+                342.0
+              ],
+              "edge": [
+                767.5,
+                458.0
+              ]
+            }
+          },
+          {
+            "frame": 220,
+            "clockwise_deg": -55.133471,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1117.594693616
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                336.624491364
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1254.7382,
+                484.5021
+              ],
+              "u4": [
+                1257.0308,
+                462.6848
+              ],
+              "edge": [
+                1256.1967,
+                428.0117
+              ]
+            }
+          },
+          {
+            "frame": 220,
+            "clockwise_deg": -54.231791,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                885.381484057
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                338.59849056
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                751.7197,
+                439.4759
+              ]
+            }
+          },
+          {
+            "frame": 222,
+            "clockwise_deg": -68.149923,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1119.316945697
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                337.044743052
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1278.5989,
+                451.3273
+              ],
+              "u4": [
+                1279.4015,
+                429.5078
+              ],
+              "edge": [
+                1276.4741,
+                395.5709
+              ]
+            }
+          },
+          {
+            "frame": 222,
+            "clockwise_deg": -67.02063,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                887.103736138
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                339.018742248
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                733.3934,
+                408.2486
+              ]
+            }
+          },
+          {
+            "frame": 224,
+            "clockwise_deg": -81.72332,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1121.035672981
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                337.296884787
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1296.0627,
+                412.073
+              ],
+              "u4": [
+                1293.2763,
+                390.4798
+              ],
+              "edge": [
+                1289.0323,
+                358.5654
+              ]
+            }
+          },
+          {
+            "frame": 224,
+            "clockwise_deg": -80.679236,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                888.822463422
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                339.270883983
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                722.6434,
+                369.9727
+              ]
+            }
+          },
+          {
+            "frame": 226,
+            "clockwise_deg": -93.988275,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1123.428656537
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                336.98336447
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1304.2918,
+                373.6594
+              ],
+              "u4": [
+                1298.5963,
+                352.561
+              ],
+              "edge": [
+                1292.8647,
+                322.4411
+              ]
+            }
+          },
+          {
+            "frame": 226,
+            "clockwise_deg": -93.492902,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                891.215446978
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                338.957363666
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                722.1937,
+                332.1784
+              ]
+            }
+          },
+          {
+            "frame": 228,
+            "clockwise_deg": -103.006899,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1124.735255865
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                337.352005051
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1304.6711,
+                345.8454
+              ],
+              "u4": [
+                1296.9146,
+                325.6392
+              ],
+              "edge": [
+                1290.5588,
+                296.8562
+              ]
+            }
+          },
+          {
+            "frame": 228,
+            "clockwise_deg": -102.772541,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                892.522046306
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                339.326004247
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                726.9759,
+                304.6097
+              ]
+            }
+          },
+          {
+            "frame": 231,
+            "clockwise_deg": -115.105365,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1126.058323653
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                337.409836595
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1296.9295,
+                308.92
+              ],
+              "u4": [
+                1287.3528,
+                290.4747
+              ],
+              "edge": [
+                1280.3941,
+                262.8535
+              ]
+            }
+          },
+          {
+            "frame": 231,
+            "clockwise_deg": -115.409482,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                893.845114094
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                339.383835791
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                740.4234,
+                268.3093
+              ]
+            }
+          },
+          {
+            "frame": 234,
+            "clockwise_deg": -123.666308,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1128.041654489
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                337.570829003
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1287.6977,
+                284.5531
+              ],
+              "u4": [
+                1277.1448,
+                267.47
+              ],
+              "edge": [
+                1269.642,
+                240.4001
+              ]
+            }
+          },
+          {
+            "frame": 234,
+            "clockwise_deg": -123.524951,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                895.82844493
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                339.544828199
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                755.0738,
+                245.8675
+              ]
+            }
+          },
+          {
+            "frame": 237,
+            "clockwise_deg": -129.947506,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1128.863944847
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                338.07677854
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1278.5556,
+                268.828
+              ],
+              "u4": [
+                1267.1626,
+                252.5514
+              ],
+              "edge": [
+                1259.3089,
+                225.8816
+              ]
+            }
+          },
+          {
+            "frame": 237,
+            "clockwise_deg": -129.585465,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                896.650735288
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                340.050777736
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                766.3556,
+                232.0799
+              ]
+            }
+          },
+          {
+            "frame": 240,
+            "clockwise_deg": -135.763457,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1130.95088957
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                338.726311986
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1269.6118,
+                255.0796
+              ],
+              "u4": [
+                1257.7977,
+                239.7458
+              ],
+              "edge": [
+                1249.3394,
+                213.414
+              ]
+            }
+          },
+          {
+            "frame": 240,
+            "clockwise_deg": -135.195142,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                898.737680011
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                340.700311182
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                779.8419,
+                220.3088
+              ]
+            }
+          },
+          {
+            "frame": 243,
+            "clockwise_deg": -140.748507,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1133.427364913
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                338.975636065
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1261.8611,
+                244.4949
+              ],
+              "u4": [
+                1249.5043,
+                229.8598
+              ],
+              "edge": [
+                1240.7357,
+                203.8248
+              ]
+            }
+          },
+          {
+            "frame": 243,
+            "clockwise_deg": -140.164739,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                901.214155354
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                340.949635261
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                793.4883,
+                210.1013
+              ]
+            }
+          },
+          {
+            "frame": 247,
+            "clockwise_deg": -145.847503,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1135.919759197
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                339.301165894
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1252.8108,
+                234.1916
+              ],
+              "u4": [
+                1240.0541,
+                220.4992
+              ],
+              "edge": [
+                1230.8001,
+                194.7732
+              ]
+            }
+          },
+          {
+            "frame": 247,
+            "clockwise_deg": -145.37019,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                903.706549638
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                341.27516509
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                807.8913,
+                201.3437
+              ]
+            }
+          },
+          {
+            "frame": 252,
+            "clockwise_deg": -144.271616,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1142.129519905
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                339.682410169
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1263.7939,
+                237.8227
+              ],
+              "u4": [
+                1250.9319,
+                223.7729
+              ],
+              "edge": [
+                1241.0713,
+                197.6771
+              ]
+            }
+          },
+          {
+            "frame": 252,
+            "clockwise_deg": -143.60201,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                909.916310346
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                341.656409365
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                810.0955,
+                205.397
+              ]
+            }
+          },
+          {
+            "frame": 260,
+            "clockwise_deg": -134.619431,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1145.283827118
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                340.786098098
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1288.951,
+                260.2937
+              ],
+              "u4": [
+                1276.7001,
+                244.8305
+              ],
+              "edge": [
+                1266.4078,
+                218.1642
+              ]
+            }
+          },
+          {
+            "frame": 260,
+            "clockwise_deg": -135.467559,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                913.070617559
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                342.760097294
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                795.4448,
+                222.203
+              ]
+            }
+          },
+          {
+            "frame": 271,
+            "clockwise_deg": -99.613054,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1135.706852629
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                339.901231076
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1319.5634,
+                359.1671
+              ],
+              "u4": [
+                1312.0094,
+                338.9081
+              ],
+              "edge": [
+                1303.2035,
+                309.609
+              ]
+            }
+          },
+          {
+            "frame": 271,
+            "clockwise_deg": -102.071629,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                903.493643071
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                341.875230272
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                738.7927,
+                309.3231
+              ]
+            }
+          },
+          {
+            "frame": 278,
+            "clockwise_deg": -75.926378,
+            "projection": [
+              [
+                496.278192705,
+                -64.424809316,
+                -294.777298778,
+                1127.43095067
+              ],
+              [
+                -8.103145886,
+                -537.399838063,
+                -29.129906566,
+                340.20714383
+              ],
+              [
+                -0.020465052,
+                -0.061162528,
+                -0.267269746,
+                1.002693278
+              ]
+            ],
+            "marks_px": {
+              "u3": [
+                1299.1448,
+                432.0556
+              ],
+              "u4": [
+                1297.444,
+                410.9376
+              ],
+              "edge": [
+                1292.2522,
+                377.5547
+              ]
+            }
+          },
+          {
+            "frame": 278,
+            "clockwise_deg": -71.48601,
+            "projection": [
+              [
+                -552.849692325,
+                -64.424809316,
+                -165.960592084,
+                895.217741111
+              ],
+              [
+                0.815285608,
+                -537.399838063,
+                -30.224952261,
+                342.181143026
+              ],
+              [
+                -0.044801251,
+                -0.061162528,
+                -0.264281637,
+                0.997306722
+              ]
+            ],
+            "marks_px": {
+              "edge": [
+                736.4117,
+                400.0183
+              ]
+            }
+          },
+          {
+            "frame": 85,
+            "clockwise_deg": -32.803652,
+            "projection": [
+              [
+                -318.794034842,
+                -68.50150977,
+                -517.731394353,
+                1000.166931749
+              ],
+              [
+                -41.684156198,
+                -573.610985709,
+                34.114881662,
+                315.621022184
+              ],
+              [
+                -0.253330126,
+                -0.042818021,
+                0.036751545,
+                0.943776916
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                1033.0,
+                225.0
+              ],
+              "VOA": [
+                1078.0,
+                224.0
+              ],
+              "cap": [
+                1040.0,
+                511.0
+              ],
+              "u3": [
+                750.0,
+                508.0
+              ],
+              "u4": [
+                813.0,
+                505.0
+              ],
+              "tip": [
+                1189.0,
+                507.5
+              ],
+              "plates": [
+                1109.0,
+                508.0
+              ],
+              "axle": [
+                1026.0,
+                336.0
+              ],
+              "axlerear": [
+                1091.0,
+                334.5
+              ]
+            }
+          },
+          {
+            "frame": 85,
+            "clockwise_deg": -32.803652,
+            "projection": [
+              [
+                184.073929236,
+                -68.50150977,
+                -579.475816515,
+                1111.471364306
+              ],
+              [
+                48.699095452,
+                -573.610985709,
+                23.017213795,
+                335.62638593
+              ],
+              [
+                0.254696142,
+                -0.042818021,
+                -0.025626237,
+                1.056223084
+              ]
+            ],
+            "marks_px": {
+              "tip": [
+                1151.0,
+                443.5
+              ]
+            }
+          },
+          {
+            "frame": 376,
+            "clockwise_deg": -32.803652,
+            "projection": [
+              [
+                181.468378922,
+                -63.130298061,
+                -527.389257254,
+                1122.082400958
+              ],
+              [
+                51.595497602,
+                -523.507186997,
+                21.317943897,
+                356.452494492
+              ],
+              [
+                0.241076069,
+                -0.039148382,
+                -0.021808791,
+                1.053150995
+              ]
+            ],
+            "marks_px": {
+              "tip": [
+                1153.5,
+                454.0
+              ]
+            }
+          },
+          {
+            "frame": 417,
+            "clockwise_deg": -139.469017,
+            "projection": [
+              [
+                -303.665001356,
+                -63.130298061,
+                -467.822368177,
+                1014.703328391
+              ],
+              [
+                -44.905613421,
+                -523.507186997,
+                33.16679044,
+                335.093008164
+              ],
+              [
+                -0.239191103,
+                -0.039148382,
+                0.037160603,
+                0.946849005
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                1037.7174,
+                218.5603
+              ],
+              "u3": [
+                763.7701,
+                255.6494
+              ],
+              "u4": [
+                827.0,
+                242.0
+              ],
+              "tip": [
+                1179.0,
+                211.5
+              ]
+            }
+          },
+          {
+            "frame": 422,
+            "clockwise_deg": -131.960294,
+            "projection": [
+              [
+                -303.665001356,
+                -63.130298061,
+                -467.822368177,
+                1014.703328391
+              ],
+              [
+                -44.905613421,
+                -523.507186997,
+                33.16679044,
+                335.093008164
+              ],
+              [
+                -0.239191103,
+                -0.039148382,
+                0.037160603,
+                0.946849005
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                1036.718,
+                236.8011
+              ],
+              "u3": [
+                761.4806,
+                273.3637
+              ],
+              "u4": [
+                825.0,
+                260.0
+              ],
+              "tip": [
+                1178.5,
+                229.0
+              ]
+            }
+          },
+          {
+            "frame": 427,
+            "clockwise_deg": -119.50287,
+            "projection": [
+              [
+                -303.665001356,
+                -63.130298061,
+                -467.822368177,
+                1014.703328391
+              ],
+              [
+                -44.905613421,
+                -523.507186997,
+                33.16679044,
+                335.093008164
+              ],
+              [
+                -0.239191103,
+                -0.039148382,
+                0.037160603,
+                0.946849005
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                1035.9963,
+                270.9833
+              ],
+              "u3": [
+                759.0397,
+                305.2109
+              ],
+              "u4": [
+                822.0,
+                291.0
+              ],
+              "tip": [
+                1177.5,
+                263.5
+              ]
+            }
+          },
+          {
+            "frame": 435,
+            "clockwise_deg": -95.332041,
+            "projection": [
+              [
+                -303.665001356,
+                -63.130298061,
+                -467.822368177,
+                1014.703328391
+              ],
+              [
+                -44.905613421,
+                -523.507186997,
+                33.16679044,
+                335.093008164
+              ],
+              [
+                -0.239191103,
+                -0.039148382,
+                0.037160603,
+                0.946849005
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                1037.6814,
+                348.3917
+              ],
+              "u3": [
+                759.8945,
+                375.6586
+              ],
+              "u4": [
+                822.0,
+                363.0
+              ],
+              "tip": [
+                1179.0,
+                342.0
+              ]
+            }
+          },
+          {
+            "frame": 441,
+            "clockwise_deg": -68.744597,
+            "projection": [
+              [
+                -303.665001356,
+                -63.130298061,
+                -467.822368177,
+                1014.703328391
+              ],
+              [
+                -44.905613421,
+                -523.507186997,
+                33.16679044,
+                335.093008164
+              ],
+              [
+                -0.239191103,
+                -0.039148382,
+                0.037160603,
+                0.946849005
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                1042.518,
+                433.302
+              ],
+              "u3": [
+                768.6333,
+                448.6411
+              ],
+              "u4": [
+                829.0,
+                439.0
+              ],
+              "tip": [
+                1184.0,
+                429.5
+              ]
+            }
+          }
+        ],
+        "nominal": {
+          "reference_m": {
+            "UOA": [
+              0.1143,
+              0.1524,
+              0.0381
+            ],
+            "UOB": [
+              0.1143,
+              0.0508,
+              0.0381
+            ],
+            "UIA": [
+              -0.0746125,
+              0.1524,
+              0.0381
+            ],
+            "UIB": [
+              -0.122174,
+              0.0508,
+              0.0381
+            ],
+            "VOA": [
+              0.1143,
+              0.1524,
+              -0.0381
+            ],
+            "VOB": [
+              0.1143,
+              0.0508,
+              -0.0381
+            ],
+            "VIA": [
+              -0.0746125,
+              0.1524,
+              -0.0381
+            ],
+            "VIB": [
+              -0.122174,
+              0.0508,
+              -0.0381
+            ],
+            "bolt": [
+              0.0,
+              -0.0,
+              0.066675
+            ],
+            "axis": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "cap": [
+              0.0,
+              -0.3302,
+              0.0254
+            ],
+            "peg": [
+              0.0,
+              -0.3302,
+              0.0
+            ],
+            "root": [
+              0.0,
+              -0.3302,
+              -0.0254
+            ],
+            "stub": [
+              -0.0582708,
+              -0.2698981,
+              0.5599004
+            ],
+            "knee": [
+              -0.0183443,
+              -0.2792981,
+              0.3512881
+            ],
+            "base": [
+              -0.0082905,
+              -0.261227,
+              0.0183135
+            ],
+            "u1": [
+              -0.0310526,
+              -0.2736887,
+              0.5391518
+            ],
+            "u2": [
+              -0.0095645,
+              -0.2787477,
+              0.4268786
+            ],
+            "u3": [
+              -0.0466714,
+              -0.2928757,
+              0.5370271
+            ],
+            "u4": [
+              -0.0251833,
+              -0.2979347,
+              0.4247539
+            ]
+          },
+          "rotating": [
+            "UOA",
+            "UOB",
+            "UIA",
+            "UIB",
+            "VOA",
+            "VOB",
+            "VIA",
+            "VIB",
+            "bolt",
+            "axis",
+            "cap",
+            "peg",
+            "root",
+            "stub",
+            "knee",
+            "base",
+            "u1",
+            "u2",
+            "u3",
+            "u4"
+          ],
+          "views": [
+            {
+              "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLLR-C02++Lateral+Raise.pdf#page=1",
+              "clockwise_deg": 0.0,
+              "projection": [
+                [
+                  244.425878935,
+                  -158.438221741,
+                  -201.751259473,
+                  359.793919672
+                ],
+                [
+                  -77.32057722,
+                  -311.213388174,
+                  150.724936425,
+                  226.751264623
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "marks_px": {
+                "UOA": [
+                  355.92,
+                  176.16
+                ],
+                "UOB": [
+                  372.0,
+                  207.84
+                ],
+                "UIA": [
+                  309.72,
+                  190.8
+                ],
+                "VOA": [
+                  371.28,
+                  164.76
+                ],
+                "VOB": [
+                  387.36,
+                  196.32
+                ],
+                "VIA": [
+                  325.2,
+                  179.28
+                ],
+                "cap": [
+                  406.9,
+                  333.04
+                ],
+                "stub": [
+                  275.0,
+                  399.5
+                ],
+                "u1": [
+                  286.53,
+                  395.65
+                ],
+                "u2": [
+                  315.26,
+                  378.61
+                ],
+                "u3": [
+                  286.52,
+                  402.4
+                ],
+                "u4": [
+                  315.26,
+                  385.37
+                ]
+              }
+            },
+            {
+              "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLLR-C02++Lateral+Raise.pdf#page=1",
+              "clockwise_deg": 0.0,
+              "projection": [
+                [
+                  -278.92850072,
+                  178.930632532,
+                  -125.43114178,
+                  222.360027265
+                ],
+                [
+                  -218.346608546,
+                  -220.220952537,
+                  171.399363186,
+                  189.954193637
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "marks_px": {
+                "UOA": [
+                  213.0,
+                  138.0
+                ],
+                "UOB": [
+                  194.76,
+                  160.32
+                ],
+                "UIA": [
+                  265.56,
+                  179.4
+                ],
+                "VOA": [
+                  222.6,
+                  124.92
+                ],
+                "VOB": [
+                  204.36,
+                  147.24
+                ],
+                "VIA": [
+                  275.16,
+                  166.32
+                ]
+              }
+            },
+            {
+              "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLLR-C02++Lateral+Raise.pdf#page=7",
+              "clockwise_deg": 0.0,
+              "projection": [
+                [
+                  288.535839722,
+                  -113.976334894,
+                  -356.310132722,
+                  329.68572713
+                ],
+                [
+                  94.630410768,
+                  -413.108137919,
+                  208.775473043,
+                  226.629763976
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "marks_px": {
+                "UOA": [
+                  331.68,
+                  182.4
+                ],
+                "UOB": [
+                  343.32,
+                  224.4
+                ],
+                "UIA": [
+                  277.2,
+                  164.52
+                ],
+                "VOA": [
+                  358.92,
+                  166.56
+                ],
+                "VOB": [
+                  370.44,
+                  208.56
+                ],
+                "VIA": [
+                  304.32,
+                  148.68
+                ],
+                "bolt": [
+                  305.93,
+                  240.54
+                ],
+                "cap": [
+                  358.27,
+                  368.29
+                ],
+                "stub": [
+                  144.36,
+                  449.65
+                ],
+                "u1": [
+                  159.89,
+                  449.27
+                ],
+                "u2": [
+                  206.64,
+                  429.96
+                ],
+                "u3": [
+                  158.29,
+                  455.41
+                ],
+                "u4": [
+                  205.05,
+                  436.08
+                ]
+              }
+            }
+          ]
+        },
+        "photo": [
+          {
+            "image": "https://i.shgcdn.com/2557e972-8b53-4ffa-a268-7cc1e6390659/-/format/auto/-/quality/normal/",
+            "clockwise_deg": -33.367778,
+            "projection": [
+              [
+                388.751718017,
+                -23.052977129,
+                -230.634827012,
+                593.635893622
+              ],
+              [
+                -9.618787484,
+                -438.385909642,
+                -112.147378929,
+                358.249497782
+              ],
+              [
+                -0.046124443,
+                -0.056078096,
+                -0.351646511,
+                0.999357253
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                588.0,
+                282.5
+              ],
+              "UOB": [
+                611.0,
+                320.5
+              ],
+              "bracket": [
+                614.0,
+                358.5
+              ],
+              "edge": [
+                670.0,
+                472.0
+              ],
+              "u3": [
+                651.5,
+                500.7
+              ],
+              "u4": [
+                657.5,
+                489.0
+              ]
+            }
+          },
+          {
+            "image": "https://i.shgcdn.com/2557e972-8b53-4ffa-a268-7cc1e6390659/-/format/auto/-/quality/normal/",
+            "clockwise_deg": -33.513907,
+            "projection": [
+              [
+                -432.999745116,
+                -23.052977129,
+                -129.73643444,
+                411.750017327
+              ],
+              [
+                -17.797838109,
+                -438.385909642,
+                -111.143117789,
+                356.439152615
+              ],
+              [
+                -0.040316641,
+                -0.056078096,
+                -0.35235962,
+                1.000642747
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                419.0,
+                280.0
+              ],
+              "UOB": [
+                396.0,
+                317.0
+              ],
+              "bracket": [
+                391.5,
+                355.0
+              ],
+              "edge": [
+                332.0,
+                467.5
+              ],
+              "u3": [
+                346.0,
+                497.0
+              ],
+              "u4": [
+                341.0,
+                485.0
+              ]
+            }
+          },
+          {
+            "image": "https://i.shgcdn.com/b51bc6bb-9799-4b1a-94fe-e54b9835da43/-/format/auto/-/quality/normal/",
+            "clockwise_deg": -52.78694,
+            "projection": [
+              [
+                408.65936068,
+                -40.057626586,
+                -217.207566904,
+                599.319940098
+              ],
+              [
+                -1.758316724,
+                -461.251111668,
+                -55.050285616,
+                319.231921981
+              ],
+              [
+                -0.039096027,
+                -0.089227293,
+                -0.330713825,
+                1.000329373
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                568.0,
+                248.0
+              ],
+              "UOB": [
+                601.0,
+                275.0
+              ],
+              "bracket": [
+                618.5,
+                323.0
+              ],
+              "edge": [
+                712.0,
+                406.5
+              ],
+              "u3": [
+                701.0,
+                456.0
+              ],
+              "u4": [
+                704.0,
+                438.0
+              ]
+            }
+          },
+          {
+            "image": "https://i.shgcdn.com/b51bc6bb-9799-4b1a-94fe-e54b9835da43/-/format/auto/-/quality/normal/",
+            "clockwise_deg": -51.620964,
+            "projection": [
+              [
+                -449.067697495,
+                -40.057626586,
+                -111.891926691,
+                409.471251538
+              ],
+              [
+                -11.611782247,
+                -461.251111668,
+                -53.840432179,
+                317.050963027
+              ],
+              [
+                -0.042072208,
+                -0.089227293,
+                -0.330348396,
+                0.999670627
+              ]
+            ],
+            "marks_px": {
+              "UOA": [
+                441.0,
+                246.0
+              ],
+              "UOB": [
+                407.0,
+                273.5
+              ],
+              "bracket": [
+                391.0,
+                320.5
+              ],
+              "edge": [
+                297.0,
+                406.0
+              ],
+              "u3": [
+                310.5,
+                453.0
+              ],
+              "u4": [
+                307.0,
+                436.0
+              ]
+            }
+          }
+        ],
+        "yaw_deg": 7.0,
+        "disc_radius_m": 0.123749,
+        "disc_thickness_m": 0.031427,
+        "limb_marks_px": [
+          {
+            "joint": [
+              920.0,
+              368.0
+            ],
+            "distal": [
+              920.0,
+              509.0
+            ]
+          },
+          {
+            "joint": [
+              921.0,
+              372.0
+            ],
+            "distal": [
+              922.0,
+              515.0
+            ]
+          },
+          {
+            "joint": [
+              925.0,
+              376.0
+            ],
+            "distal": [
+              916.0,
+              501.0
+            ]
+          },
+          {
+            "joint": [
+              928.0,
+              372.0
+            ],
+            "distal": [
+              907.0,
+              480.0
+            ]
+          },
+          {
+            "joint": [
+              928.0,
+              374.0
+            ],
+            "distal": [
+              903.0,
+              438.0
+            ]
+          },
+          {
+            "joint": [
+              930.0,
+              367.0
+            ],
+            "distal": [
+              902.0,
+              392.0
+            ]
+          },
+          {
+            "joint": [
+              928.0,
+              364.0
+            ],
+            "distal": [
+              904.0,
+              346.0
+            ]
+          },
+          {
+            "joint": [
+              929.0,
+              356.0
+            ],
+            "distal": [
+              907.0,
+              306.0
+            ]
+          },
+          {
+            "joint": [
+              931.0,
+              350.0
+            ],
+            "distal": [
+              912.0,
+              291.0
+            ]
+          }
+        ]
+      }
+    },
     "poses": [
       {
         "pivot": [
-          569.4,
-          398.3
+          351.055924639328,
+          498.99587894543566
         ],
         "plates": [
-          653,
-          449
+          556.4443875729651,
+          809.1254706112618
         ],
         "grip": [
-          632,
-          466
+          432.3848600560409,
+          821.3852519613758
         ],
         "joint": [
-          590,
-          405
+          339.2810061788505,
+          513.962047999332
         ],
         "proximal": [
-          590,
-          330
+          339.2810061788505,
+          364.5785852906715
         ],
         "distal": [
-          618,
-          474
+          409.16799172549656,
+          814.358755138058
         ],
         "scale_start": [
-          653,
-          412
+          351.055924639328,
+          498.99587894543566
         ],
         "scale_end": [
-          653,
-          478
+          556.4443875729651,
+          809.1254706112618
         ],
-        "scale_m": 0.255,
-        "scale_source": "Hammer Strength 10 lb round urethane Olympic plate outer diameter (10.04 in / 0.255 m per Life Fitness spec); ~10% depth offset behind arm plane."
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888746647917433
       },
       {
         "pivot": [
-          571.1,
-          398.3
+          351.055924639328,
+          498.99587894543566
         ],
         "plates": [
-          673,
-          406
+          567.3950278109859,
+          801.5883239286695
         ],
         "grip": [
-          666,
-          434
+          443.85282309723357,
+          818.2731718887748
         ],
         "joint": [
-          592,
-          405
+          338.823400568524,
+          515.1490403078778
         ],
         "proximal": [
-          592,
-          330
+          338.823400568524,
+          365.7655775992174
         ],
         "distal": [
-          649,
-          446
+          420.54581347370106,
+          812.3230548463459
         ],
         "scale_start": [
-          673,
-          372
+          351.055924639328,
+          498.99587894543566
         ],
         "scale_end": [
-          673,
-          440
+          567.3950278109859,
+          801.5883239286695
         ],
-        "scale_m": 0.255,
-        "scale_source": "Hammer Strength 10 lb round urethane Olympic plate outer diameter (10.04 in / 0.255 m per Life Fitness spec); ~10% depth offset behind arm plane."
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888747953937075
       },
       {
         "pivot": [
-          571.4,
-          398.3
+          351.055924639328,
+          498.99587894543566
         ],
         "plates": [
-          671,
-          375
+          653.470688353698,
+          715.5832382502292
         ],
         "grip": [
-          673,
-          404
+          541.9228175438324,
+          771.2441860118806
         ],
         "joint": [
-          594,
-          404
+          338.15587997728653,
+          519.5881314101282
         ],
         "proximal": [
-          594,
-          329
+          338.15587997728653,
+          370.20466870146765
         ],
         "distal": [
-          660,
-          418
+          516.4748108359003,
+          771.0896903955421
         ],
         "scale_start": [
-          671,
-          343
+          351.055924639328,
+          498.99587894543566
         ],
         "scale_end": [
-          671,
-          411
+          653.470688353698,
+          715.5832382502292
         ],
-        "scale_m": 0.255,
-        "scale_source": "Hammer Strength 10 lb round urethane Olympic plate outer diameter (10.04 in / 0.255 m per Life Fitness spec); ~10% depth offset behind arm plane."
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888745363169447
       },
       {
         "pivot": [
-          570.9,
-          398.3
+          351.055924639328,
+          498.99587894543566
         ],
         "plates": [
-          648,
-          336
+          705.0428180173457,
+          613.2675549736634
         ],
         "grip": [
-          665,
-          368
+          615.7273866620278,
+          700.2377293008719
         ],
         "joint": [
-          595,
-          396
+          340.1638705867123,
+          523.34646913409
         ],
         "proximal": [
-          595,
-          321
+          340.1638705867123,
+          373.9630064254295
         ],
         "distal": [
-          662,
-          389
+          586.0735025860257,
+          710.7991898787016
         ],
         "scale_start": [
-          648,
-          302
+          351.055924639328,
+          498.99587894543566
         ],
         "scale_end": [
-          648,
-          370
+          705.0428180173457,
+          613.2675549736634
         ],
-        "scale_m": 0.255,
-        "scale_source": "Hammer Strength 10 lb round urethane Olympic plate outer diameter (10.04 in / 0.255 m per Life Fitness spec); ~10% depth offset behind arm plane."
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888740977997316
+      },
+      {
+        "pivot": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "plates": [
+          722.9852331502686,
+          493.21744883243736
+        ],
+        "grip": [
+          666.4252475743597,
+          604.3121249609935
+        ],
+        "joint": [
+          339.37872522168846,
+          519.1459075009891
+        ],
+        "proximal": [
+          339.37872522168846,
+          369.7624447923286
+        ],
+        "distal": [
+          631.1728766691035,
+          621.6701485495375
+        ],
+        "scale_start": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "scale_end": [
+          722.9852331502686,
+          493.21744883243736
+        ],
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.3288874860307853
+      },
+      {
+        "pivot": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "plates": [
+          702.6040266739274,
+          377.4283001216217
+        ],
+        "grip": [
+          683.5414617721775,
+          500.62599996907284
+        ],
+        "joint": [
+          335.5066081492371,
+          507.0169837117123
+        ],
+        "proximal": [
+          335.5066081492371,
+          357.6335210030519
+        ],
+        "distal": [
+          643.9556358595908,
+          526.0369096329646
+        ],
+        "scale_start": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "scale_end": [
+          702.6040266739274,
+          377.4283001216217
+        ],
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888741885935674
+      },
+      {
+        "pivot": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "plates": [
+          658.7488738758723,
+          289.974733214449
+        ],
+        "grip": [
+          672.4666369172169,
+          413.8814616261949
+        ],
+        "joint": [
+          329.9876311430329,
+          496.32466557304537
+        ],
+        "proximal": [
+          329.9876311430329,
+          346.9412028643849
+        ],
+        "distal": [
+          634.4348152275381,
+          446.25032906252517
+        ],
+        "scale_start": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "scale_end": [
+          658.7488738758723,
+          289.974733214449
+        ],
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888747365702453
+      },
+      {
+        "pivot": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "plates": [
+          596.3941716798254,
+          219.39986894264086
+        ],
+        "grip": [
+          640.7901722358097,
+          335.89046846790166
+        ],
+        "joint": [
+          324.6925936099989,
+          482.9666759984453
+        ],
+        "proximal": [
+          324.6925936099989,
+          333.5832132897848
+        ],
+        "distal": [
+          612.5860134967243,
+          372.73145242373766
+        ],
+        "scale_start": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "scale_end": [
+          596.3941716798254,
+          219.39986894264086
+        ],
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888746640469596
+      },
+      {
+        "pivot": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "plates": [
+          559.4450634127012,
+          190.8745040905235
+        ],
+        "grip": [
+          618.081013145195,
+          300.8875978039653
+        ],
+        "joint": [
+          321.1034545990989,
+          475.6892086241352
+        ],
+        "proximal": [
+          321.1034545990989,
+          326.30574591547474
+        ],
+        "distal": [
+          596.7936435077229,
+          339.1745747721652
+        ],
+        "scale_start": [
+          351.055924639328,
+          498.99587894543566
+        ],
+        "scale_end": [
+          559.4450634127012,
+          190.8745040905235
+        ],
+        "scale_source": "The 13 in shaft-to-sleeve radius in the PL-LR C02 assembly and workarm drawings (pages 1 and 7) gives the scale. The image fit refines this to 329 mm. Allow 320\u2013340 mm for machine variation.",
+        "scale_m": 0.32888750268993194
       }
     ]
   },
@@ -163,9 +3921,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.871320285522,
-      0.612356911653,
-      -0.637419446833
+      0.617729085467,
+      1.97139089994,
+      -1.96236630872
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -174,6 +3932,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.001027
+    "max_sample_error_kgf_per_kg": 0.007769
   }
 }

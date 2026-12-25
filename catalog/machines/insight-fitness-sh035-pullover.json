@@ -1,0 +1,1996 @@
+{
+  "name": "Plate Loaded Pullover (SH035)",
+  "manufacturer": "Insight Fitness",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 20.0,
+  "plate_basis": "total",
+  "source": "Insight Fitness SH035 pullover, filmed bar design (https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s). Total added mass on the two working horns, one 10 kg disc on each. Both arms act together. The reference curve gives the total tangential force if the hand bar alone carries the load. The pads can share that load. Excludes the lever, counterweight and friction. The curve covers the demonstrated loaded stroke only.",
+  "observation": {
+    "mechanism": "belt_cam",
+    "poses": [
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          693.9916244374674,
+          846.8853369794504
+        ],
+        "belt_load": [
+          634.4745228018636,
+          812.0174548381274
+        ],
+        "belt_cam": [
+          529.4395650018148,
+          370.97288317545065
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          437.7468925948595,
+          45.315387049324386
+        ],
+        "arm_pad": [
+          343.330962710232,
+          271.4772786538488
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          701.3800076510385,
+          821.0562971290756
+        ],
+        "belt_load": [
+          640.1434629063077,
+          789.1379658779872
+        ],
+        "belt_cam": [
+          531.4426807648658,
+          369.03488318068673
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          341.2163120173426,
+          65.98545286174146
+        ],
+        "arm_pad": [
+          315.16033404382847,
+          309.67509092589546
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          705.4881034483224,
+          804.1822871946258
+        ],
+        "belt_load": [
+          643.2155088061913,
+          774.2129160181121
+        ],
+        "belt_cam": [
+          532.7204971286789,
+          367.7583562380279
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          284.4134419113316,
+          93.24575019327915
+        ],
+        "arm_pad": [
+          303.3937213011684,
+          337.5878353614588
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          709.7431932571852,
+          783.6450317610916
+        ],
+        "belt_load": [
+          646.3778141868689,
+          756.0481955083073
+        ],
+        "belt_cam": [
+          534.0653633925104,
+          366.1981566414448
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          224.5204740092782,
+          138.71654248559577
+        ],
+        "arm_pad": [
+          296.3160885857598,
+          373.0424041279431
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          713.5211972389939,
+          760.9099579702217
+        ],
+        "belt_load": [
+          648.9089479125653,
+          736.01188019318
+        ],
+        "belt_cam": [
+          535.3509162832487,
+          364.5115937717501
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          172.3440470045399,
+          201.67704331349302
+        ],
+        "arm_pad": [
+          297.59003668611024,
+          412.3355796704833
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          716.4011193869014,
+          737.5707903686089
+        ],
+        "belt_load": [
+          650.9410756515858,
+          715.3759840413493
+        ],
+        "belt_cam": [
+          535.6146029092828,
+          362.8211626385928
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          136.1996379205582,
+          276.25587345131726
+        ],
+        "arm_pad": [
+          308.33800671695167,
+          450.70424024546156
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          718.201796028743,
+          715.5887385317924
+        ],
+        "belt_load": [
+          651.6637962085154,
+          696.0946248120065
+        ],
+        "belt_cam": [
+          535.866684744929,
+          361.3234999679884
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          119.51323876404473,
+          352.05771955390094
+        ],
+        "arm_pad": [
+          326.480807067135,
+          483.31305652462447
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          719.0786024135996,
+          695.6594451724637
+        ],
+        "belt_load": [
+          651.8385127749096,
+          678.5765490110335
+        ],
+        "belt_cam": [
+          535.7164671804646,
+          359.97798899357986
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          119.49131860442333,
+          422.5045996030885
+        ],
+        "arm_pad": [
+          348.91802457138436,
+          508.68499657583504
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          719.2604107963418,
+          678.8034871341729
+        ],
+        "belt_load": [
+          651.5806285440694,
+          663.7449821848379
+        ],
+        "belt_cam": [
+          535.0369422322008,
+          358.8974540663595
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          130.82404112869477,
+          481.3757012404377
+        ],
+        "arm_pad": [
+          371.754962633436,
+          526.2714116979807
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          718.8639137914251,
+          660.0901179232555
+        ],
+        "belt_load": [
+          650.9513910208194,
+          647.2197606725996
+        ],
+        "belt_cam": [
+          533.8474512174505,
+          357.72343610545965
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          155.49904904605972,
+          543.8971541653295
+        ],
+        "arm_pad": [
+          400.55934179712926,
+          540.9205254308569
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          718.3242910383921,
+          648.8921399095982
+        ],
+        "belt_load": [
+          650.2144868311937,
+          637.3743854496988
+        ],
+        "belt_cam": [
+          533.1466508201423,
+          357.05487123700647
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          176.21682344118227,
+          578.9719884019016
+        ],
+        "arm_pad": [
+          419.1940563176403,
+          546.9485693267459
+        ]
+      },
+      {
+        "pivot": [
+          163.717174772359,
+          681.225020061762
+        ],
+        "plates": [
+          717.1006303630554,
+          632.2225032280892
+        ],
+        "belt_load": [
+          648.7870976134932,
+          622.7097986629724
+        ],
+        "belt_cam": [
+          531.6580140976174,
+          356.1290668482902
+        ],
+        "cam_pivot": [
+          460.5167807568927,
+          387.3865697578507
+        ],
+        "grip": [
+          214.98520457396273,
+          626.6476908679018
+        ],
+        "arm_pad": [
+          448.3427109295052,
+          551.7619784953778
+        ]
+      }
+    ],
+    "evidence": "Assembly steps 4\u20136 (https://www.insightfits.com/uploads/attach/2025/04/INSIGHT-SH035.pdf) show a single lower swing frame and an upper bar that joins the two arm-pad frames. Each cam pulls a belt to the back of the swing frame. It turns about the lower front bearings. The dark discs behind the sloping tubes move with it. The bright METCON plates remain on storage horns. The plate landmarks use the combined centre of the moving discs. The single belt tension in the calculation is the sum for both belts.\nThe first loaded rep in the side shot reverses at frames g010 and g064. Camera timestamps are relative to the saved excerpt near 66 s. The empty machine opens about 49\u00b0 further, with no loaded rep available for that range. The lower arm turns 22.4\u00b0 while the bar turns 130.5\u00b0. Ten hardware marks fit within 1.73 px RMS. Fitting the load-arm label independently places its axis within 2 mm of the bearing. The fitted belt lines converge to one attachment on the lower frame within 0.22 mm. The near plate bore is partially obscured. Both rims and the sleeve direction constrain its centre. Shifting both stacks 100 mm farther out increases force by about 11%.\nThe plate centres rise 333 mm over a 1215 mm bar arc. This gives 0.274 kgf/kg against 0.275 from the belt arms. Individual intervals differ by up to 4.7%. The tracked and predicted rotation ratios are 0.171 and 0.172. The return and a second rep agree within 1.3%. Camera, belt and axle alternatives suggest about 4% uncertainty in force. The filmed bar has a different bend from the turntable model. Its 532 mm radius comes from the demonstration. The 256 mm pad centre is an alternative contact. Pressure 36 mm nearer the axle would raise the pad estimate by about 16%. The shoulder centre and the split between hands and pads are unknown. For the 12 modeled positions, the static calculation and the rise over bar travel also agree to within 0.1%. This check shares the fitted bar radius and belt geometry.",
+    "model_source": {
+      "source": "Perspective reconstruction of the Insight Fitness SH035 filmed at https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s. Fixed hardware and scale from the manufacturer turntable https://www.insightfits.com/uploads/attach/2025/04/25/SH035-360.mp4 (99 mm UCFL205 bolt pitch). The model shows the measured axes, belt tangents, pad centres and plate hubs. The discs illustrate the momentary cam radii. The fixed outer supports are hidden to expose the belt and both moving plates. Connecting tubes and pad shapes are schematic.",
+      "center_m": [
+        0.059102773666381836,
+        -0.17790484428405762,
+        0.0
+      ],
+      "px_per_m": 644.7105771004358,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "fa7a12b820e1108917d12099e751fcce9fe1a594daee054c4fe5caaaa5d07ccf",
+          "world_geometry_sha256": "ab365817c41b1aedf6534d3ed48e1abe2bb7f01c4f47b5af66d898f95e5c29a1"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "cae9df1a3219ad52cf992d4fbe9e0178fe09cf23d29f3d6485aafbf8a7d53a36",
+          "world_geometry_sha256": "f2128f6c1b30e4fcb99c3737fd2a91fdfa2c7d1be14171c477007dab0299ce51"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "1a44da8f9a4c160847719a70a78df8c9e3ab7b0259baf7fe3c5f1e8d8942c828",
+          "world_geometry_sha256": "3412d0e585f8c1001354eb75b05ad0929ae57244776b094ee128f3affec454eb"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "3668c99f0e0678a4ddf404dc8ae837772464edec3caeede00ff8f54f8ce90b0b",
+          "world_geometry_sha256": "ee83d7d5261d58bc073be3355331cab385a619a934430e0643dc95601ebc9ef9"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "8b011f3a8b81c8682e04a821686579e8ee886fe91db1ffe426c74bc1d069cf5e",
+          "world_geometry_sha256": "0de154f4a5c91b92998d7cd42fdbd39bbcf2112ccde5be5d50d2efe2abbd67ee"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "cf38e176ec9fc175536b1ce7b2eed3cd0e6f1f6f05bb36a613e4d67b0aa1be5d",
+          "world_geometry_sha256": "7cfd03b4336f3e2b297e61b2608bfc1515c0234c9e437b587488224299039910"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "fc73729e94f1675f51a051eaff20df76bf7b313f88e41fc39da43d7e32216735",
+          "world_geometry_sha256": "cbbcd3e1073caf9458a116b58ba77e0f8c0fead961aa6b35fc49599efdf792ee"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "451f58d9f3851b037e1cce43e82e732e39fc21f555ed245791fc186a8913dbf7",
+          "world_geometry_sha256": "bc3e22baed56a9c7b0b41757dcef2cb552e86a03f6b84e552e68207d2f825d9b"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "93a34ce14f2eee6f20c6a86b6d2d85556bd6180ca20b926294e93b4efceb7cd2",
+          "world_geometry_sha256": "adfc64b9405177ca9edcc94c27f87e15563e8e45bc80ca9702a6f267cbef2051"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "3b69ed88ad7056dc45c968b86d2d1faeca74cd91c5a742351ba569c0d6a0a484",
+          "world_geometry_sha256": "da627d5f269557c73a77ab8779c290acb05af7ffc0f212c9199ecc1ba460e5e4"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "69aabb6541485a4174b6d8ba20b66ef6a1ce950ec6c6440389690325225edea6",
+          "world_geometry_sha256": "f9c83b79d333084192fb1ef4c252d115a0554f789848be21204198fa1051a7e9"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "a43e84789419ca3d73b03fedc102ef12caa94c3aa45577490fd554f2b1dadcf5",
+          "world_geometry_sha256": "aaaedc11cb3b17567205fd51efdda2d705d2ed97981f98952df280baaf0340b6"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.36,
+            -0.715953,
+            0.0
+          ],
+          "belt_load": [
+            0.267684,
+            -0.66187,
+            0.485442
+          ],
+          "belt_cam": [
+            0.104766,
+            0.022227,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.037457,
+            0.527349,
+            0.0
+          ],
+          "arm_pad": [
+            -0.183904,
+            0.176553,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.37146,
+            -0.67589,
+            0.0
+          ],
+          "belt_load": [
+            0.276477,
+            -0.626382,
+            0.485442
+          ],
+          "belt_cam": [
+            0.107873,
+            0.025233,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.187184,
+            0.495288,
+            0.0
+          ],
+          "arm_pad": [
+            -0.227599,
+            0.117305,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.377832,
+            -0.649717,
+            0.0
+          ],
+          "belt_load": [
+            0.281242,
+            -0.603232,
+            0.485442
+          ],
+          "belt_cam": [
+            0.109855,
+            0.027213,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.27529,
+            0.453005,
+            0.0
+          ],
+          "arm_pad": [
+            -0.24585,
+            0.07401,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.384432,
+            -0.617862,
+            0.0
+          ],
+          "belt_load": [
+            0.286147,
+            -0.575057,
+            0.485442
+          ],
+          "belt_cam": [
+            0.111941,
+            0.029633,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.368189,
+            0.382476,
+            0.0
+          ],
+          "arm_pad": [
+            -0.256828,
+            0.019017,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.390292,
+            -0.582598,
+            0.0
+          ],
+          "belt_load": [
+            0.290073,
+            -0.543979,
+            0.485442
+          ],
+          "belt_cam": [
+            0.113935,
+            0.032249,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.449119,
+            0.284819,
+            0.0
+          ],
+          "arm_pad": [
+            -0.254852,
+            -0.04193,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.394759,
+            -0.546397,
+            0.0
+          ],
+          "belt_load": [
+            0.293225,
+            -0.511971,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114344,
+            0.034871,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.505182,
+            0.169141,
+            0.0
+          ],
+          "arm_pad": [
+            -0.238181,
+            -0.101443,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.397552,
+            -0.512301,
+            0.0
+          ],
+          "belt_load": [
+            0.294346,
+            -0.482064,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114735,
+            0.037194,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.531064,
+            0.051566,
+            0.0
+          ],
+          "arm_pad": [
+            -0.21004,
+            -0.152022,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.398912,
+            -0.481389,
+            0.0
+          ],
+          "belt_load": [
+            0.294617,
+            -0.454892,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114502,
+            0.039281,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.531098,
+            -0.057703,
+            0.0
+          ],
+          "arm_pad": [
+            -0.175238,
+            -0.191376,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.399194,
+            -0.455244,
+            0.0
+          ],
+          "belt_load": [
+            0.294217,
+            -0.431887,
+            0.485442
+          ],
+          "belt_cam": [
+            0.113448,
+            0.040957,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.51352,
+            -0.149017,
+            0.0
+          ],
+          "arm_pad": [
+            -0.139816,
+            -0.218654,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.398579,
+            -0.426218,
+            0.0
+          ],
+          "belt_load": [
+            0.293241,
+            -0.406255,
+            0.485442
+          ],
+          "belt_cam": [
+            0.111603,
+            0.042778,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.475247,
+            -0.245993,
+            0.0
+          ],
+          "arm_pad": [
+            -0.095138,
+            -0.241376,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.397742,
+            -0.408849,
+            0.0
+          ],
+          "belt_load": [
+            0.292098,
+            -0.390984,
+            0.485442
+          ],
+          "belt_cam": [
+            0.110516,
+            0.043815,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.443112,
+            -0.300397,
+            0.0
+          ],
+          "arm_pad": [
+            -0.066234,
+            -0.250726,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.395844,
+            -0.382993,
+            0.0
+          ],
+          "belt_load": [
+            0.289884,
+            -0.368238,
+            0.485442
+          ],
+          "belt_cam": [
+            0.108207,
+            0.045251,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.382979,
+            -0.374346,
+            0.0
+          ],
+          "arm_pad": [
+            -0.021022,
+            -0.258192,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.36,
+            -0.715953,
+            0.0
+          ],
+          "belt_load": [
+            0.267684,
+            -0.66187,
+            0.485442
+          ],
+          "belt_cam": [
+            0.104766,
+            0.022227,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.037457,
+            0.527349,
+            0.0
+          ],
+          "arm_pad": [
+            -0.183904,
+            0.176553,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.37146,
+            -0.67589,
+            0.0
+          ],
+          "belt_load": [
+            0.276477,
+            -0.626382,
+            0.485442
+          ],
+          "belt_cam": [
+            0.107873,
+            0.025233,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.187184,
+            0.495288,
+            0.0
+          ],
+          "arm_pad": [
+            -0.227599,
+            0.117305,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.377832,
+            -0.649717,
+            0.0
+          ],
+          "belt_load": [
+            0.281242,
+            -0.603232,
+            0.485442
+          ],
+          "belt_cam": [
+            0.109855,
+            0.027213,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.27529,
+            0.453005,
+            0.0
+          ],
+          "arm_pad": [
+            -0.24585,
+            0.07401,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.384432,
+            -0.617862,
+            0.0
+          ],
+          "belt_load": [
+            0.286147,
+            -0.575057,
+            0.485442
+          ],
+          "belt_cam": [
+            0.111941,
+            0.029633,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.368189,
+            0.382476,
+            0.0
+          ],
+          "arm_pad": [
+            -0.256828,
+            0.019017,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.390292,
+            -0.582598,
+            0.0
+          ],
+          "belt_load": [
+            0.290073,
+            -0.543979,
+            0.485442
+          ],
+          "belt_cam": [
+            0.113935,
+            0.032249,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.449119,
+            0.284819,
+            0.0
+          ],
+          "arm_pad": [
+            -0.254852,
+            -0.04193,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.394759,
+            -0.546397,
+            0.0
+          ],
+          "belt_load": [
+            0.293225,
+            -0.511971,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114344,
+            0.034871,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.505182,
+            0.169141,
+            0.0
+          ],
+          "arm_pad": [
+            -0.238181,
+            -0.101443,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.397552,
+            -0.512301,
+            0.0
+          ],
+          "belt_load": [
+            0.294346,
+            -0.482064,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114735,
+            0.037194,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.531064,
+            0.051566,
+            0.0
+          ],
+          "arm_pad": [
+            -0.21004,
+            -0.152022,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.398912,
+            -0.481389,
+            0.0
+          ],
+          "belt_load": [
+            0.294617,
+            -0.454892,
+            0.485442
+          ],
+          "belt_cam": [
+            0.114502,
+            0.039281,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.531098,
+            -0.057703,
+            0.0
+          ],
+          "arm_pad": [
+            -0.175238,
+            -0.191376,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.399194,
+            -0.455244,
+            0.0
+          ],
+          "belt_load": [
+            0.294217,
+            -0.431887,
+            0.485442
+          ],
+          "belt_cam": [
+            0.113448,
+            0.040957,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.51352,
+            -0.149017,
+            0.0
+          ],
+          "arm_pad": [
+            -0.139816,
+            -0.218654,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.398579,
+            -0.426218,
+            0.0
+          ],
+          "belt_load": [
+            0.293241,
+            -0.406255,
+            0.485442
+          ],
+          "belt_cam": [
+            0.111603,
+            0.042778,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.475247,
+            -0.245993,
+            0.0
+          ],
+          "arm_pad": [
+            -0.095138,
+            -0.241376,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.397742,
+            -0.408849,
+            0.0
+          ],
+          "belt_load": [
+            0.292098,
+            -0.390984,
+            0.485442
+          ],
+          "belt_cam": [
+            0.110516,
+            0.043815,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.443112,
+            -0.300397,
+            0.0
+          ],
+          "arm_pad": [
+            -0.066234,
+            -0.250726,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            -0.4625,
+            -0.459,
+            0.0
+          ],
+          "plates": [
+            0.395844,
+            -0.382993,
+            0.0
+          ],
+          "belt_load": [
+            0.289884,
+            -0.368238,
+            0.485442
+          ],
+          "belt_cam": [
+            0.108207,
+            0.045251,
+            0.485442
+          ],
+          "cam_pivot": [
+            -0.002139,
+            -0.003232,
+            0.0
+          ],
+          "grip": [
+            -0.382979,
+            -0.374346,
+            0.0
+          ],
+          "arm_pad": [
+            -0.021022,
+            -0.258192,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres from the upper axle, x rearward, y up, z toward the camera (athlete left). Project [x,y,z,1] with the matrix and divide by depth for 1920 x 1080 video pixels. Belt marks are the ends of the fitted centerline of the exposed near-side span. Pose angles refer to the moment the load-arm label is read out. The front grip sits higher in the image and is read earlier, so its mark uses the angle listed with it. Angles are in the X\u2013Y plane, positive anticlockwise from the turntable pose. The grip tip and centre offsets are relative to the upper axle in that pose.",
+        "projection": [
+          [
+            771.141362679352,
+            -23.392955795745042,
+            -42.95632725712545,
+            1129.9539370270152
+          ],
+          [
+            25.88658649351699,
+            -730.4037093185535,
+            -110.09223731302987,
+            495.42609869709884
+          ],
+          [
+            0.08478082562921917,
+            -0.015809761252196106,
+            -0.27046611362017015,
+            1.0
+          ]
+        ],
+        "fixed_hardware": {
+          "U1": {
+            "m": [
+              0.367,
+              0.0575,
+              0.624
+            ],
+            "px": [
+              1609,
+              458
+            ]
+          },
+          "U2": {
+            "m": [
+              0.367,
+              -0.091,
+              0.624
+            ],
+            "px": [
+              1605.5,
+              581.5
+            ]
+          },
+          "A": {
+            "m": [
+              -0.0,
+              0.0,
+              0.656
+            ],
+            "px": [
+              1342,
+              515
+            ]
+          },
+          "B1": {
+            "m": [
+              0.035,
+              0.0335,
+              0.638
+            ],
+            "px": [
+              1361.8,
+              484
+            ]
+          },
+          "B2": {
+            "m": [
+              -0.034,
+              -0.036,
+              0.65
+            ],
+            "px": [
+              1307,
+              545
+            ]
+          },
+          "L1": {
+            "m": [
+              -0.427,
+              -0.4246,
+              0.633
+            ],
+            "px": [
+              980.7,
+              907
+            ]
+          },
+          "L2": {
+            "m": [
+              -0.4975,
+              -0.4934,
+              0.6375
+            ],
+            "px": [
+              920.2,
+              975
+            ]
+          },
+          "H1": {
+            "m": [
+              0.367,
+              -0.207,
+              0.872
+            ],
+            "px": [
+              1727.5,
+              701.3
+            ]
+          },
+          "L1n": {
+            "m": [
+              -0.427,
+              -0.4246,
+              -0.563
+            ],
+            "px": [
+              743.2,
+              763.3
+            ]
+          },
+          "L2n": {
+            "m": [
+              -0.4975,
+              -0.4934,
+              -0.563
+            ],
+            "px": [
+              700,
+              809.2
+            ]
+          }
+        },
+        "load_axle_check": "An independent rotation fit of the load-arm label places the axis within 2 mm of the bolt midpoint.",
+        "plate_radius_m": 0.185,
+        "plate_center_along_horn_m": 0.737,
+        "plate_lateral_m": [
+          -0.27,
+          0.27
+        ],
+        "horn_above_horizontal_at_g060_deg": 35.99,
+        "horn_offset_from_load_axle_m": -0.4465,
+        "bar_radius_m": 0.53175555275037,
+        "arm_pad_radius_m": [
+          0.236,
+          0.256
+        ],
+        "belt_anchor_g060_m": [
+          0.290132,
+          -0.371987,
+          0.485442
+        ],
+        "readout_lag_frames_per_height": 0.8905770902491389,
+        "poses": [
+          {
+            "frame": 10,
+            "cam_arm_m": 0.1099,
+            "load_arm_m": 0.66332,
+            "pad_center_m": [
+              -0.183904,
+              0.176553,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1371.57,
+                  560.0
+                ],
+                [
+                  1446.18,
+                  899.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1359.2,
+                  291.1
+                ],
+                "cam_deg_at_row": -95.745
+              }
+            },
+            "load_deg": -22.13,
+            "cam_deg": -95.799
+          },
+          {
+            "frame": 20,
+            "cam_arm_m": 0.11363,
+            "load_arm_m": 0.67349,
+            "pad_center_m": [
+              -0.227599,
+              0.117305,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1375.83,
+                  560.0
+                ],
+                [
+                  1453.93,
+                  887.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1308.9,
+                  268.6
+                ],
+                "cam_deg_at_row": -82.2
+              }
+            },
+            "load_deg": -19.359,
+            "cam_deg": -79.243
+          },
+          {
+            "frame": 22,
+            "cam_arm_m": 0.11606,
+            "load_arm_m": 0.67986,
+            "pad_center_m": [
+              -0.24585,
+              0.07401,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1378.61,
+                  560.0
+                ],
+                [
+                  1456.09,
+                  869.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1270.5,
+                  261.1
+                ],
+                "cam_deg_at_row": -72.395
+              }
+            },
+            "load_deg": -17.568,
+            "cam_deg": -68.698
+          },
+          {
+            "frame": 25,
+            "cam_arm_m": 0.11872,
+            "load_arm_m": 0.68726,
+            "pad_center_m": [
+              -0.256828,
+              0.019017,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1406.52,
+                  653.0
+                ],
+                [
+                  1458.04,
+                  847.0
+                ]
+              ]
+            },
+            "load_deg": -15.405,
+            "cam_deg": -56.105
+          },
+          {
+            "frame": 27,
+            "cam_arm_m": 0.12138,
+            "load_arm_m": 0.69486,
+            "pad_center_m": [
+              -0.254852,
+              -0.04193,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1408.54,
+                  643.0
+                ],
+                [
+                  1459.23,
+                  823.0
+                ]
+              ]
+            },
+            "load_deg": -13.028,
+            "cam_deg": -42.407
+          },
+          {
+            "frame": 29,
+            "cam_arm_m": 0.12256,
+            "load_arm_m": 0.7018,
+            "pad_center_m": [
+              -0.238181,
+              -0.101443,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1404.87,
+                  617.0
+                ],
+                [
+                  1459.39,
+                  798.0
+                ]
+              ]
+            },
+            "load_deg": -10.602,
+            "cam_deg": -28.522
+          },
+          {
+            "frame": 32,
+            "cam_arm_m": 0.12367,
+            "load_arm_m": 0.70773,
+            "pad_center_m": [
+              -0.21004,
+              -0.152022,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1397.65,
+                  584.0
+                ],
+                [
+                  1458.47,
+                  775.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1077.7,
+                  348.2
+                ],
+                "cam_deg_at_row": -18.561
+              }
+            },
+            "load_deg": -8.327,
+            "cam_deg": -15.522
+          },
+          {
+            "frame": 34,
+            "cam_arm_m": 0.12415,
+            "load_arm_m": 0.71275,
+            "pad_center_m": [
+              -0.175238,
+              -0.191376,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1391.84,
+                  560.0
+                ],
+                [
+                  1456.93,
+                  754.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1049.5,
+                  394
+                ],
+                "cam_deg_at_row": -6.114
+              }
+            },
+            "load_deg": -6.27,
+            "cam_deg": -3.728
+          },
+          {
+            "frame": 37,
+            "cam_arm_m": 0.12375,
+            "load_arm_m": 0.71651,
+            "pad_center_m": [
+              -0.139816,
+              -0.218654,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1392.94,
+                  560.0
+                ],
+                [
+                  1454.88,
+                  736.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1032.5,
+                  436.7
+                ],
+                "cam_deg_at_row": 4.554
+              }
+            },
+            "load_deg": -4.531,
+            "cam_deg": 6.305
+          },
+          {
+            "frame": 40,
+            "cam_arm_m": 0.1227,
+            "load_arm_m": 0.72037,
+            "pad_center_m": [
+              -0.095138,
+              -0.241376,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1393.89,
+                  560.0
+                ],
+                [
+                  1451.62,
+                  715.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1019.9,
+                  489
+                ],
+                "cam_deg_at_row": 16.58
+              }
+            },
+            "load_deg": -2.601,
+            "cam_deg": 17.556
+          },
+          {
+            "frame": 44,
+            "cam_arm_m": 0.12208,
+            "load_arm_m": 0.72253,
+            "pad_center_m": [
+              -0.066234,
+              -0.250726,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1394.47,
+                  560.0
+                ],
+                [
+                  1449.47,
+                  703.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1020,
+                  524
+                ],
+                "cam_deg_at_row": 23.868
+              }
+            },
+            "load_deg": -1.445,
+            "cam_deg": 24.368
+          },
+          {
+            "frame": 64,
+            "cam_arm_m": 0.12053,
+            "load_arm_m": 0.72534,
+            "pad_center_m": [
+              -0.021022,
+              -0.258192,
+              0.0
+            ],
+            "marks_px": {
+              "belt": [
+                [
+                  1395.01,
+                  560.0
+                ],
+                [
+                  1445.6,
+                  685.0
+                ]
+              ],
+              "front_grip_tip": {
+                "px": [
+                  1025.2,
+                  572.2
+                ],
+                "cam_deg_at_row": 34.628
+              }
+            },
+            "load_deg": 0.279,
+            "cam_deg": 34.652
+          }
+        ],
+        "front_grip_tip_offset_m": [
+          -0.2809646,
+          0.1140879,
+          0.4251207
+        ],
+        "bar_offset_m": [
+          -0.5242976580266031,
+          -0.08874645721757374,
+          0.0
+        ],
+        "plate_thickness_m": 0.028,
+        "work_intervals": [
+          {
+            "axle": "corrected axle",
+            "frames": [
+              10,
+              22
+            ],
+            "cam_deg": [
+              -95.95821995988297,
+              -72.20509242907767
+            ],
+            "dh_ds": 0.25799211112529463,
+            "static": 0.26220003037315714
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              22,
+              26
+            ],
+            "cam_deg": [
+              -72.20509242907767,
+              -52.775464168192144
+            ],
+            "dh_ds": 0.2659650070252602,
+            "static": 0.2722656332549361
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              26,
+              28
+            ],
+            "cam_deg": [
+              -52.775464168192144,
+              -39.30790447206086
+            ],
+            "dh_ds": 0.2913346347486779,
+            "static": 0.2783023770183025
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              28,
+              32
+            ],
+            "cam_deg": [
+              -39.30790447206086,
+              -18.841157264109636
+            ],
+            "dh_ds": 0.28584905874652117,
+            "static": 0.28190401572633694
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              32,
+              37
+            ],
+            "cam_deg": [
+              -18.841157264109636,
+              4.021528742765632
+            ],
+            "dh_ds": 0.2850640104430523,
+            "static": 0.2819371211096507
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              37,
+              44
+            ],
+            "cam_deg": [
+              4.021528742765632,
+              23.965963720403387
+            ],
+            "dh_ds": 0.2683565137631003,
+            "static": 0.2770957931020288
+          },
+          {
+            "axle": "corrected axle",
+            "frames": [
+              44,
+              64
+            ],
+            "cam_deg": [
+              23.965963720403387,
+              34.90134237299587
+            ],
+            "dh_ds": 0.2666836949028537,
+            "static": 0.27104189688521835
+          }
+        ]
+      }
+    },
+    "image_sources": [
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g010 (0.300 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g020 (0.633 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g022 (0.700 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g025 (0.800 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g027 (0.867 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g029 (0.933 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g032 (1.033 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g034 (1.100 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g037 (1.200 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g040 (1.300 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g044 (1.433 s relative to excerpt)",
+      "https://www.youtube.com/watch?v=xt3j4nGrzpo&t=66s \u2022 first complete studio rep, 30 fps excerpt, frame g064 (2.100 s relative to excerpt)"
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.256258366071,
+      0.0761471930449,
+      -0.0385164956805,
+      -0.0256668743784
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 12,
+    "max_sample_error_kgf_per_kg": 0.0009213
+  }
+}

@@ -2,67 +2,2326 @@
   "name": "Plate-Loaded Seated Calf Raise",
   "manufacturer": "Hammer Strength",
   "movement": "ankle-plantarflexion",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 40.8233,
-  "source": "Official Life Fitness / Hammer Strength Plate-Loaded Seated Calf (PL-CALF) demonstration (https://www.youtube.com/watch?v=yTkZOIEAWm0), level side-view frames at 22.25 s, 21.70 s, and 20.57 s ordered from bottom stretch to top plantarflexion. Loaded with one 45 lb (20.41 kg) plate per side on the central lever front horn (90 lb = 40.82 kg total). Unloaded starting resistance (60 lbs / 27.2 kg, printed on the machine decal and official specification page) recorded separately in base_resistance.",
+  "plate_basis": "total",
+  "source": "PL-CALF demonstration (https://www.youtube.com/watch?v=yTkZOIEAWm0). The side view from 22.481 s back to 20.562 s runs from full stretch to maximum heel raise. A second lift at 24.483\u201325.359 s checks the moving assembly. Enter the combined mass of both sides. One 45 lb disc on each side gives 90 lb total. Plate force excludes friction, the empty mechanism and the user\u2019s weight on the moving seat.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Three level side-view frames from the official Life Fitness / Hammer Strength Plate-Loaded Seated Calf Raise (PL-CALF) demonstration (YouTube yTkZOIEAWm0) at 22.25 s (bottom stretch), 21.70 s (mid-lift), and 20.57 s (top plantarflexion), ordered from bottom to top of the lifting stroke (sampled along the filmed eccentric phase reversed into lifting order; quasi-static rigid-lever geometry is identical in both directions). A single rigid black lever pivots on the fixed rear bearing axle under the seat (pivot, verified from close-up frames at 7.5 s and 25.5 s, tracked individually in each frame to cancel the ~30 px vertical camera pan during the shot), carrying the knee pads (grip, center of contact on distal thigh) partway forward and two 45 lb (20.41 kg) Hammer Strength Olympic plates on the front loading horns (plates, 90 lb = 40.823 kg total added plates, stamping '45' verified in close-up frames). Because the lever extends roughly 1.75x farther from the rear pivot to the plate horn than to the knee pad, added plates produce ~1.73 kgf/kg of force at the knee pad across the ~8-degree lever sweep. Anatomical joint geometry is omitted because the machine contacts the knee rather than directly acting tangentially about the ankle joint. Published unloaded starting resistance (60 lbs / 27.2 kg, also printed on the machine decal) is recorded separately in base_resistance.",
+    "evidence": "The black beam carries the seat, both forward loading sleeves and the indexed knee restraint. It turns at the dark cap between two silver bolts below the seat. The rear seat corner and the warning decal move with the beam. The footplate stays fixed, and the parking stand has been swung clear. The arm is lower at full stretch than on its parking stand. The machine pushes down and forward on the thighs as the heels rise. The value is the combined tangential force equivalent of added plates at the pads. The seat moves too, so the load on it contributes a separate moment. Neither that load nor the foot pressure distribution was measured. Ankle torque and the total force on the person cannot be isolated here.\nThe nearly lateral and oblique views share one 3D assembly. A 45 lb disc was taken as roughly 17.5 in in diameter for scale. The paired disc rims, exposed sleeve tips, pivot, adjuster bolts and thigh-pad screws constrain the cameras. The result puts the two hub midplanes 42.6 in from the shaft. The pad contact is about 24.7 in from it. The oblique close-up locates the thigh under the inner part of the pad. The outer lower edge seen from the side is farther out and lower. A one-inch shift of the contact toward or away from the shaft changes the estimate by about 4%.\nReversing the filmed descent gives 10.9\u00b0 of travel. After removing camera motion, the adjacent endpoint frames differ by under 0.3 px in vertical hub position. The 176 side marks fit to 2.6 px RMS. The 135 checks in the other view give 4.9 px RMS, with the largest discrepancy at the far foot of the frame. The oblique lift starts 1.9\u00b0 above the low point and reaches 9.6\u00b0. The side hub rises 207 mm against 205 mm from integrating pad force, and the oblique repetition gives 146 mm against 145 mm over its visible lift. Reweighting the two cameras puts the endpoints at 1.70\u20131.74 and 1.67\u20131.70 kgf per kg. The contact location is a larger source of error.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 22.481 s (01-frame-22.481s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 22.147 s (02-frame-22.147s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 22.022 s (03-frame-22.022s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 21.897 s (04-frame-21.897s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 21.772 s (05-frame-21.772s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 21.647 s (06-frame-21.647s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 21.480 s (07-frame-21.480s.jpg)",
+      "https://www.youtube.com/watch?v=yTkZOIEAWm0 @ 20.562 s (08-frame-20.562s.jpg)"
+    ],
+    "model_source": {
+      "source": "PL-CALF reconstruction from two camera angles in the exercise film (https://www.youtube.com/watch?v=yTkZOIEAWm0). The parts diagram (https://www.gympart.com/TSB/LifeFitness/Hammer_Plate%20Loaded%20PL/PLCALF-B06_Calf/S/PLCALF-B06%20Calf.pdf#page=5) identifies the workarm with its integral seat support. The plates, thigh contact, bearing and travel follow the calibrated views. Frame, cushion contours and retracted stand are schematic.",
+      "center_m": [
+        -0.6091098785400391,
+        0.18535315990447998,
+        0.0
+      ],
+      "px_per_m": 666.8912123676117,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "fb0f0fdf565ca5e38044498bdb7ab9e32d2752789fbe57023ea970ba69a46c10",
+          "world_geometry_sha256": "a4770f8b623b57877bdf3dd78fe1e9feeac8a66706eb1f4d088881c70beca6ea"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "8346a510e9aeedea351c6c7909f6557bf6a39ed242554cd36cbf1060c6687515",
+          "world_geometry_sha256": "32bfe311596b737b4c3e6a3ed53e550937e676fcb268193c0d047058489c6f8c"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "7a7d033eb2cbce9645c999b43e78d0473e1ac71d201134e99781695226608f47",
+          "world_geometry_sha256": "d1f5a8a79833f0b2a869eba0a17f0884956d5453f5a308c5884809555f9e1cf9"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "8d9891efb7d568f87908311e7b687ccb57b3a8d3fab53930ad531cf344ec08f7",
+          "world_geometry_sha256": "43e0620a7dc7f3e45e2cde6e419a700aa2de189db3bdb1ae17c709f44265620d"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "8397db9ead1e7dd9852a52439d6fae0b3540e4f0dc26c45183de7d273199a800",
+          "world_geometry_sha256": "c8cf323737c19cb1b432eec7c216890e9b2729c9985369d5c108928786c5c311"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "245862536c6903190e989f1d0de1174ef37ebe02edc71f5d3db70c00e6a37b2d",
+          "world_geometry_sha256": "0603e97693e4ac13c52821ad2da168ee3564a6348241a970e956e130a7737d76"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "2399930bd8086d2bedc9c679247236f0cc21327033b1620a7360441fa2eb52cf",
+          "world_geometry_sha256": "9739183490f7416261da2717537c7c42c16dd0c9bc6d2fd78c6503fa5b160141"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "d22c6edac977e20bf2c89f9e45cb3b97685bfda171739d770ccb6d27a0c2901a",
+          "world_geometry_sha256": "5a1052a9d1cf07e8ed675b1d5d40fa2678f5c63db57ef6d14a8df3a30bb8e34b"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.083124,
+            0.015775,
+            0.065495
+          ],
+          "grip": [
+            -0.565869,
+            0.272058,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.082047,
+            0.050811,
+            0.065495
+          ],
+          "grip": [
+            -0.55677,
+            0.290225,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.080385,
+            0.078586,
+            0.065495
+          ],
+          "grip": [
+            -0.549132,
+            0.304429,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.078383,
+            0.102453,
+            0.065495
+          ],
+          "grip": [
+            -0.542267,
+            0.316496,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.075536,
+            0.128957,
+            0.065495
+          ],
+          "grip": [
+            -0.534315,
+            0.329743,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.072082,
+            0.155071,
+            0.065495
+          ],
+          "grip": [
+            -0.52614,
+            0.342637,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.065739,
+            0.193927,
+            0.065495
+          ],
+          "grip": [
+            -0.513341,
+            0.361531,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.060595,
+            0.22033,
+            0.065495
+          ],
+          "grip": [
+            -0.504206,
+            0.374166,
+            0.181938
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.083124,
+            0.015775,
+            0.065495
+          ],
+          "grip": [
+            -0.565869,
+            0.272058,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.082047,
+            0.050811,
+            0.065495
+          ],
+          "grip": [
+            -0.55677,
+            0.290225,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.080385,
+            0.078586,
+            0.065495
+          ],
+          "grip": [
+            -0.549132,
+            0.304429,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.078383,
+            0.102453,
+            0.065495
+          ],
+          "grip": [
+            -0.542267,
+            0.316496,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.075536,
+            0.128957,
+            0.065495
+          ],
+          "grip": [
+            -0.534315,
+            0.329743,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.072082,
+            0.155071,
+            0.065495
+          ],
+          "grip": [
+            -0.52614,
+            0.342637,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.065739,
+            0.193927,
+            0.065495
+          ],
+          "grip": [
+            -0.513341,
+            0.361531,
+            0.181938
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.315652
+          ],
+          "plates": [
+            -1.060595,
+            0.22033,
+            0.065495
+          ],
+          "grip": [
+            -0.504206,
+            0.374166,
+            0.181938
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres about the middle of the horizontal rear shaft. Rotate the moving points clockwise about Z in Y-up coordinates, then multiply [x,y,z,1] by the source camera and divide by depth for native 1920 \u00d7 1080 pixels. Frames are zero-based at 24000/1001 fps. The pad edge is visible from the side. The contact itself is estimated from the oblique view.",
+        "manual": "https://kb.cybexintl.com/Owners_Manuals/Strength/Hammer_Strength_Plate_Loaded_Owners_Manual_1000420-0001.pdf#page=55",
+        "parts": "https://www.gympart.com/TSB/LifeFitness/Hammer_Plate%20Loaded%20PL/PLCALF-B06_Calf/S/PLCALF-B06%20Calf.pdf#page=5",
+        "product": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-seated-calf-raise",
+        "projection": [
+          [
+            [
+              480.840710913,
+              -16.499372938,
+              -166.505026784,
+              1170.15494972
+            ],
+            [
+              -3.555509807,
+              -489.605457305,
+              -47.06341618,
+              768.483600891
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              480.789047474,
+              -15.06216044,
+              -166.121456462,
+              1166.410247758
+            ],
+            [
+              -2.137296144,
+              -489.448290921,
+              -45.955157997,
+              762.159522366
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              480.758018962,
+              -15.081706817,
+              -165.838364296,
+              1164.725609829
+            ],
+            [
+              -2.172228423,
+              -489.367234832,
+              -45.437953763,
+              758.972449152
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              480.536516287,
+              -15.044964487,
+              -165.768624965,
+              1164.199183213
+            ],
+            [
+              -2.130187994,
+              -489.088175721,
+              -44.800493833,
+              754.893617414
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              480.429852213,
+              -14.769503373,
+              -165.720615559,
+              1163.602419748
+            ],
+            [
+              -1.844630522,
+              -488.904713533,
+              -43.936982541,
+              749.637131282
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              480.260359576,
+              -14.772753211,
+              -165.648658573,
+              1163.119609168
+            ],
+            [
+              -1.836925541,
+              -488.649074936,
+              -42.968628135,
+              743.590401641
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              479.934731436,
+              -14.580815172,
+              -165.60138565,
+              1162.538841159
+            ],
+            [
+              -1.623466313,
+              -488.19257211,
+              -41.491341926,
+              734.36545222
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ],
+          [
+            [
+              478.353921044,
+              -13.065074225,
+              -166.685716584,
+              1166.999004728
+            ],
+            [
+              0.055100045,
+              -486.264557653,
+              -37.37761232,
+              708.37730853
+            ],
+            [
+              -0.002881822,
+              -0.01435118,
+              -0.164884988,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "tip": [
+            -1.0831244,
+            0.0157745,
+            0.2617009
+          ],
+          "face": [
+            -1.0831244,
+            0.0157745,
+            0.0872172
+          ],
+          "plates": [
+            -1.0831244,
+            0.0157745,
+            0.0654952
+          ],
+          "k1": [
+            -0.8685647,
+            0.3158099,
+            0.0527014
+          ],
+          "k2": [
+            -0.860086,
+            0.2656351,
+            0.0527014
+          ],
+          "k3": [
+            -0.7798108,
+            0.3326183,
+            0.0527014
+          ],
+          "k4": [
+            -0.5606709,
+            0.3590602,
+            0.1730845
+          ],
+          "k5": [
+            -0.5291927,
+            0.3613072,
+            0.2610342
+          ],
+          "grip": [
+            -0.565869,
+            0.2720582,
+            0.1819382
+          ],
+          "stem": [
+            -0.850538,
+            0.5613669,
+            -0.0006393
+          ],
+          "k6": [
+            -0.5606709,
+            0.3590602,
+            -0.1730845
+          ],
+          "k7": [
+            -0.5291927,
+            0.3613072,
+            -0.2610342
+          ],
+          "far_plates": [
+            -1.0831244,
+            0.0157745,
+            -0.0654952
+          ],
+          "far_face": [
+            -1.0831244,
+            0.0157745,
+            -0.0872172
+          ],
+          "far_tip": [
+            -1.0831244,
+            0.0157745,
+            -0.2617009
+          ],
+          "far_grip": [
+            -0.565869,
+            0.2720582,
+            -0.1819382
+          ],
+          "pad_edge": [
+            -0.5389344,
+            0.2410667,
+            0.3075781
+          ],
+          "seat_rear": [
+            0.066294,
+            0.13589,
+            0.14478
+          ],
+          "warning": [
+            -0.70612,
+            -0.023368,
+            0.03175
+          ],
+          "axis": [
+            0.0,
+            -0.0,
+            0.3156516
+          ],
+          "fup": [
+            0.0,
+            0.0469583,
+            0.3156516
+          ],
+          "fdown": [
+            0.0,
+            -0.0481996,
+            0.3156516
+          ],
+          "fmid": [
+            0.0,
+            -0.1688406,
+            0.3156516
+          ],
+          "fbase": [
+            0.0,
+            -0.2831869,
+            0.3156516
+          ],
+          "f1": [
+            -0.7733356,
+            -0.3390518,
+            0.3393506
+          ],
+          "f2": [
+            -0.5676425,
+            -0.3390518,
+            0.3393506
+          ],
+          "foot": [
+            -1.1795869,
+            -0.2964895,
+            0.3785721
+          ],
+          "far_foot": [
+            -1.1795869,
+            -0.2964895,
+            -0.3785721
+          ]
+        },
+        "rotating": [
+          "tip",
+          "face",
+          "plates",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "grip",
+          "stem",
+          "k6",
+          "k7",
+          "far_plates",
+          "far_face",
+          "far_tip",
+          "far_grip",
+          "pad_edge",
+          "seat_rear",
+          "warning"
+        ],
+        "clockwise_deg": [
+          0.0,
+          1.854139,
+          3.325909,
+          4.592792,
+          6.002771,
+          7.39606,
+          9.478586,
+          10.901434
+        ],
+        "marks_px": [
+          {
+            "axis": [
+              1179.37,
+              793.51
+            ],
+            "fup": [
+              1179.35,
+              769.66
+            ],
+            "fdown": [
+              1178.68,
+              818.74
+            ],
+            "fmid": [
+              1178.9,
+              879.9
+            ],
+            "fbase": [
+              1179.23,
+              938.02
+            ],
+            "f1": [
+              784.87,
+              968.22
+            ],
+            "f2": [
+              890.48,
+              967.49
+            ],
+            "foot": [
+              569.82,
+              956.65
+            ],
+            "far_foot": [
+              624.7,
+              874.25
+            ],
+            "face": [
+              643.57,
+              769.31
+            ],
+            "tip": [
+              632.55,
+              783.43
+            ],
+            "k1": [
+              746.83,
+              622.8
+            ],
+            "k2": [
+              751.28,
+              647.72
+            ],
+            "k3": [
+              791.58,
+              613.01
+            ],
+            "k4": [
+              894.72,
+              606.86
+            ],
+            "k5": [
+              909.19,
+              613.04
+            ],
+            "k6": [
+              900.71,
+              587.9
+            ],
+            "k7": [
+              918.25,
+              582.88
+            ],
+            "stem": [
+              764.13,
+              496.9
+            ],
+            "pad_edge": [
+              900.38,
+              673.62
+            ],
+            "seat_rear": [
+              1208.26,
+              714.63
+            ],
+            "warning": [
+              828.48,
+              783.33
+            ]
+          },
+          {
+            "axis": [
+              1175.33,
+              787.31
+            ],
+            "fup": [
+              1175.41,
+              763.34
+            ],
+            "fdown": [
+              1174.65,
+              812.48
+            ],
+            "fmid": [
+              1174.74,
+              873.35
+            ],
+            "fbase": [
+              1175.02,
+              931.62
+            ],
+            "f1": [
+              780.84,
+              961.65
+            ],
+            "f2": [
+              886.46,
+              960.9
+            ],
+            "foot": [
+              565.79,
+              950.11
+            ],
+            "far_foot": [
+              620.66,
+              863.49
+            ],
+            "face": [
+              639.86,
+              744.14
+            ],
+            "tip": [
+              628.66,
+              757.65
+            ],
+            "k1": [
+              748.69,
+              601.22
+            ],
+            "k2": [
+              752.01,
+              626.29
+            ],
+            "k3": [
+              793.35,
+              595.4
+            ],
+            "k4": [
+              897.28,
+              591.05
+            ],
+            "k5": [
+              911.76,
+              597.61
+            ],
+            "k6": [
+              903.42,
+              572.17
+            ],
+            "k7": [
+              920.76,
+              567.95
+            ],
+            "stem": [
+              766.54,
+              476.54
+            ],
+            "pad_edge": [
+              902.1,
+              657.89
+            ],
+            "seat_rear": [
+              1206.06,
+              709.03
+            ],
+            "warning": [
+              824.29,
+              764.91
+            ]
+          },
+          {
+            "axis": [
+              1173.57,
+              784.04
+            ],
+            "fup": [
+              1173.68,
+              760.1
+            ],
+            "fdown": [
+              1172.89,
+              809.2
+            ],
+            "fmid": [
+              1173.2,
+              870.21
+            ],
+            "fbase": [
+              1173.37,
+              928.57
+            ],
+            "f1": [
+              779.16,
+              958.52
+            ],
+            "f2": [
+              884.75,
+              957.76
+            ],
+            "foot": [
+              564.06,
+              946.99
+            ],
+            "far_foot": [
+              619.28,
+              860.28
+            ],
+            "face": [
+              638.85,
+              727.44
+            ],
+            "tip": [
+              627.63,
+              740.65
+            ],
+            "k1": [
+              751.22,
+              587.29
+            ],
+            "k2": [
+              754.01,
+              612.48
+            ],
+            "k3": [
+              796.45,
+              582.46
+            ],
+            "k4": [
+              900.54,
+              580.68
+            ],
+            "k5": [
+              915.02,
+              587.56
+            ],
+            "k6": [
+              906.42,
+              562.42
+            ],
+            "k7": [
+              923.68,
+              558.82
+            ],
+            "stem": [
+              769.86,
+              463.96
+            ],
+            "pad_edge": [
+              904.62,
+              647.52
+            ],
+            "seat_rear": [
+              1205.85,
+              706.68
+            ],
+            "warning": [
+              822.56,
+              752.91
+            ]
+          },
+          {
+            "axis": [
+              1173.04,
+              779.81
+            ],
+            "fup": [
+              1173.17,
+              756.04
+            ],
+            "fdown": [
+              1172.36,
+              805.15
+            ],
+            "fmid": [
+              1172.6,
+              866.18
+            ],
+            "fbase": [
+              1172.88,
+              924.38
+            ],
+            "f1": [
+              778.74,
+              954.39
+            ],
+            "f2": [
+              884.33,
+              953.46
+            ],
+            "foot": [
+              563.7,
+              942.75
+            ],
+            "far_foot": [
+              619.15,
+              856.2
+            ],
+            "face": [
+              639.21,
+              711.73
+            ],
+            "tip": [
+              627.96,
+              724.66
+            ],
+            "k1": [
+              754.73,
+              574.02
+            ],
+            "k2": [
+              756.95,
+              599.23
+            ],
+            "k3": [
+              799.89,
+              570.22
+            ],
+            "k4": [
+              904.31,
+              570.66
+            ],
+            "k5": [
+              918.68,
+              577.65
+            ],
+            "k6": [
+              910.12,
+              552.71
+            ],
+            "k7": [
+              927.28,
+              549.67
+            ],
+            "stem": [
+              773.92,
+              450.85
+            ],
+            "pad_edge": [
+              908.2,
+              637.42
+            ],
+            "seat_rear": [
+              1206.55,
+              703.09
+            ],
+            "warning": [
+              822.43,
+              741.49
+            ]
+          },
+          {
+            "axis": [
+              1172.5,
+              774.66
+            ],
+            "fup": [
+              1172.54,
+              750.76
+            ],
+            "fdown": [
+              1171.83,
+              799.88
+            ],
+            "fmid": [
+              1171.91,
+              860.94
+            ],
+            "fbase": [
+              1172.15,
+              918.95
+            ],
+            "f1": [
+              778.09,
+              948.71
+            ],
+            "f2": [
+              883.57,
+              948.08
+            ],
+            "foot": [
+              563.06,
+              937.22
+            ],
+            "far_foot": [
+              618.76,
+              850.63
+            ],
+            "face": [
+              639.82,
+              693.06
+            ],
+            "tip": [
+              628.27,
+              705.82
+            ],
+            "k1": [
+              758.63,
+              558.5
+            ],
+            "k2": [
+              760.41,
+              583.75
+            ],
+            "k3": [
+              804.18,
+              555.5
+            ],
+            "k4": [
+              908.71,
+              559.01
+            ],
+            "k5": [
+              923.3,
+              566.32
+            ],
+            "k6": [
+              914.23,
+              541.11
+            ],
+            "k7": [
+              931.47,
+              538.71
+            ],
+            "stem": [
+              779.81,
+              437.18
+            ],
+            "pad_edge": [
+              912.25,
+              625.69
+            ],
+            "seat_rear": [
+              1207.29,
+              698.47
+            ],
+            "warning": [
+              822.19,
+              727.81
+            ]
+          },
+          {
+            "axis": [
+              1172.01,
+              768.61
+            ],
+            "fup": [
+              1172.08,
+              744.73
+            ],
+            "fdown": [
+              1171.34,
+              793.8
+            ],
+            "fmid": [
+              1171.35,
+              854.79
+            ],
+            "fbase": [
+              1171.68,
+              912.88
+            ],
+            "f1": [
+              777.84,
+              942.73
+            ],
+            "f2": [
+              883.25,
+              941.93
+            ],
+            "foot": [
+              562.77,
+              930.95
+            ],
+            "far_foot": [
+              618.38,
+              844.66
+            ],
+            "face": [
+              640.89,
+              674.36
+            ],
+            "tip": [
+              629.39,
+              686.64
+            ],
+            "k1": [
+              763.07,
+              542.56
+            ],
+            "k2": [
+              764.17,
+              567.98
+            ],
+            "k3": [
+              808.97,
+              540.56
+            ],
+            "k4": [
+              913.45,
+              546.84
+            ],
+            "k5": [
+              927.93,
+              554.3
+            ],
+            "k6": [
+              918.79,
+              529.09
+            ],
+            "k7": [
+              935.7,
+              527.09
+            ],
+            "stem": [
+              786.24,
+              423.8
+            ],
+            "pad_edge": [
+              916.0,
+              613.51
+            ],
+            "seat_rear": [
+              1208.24,
+              693.26
+            ],
+            "warning": [
+              822.48,
+              713.52
+            ]
+          },
+          {
+            "axis": [
+              1171.43,
+              759.39
+            ],
+            "fup": [
+              1171.52,
+              735.42
+            ],
+            "fdown": [
+              1170.73,
+              784.57
+            ],
+            "fmid": [
+              1170.83,
+              845.52
+            ],
+            "fbase": [
+              1170.95,
+              903.56
+            ],
+            "f1": [
+              777.3,
+              933.0
+            ],
+            "f2": [
+              882.74,
+              932.52
+            ],
+            "foot": [
+              562.49,
+              921.47
+            ],
+            "far_foot": [
+              618.29,
+              835.21
+            ],
+            "face": [
+              643.28,
+              645.77
+            ],
+            "tip": [
+              631.74,
+              657.76
+            ],
+            "k1": [
+              770.19,
+              518.72
+            ],
+            "k2": [
+              770.27,
+              544.1
+            ],
+            "k3": [
+              816.09,
+              518.42
+            ],
+            "k4": [
+              920.73,
+              528.71
+            ],
+            "k5": [
+              935.09,
+              536.59
+            ],
+            "k6": [
+              925.81,
+              511.61
+            ],
+            "k7": [
+              942.69,
+              510.16
+            ],
+            "stem": [
+              797.3,
+              402.71
+            ],
+            "pad_edge": [
+              922.25,
+              595.39
+            ],
+            "seat_rear": [
+              1209.55,
+              684.69
+            ],
+            "warning": [
+              823.22,
+              691.76
+            ]
+          },
+          {
+            "axis": [
+              1175.94,
+              733.22
+            ],
+            "fup": [
+              1175.95,
+              709.29
+            ],
+            "fdown": [
+              1174.83,
+              758.2
+            ],
+            "fmid": [
+              1174.96,
+              819.24
+            ],
+            "fbase": [
+              1174.95,
+              877.16
+            ],
+            "f1": [
+              781.89,
+              905.23
+            ],
+            "f2": [
+              886.96,
+              905.07
+            ],
+            "foot": [
+              567.47,
+              892.64
+            ],
+            "far_foot": [
+              625.75,
+              807.47
+            ],
+            "face": [
+              651.59,
+              605.54
+            ],
+            "tip": [
+              639.54,
+              617.36
+            ],
+            "k1": [
+              781.86,
+              481.97
+            ],
+            "k2": [
+              781.45,
+              507.33
+            ],
+            "k3": [
+              827.9,
+              483.2
+            ],
+            "k4": [
+              931.91,
+              496.17
+            ],
+            "k5": [
+              945.86,
+              504.32
+            ],
+            "k6": [
+              937.96,
+              479.57
+            ],
+            "k7": [
+              954.93,
+              478.68
+            ],
+            "stem": [
+              811.3,
+              369.44
+            ],
+            "pad_edge": [
+              932.78,
+              562.59
+            ],
+            "seat_rear": [
+              1216.47,
+              659.88
+            ],
+            "warning": [
+              830.43,
+              656.56
+            ]
+          }
+        ],
+        "disc_radius_m": 0.223251,
+        "disc_thickness_m": 0.043444,
+        "frame": [
+          539,
+          531,
+          528,
+          525,
+          522,
+          519,
+          515,
+          493
+        ],
+        "oblique_projection": [
+          [
+            [
+              967.799298222,
+              78.557074926,
+              360.340515114,
+              1427.206549779
+            ],
+            [
+              135.345895891,
+              -999.551318208,
+              -20.431853687,
+              588.553611981
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              965.256015697,
+              76.767772005,
+              360.036459763,
+              1422.231170516
+            ],
+            [
+              134.150883118,
+              -997.356578079,
+              -21.950407083,
+              588.912162104
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              962.797089709,
+              76.487061911,
+              359.71380295,
+              1417.179920338
+            ],
+            [
+              134.345805752,
+              -995.23721264,
+              -22.807916174,
+              591.011573496
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              961.886708382,
+              76.088417529,
+              359.459415845,
+              1415.701234345
+            ],
+            [
+              134.331177819,
+              -994.386885544,
+              -23.490194352,
+              592.454202945
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              961.036525136,
+              75.426506891,
+              359.178712727,
+              1414.487369277
+            ],
+            [
+              134.149296369,
+              -993.573465475,
+              -24.381898272,
+              594.013212041
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              960.169691987,
+              74.482566988,
+              358.78413235,
+              1413.571106326
+            ],
+            [
+              133.768489228,
+              -992.680939028,
+              -25.469287113,
+              595.554348555
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              959.404924436,
+              73.675941185,
+              358.538244171,
+              1412.50838517
+            ],
+            [
+              133.468359474,
+              -991.956634503,
+              -26.441616009,
+              597.04506774
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              958.147984624,
+              72.946763803,
+              358.060466728,
+              1410.813032815
+            ],
+            [
+              133.48137653,
+              -990.724834285,
+              -27.716570491,
+              599.914206163
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ],
+          [
+            [
+              956.827351673,
+              72.264683214,
+              357.434931931,
+              1409.314346384
+            ],
+            [
+              133.816093658,
+              -989.382741686,
+              -29.336738663,
+              604.37104543
+            ],
+            [
+              0.175735284,
+              -0.018380178,
+              -0.236187033,
+              1.0
+            ]
+          ]
+        ],
+        "oblique_frame": [
+          587,
+          589,
+          591,
+          594,
+          597,
+          600,
+          603,
+          608,
+          614
+        ],
+        "oblique_clockwise_deg": [
+          1.888559,
+          3.879825,
+          5.816471,
+          6.704512,
+          7.624747,
+          8.4909,
+          9.157237,
+          9.597615,
+          9.280393
+        ],
+        "oblique_marks_px": [
+          {
+            "axis": [
+              1665.0,
+              630.0
+            ],
+            "fup": [
+              1672.0,
+              581.0
+            ],
+            "fdown": [
+              1659.0,
+              681.0
+            ],
+            "fmid": [
+              1646.0,
+              809.0
+            ],
+            "fbase": [
+              1635.0,
+              929.0
+            ],
+            "f1": [
+              976.0,
+              1031.0
+            ],
+            "f2": [
+              1174.0,
+              1021.0
+            ],
+            "far_foot": [
+              159.0,
+              825.0
+            ],
+            "face": [
+              520.0,
+              497.0
+            ],
+            "tip": [
+              633.0,
+              514.0
+            ],
+            "k1": [
+              769.0,
+              151.0
+            ],
+            "k2": [
+              771.0,
+              212.0
+            ],
+            "k3": [
+              856.0,
+              145.0
+            ],
+            "k5": [
+              1244.0,
+              153.0
+            ],
+            "grip": [
+              1137.0,
+              259.0
+            ]
+          },
+          {
+            "axis": [
+              1659.25,
+              630.14
+            ],
+            "fup": [
+              1666.19,
+              581.26
+            ],
+            "fdown": [
+              1653.29,
+              680.77
+            ],
+            "fmid": [
+              1640.49,
+              808.34
+            ],
+            "fbase": [
+              1629.4,
+              928.07
+            ],
+            "f1": [
+              974.89,
+              1031.22
+            ],
+            "f2": [
+              1171.56,
+              1020.86
+            ],
+            "far_foot": [
+              156.09,
+              826.26
+            ],
+            "face": [
+              525.77,
+              450.55
+            ],
+            "tip": [
+              640.24,
+              465.07
+            ],
+            "k1": [
+              783.01,
+              119.66
+            ],
+            "k2": [
+              783.09,
+              180.41
+            ],
+            "k3": [
+              869.14,
+              118.13
+            ],
+            "k5": [
+              1254.91,
+              136.15
+            ],
+            "grip": [
+              1147.15,
+              237.78
+            ]
+          },
+          {
+            "axis": [
+              1653.33,
+              632.12
+            ],
+            "fup": [
+              1660.35,
+              583.5
+            ],
+            "fdown": [
+              1647.41,
+              682.71
+            ],
+            "fmid": [
+              1634.5,
+              810.02
+            ],
+            "fbase": [
+              1623.36,
+              929.28
+            ],
+            "f1": [
+              972.81,
+              1032.76
+            ],
+            "f2": [
+              1168.49,
+              1022.19
+            ],
+            "far_foot": [
+              152.59,
+              827.3
+            ],
+            "face": [
+              532.74,
+              406.46
+            ],
+            "tip": [
+              648.25,
+              418.45
+            ],
+            "k1": [
+              797.6,
+              91.05
+            ],
+            "k2": [
+              795.79,
+              151.42
+            ],
+            "k3": [
+              882.84,
+              93.73
+            ],
+            "k5": [
+              1266.1,
+              121.93
+            ],
+            "grip": [
+              1156.75,
+              218.4
+            ]
+          },
+          {
+            "axis": [
+              1651.53,
+              633.49
+            ],
+            "fup": [
+              1658.53,
+              585.01
+            ],
+            "fdown": [
+              1645.6,
+              683.98
+            ],
+            "fmid": [
+              1632.68,
+              811.02
+            ],
+            "fbase": [
+              1621.51,
+              930.33
+            ],
+            "f1": [
+              972.8,
+              1034.22
+            ],
+            "f2": [
+              1167.93,
+              1023.43
+            ],
+            "far_foot": [
+              151.8,
+              828.56
+            ],
+            "face": [
+              536.73,
+              387.68
+            ],
+            "tip": [
+              652.7,
+              398.57
+            ],
+            "k1": [
+              804.91,
+              79.2
+            ],
+            "k2": [
+              802.37,
+              139.43
+            ],
+            "k3": [
+              889.74,
+              83.89
+            ],
+            "k5": [
+              1271.61,
+              116.52
+            ],
+            "grip": [
+              1161.68,
+              211.09
+            ]
+          },
+          {
+            "axis": [
+              1649.96,
+              634.91
+            ],
+            "fup": [
+              1657.01,
+              586.42
+            ],
+            "fdown": [
+              1644.01,
+              685.4
+            ],
+            "fmid": [
+              1631.16,
+              812.29
+            ],
+            "fbase": [
+              1620.08,
+              931.37
+            ],
+            "f1": [
+              973.25,
+              1035.8
+            ],
+            "f2": [
+              1167.74,
+              1024.87
+            ],
+            "far_foot": [
+              151.29,
+              830.3
+            ],
+            "face": [
+              541.56,
+              368.71
+            ],
+            "tip": [
+              657.74,
+              378.91
+            ],
+            "k1": [
+              812.71,
+              67.54
+            ],
+            "k2": [
+              809.4,
+              127.56
+            ],
+            "k3": [
+              896.89,
+              74.09
+            ],
+            "k5": [
+              1277.58,
+              111.32
+            ],
+            "grip": [
+              1166.77,
+              203.79
+            ]
+          },
+          {
+            "axis": [
+              1648.68,
+              636.26
+            ],
+            "fup": [
+              1655.78,
+              587.79
+            ],
+            "fdown": [
+              1642.83,
+              686.63
+            ],
+            "fmid": [
+              1629.93,
+              813.42
+            ],
+            "fbase": [
+              1618.88,
+              932.34
+            ],
+            "f1": [
+              974.12,
+              1037.53
+            ],
+            "f2": [
+              1168.05,
+              1026.28
+            ],
+            "far_foot": [
+              151.29,
+              832.33
+            ],
+            "face": [
+              546.86,
+              351.64
+            ],
+            "tip": [
+              663.47,
+              361.38
+            ],
+            "k1": [
+              820.65,
+              57.13
+            ],
+            "k2": [
+              816.58,
+              116.94
+            ],
+            "k3": [
+              904.25,
+              65.51
+            ],
+            "k5": [
+              1283.68,
+              107.03
+            ],
+            "grip": [
+              1172.22,
+              198.1
+            ]
+          },
+          {
+            "axis": [
+              1647.21,
+              637.52
+            ],
+            "fup": [
+              1654.27,
+              589.24
+            ],
+            "fdown": [
+              1641.51,
+              687.88
+            ],
+            "fmid": [
+              1628.6,
+              814.52
+            ],
+            "fbase": [
+              1617.63,
+              933.37
+            ],
+            "f1": [
+              974.92,
+              1039.22
+            ],
+            "f2": [
+              1168.2,
+              1027.76
+            ],
+            "far_foot": [
+              150.76,
+              834.09
+            ],
+            "face": [
+              550.97,
+              339.02
+            ],
+            "tip": [
+              668.13,
+              348.37
+            ],
+            "k1": [
+              826.63,
+              49.54
+            ],
+            "k2": [
+              822.0,
+              109.14
+            ],
+            "k3": [
+              909.72,
+              59.31
+            ],
+            "k5": [
+              1288.03,
+              104.29
+            ],
+            "grip": [
+              1175.88,
+              194.3
+            ]
+          },
+          {
+            "axis": [
+              1645.01,
+              640.28
+            ],
+            "fup": [
+              1652.14,
+              592.01
+            ],
+            "fdown": [
+              1639.21,
+              690.57
+            ],
+            "fmid": [
+              1626.35,
+              816.93
+            ],
+            "fbase": [
+              1615.3,
+              935.41
+            ],
+            "f1": [
+              975.7,
+              1042.18
+            ],
+            "f2": [
+              1168.14,
+              1030.48
+            ],
+            "far_foot": [
+              149.95,
+              836.77
+            ],
+            "face": [
+              554.3,
+              333.66
+            ],
+            "tip": [
+              671.91,
+              343.21
+            ],
+            "k1": [
+              830.65,
+              46.99
+            ],
+            "k2": [
+              825.61,
+              106.63
+            ],
+            "k3": [
+              913.25,
+              57.58
+            ],
+            "k5": [
+              1290.72,
+              104.79
+            ],
+            "grip": [
+              1178.16,
+              193.81
+            ]
+          },
+          {
+            "axis": [
+              1642.93,
+              644.67
+            ],
+            "fup": [
+              1649.91,
+              596.48
+            ],
+            "fdown": [
+              1637.06,
+              694.92
+            ],
+            "fmid": [
+              1624.13,
+              820.75
+            ],
+            "fbase": [
+              1613.05,
+              939.02
+            ],
+            "f1": [
+              977.2,
+              1046.87
+            ],
+            "f2": [
+              1168.62,
+              1034.69
+            ],
+            "far_foot": [
+              149.17,
+              840.66
+            ],
+            "face": [
+              554.03,
+              347.12
+            ],
+            "tip": [
+              672.55,
+              357.7
+            ],
+            "k1": [
+              828.17,
+              57.14
+            ],
+            "k2": [
+              823.54,
+              116.7
+            ],
+            "k3": [
+              910.74,
+              66.56
+            ],
+            "k5": [
+              1288.2,
+              112.57
+            ],
+            "grip": [
+              1176.11,
+              201.59
+            ]
+          }
+        ]
+      }
+    },
     "poses": [
       {
         "pivot": [
-          611,
-          630
+          906.2100253646554,
+          623.6103935248665
         ],
         "plates": [
-          335,
-          611
+          183.8841478601983,
+          613.0901846497674
         ],
         "grip": [
-          475,
-          558
+          528.8369619134073,
+          442.1773040705587
         ]
       },
       {
         "pivot": [
-          611,
-          621
+          906.2100253646554,
+          623.6103935248665
         ],
         "plates": [
-          335,
-          578
+          184.60238969591825,
+          589.7249841332557
         ],
         "grip": [
-          475,
-          536
+          534.9050050547402,
+          430.06189141547634
         ]
       },
       {
         "pivot": [
-          611,
-          600
+          906.2100253646554,
+          623.6103935248665
         ],
         "plates": [
-          336,
-          533
+          185.71076289087324,
+          571.2020807097454
         ],
         "grip": [
-          476,
-          504
+          539.998720134804,
+          420.5893686350068
+        ]
+      },
+      {
+        "pivot": [
+          906.2100253646554,
+          623.6103935248665
+        ],
+        "plates": [
+          187.04587909803308,
+          555.2853881441675
+        ],
+        "grip": [
+          544.5769283077076,
+          412.5419923753668
+        ]
+      },
+      {
+        "pivot": [
+          906.2100253646554,
+          623.6103935248665
+        ],
+        "plates": [
+          188.94451837964368,
+          537.6101034515764
+        ],
+        "grip": [
+          549.8800472284549,
+          403.7076844851331
+        ]
+      },
+      {
+        "pivot": [
+          906.2100253646554,
+          623.6103935248665
+        ],
+        "plates": [
+          191.2479606271615,
+          520.1949063318085
+        ],
+        "grip": [
+          555.3318828895601,
+          395.10878919286506
+        ]
+      },
+      {
+        "pivot": [
+          906.2100253646554,
+          623.6103935248665
+        ],
+        "plates": [
+          195.47805158720922,
+          494.28218138405265
+        ],
+        "grip": [
+          563.8674235166532,
+          382.5085466263914
+        ]
+      },
+      {
+        "pivot": [
+          906.2100253646554,
+          623.6103935248665
+        ],
+        "plates": [
+          198.90853998362826,
+          476.67425270391055
+        ],
+        "grip": [
+          569.9594747416313,
+          374.08237615812664
         ]
       }
     ]
   },
   "base_resistance": {
     "starting_kgf": 27.2,
-    "source": "Hammer Strength lists 60 lbs (27.2 kg) starting resistance for the Plate-Loaded Seated Calf Raise (PL-CALF), also printed directly on the frame decal. Full unloaded curve across travel is unknown; default holds this constant.",
+    "source": "Hammer Strength lists 60 lb (27.2 kg) starting resistance for the coupled arm. It separately describes the user\u2019s contribution through the pivoting seat. No unloaded finish value is published.",
     "url": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-seated-calf-raise"
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      1.74525859176,
-      -0.0307328413972
+      1.72507161096,
+      -0.00486861246349,
+      -0.0310137044278
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -71,6 +2330,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.003731
+    "max_sample_error_kgf_per_kg": 1.121e-05
   }
 }

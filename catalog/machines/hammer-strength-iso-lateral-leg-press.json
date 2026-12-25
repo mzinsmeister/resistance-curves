@@ -1,0 +1,411 @@
+{
+  "name": "Iso-Lateral Leg Press (IL-LP)",
+  "manufacturer": "Hammer Strength",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 20,
+  "plate_basis": "per_side",
+  "loading_stations": [
+    "Inner",
+    "Outer"
+  ],
+  "source": "Hammer Strength IL-LP rotary press (https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-leg-press). One left-leg repetition from the loaded rest stop to the lifter\u2019s highest position at 42.9\u201344.0 s in https://www.youtube.com/watch?v=vh9bws00gYU. Each foot drives a separate arm. The 20 kg reference per arm assumes 40% on the inner horn and 60% on the outer horn, based on one larger and two smaller discs. The plate curve excludes empty-arm resistance and friction.",
+  "observation": {
+    "mechanism": "lever",
+    "secondary_plate_fraction": 0.6,
+    "axle_inclination": {
+      "degrees": 7.7318,
+      "source": "The outer bearing is lower. The mirrored arm drawings and fixed bolts in vh9bws00gYU put the axle about 7.7\u00b0 below horizontal. Alternate fits at 6.8\u00b0 and 8.9\u00b0 change the gravity factor by less than 0.4%."
+    },
+    "image_sources": [
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 42.9 s, left workarm, axial reconstruction pose-1.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 43.1 s, left workarm, axial reconstruction pose-2.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 43.2 s, left workarm, axial reconstruction pose-3.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 43.3 s, left workarm, axial reconstruction pose-4.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 43.5 s, left workarm, axial reconstruction pose-5.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 43.7 s, left workarm, axial reconstruction pose-6.png",
+      "https://www.youtube.com/watch?v=vh9bws00gYU at 44.0 s, left workarm, axial reconstruction pose-7.png"
+    ],
+    "reconstruction": {
+      "method": "Left arm triangulated from mirrored isometric drawings in DLFE-123718, shaft diameter 1.25 in. Coordinates in inches. X to the left of the user, Y behind, Z up. Rotate the reference points by minus arm_deg about the directed axle through centre_in. For each original 1280 \u00d7 720 frame apply rotation vector (radians), then translation (inches), project with focal_px and principal point (640,360). M denotes inner and L outer. Tip and board marks check the pose independently of the plate loads.",
+      "direction": [
+        0.982495136,
+        0.12885391,
+        -0.134536161
+      ],
+      "centre_in": [
+        14.0029569,
+        -6.9779002,
+        3.7687586
+      ],
+      "reference_in": {
+        "b_bot_far": [
+          3.1327382,
+          -6.1862717,
+          -28.4337983
+        ],
+        "b_bot_near": [
+          14.1823052,
+          -4.7371247,
+          -29.9468504
+        ],
+        "b_top_far": [
+          5.8312778,
+          -13.2384038,
+          -15.4810934
+        ],
+        "b_top_near": [
+          16.8808447,
+          -11.7892568,
+          -16.9941454
+        ],
+        "ball": [
+          28.154653,
+          -18.7370302,
+          -30.8592978
+        ],
+        "board_centre": [
+          10.0067915,
+          -8.9877643,
+          -22.7139719
+        ],
+        "grip": [
+          9.5208245,
+          -7.7177799,
+          -25.0465618
+        ],
+        "hornL_tip": [
+          30.4353691,
+          -31.188354,
+          -26.1316426
+        ],
+        "hornM_tip": [
+          13.4694965,
+          -30.2923148,
+          -15.5867856
+        ],
+        "inner_base": [
+          11.5921778,
+          -20.0432962,
+          -19.4782454
+        ],
+        "outer_base": [
+          28.5580505,
+          -20.9393353,
+          -30.0231025
+        ],
+        "plates": [
+          11.9972632,
+          -22.254816,
+          -18.6385513
+        ],
+        "secondary_plates": [
+          29.0644072,
+          -23.7037351,
+          -28.9734848
+        ]
+      },
+      "frames": [
+        {
+          "time_s": 42.9,
+          "arm_deg": -0.723123,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.058383944,
+            1.748016503,
+            -1.378317931
+          ],
+          "translation_in": [
+            -2.6422492,
+            -19.2209566,
+            144.7571038
+          ],
+          "check_px": {
+            "hornL_tip": [
+              289.32,
+              427.27
+            ],
+            "hornM_tip": [
+              380.23,
+              324.77
+            ],
+            "ball": [
+              381.82,
+              470.45
+            ],
+            "b_top_near": [
+              477.27,
+              352.27
+            ]
+          }
+        },
+        {
+          "time_s": 43.1,
+          "arm_deg": 5.005818,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.058938703,
+            1.748169947,
+            -1.378612116
+          ],
+          "translation_in": [
+            -2.6921364,
+            -19.2536583,
+            144.7598839
+          ]
+        },
+        {
+          "time_s": 43.2,
+          "arm_deg": 9.540601,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.059005579,
+            1.74800937,
+            -1.378704394
+          ],
+          "translation_in": [
+            -2.7050336,
+            -19.2557086,
+            144.7840443
+          ]
+        },
+        {
+          "time_s": 43.3,
+          "arm_deg": 14.559235,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.058660925,
+            1.747969717,
+            -1.379412217
+          ],
+          "translation_in": [
+            -2.7011356,
+            -19.2705176,
+            144.7473084
+          ]
+        },
+        {
+          "time_s": 43.5,
+          "arm_deg": 24.258732,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.05910487,
+            1.748271011,
+            -1.378872781
+          ],
+          "translation_in": [
+            -2.7117277,
+            -19.2709286,
+            144.7386296
+          ]
+        },
+        {
+          "time_s": 43.7,
+          "arm_deg": 32.988976,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.059298863,
+            1.748070389,
+            -1.378896344
+          ],
+          "translation_in": [
+            -2.7554477,
+            -19.2760644,
+            144.7308009
+          ]
+        },
+        {
+          "time_s": 44.0,
+          "arm_deg": 40.288223,
+          "focal_px": 1081.77862,
+          "rotation_rad": [
+            1.058139915,
+            1.747766232,
+            -1.379667692
+          ],
+          "translation_in": [
+            -2.7186006,
+            -19.2563639,
+            144.7249461
+          ],
+          "check_px": {
+            "hornL_tip": [
+              180.22,
+              241.96
+            ],
+            "hornM_tip": [
+              316.96,
+              181.3
+            ],
+            "ball": [
+              240.0,
+              335.0
+            ],
+            "b_top_near": [
+              386.09,
+              285.0
+            ],
+            "b_top_far": [
+              429.57,
+              264.35
+            ],
+            "b_bot_near": [
+              385.0,
+              385.0
+            ]
+          }
+        }
+      ]
+    },
+    "poses": [
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          543.727,
+          700.329
+        ],
+        "secondary_plates": [
+          488.627,
+          824.875
+        ],
+        "grip": [
+          773.368,
+          797.038
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          509.388,
+          675.967
+        ],
+        "secondary_plates": [
+          442.131,
+          794.39
+        ],
+        "grip": [
+          728.228,
+          795.117
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          484.036,
+          654.326
+        ],
+        "secondary_plates": [
+          407.626,
+          767.061
+        ],
+        "grip": [
+          692.771,
+          790.405
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          458.072,
+          628.124
+        ],
+        "secondary_plates": [
+          372.094,
+          733.742
+        ],
+        "grip": [
+          654.103,
+          781.941
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          414.83,
+          571.523
+        ],
+        "secondary_plates": [
+          312.286,
+          661.146
+        ],
+        "grip": [
+          582.143,
+          756.169
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          384.563,
+          514.99
+        ],
+        "secondary_plates": [
+          269.604,
+          588.01
+        ],
+        "grip": [
+          521.912,
+          722.892
+        ]
+      },
+      {
+        "pivot": [
+          770.0,
+          345.0
+        ],
+        "plates": [
+          366.089,
+          464.642
+        ],
+        "secondary_plates": [
+          242.784,
+          522.464
+        ],
+        "grip": [
+          475.91,
+          688.309
+        ]
+      }
+    ],
+    "evidence": "Each leg turns its own arm about the fixed upper shaft. Both loaded sleeves rise together while the storage pegs stay on the uprights and base. The mirror pair of arms in the parts drawings (https://www.lftechsupport.com/c/document_library/get_file?folderId=1627134&name=DLFE-123718.pdf, pp. 3, 5\u20137, 12\u201313) gives the 3D geometry. The camera fit uses frame bolts. The projected lever tips and board corners match the video to about 3 px RMS at both ends, with the largest corner error 6 px. A second machine (https://www.youtube.com/watch?v=rfKcvLujMgM, 12 and 23 s) agrees at rest and stops about 8\u00b0 earlier. Seven projected rim checks place the inner disc centre 2.4 in along its sleeve and the outer pair\u2019s common centre 3.0 in along theirs. Median contour misses are about 0.5 and 1 px. The inner disc is larger. Similar material and the apparent diameters of 15 and 13 in suggest a rough 40/60 split by mass. The labels are unreadable. Holding these centres fixed, the inner horn alone gives 0.50 to 0.89 kgf per kg, the outer alone 0.62 to 1.16. The contact is the estimated middle of the shoe, 2.7 in below the board centre. Actual pressure is unknown. Moving to the centre raises the curve by 9%. The result is force tangent to the foot path. A push normal to the tilted footboard would need more force. The measured arc covers 20.88 in. Integrating the seven force ratios over this arc gives 17.60 in of work per unit load versus a 17.63 in weighted plate rise. The saved views look along the reconstructed shaft. Alignment was checked against the original footage."
+  },
+  "base_resistance": {
+    "starting_kgf": 6.3,
+    "source": "Hammer Strength Iso-Lateral Owner's Manual 1000419-0001 AC, section 2.13, lists 14 lb (6.3 kg) starting resistance per work arm for the IL-LP. The product page lists the same value. Its variation across travel is not published.",
+    "url": "https://resources.lifefitness.com/hub/life-fitness/en-US/1000419-0001-xd_32ce9968be620066-6b5ac64-1817a3e5ec1--7f3d.ditamap?onepage=true"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.568465155132,
+      0.697401526767,
+      -0.218309289975
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.00207
+  }
+}

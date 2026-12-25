@@ -52,6 +52,20 @@ const AtlasModel = (() => {
     return baseStart + (baseFinish - baseStart) * (position / 100);
   }
 
+  function loadingProfile(record, index) {
+    const option = record.loading_options?.[index];
+    if (!option) throw Error('Choose a valid plate placement.');
+    return {...record, points: option.points, resistance_curve: option.resistance_curve,
+            secondary_fraction: option.secondary_fraction};
+  }
+
+  function contactProfile(record, location) {
+    const radius = location === 'bar' ? record.grip_radius_m
+      : location === 'pads' ? record.pad_radius_m : null;
+    if (!(record.grip_radius_m > 0 && radius > 0)) throw Error('Choose a measured contact radius.');
+    return {...record, contactRadius: radius, contactScale: record.grip_radius_m / radius};
+  }
+
   function plateRatioAt(record, position, settings, fitted = true) {
     const {referenceIncludesBase = false} = settings;
     const t = position / 100;
@@ -63,7 +77,7 @@ const AtlasModel = (() => {
     if (plateContribution < -1e-9) {
       throw Error('The unloaded handle force exceeds the reported reference force. Check the base or the reference assumption.');
     }
-    return Math.max(0, plateContribution) / record.plate_kg;
+    return Math.max(0, plateContribution) / record.plate_kg * (record.contactScale ?? 1);
   }
 
   function contactForce(record, position, settings, fitted = true) {
@@ -203,7 +217,10 @@ const AtlasModel = (() => {
     const curve = continuous && record.resistance_curve;
     const samples = (record.points || []).map(row => row[0]);
     if (curve) samples.push(...curvePositions(curve), ...geometry.map(row => row[0]));
-    const positions = [...new Set(samples)].sort((a, b) => a - b);
+    // The mechanical travel can include a stop photographed without a lifter.
+    const positions = [...new Set(samples)]
+      .filter(p => p >= geometry[0][0] && p <= geometry.at(-1)[0])
+      .sort((a, b) => a - b);
     const demand = positions.map(p => [
       interpolate(angles, p),
       contactForce(record, p, settings, continuous) * record.gravity * share * interpolate(arms, p)
@@ -232,12 +249,31 @@ const AtlasModel = (() => {
     return {demand, capacity: strength.map(([x, c]) => [x, c * fraction]), crossing, hardest, common};
   }
 
+  function platesForStrength(record, settings) {
+    // At each common angle demand is affine in the plate mass. Only measured
+    // angles can constrain a match, including when a stop is unoccupied.
+    const empty = compare(record, {...settings, load: 0}).common;
+    if (!empty.length) throw Error('The strength and machine angles do not overlap.');
+    const plusOne = compare(record, {...settings, load: 1}).common;
+    let limit = Infinity;
+    for (const [i, {d, c}] of empty.entries()) {
+      if (d >= c) return 0;
+      const slope = plusOne[i].d - d;
+      if (slope > 0) limit = Math.min(limit, (c - d) / slope);
+    }
+    if (!Number.isFinite(limit)) throw Error('No plate leverage over the shared angles.');
+    return limit;
+  }
+
   return {
     compare,
+    platesForStrength,
     evaluateCurve,
     curvePositions,
     contactForce,
     plateTotal,
+    loadingProfile,
+    contactProfile,
     summarizeCurve,
     suggestPlates,
     platesForTargetForce,

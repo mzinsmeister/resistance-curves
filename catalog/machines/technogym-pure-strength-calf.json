@@ -1,0 +1,93 @@
+{
+  "name": "Pure Strength Calf (MG45)",
+  "manufacturer": "Technogym",
+  "movement": "ankle-plantarflexion",
+  "kind": "Photo estimate",
+  "plate_kg": 40.8,
+  "plate_basis": "total",
+  "source": "Woodside Health Club demonstration (https://www.youtube.com/watch?v=EUqHeyhUOm8), 4.471 to 5.453 s. Combined force along the inclined seat guides. The reference is two 20.4 kg plates on the shared carriage. Excludes rider weight, friction and acceleration. The manufacturer specifies 23 kg starting resistance without plates (https://www.technogym.com/en-ZA/product/pure-strength-calf_MG45.html).",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The straight-knee calf press reverses with toes on the lower fixed foot support and heels sunk, then the heels rise and the seated rider slides uphill. The near 45 lb disc moves with the seat. The rear storage discs remain stationary. The hub mark is inside the disc, behind the exposed silver sleeve tip. The point at the hip on the cushion marks the moving seat contact. Both guide ends are fixed. The plate center rises 18 image units over 19 units of horizontal motion and the seat rises 19 over 19. This agrees with the guide at 43.9 degrees. A two-degree angle error changes the plate contribution by about 0.025 kgf/kg. The downhill force acts on the shared carriage and is resisted by both legs. The stationary toes are not the moving input. No ankle torque is inferred from this seat motion.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=EUqHeyhUOm8 @ 4.471 s (01-frame-4.471s.jpg)",
+      "https://www.youtube.com/watch?v=EUqHeyhUOm8 @ 5.081 s (02-frame-5.081s.jpg)",
+      "https://www.youtube.com/watch?v=EUqHeyhUOm8 @ 5.453 s (03-frame-5.453s.jpg)"
+    ],
+    "poses": [
+      {
+        "rail_low": [
+          535,
+          640
+        ],
+        "rail_high": [
+          355,
+          467
+        ],
+        "plates": [
+          432,
+          596
+        ],
+        "grip": [
+          465,
+          522
+        ]
+      },
+      {
+        "rail_low": [
+          535,
+          640
+        ],
+        "rail_high": [
+          355,
+          467
+        ],
+        "plates": [
+          422,
+          587
+        ],
+        "grip": [
+          455,
+          512
+        ]
+      },
+      {
+        "rail_low": [
+          535,
+          640
+        ],
+        "rail_high": [
+          355,
+          467
+        ],
+        "plates": [
+          413,
+          578
+        ],
+        "grip": [
+          446,
+          503
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 23,
+    "source": "Technogym MG45 specifies 23 kg (51 lb) starting resistance without plates on the shared seat carriage. Treated as 23 kgf along the guide throughout, excluding the rider.",
+    "url": "https://www.technogym.com/en-ZA/product/pure-strength-calf_MG45.html"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.692948602978
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

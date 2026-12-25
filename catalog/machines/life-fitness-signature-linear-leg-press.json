@@ -1,0 +1,2661 @@
+{
+  "name": "Signature Series Plate-Loaded Linear Leg Press (SPLLLP)",
+  "manufacturer": "Life Fitness",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 40.8233133,
+  "plate_basis": "total",
+  "source": "Life Fitness Signature SPLLLP (https://www.youtube.com/watch?v=jX1kXo4tnko). Combined force from both feet along the rails for the total mass on the moving carriage. One nominal 45 lb disc per side is assumed from the size and outline. The weight marking is indistinct. The plate curve excludes the empty carriage and friction.",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The footboard, its upper crossbar and the two pairs of working horns slide on twin straight guides. One large disc sits on each lower horn. The marks track the near disc\u2019s midplane, about 344 mm behind the cap. The upper pair is empty. The stance and choice of working horns leave the ratio unchanged because every point on the carriage translates by the same amount. Plates on the rear uprights stay on the floor frame.\nThe measured guide angle is 35.1\u00b0 from horizontal. The owner\u2019s plan and angled illustration give the guide spacing, sleeve offsets and rail direction after allowance for different horizontal and vertical drawing scales. They fit to 0.19 and 0.86 PDF points RMS. The product render, independent gym photo and parked video frame fit to 3.46, 3.63 and 3.01 px RMS. The far lower sleeve cap in the render misses by 9 px. Leaving each image or the recording out in turn gives 34.8\u201335.2\u00b0. Allow 34\u201336\u00b0 for shared camera and drawing errors, giving 0.56\u20130.59 kgf per kg.\nThe 1280 \u00d7 720 copy ends before the repetitions. Two lifts are visible in 320 \u00d7 180 storyboard images. Camera motion is registered to the stationary frame. The guide fittings, peg, plate and board features fit to 1.0 px RMS across 22 images. The first low reversal in tile 70 is 5 mm above the deepest sampled position in tile 75. Five samples in lifting order cover about 231 mm of travel and 133 mm of rise. The plate hub and footboard each give about 23 cm of travel. These are sampled endpoints with roughly 2 cm uncertainty. The adjustable stop can allow a different depth.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=jX1kXo4tnko \u2022 storyboard sb0, tile 75 (sheet 8, slot 3, zero-based)",
+      "https://www.youtube.com/watch?v=jX1kXo4tnko \u2022 storyboard sb0, tile 76 (sheet 8, slot 4, zero-based)",
+      "https://www.youtube.com/watch?v=jX1kXo4tnko \u2022 storyboard sb0, tile 71 (sheet 7, slot 8, zero-based)",
+      "https://www.youtube.com/watch?v=jX1kXo4tnko \u2022 storyboard sb0, tile 77 (sheet 8, slot 5, zero-based)",
+      "https://www.youtube.com/watch?v=jX1kXo4tnko \u2022 storyboard sb0, tile 73 (sheet 8, slot 1, zero-based)"
+    ],
+    "model_source": {
+      "source": "Life Fitness Signature SPLLLP linear leg press. Cutaway reconstructed from the plan and angled illustration in the owner\u2019s manual (https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=51), the two photographs (https://www.gymcompany.it/media/catalog/product/cache/f9b7a212038f3f3937089f630ba37489/l/i/life_fitness_linear_leg_press.jpg and https://auction.gjwisdom.co.uk/images/lot/4153/41530_xl.jpg?ts=1703029696) and the demonstration (https://www.youtube.com/watch?v=jX1kXo4tnko). The near and far plates are shown as open rims so the footboard is visible. The seat, rack, storage and covers are omitted.",
+      "center_m": [
+        -0.5276983380317688,
+        0.27596092224121094,
+        0.0
+      ],
+      "px_per_m": 578.519841843372,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "497d8235fa6e1816ffa8b5e30810b632c07f45ec4659bd40a0fb3ce0eb478ed7",
+          "world_geometry_sha256": "ddeebddb26cfc963a04439cec91d3b269ac03a9f5ccce5571196e470809452c0"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "dcbdf9ce40220791b65570f5488e5405b1f5e1976185908e09bc3c3a8c82bce9",
+          "world_geometry_sha256": "fc1b1c24abdbd3583023d20e5871a6f307c7e4409186b2ec3d62ede24548b558"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "006d4fccafe393b6c8e16931cc69a2d370ec31cec8ea8f21fefd5bd0222364b6",
+          "world_geometry_sha256": "1e6226e848cf975aae921311aea744d044c99486e7129d883dbe901e8b96f605"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "ba0f7d248cc746af20e00c7edcfe7102428ce0e8c8f9a29f3e000c514184ab8e",
+          "world_geometry_sha256": "682ef778d9927742623269c7d1c351348a49558060ffdbad33e76af7aaad2708"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "4a370d62a1ba10b2b6c449ea24d2366f29580ad5765e89df14b70b56687210e7",
+          "world_geometry_sha256": "7db851036b16d869a99d11b4902095f39099c0e73f7f3e17df41bfce8dce470b"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.1445931,
+            0.4307592,
+            0.4118582
+          ],
+          "grip": [
+            -0.0812569,
+            0.4363334,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2207019,
+            0.4842225,
+            0.4118582
+          ],
+          "grip": [
+            -0.1573657,
+            0.4897967,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2470998,
+            0.5027659,
+            0.4118582
+          ],
+          "grip": [
+            -0.1837636,
+            0.5083402,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2787461,
+            0.5249961,
+            0.4118582
+          ],
+          "grip": [
+            -0.2154099,
+            0.5305704,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.33335,
+            0.5633531,
+            0.4118582
+          ],
+          "grip": [
+            -0.2700138,
+            0.5689273,
+            0.0
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.1445931,
+            0.4307592,
+            0.4118582
+          ],
+          "grip": [
+            -0.0812569,
+            0.4363334,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2207019,
+            0.4842225,
+            0.4118582
+          ],
+          "grip": [
+            -0.1573657,
+            0.4897967,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2470998,
+            0.5027659,
+            0.4118582
+          ],
+          "grip": [
+            -0.1837636,
+            0.5083402,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.2787461,
+            0.5249961,
+            0.4118582
+          ],
+          "grip": [
+            -0.2154099,
+            0.5305704,
+            0.0
+          ]
+        },
+        {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "plates": [
+            -0.33335,
+            0.5633531,
+            0.4118582
+          ],
+          "grip": [
+            -0.2700138,
+            0.5689273,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Coordinates in metres with Y up. Add offset_m times slide_axis to each translating point and project with the view matrix. Divide the first two coordinates by the third. The lower guide end is rail_low. The reference pose is the 1280 \u00d7 720 frame 1550 at 30000/1001 fps. The 320 \u00d7 180 tiles use zero-based sb0 indexing. Sign, clip, logo and handle are tracking features at estimated depths. The product render uses three discs on each lower horn and two above. The other gym has empty working sleeves. Compare their hardware only. Drawing coordinates are PDF points from the upper left.",
+        "reference_m": {
+          "rail_low": [
+            0.0,
+            -0.0,
+            0.3106282
+          ],
+          "rail_high": [
+            -1.2091264,
+            0.8493614,
+            0.3106282
+          ],
+          "bumper": [
+            -0.0816328,
+            0.0573437,
+            0.3106282
+          ],
+          "post": [
+            -1.2606855,
+            0.9400946,
+            0.3095109
+          ],
+          "nearStop": [
+            -0.5973527,
+            0.2070414,
+            0.3903398
+          ],
+          "basePlug": [
+            0.2055938,
+            -0.3350221,
+            0.3261408
+          ],
+          "stop2": [
+            -0.2803898,
+            -0.015612,
+            0.3903398
+          ],
+          "rail_lowFar": [
+            0.0,
+            -0.0,
+            -0.3106282
+          ],
+          "rail_highFar": [
+            -1.2091264,
+            0.8493614,
+            -0.3106282
+          ],
+          "bumperFar": [
+            -0.0816328,
+            0.0573437,
+            -0.3106282
+          ],
+          "postFar": [
+            -1.2606855,
+            0.9400946,
+            -0.3095109
+          ],
+          "lower": [
+            -0.3163874,
+            0.5514376,
+            0.7556401
+          ],
+          "upper": [
+            -0.6216526,
+            0.9131354,
+            0.6429715
+          ],
+          "grip": [
+            -0.2530512,
+            0.5570118,
+            0.0
+          ],
+          "face": [
+            -0.3163874,
+            0.5514376,
+            0.4326668
+          ],
+          "inner": [
+            -0.3163874,
+            0.5514376,
+            0.3910495
+          ],
+          "plates": [
+            -0.3163874,
+            0.5514376,
+            0.4118582
+          ],
+          "highInner": [
+            -0.6216526,
+            0.9131354,
+            0.2785975
+          ],
+          "handle": [
+            -0.2830833,
+            0.5495475,
+            0.19304
+          ],
+          "sleeve": [
+            -0.3163874,
+            0.5514376,
+            0.3719995
+          ],
+          "lowerFar": [
+            -0.3163874,
+            0.5514376,
+            -0.7556401
+          ],
+          "upperFar": [
+            -0.6216526,
+            0.9131354,
+            -0.6429715
+          ],
+          "sign": [
+            -0.5914093,
+            0.9005147,
+            0.0
+          ],
+          "clip": [
+            -0.1743102,
+            0.4792778,
+            0.4326668
+          ],
+          "logo": [
+            -0.3107817,
+            0.6490786,
+            0.4326668
+          ],
+          "corner7": [
+            -0.5124235,
+            0.6496366,
+            0.4326668
+          ],
+          "corner8": [
+            -0.4370602,
+            0.7344985,
+            0.4326668
+          ],
+          "corner9": [
+            -0.3293627,
+            0.7703094,
+            0.4326668
+          ]
+        },
+        "translating": [
+          "clip",
+          "corner7",
+          "corner8",
+          "corner9",
+          "face",
+          "grip",
+          "handle",
+          "highInner",
+          "inner",
+          "logo",
+          "lower",
+          "lowerFar",
+          "plates",
+          "sign",
+          "sleeve",
+          "upper",
+          "upperFar"
+        ],
+        "slide_axis": [
+          0.8182856091,
+          -0.5748118491,
+          0.0
+        ],
+        "pose_tiles": [
+          75,
+          76,
+          71,
+          77,
+          73
+        ],
+        "views": [
+          {
+            "view": "product 1435x1110",
+            "offset_m": 0.14231043,
+            "projection": [
+              [
+                285.668383097,
+                -62.145340738,
+                -537.411378905,
+                764.829618644
+              ],
+              [
+                -7.412821453,
+                -598.530131983,
+                8.230229651,
+                652.136736394
+              ],
+              [
+                -0.185746557,
+                -0.071739737,
+                -0.193219353,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "rail_low": [
+                635,
+                696
+              ],
+              "rail_lowFar": [
+                877.0,
+                614.0
+              ],
+              "rail_high": [
+                182,
+                141
+              ],
+              "bumper": [
+                602,
+                655
+              ],
+              "bumperFar": [
+                847.0,
+                574.0
+              ],
+              "post": [
+                160,
+                91
+              ],
+              "nearStop": [
+                364.0,
+                524.0
+              ],
+              "stop2": [
+                485.5,
+                682.5
+              ],
+              "upper": [
+                246.0,
+                179.0
+              ],
+              "upperFar": [
+                784.0,
+                136.0
+              ],
+              "lower": [
+                318.0,
+                442.0
+              ],
+              "lowerFar": [
+                951.0,
+                314.0
+              ],
+              "grip": [
+                702,
+                370
+              ]
+            }
+          },
+          {
+            "view": "gym 1000x666",
+            "offset_m": -0.01107079,
+            "projection": [
+              [
+                -201.86826931,
+                -71.8721775,
+                -283.209140358,
+                391.786698408
+              ],
+              [
+                -7.579994161,
+                -328.874307943,
+                14.011339139,
+                322.958630679
+              ],
+              [
+                0.145614168,
+                -0.144708305,
+                -0.291850892,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "rail_low": [
+                332,
+                361
+              ],
+              "rail_high": [
+                801,
+                87
+              ],
+              "bumper": [
+                354.0,
+                347.0
+              ],
+              "nearStop": [
+                503.0,
+                344.0
+              ],
+              "stop2": [
+                400.0,
+                395.5
+              ],
+              "upper": [
+                462.0,
+                60.0
+              ],
+              "lower": [
+                310.0,
+                237.0
+              ],
+              "sleeve": [
+                413,
+                190
+              ]
+            }
+          },
+          {
+            "view": "frame 1550",
+            "offset_m": 0.0,
+            "projection": [
+              [
+                -493.496732027,
+                -14.278294778,
+                139.849983788,
+                634.534731492
+              ],
+              [
+                -31.149845406,
+                -490.713657151,
+                -45.53929415,
+                601.045015913
+              ],
+              [
+                -0.150522426,
+                -0.021439615,
+                -0.215342041,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "rail_low": [
+                728.0,
+                627.0
+              ],
+              "rail_high": [
+                1149.1,
+                187.0
+              ],
+              "rail_highFar": [
+                956.2,
+                189.5
+              ],
+              "bumper": [
+                762.5,
+                592.0
+              ],
+              "post": [
+                1164,
+                152
+              ],
+              "nearStop": [
+                979.0,
+                501.0
+              ],
+              "stop2": [
+                862.5,
+                627.0
+              ],
+              "upper": [
+                1089.0,
+                154.0
+              ],
+              "upperFar": [
+                694.0,
+                170.0
+              ],
+              "lower": [
+                1019.0,
+                350.5
+              ],
+              "face": [
+                890.0,
+                339.0
+              ],
+              "grip": [
+                730.0,
+                325.0
+              ],
+              "corner7": [
+                968.5,
+                287.0
+              ],
+              "corner8": [
+                940.2,
+                245.4
+              ],
+              "corner9": [
+                900.8,
+                227.4
+              ]
+            }
+          },
+          {
+            "view": "p52",
+            "offset_m": 0.14950936,
+            "projection": [
+              [
+                166.946534909,
+                15.969025598,
+                -151.152393609,
+                381.923167531
+              ],
+              [
+                60.721318838,
+                -204.893808274,
+                45.419454777,
+                339.292754512
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "rail_low": [
+                334.93,
+                353.52
+              ],
+              "rail_lowFar": [
+                428.75,
+                325.33
+              ],
+              "rail_high": [
+                146.84,
+                106.7
+              ],
+              "rail_highFar": [
+                240.66,
+                78.51
+              ],
+              "bumper": [
+                321.0,
+                335.19
+              ],
+              "bumperFar": [
+                414.82,
+                307.0
+              ],
+              "post": [
+                140.3,
+                84.27
+              ],
+              "postFar": [
+                234.16,
+                55.8
+              ],
+              "upper": [
+                214.43,
+                168.5
+              ],
+              "upperFar": [
+                409.5,
+                109.8
+              ],
+              "lower": [
+                242.96,
+                266.52
+              ],
+              "lowerFar": [
+                471.91,
+                197.67
+              ],
+              "grip": [
+                367.43,
+                235.18
+              ],
+              "nearStop": [
+                226.4,
+                278.12
+              ],
+              "stop2": [
+                275.91,
+                343.19
+              ],
+              "basePlug": [
+                361.61,
+                435.23
+              ]
+            }
+          },
+          {
+            "view": "p51",
+            "offset_m": -0.32846574,
+            "projection": [
+              [
+                -136.591516922,
+                0.0,
+                0.0,
+                266.205783923
+              ],
+              [
+                0.0,
+                0.0,
+                139.829960517,
+                323.301726172
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "rail_low": [
+                266.2,
+                366.74
+              ],
+              "rail_lowFar": [
+                266.2,
+                279.85
+              ],
+              "rail_high": [
+                431.38,
+                366.74
+              ],
+              "rail_highFar": [
+                431.38,
+                279.85
+              ],
+              "bumper": [
+                276.7,
+                366.74
+              ],
+              "upper": [
+                387.81,
+                413.2
+              ],
+              "lower": [
+                346.15,
+                428.93
+              ],
+              "upperFar": [
+                387.81,
+                233.39
+              ],
+              "lowerFar": [
+                346.15,
+                217.66
+              ],
+              "face": [
+                346.15,
+                383.81
+              ],
+              "inner": [
+                346.15,
+                378.03
+              ],
+              "highInner": [
+                387.81,
+                362.26
+              ]
+            }
+          }
+        ],
+        "tiles": [
+          {
+            "view": 56,
+            "offset_m": -0.00046491,
+            "projection": [
+              [
+                -122.824394381,
+                -4.907802349,
+                36.686215993,
+                153.240897745
+              ],
+              [
+                -5.775155559,
+                -123.018176057,
+                -8.535099369,
+                137.485775609
+              ],
+              [
+                -0.152908435,
+                -0.028868623,
+                -0.212777365,
+                1.003184793
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                265.7994,
+                24.8894
+              ],
+              "lower": [
+                248.3247,
+                73.9941
+              ],
+              "face": [
+                215.9248,
+                71.5883
+              ],
+              "clip": [
+                203.5027,
+                81.6387
+              ],
+              "logo": [
+                216.9684,
+                58.9235
+              ],
+              "sign": [
+                207.3098,
+                27.9723
+              ],
+              "handle": [
+                194.2361,
+                70.5031
+              ],
+              "grip": [
+                176.2561,
+                67.9927
+              ],
+              "rail_high": [
+                280.8155,
+                33.0902
+              ],
+              "rail_highFar": [
+                233.045,
+                33.8669
+              ],
+              "nearStop": [
+                238.394,
+                111.8624
+              ],
+              "stop2": [
+                209.3734,
+                143.3521
+              ],
+              "post": [
+                284.7917,
+                24.5353
+              ],
+              "bumper": [
+                184.1848,
+                134.1447
+              ]
+            }
+          },
+          {
+            "view": 57,
+            "offset_m": -0.00048027,
+            "projection": [
+              [
+                -122.670446473,
+                -5.075982309,
+                37.173206226,
+                151.551437914
+              ],
+              [
+                -5.522309638,
+                -123.056940306,
+                -8.129770276,
+                135.732165318
+              ],
+              [
+                -0.153654037,
+                -0.029882024,
+                -0.21209904,
+                1.003506202
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                264.0111,
+                23.077
+              ],
+              "lower": [
+                246.5393,
+                72.1717
+              ],
+              "face": [
+                214.1363,
+                69.787
+              ],
+              "clip": [
+                201.7312,
+                79.9139
+              ],
+              "logo": [
+                215.3195,
+                57.2517
+              ],
+              "sign": [
+                205.4995,
+                26.1713
+              ],
+              "handle": [
+                192.4685,
+                68.6167
+              ],
+              "grip": [
+                174.7279,
+                65.9509
+              ],
+              "rail_high": [
+                278.9988,
+                31.2746
+              ],
+              "rail_highFar": [
+                231.2177,
+                32.052
+              ],
+              "nearStop": [
+                236.5125,
+                110.1186
+              ],
+              "stop2": [
+                207.4855,
+                141.3516
+              ],
+              "post": [
+                282.9766,
+                22.6981
+              ],
+              "bumper": [
+                182.4133,
+                132.3242
+              ]
+            }
+          },
+          {
+            "view": 58,
+            "offset_m": -0.00011881,
+            "projection": [
+              [
+                -122.579470679,
+                -5.347233618,
+                37.433376588,
+                150.776132952
+              ],
+              [
+                -5.076109435,
+                -123.115530416,
+                -7.502379362,
+                132.899726072
+              ],
+              [
+                -0.153942548,
+                -0.031514553,
+                -0.21165276,
+                1.004063452
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                263.1181,
+                20.1466
+              ],
+              "lower": [
+                245.5324,
+                69.2492
+              ],
+              "face": [
+                213.3178,
+                66.941
+              ],
+              "clip": [
+                200.7907,
+                77.1557
+              ],
+              "logo": [
+                214.3888,
+                54.6229
+              ],
+              "sign": [
+                204.6266,
+                23.2381
+              ],
+              "handle": [
+                191.5913,
+                65.7402
+              ],
+              "grip": [
+                173.6408,
+                63.146
+              ],
+              "rail_high": [
+                278.1654,
+                28.3624
+              ],
+              "rail_highFar": [
+                230.3929,
+                29.1522
+              ],
+              "nearStop": [
+                235.6611,
+                107.1363
+              ],
+              "stop2": [
+                206.6352,
+                138.4353
+              ],
+              "post": [
+                282.1745,
+                19.7338
+              ],
+              "bumper": [
+                181.5405,
+                129.4237
+              ]
+            }
+          },
+          {
+            "view": 59,
+            "offset_m": -0.00171406,
+            "projection": [
+              [
+                -122.52033669,
+                -5.592823708,
+                37.590178205,
+                150.365724
+              ],
+              [
+                -4.592359368,
+                -123.180020711,
+                -6.70433202,
+                129.467574134
+              ],
+              [
+                -0.1540226,
+                -0.033482933,
+                -0.211291548,
+                1.004707501
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                262.8787,
+                16.5971
+              ],
+              "lower": [
+                245.2814,
+                65.7033
+              ],
+              "face": [
+                213.0,
+                63.36
+              ],
+              "clip": [
+                200.4341,
+                73.3976
+              ],
+              "logo": [
+                213.9405,
+                50.94
+              ],
+              "sign": [
+                204.2794,
+                19.6312
+              ],
+              "handle": [
+                191.1853,
+                62.2705
+              ],
+              "grip": [
+                173.3204,
+                59.5766
+              ],
+              "rail_high": [
+                277.7602,
+                24.7809
+              ],
+              "rail_highFar": [
+                229.9542,
+                25.555
+              ],
+              "nearStop": [
+                235.342,
+                103.6501
+              ],
+              "stop2": [
+                206.1849,
+                135.03
+              ],
+              "post": [
+                281.8005,
+                16.285
+              ],
+              "bumper": [
+                181.1481,
+                126.038
+              ]
+            }
+          },
+          {
+            "view": 60,
+            "offset_m": -0.01197716,
+            "projection": [
+              [
+                -122.491334919,
+                -5.732452503,
+                37.663327431,
+                150.191400239
+              ],
+              [
+                -4.278566819,
+                -123.22073887,
+                -6.132802913,
+                127.074858816
+              ],
+              [
+                -0.154015893,
+                -0.03484985,
+                -0.211074961,
+                1.005127098
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                263.1238,
+                13.4643
+              ],
+              "lower": [
+                246.0061,
+                62.4437
+              ],
+              "face": [
+                213.675,
+                60.2059
+              ],
+              "clip": [
+                201.033,
+                70.3071
+              ],
+              "logo": [
+                214.9093,
+                47.3972
+              ],
+              "sign": [
+                204.793,
+                16.5382
+              ],
+              "handle": [
+                191.8082,
+                58.974
+              ],
+              "grip": [
+                173.8545,
+                56.4969
+              ],
+              "rail_high": [
+                277.6515,
+                22.3254
+              ],
+              "rail_highFar": [
+                230.5338,
+                22.6446
+              ],
+              "nearStop": [
+                235.0833,
+                101.441
+              ],
+              "stop2": [
+                205.8812,
+                132.5951
+              ],
+              "post": [
+                281.7403,
+                13.8324
+              ],
+              "bumper": [
+                180.906,
+                123.5945
+              ]
+            }
+          },
+          {
+            "view": 61,
+            "offset_m": -0.01795669,
+            "projection": [
+              [
+                -122.465836674,
+                -5.918049817,
+                37.717326395,
+                150.120362627
+              ],
+              [
+                -4.004277189,
+                -123.243868727,
+                -5.84214662,
+                125.615270296
+              ],
+              [
+                -0.154006309,
+                -0.035687281,
+                -0.210941765,
+                1.005370928
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                263.3851,
+                11.4071
+              ],
+              "lower": [
+                246.2456,
+                60.4645
+              ],
+              "face": [
+                213.7671,
+                58.2089
+              ],
+              "clip": [
+                201.4283,
+                68.3108
+              ],
+              "logo": [
+                214.9379,
+                45.9409
+              ],
+              "sign": [
+                205.1686,
+                14.5364
+              ],
+              "handle": [
+                192.1217,
+                56.8778
+              ],
+              "grip": [
+                174.1793,
+                54.5239
+              ],
+              "rail_high": [
+                277.5941,
+                20.8204
+              ],
+              "rail_highFar": [
+                230.2649,
+                20.7096
+              ],
+              "nearStop": [
+                234.8794,
+                99.829
+              ],
+              "stop2": [
+                205.692,
+                131.0982
+              ],
+              "post": [
+                281.6699,
+                12.2825
+              ],
+              "bumper": [
+                180.7305,
+                122.0695
+              ]
+            }
+          },
+          {
+            "view": 62,
+            "offset_m": -0.01699933,
+            "projection": [
+              [
+                -122.439997605,
+                -6.137268207,
+                37.766003238,
+                150.09199137
+              ],
+              [
+                -3.716660471,
+                -123.263055485,
+                -5.619352552,
+                124.332592315
+              ],
+              [
+                -0.15398684,
+                -0.036425213,
+                -0.21082961,
+                1.005578297
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                263.2219,
+                9.9937
+              ],
+              "lower": [
+                246.0071,
+                59.2151
+              ],
+              "face": [
+                213.7373,
+                56.9183
+              ],
+              "clip": [
+                201.2651,
+                67.0447
+              ],
+              "logo": [
+                214.8346,
+                44.5085
+              ],
+              "sign": [
+                204.9942,
+                13.2155
+              ],
+              "handle": [
+                191.9512,
+                55.7553
+              ],
+              "grip": [
+                173.9696,
+                53.2269
+              ],
+              "rail_high": [
+                277.5302,
+                19.4577
+              ],
+              "rail_highFar": [
+                230.2922,
+                19.1664
+              ],
+              "nearStop": [
+                234.7584,
+                98.4659
+              ],
+              "stop2": [
+                205.6045,
+                129.7436
+              ],
+              "post": [
+                281.6325,
+                10.8647
+              ],
+              "bumper": [
+                180.5696,
+                120.7
+              ]
+            }
+          },
+          {
+            "view": 63,
+            "offset_m": -0.01968678,
+            "projection": [
+              [
+                -122.443333836,
+                -6.081400454,
+                37.764219644,
+                150.05965523
+              ],
+              [
+                -3.703663549,
+                -123.273248494,
+                -5.397847324,
+                123.632472936
+              ],
+              [
+                -0.153961259,
+                -0.036818675,
+                -0.21077983,
+                1.005687226
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                263.4499,
+                9.1943
+              ],
+              "lower": [
+                246.232,
+                58.3018
+              ],
+              "face": [
+                214.134,
+                56.0811
+              ],
+              "clip": [
+                201.4261,
+                66.2357
+              ],
+              "logo": [
+                214.9951,
+                43.8236
+              ],
+              "sign": [
+                205.1997,
+                12.3803
+              ],
+              "handle": [
+                192.1418,
+                54.846
+              ],
+              "grip": [
+                174.0795,
+                52.3958
+              ],
+              "rail_high": [
+                277.5175,
+                18.8464
+              ],
+              "rail_highFar": [
+                230.1835,
+                18.4942
+              ],
+              "stop2": [
+                205.5039,
+                129.2106
+              ],
+              "post": [
+                281.5893,
+                10.3352
+              ],
+              "bumper": [
+                180.6245,
+                120.1356
+              ]
+            }
+          },
+          {
+            "view": 64,
+            "offset_m": -0.01790743,
+            "projection": [
+              [
+                -122.419871602,
+                -6.138032442,
+                37.830810427,
+                149.850547229
+              ],
+              [
+                -3.63319318,
+                -123.277661419,
+                -5.343702959,
+                123.319328711
+              ],
+              [
+                -0.154049192,
+                -0.036998814,
+                -0.210683953,
+                1.005725101
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                262.9439,
+                8.8834
+              ],
+              "lower": [
+                245.9315,
+                58.0904
+              ],
+              "face": [
+                213.466,
+                55.8243
+              ],
+              "clip": [
+                201.0319,
+                65.7038
+              ],
+              "logo": [
+                214.4693,
+                43.3761
+              ],
+              "sign": [
+                204.7596,
+                12.0836
+              ],
+              "handle": [
+                191.8217,
+                54.8782
+              ],
+              "grip": [
+                173.5897,
+                52.0827
+              ],
+              "rail_high": [
+                277.2196,
+                18.4588
+              ],
+              "rail_highFar": [
+                229.9786,
+                18.2401
+              ],
+              "stop2": [
+                205.3024,
+                128.8181
+              ],
+              "post": [
+                281.3025,
+                9.9045
+              ],
+              "bumper": [
+                180.3026,
+                119.7131
+              ]
+            }
+          },
+          {
+            "view": 65,
+            "offset_m": -0.0143862,
+            "projection": [
+              [
+                -122.363388948,
+                -6.236030199,
+                37.996519414,
+                149.299719935
+              ],
+              [
+                -3.535871686,
+                -123.281447888,
+                -5.320712132,
+                123.04412217
+              ],
+              [
+                -0.154300477,
+                -0.037159927,
+                -0.210471523,
+                1.00573803
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                262.1457,
+                8.8411
+              ],
+              "lower": [
+                245.062,
+                58.0937
+              ],
+              "face": [
+                212.5413,
+                55.7041
+              ],
+              "clip": [
+                200.046,
+                65.6261
+              ],
+              "logo": [
+                213.5887,
+                43.3043
+              ],
+              "sign": [
+                203.9011,
+                12.0121
+              ],
+              "handle": [
+                190.8912,
+                54.7536
+              ],
+              "grip": [
+                172.7071,
+                52.0474
+              ],
+              "rail_high": [
+                276.6322,
+                18.0949
+              ],
+              "rail_highFar": [
+                229.3731,
+                18.0628
+              ],
+              "stop2": [
+                204.7769,
+                128.4447
+              ],
+              "post": [
+                280.7599,
+                9.458
+              ],
+              "bumper": [
+                179.6699,
+                119.2861
+              ]
+            }
+          },
+          {
+            "view": 66,
+            "offset_m": -0.01132806,
+            "projection": [
+              [
+                -122.307045167,
+                -6.412621263,
+                38.14767481,
+                148.85711702
+              ],
+              [
+                -3.345826896,
+                -123.2893633,
+                -5.257970651,
+                122.452297777
+              ],
+              [
+                -0.154495087,
+                -0.037504609,
+                -0.210267393,
+                1.005803196
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                261.8273,
+                8.3958
+              ],
+              "lower": [
+                244.1032,
+                57.567
+              ],
+              "face": [
+                211.8453,
+                55.2623
+              ],
+              "clip": [
+                199.2949,
+                65.3498
+              ],
+              "logo": [
+                212.7217,
+                42.7445
+              ],
+              "sign": [
+                203.1377,
+                11.527
+              ],
+              "handle": [
+                190.0389,
+                54.1878
+              ],
+              "grip": [
+                172.0146,
+                51.5708
+              ],
+              "rail_high": [
+                276.096,
+                17.3994
+              ],
+              "rail_highFar": [
+                228.8772,
+                17.4094
+              ],
+              "stop2": [
+                204.2089,
+                127.6355
+              ],
+              "post": [
+                280.1763,
+                8.7482
+              ],
+              "bumper": [
+                179.0827,
+                119.3342
+              ]
+            }
+          },
+          {
+            "view": 67,
+            "offset_m": -0.00964136,
+            "projection": [
+              [
+                -122.249689165,
+                -6.428780739,
+                38.327679559,
+                148.19468085
+              ],
+              [
+                -3.273201381,
+                -123.29984168,
+                -5.051465485,
+                121.671294194
+              ],
+              [
+                -0.154761104,
+                -0.037947077,
+                -0.209992023,
+                1.005880448
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                260.7288,
+                7.701
+              ],
+              "lower": [
+                243.2886,
+                56.9538
+              ],
+              "face": [
+                210.9926,
+                54.6914
+              ],
+              "clip": [
+                198.5348,
+                64.5054
+              ],
+              "logo": [
+                211.9442,
+                42.0917
+              ],
+              "sign": [
+                202.338,
+                10.829
+              ],
+              "handle": [
+                189.2635,
+                53.6261
+              ],
+              "grip": [
+                171.2847,
+                50.8392
+              ],
+              "rail_high": [
+                275.451,
+                16.6249
+              ],
+              "rail_highFar": [
+                228.1012,
+                16.9155
+              ],
+              "stop2": [
+                203.5788,
+                126.937
+              ],
+              "post": [
+                279.6138,
+                8.0448
+              ],
+              "bumper": [
+                178.4618,
+                117.8095
+              ]
+            }
+          },
+          {
+            "view": 68,
+            "offset_m": -0.00905615,
+            "projection": [
+              [
+                -122.211571689,
+                -6.475364458,
+                38.440802074,
+                147.803255647
+              ],
+              [
+                -3.206003277,
+                -123.30484383,
+                -4.970556804,
+                121.283369014
+              ],
+              [
+                -0.154925708,
+                -0.038169051,
+                -0.209830259,
+                1.005913088
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                260.6024,
+                7.3454
+              ],
+              "lower": [
+                242.8686,
+                56.5667
+              ],
+              "face": [
+                210.6746,
+                54.2733
+              ],
+              "clip": [
+                198.0205,
+                64.4111
+              ],
+              "logo": [
+                211.6621,
+                41.9319
+              ],
+              "sign": [
+                201.8342,
+                10.4675
+              ],
+              "handle": [
+                188.7218,
+                53.0831
+              ],
+              "grip": [
+                170.6152,
+                50.6393
+              ],
+              "rail_high": [
+                274.9333,
+                16.2063
+              ],
+              "rail_highFar": [
+                227.6898,
+                16.4805
+              ],
+              "stop2": [
+                203.1657,
+                126.5168
+              ],
+              "post": [
+                279.0725,
+                7.5467
+              ],
+              "bumper": [
+                177.913,
+                118.1005
+              ]
+            }
+          },
+          {
+            "view": 69,
+            "offset_m": 0.09022306,
+            "projection": [
+              [
+                -122.197509075,
+                -6.542928257,
+                38.473938292,
+                147.725783328
+              ],
+              [
+                -3.123211454,
+                -123.308961849,
+                -4.919771379,
+                120.95402349
+              ],
+              [
+                -0.154951888,
+                -0.038358982,
+                -0.20977622,
+                1.005955654
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                252.9921,
+                14.1683
+              ],
+              "lower": [
+                235.2086,
+                64.4541
+              ],
+              "face": [
+                202.3529,
+                61.5387
+              ],
+              "clip": [
+                189.4828,
+                72.3096
+              ],
+              "logo": [
+                203.5518,
+                48.8749
+              ],
+              "sign": [
+                194.6107,
+                16.4938
+              ],
+              "handle": [
+                180.2673,
+                60.1428
+              ],
+              "grip": [
+                162.4022,
+                57.4372
+              ],
+              "rail_high": [
+                274.8296,
+                15.6649
+              ],
+              "stop2": [
+                203.0387,
+                126.0706
+              ],
+              "post": [
+                278.9741,
+                7.0413
+              ],
+              "bumper": [
+                177.7906,
+                117.6982
+              ]
+            }
+          },
+          {
+            "view": 70,
+            "offset_m": 0.20504049,
+            "projection": [
+              [
+                -122.204417835,
+                -6.582254667,
+                38.445393793,
+                147.859856071
+              ],
+              [
+                -3.048917833,
+                -123.314878002,
+                -4.815423721,
+                120.479678878
+              ],
+              [
+                -0.154870757,
+                -0.038628562,
+                -0.209786587,
+                1.006031256
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                244.5542,
+                22.0263
+              ],
+              "lower": [
+                225.0481,
+                73.5525
+              ],
+              "face": [
+                193.1219,
+                70.0234
+              ],
+              "clip": [
+                180.0468,
+                81.3128
+              ],
+              "logo": [
+                194.9007,
+                56.759
+              ],
+              "sign": [
+                186.6428,
+                23.4903
+              ],
+              "handle": [
+                170.526,
+                69.0811
+              ],
+              "grip": [
+                153.3415,
+                65.3949
+              ],
+              "rail_high": [
+                274.9359,
+                15.2208
+              ],
+              "stop2": [
+                203.2171,
+                125.5382
+              ],
+              "post": [
+                279.1959,
+                6.5534
+              ],
+              "bumper": [
+                177.908,
+                117.2281
+              ]
+            }
+          },
+          {
+            "view": 71,
+            "offset_m": 0.08467406,
+            "projection": [
+              [
+                -122.208586517,
+                -6.654438904,
+                38.419820594,
+                148.005380931
+              ],
+              [
+                -2.957338089,
+                -123.319196752,
+                -4.760421444,
+                120.118791384
+              ],
+              [
+                -0.154793533,
+                -0.038836126,
+                -0.209805202,
+                1.006090652
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                253.7374,
+                12.849
+              ],
+              "lower": [
+                235.3367,
+                62.9906
+              ],
+              "face": [
+                203.1627,
+                60.1929
+              ],
+              "clip": [
+                190.3676,
+                70.8793
+              ],
+              "logo": [
+                203.6992,
+                48.0119
+              ],
+              "sign": [
+                195.2993,
+                15.2913
+              ],
+              "handle": [
+                181.0815,
+                59.004
+              ],
+              "grip": [
+                163.2763,
+                56.0771
+              ],
+              "rail_high": [
+                275.141,
+                14.8879
+              ],
+              "stop2": [
+                203.313,
+                125.2243
+              ],
+              "post": [
+                279.4073,
+                6.1822
+              ],
+              "bumper": [
+                177.9643,
+                116.81
+              ]
+            }
+          },
+          {
+            "view": 72,
+            "offset_m": -0.0186133,
+            "projection": [
+              [
+                -122.221041134,
+                -6.69156156,
+                38.373911525,
+                148.202865892
+              ],
+              [
+                -2.874926431,
+                -123.326198907,
+                -4.625648201,
+                119.534517497
+              ],
+              [
+                -0.154677026,
+                -0.039167159,
+                -0.209829495,
+                1.006182999
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                261.1927,
+                4.7351
+              ],
+              "lower": [
+                244.034,
+                54.0136
+              ],
+              "face": [
+                211.8046,
+                51.6978
+              ],
+              "clip": [
+                199.2357,
+                61.9917
+              ],
+              "logo": [
+                212.186,
+                39.6656
+              ],
+              "sign": [
+                202.9175,
+                7.9913
+              ],
+              "handle": [
+                189.9155,
+                50.7476
+              ],
+              "grip": [
+                171.8419,
+                48.0776
+              ],
+              "rail_high": [
+                275.4537,
+                14.3886
+              ],
+              "rail_highFar": [
+                228.0609,
+                14.1741
+              ],
+              "stop2": [
+                203.5033,
+                124.778
+              ],
+              "post": [
+                279.59,
+                5.7217
+              ],
+              "bumper": [
+                178.3462,
+                116.4177
+              ]
+            }
+          },
+          {
+            "view": 73,
+            "offset_m": -0.02072938,
+            "projection": [
+              [
+                -122.231103102,
+                -6.902147077,
+                38.304809649,
+                148.606021316
+              ],
+              [
+                -2.644419243,
+                -123.333018359,
+                -4.578964279,
+                118.904833407
+              ],
+              [
+                -0.154481666,
+                -0.039533519,
+                -0.209904599,
+                1.006291665
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                261.4963,
+                3.7777
+              ],
+              "lower": [
+                244.5632,
+                53.107
+              ],
+              "face": [
+                212.1254,
+                50.8478
+              ],
+              "clip": [
+                199.5908,
+                60.9555
+              ],
+              "logo": [
+                213.1093,
+                38.6406
+              ],
+              "sign": [
+                203.3929,
+                7.1191
+              ],
+              "handle": [
+                190.4165,
+                49.8302
+              ],
+              "grip": [
+                172.2977,
+                47.1513
+              ],
+              "rail_high": [
+                275.7543,
+                13.5586
+              ],
+              "stop2": [
+                203.8068,
+                124.0506
+              ],
+              "post": [
+                279.7756,
+                4.979
+              ],
+              "bumper": [
+                178.6532,
+                115.6335
+              ]
+            }
+          },
+          {
+            "view": 74,
+            "offset_m": 0.03432348,
+            "projection": [
+              [
+                -122.255945744,
+                -6.818534121,
+                38.24068289,
+                148.788802879
+              ],
+              [
+                -2.676910982,
+                -123.337930419,
+                -4.42377679,
+                118.501271568
+              ],
+              [
+                -0.154368272,
+                -0.039755446,
+                -0.20994604,
+                1.006355594
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                259.1068,
+                7.1626
+              ],
+              "lower": [
+                240.4831,
+                57.2559
+              ],
+              "face": [
+                208.1921,
+                54.678
+              ],
+              "clip": [
+                195.2173,
+                65.0586
+              ],
+              "logo": [
+                209.322,
+                41.7423
+              ],
+              "sign": [
+                199.735,
+                10.191
+              ],
+              "handle": [
+                185.9063,
+                53.8587
+              ],
+              "grip": [
+                167.8358,
+                50.9131
+              ],
+              "rail_high": [
+                276.0486,
+                13.0992
+              ],
+              "stop2": [
+                204.1176,
+                123.5277
+              ],
+              "bumper": [
+                178.8757,
+                115.2346
+              ]
+            }
+          },
+          {
+            "view": 75,
+            "offset_m": 0.20994421,
+            "projection": [
+              [
+                -122.297446614,
+                -6.879568808,
+                38.097352442,
+                149.366817337
+              ],
+              [
+                -2.621594497,
+                -123.337702373,
+                -4.46309407,
+                118.503889749
+              ],
+              [
+                -0.154110143,
+                -0.039756468,
+                -0.210135435,
+                1.00638769
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                245.838,
+                20.3222
+              ],
+              "lower": [
+                225.9674,
+                71.8475
+              ],
+              "face": [
+                194.1806,
+                68.429
+              ],
+              "clip": [
+                181.1177,
+                79.81
+              ],
+              "logo": [
+                196.2371,
+                55.0554
+              ],
+              "sign": [
+                187.7026,
+                21.7708
+              ],
+              "handle": [
+                171.5254,
+                67.3881
+              ],
+              "grip": [
+                154.3578,
+                63.7212
+              ],
+              "rail_high": [
+                276.6742,
+                13.1329
+              ],
+              "stop2": [
+                204.6756,
+                123.5326
+              ],
+              "bumper": [
+                179.4053,
+                115.2248
+              ]
+            }
+          },
+          {
+            "view": 76,
+            "offset_m": 0.11693411,
+            "projection": [
+              [
+                -122.360490143,
+                -6.846049214,
+                37.901219918,
+                150.07697782
+              ],
+              [
+                -2.624531171,
+                -123.340189192,
+                -4.39133114,
+                118.291657406
+              ],
+              [
+                -0.153770152,
+                -0.039872955,
+                -0.210362313,
+                1.006453196
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                253.7268,
+                13.2543
+              ],
+              "lower": [
+                235.2585,
+                63.9313
+              ],
+              "face": [
+                202.6452,
+                60.7012
+              ],
+              "clip": [
+                189.8599,
+                71.6606
+              ],
+              "logo": [
+                203.3117,
+                48.3664
+              ],
+              "sign": [
+                194.9887,
+                15.4473
+              ],
+              "handle": [
+                180.2138,
+                60.2983
+              ],
+              "grip": [
+                162.6988,
+                56.5384
+              ],
+              "rail_high": [
+                277.3724,
+                12.8864
+              ],
+              "stop2": [
+                205.4247,
+                123.3839
+              ],
+              "bumper": [
+                180.0199,
+                115.028
+              ]
+            }
+          },
+          {
+            "view": 77,
+            "offset_m": 0.0460002,
+            "projection": [
+              [
+                -122.372990517,
+                -6.752706414,
+                37.877674485,
+                150.100915507
+              ],
+              [
+                -2.693047622,
+                -123.34147716,
+                -4.312636801,
+                118.197061472
+              ],
+              [
+                -0.153744762,
+                -0.039921356,
+                -0.210371678,
+                1.006466733
+              ]
+            ],
+            "marks_px": {
+              "upper": [
+                259.3711,
+                7.8764
+              ],
+              "lower": [
+                241.0496,
+                58.0249
+              ],
+              "face": [
+                208.5055,
+                55.2852
+              ],
+              "clip": [
+                195.9041,
+                65.7295
+              ],
+              "logo": [
+                209.7173,
+                42.2031
+              ],
+              "sign": [
+                200.3001,
+                10.7207
+              ],
+              "handle": [
+                186.3582,
+                54.7554
+              ],
+              "grip": [
+                168.5642,
+                51.4119
+              ],
+              "rail_high": [
+                277.4399,
+                12.8815
+              ],
+              "stop2": [
+                205.476,
+                123.4286
+              ],
+              "bumper": [
+                180.2324,
+                114.2936
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "poses": [
+      {
+        "rail_low": [
+          805.2839590591491,
+          659.6488690899364
+        ],
+        "rail_high": [
+          105.78034536250345,
+          168.27644629407138
+        ],
+        "plates": [
+          721.6339817155063,
+          410.44612483335897
+        ],
+        "grip": [
+          758.2752301224664,
+          407.2213395309557
+        ]
+      },
+      {
+        "rail_low": [
+          805.2839590591491,
+          659.6488690899364
+        ],
+        "rail_high": [
+          105.78034536250345,
+          168.27644629407138
+        ],
+        "plates": [
+          677.6035307766174,
+          379.51654497293424
+        ],
+        "grip": [
+          714.2447791835776,
+          376.29175967053095
+        ]
+      },
+      {
+        "rail_low": [
+          805.2839590591491,
+          659.6488690899364
+        ],
+        "rail_high": [
+          105.78034536250345,
+          168.27644629407138
+        ],
+        "plates": [
+          662.3318218436203,
+          368.7888201376959
+        ],
+        "grip": [
+          698.9730702505805,
+          365.5639769833083
+        ]
+      },
+      {
+        "rail_low": [
+          805.2839590591491,
+          659.6488690899364
+        ],
+        "rail_high": [
+          105.78034536250345,
+          168.27644629407138
+        ],
+        "plates": [
+          644.0238093726923,
+          355.9282083495493
+        ],
+        "grip": [
+          680.6650577796526,
+          352.70336519516184
+        ]
+      },
+      {
+        "rail_low": [
+          805.2839590591491,
+          659.6488690899364
+        ],
+        "rail_high": [
+          105.78034536250345,
+          168.27644629407138
+        ],
+        "plates": [
+          612.4343697806611,
+          333.73792277596306
+        ],
+        "grip": [
+          649.0756181876212,
+          330.51313747355977
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 47.0,
+    "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/life-fitness-linear-leg-press",
+    "source": "Life Fitness SPLLLP specification and owner\u2019s manual (https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=50) list 103 lb (47 kg) for the shared carriage. The finish is unspecified."
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.574811865051
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

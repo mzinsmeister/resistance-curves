@@ -1002,6 +1002,7 @@ button {
 
 .help-text {
   margin: 0.4rem 0 0;
+  overflow-wrap: anywhere;
   font-size: 0.8rem;
   color: var(--ink-muted);
   line-height: 1.45;
@@ -1351,6 +1352,7 @@ button {
 }
 
 .detail-card {
+  min-width: 0;
   padding: 1.35rem 1.5rem;
 }
 
@@ -1368,6 +1370,7 @@ button {
 
 .detail-card p {
   margin: 0 0 0.7rem;
+  overflow-wrap: anywhere;
   color: var(--ink-secondary);
   max-width: 68ch;
   font-size: 0.92rem;
@@ -1383,6 +1386,7 @@ button {
 }
 
 .formula-box {
+  white-space: pre-wrap;
   margin: 0.4rem 0 0.7rem;
   padding: 0.7rem 0.9rem;
   background: #0f1b1d;
@@ -1488,13 +1492,13 @@ tbody tr:last-child td {
 
 @media (max-width: 960px) {
   .workbench {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .kpi-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .details-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .hero {
     flex-direction: column;

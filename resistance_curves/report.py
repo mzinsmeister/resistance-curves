@@ -12,8 +12,9 @@ from PIL import Image
 
 from .anatomy import LANDMARKS
 from .curves import evaluate_curve
-from .mechanics import FIELDS, moment_arm
+from .mechanics import FIELDS, moment_arm, rail_coordinates
 
+ROTARY = FIELDS.keys() - {"sled"}
 
 # High-contrast, colorblind-friendly engineering palette for force diagrams.
 C_LOAD = "#38bdf8"     # Sky cyan: load arm, plates, gravity
@@ -235,8 +236,78 @@ def _arrow(ax, start, end, color, lw=3.0, ms=16, zorder=6):
     ax.add_patch(fg)
 
 
+def _visible_load_arm(pose):
+    """Translate the load arm into the plane of the photographed plate hub."""
+    if "lever_pivot" in pose:
+        return pose["lever_pivot"], pose["plates"]
+    pivot, plates = pose["pivot"], pose["plates"]
+    if "observed_plate_center" not in pose:
+        return pivot, plates
+    hub = pose["observed_plate_center"]
+    axle = [p + h - q for p, h, q in zip(pivot, hub, plates)]
+    return axle, hub
+
+
+def _review_details(fig, photo, points, radius):
+    """Keep the original pixels under each crosshair visible beside the annotated view."""
+    w, h = fig.get_size_inches()
+    side = min(1.95, h / len(points) - 0.30)
+    radius = min(radius, side * fig.dpi / 3)
+    for i, (title, (x, y)) in enumerate(points):
+        cy = 1 - (i + 0.5) / len(points) - 0.08 / h
+        inset = fig.add_axes([1 - (side + 0.12) / w, cy - side / (2 * h), side / w, side / h])
+        inset.imshow(photo, extent=(0, 1000, 1000, 0))
+        inset.axhline(y, color="#facc15", lw=1.2, alpha=0.9)
+        inset.axvline(x, color="#facc15", lw=1.2, alpha=0.9)
+        inset.scatter([x], [y], facecolors="none", edgecolors=C_PIVOT, linewidth=1.8, s=90, zorder=5)
+        inset.set(xlim=(max(0, x - radius), min(1000, x + radius)),
+                  ylim=(min(1000, y + radius), max(0, y - radius)), xticks=[], yticks=[])
+        for spine in inset.spines.values():
+            spine.set_edgecolor("#facc15")
+            spine.set_linewidth(1.8)
+        inset.set_title(title, fontsize=7.5, fontweight="bold", color="#f8fafc",
+                        backgroundcolor="#0f172a", pad=2)
+
+
+def _register_rail(source, target, point):
+    """Map a point between views using both ends of a fixed rail."""
+    along, across = rail_coordinates(source, point)
+    dx, dy = np.subtract(target["rail_high"], target["rail_low"])
+    return np.add(target["rail_low"], [along * dx - across * dy, along * dy + across * dx])
+
+
+def _stroke_paths(poses, pose):
+    """Register paths to the current guide or the appropriate stationary bearing."""
+    for key, color in (("plates", C_LOAD_TXT), ("secondary_plates", C_LOAD_TXT),
+                       ("grip", C_OUT_TXT), ("pull_toward", C_BELT), ("arm_pad", C_OUT_TXT),
+                       ("roller", C_OUT_TXT), ("crank_upper", C_BELT), ("crank_lower", C_BELT),
+                       ("rod_upper", C_BELT), ("rod_lower", C_BELT)):
+        if key not in pose:
+            continue
+        if "rail_low" in pose:
+            path = [_register_rail(p, pose, p[key]) for p in poses]
+        elif "lever_pivot" in pose and key in ("plates", "rod_lower"):
+            path = [np.subtract(p[key], p["lever_pivot"]) + pose["lever_pivot"] for p in poses]
+        elif key == "plates" and "observed_plate_center" in pose:
+            # The moment-arm points live in the contact plane. Translate
+            # that path to the photographed sleeve in this frame.
+            axle, _ = _visible_load_arm(pose)
+            path = [np.subtract(p[key], p["pivot"]) + axle for p in poses]
+        else:
+            anchor = "cam_pivot" if key in ("grip", "pull_toward", "arm_pad") and "cam_pivot" in pose else "pivot"
+            path = [np.subtract(p[key], p[anchor]) + pose[anchor] for p in poses]
+        yield np.asarray(path), color
+
+
+def _crank_links(pose):
+    for start, end in (("upper_pin", "crank_upper"), ("lower_pin", "crank_lower"),
+                       ("crank", "crank_upper"), ("crank", "crank_lower")):
+        yield pose[start], pose[end]
+
+
 def draw_force_diagram(pose, mechanism, view_path, out_path, *,
-                       pose_index=None, pose_meta=None, jpeg_quality=88, review_zoom=False):
+                       pose_index=None, pose_meta=None, jpeg_quality=88, review_zoom=False,
+                       stroke=()):
     """Render a clean, collision-free free-body / force diagram over a prepared pose image."""
     photo_arr = None
     if view_path is not None and Path(view_path).is_file():
@@ -247,58 +318,103 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
     segments = []
     dots = []
     labels = []
+    share = (pose_meta or {}).get("secondary_plate_fraction")
+    first_loaded, second_loaded = share != 1, share != 0
+    second_label = "Second stack" if second_loaded else "Empty sleeve"
 
     if mechanism == "sled":
         low, high = pose["rail_low"], pose["rail_high"]
         active = [low, high]
-    elif mechanism in ("lever", "belt_cam"):
+        active.extend(pose[k] for k in ("plates", "secondary_plates", "grip") if k in pose)
+    elif mechanism in ROTARY:
         pivot = pose["pivot"]
         plates_math = pose["plates"]
         grip = pose["grip"]
         axis = pose.get("cam_pivot", pivot)
-        # If an oblique view stores the visible plate center separately from its grip-plane
-        # projection, draw the load arm in the visible plate plane connected by the axle shaft.
-        if mechanism == "lever" and "observed_plate_center" in pose:
-            plates_vis = pose["observed_plate_center"]
-            plate_pivot = [
-                pivot[0] + (plates_vis[0] - plates_math[0]),
-                pivot[1] + (plates_vis[1] - plates_math[1]),
-            ]
-        else:
-            plates_vis = plates_math
-            plate_pivot = pivot
+        plate_pivot, plates_vis = _visible_load_arm(pose)
         active = [pivot, plate_pivot, plates_vis, grip, axis]
-        active.extend(pose[k] for k in ("secondary_plates", "pull_toward") if k in pose)
+        active.extend(pose[k] for k in ("secondary_plates", "pull_toward", "arm_pad") if k in pose)
         if mechanism == "belt_cam":
             active.extend([pose["belt_load"], pose["belt_cam"]])
+        elif mechanism == "tie_rod":
+            axis = pose["rod_arm"]
+            active.extend([axis, pose["rod_fixed"], pose["swivel_start"], pose["swivel_end"]])
+        elif mechanism == "linked_lever":
+            active.extend([pose["rod_upper"], pose["rod_lower"]])
+        elif mechanism == "coupled_crank":
+            active.append(pose["roller"])
+            for link in _crank_links(pose):
+                active.extend(link)
     else:
         active = []
 
-    for k in ("joint", "proximal", "distal"):
+    for k in ("joint", "proximal", "distal", "scale_start", "scale_end"):
         if k in pose:
             active.append(pose[k])
 
+    paths = list(_stroke_paths(stroke, pose)) if len(stroke) > 1 else []
+    for path, _ in paths:
+        active.extend(path)
     if photo_arr is not None:
         x0, x1, y0, y1 = _detect_viewport(photo_arr, active)
+    elif paths:
+        left, top = np.min(active, axis=0)
+        right, bottom = np.max(active, axis=0)
+        pad = max(60, 0.24 * max(right - left, bottom - top))
+        x0, x1, y0, y1 = left - pad, right + pad, top - pad, bottom + pad
     else:
         x0, x1, y0, y1 = 0.0, 1000.0, 0.0, 1000.0
+    if mechanism == "tie_rod" and (not pose_meta or "effort_direction" not in pose_meta):
+        raise ValueError("A tie-rod diagram requires the estimated 3D effort direction.")
 
     vw, vh = x1 - x0, y1 - y0
     span = min(vw, vh)
     aspect = vw / max(vh, 1.0)
     fig_w = 7.6
     fig_h = max(4.4, min(7.6, fig_w / max(aspect, 0.65)))
-    fig = Figure(figsize=(fig_w, fig_h), dpi=125)
+    details = []
+    if review_zoom and photo_arr is not None and mechanism == "sled" and "plates" in pose:
+        details = [("Plates hub zoom", pose["plates"]), ("Contact", pose["grip"]),
+                   ("Rail low", low), ("Rail high", high)]
+        if "secondary_plates" in pose:
+            details.insert(1, ("Second stack", pose["secondary_plates"]))
+    if review_zoom and photo_arr is not None and mechanism in ROTARY:
+        details = [("Plates hub zoom" if first_loaded else "Empty sleeve", plates_vis), ("Pivot", pivot)]
+        if "secondary_plates" in pose:
+            details.insert(1, (second_label, pose["secondary_plates"]))
+        elif mechanism == "belt_cam":
+            details.append(("Cam pivot", axis))
+            if "arm_pad" in pose:
+                details.append(("Arm pad", pose["arm_pad"]))
+        elif mechanism == "tie_rod":
+            details.append(("Rod eye", axis))
+        elif mechanism == "linked_lever":
+            details.extend([("Load pivot", plate_pivot), ("Upper pin", pose["rod_upper"]),
+                            ("Lower pin", pose["rod_lower"])])
+        elif mechanism == "coupled_crank":
+            details.extend([("Crank", pose["crank"]), ("Roller", pose["roller"])])
+        is_mount = "pull_toward" in pose or (pose_meta or {}).get("mount_only")
+        contact = "Grip" if mechanism == "coupled_crank" else "Bar" if "arm_pad" in pose else "Contact"
+        details.append(("Mount" if is_mount else contact, grip))
+        if "pull_toward" in pose and len(details) < 4:
+            details.append(("Pull line", pose["pull_toward"]))
+    width = fig_w + (2.2 if details else 0)
+    fig = Figure(figsize=(width, fig_h), dpi=125)
     FigureCanvasAgg(fig)
-    ax = fig.add_axes([0, 0, 1, 1])
+    ax = fig.add_axes([0, 0, fig_w / width, 1])
 
     if photo_arr is not None:
         ax.imshow(photo_arr, extent=(0, 1000, 1000, 0))
     else:
         ax.set_facecolor("#f3f6f5")
-        for g in range(100, 1000, 100):
+        for g in range(-500, 1600, 100):
             ax.axhline(g, color="#dce4e1", lw=0.7, zorder=0)
             ax.axvline(g, color="#dce4e1", lw=0.7, zorder=0)
+
+    for path, color in paths:
+        ax.plot(*path.T, color=color, lw=1.6, ls=":", zorder=2)
+        ax.scatter(*path.T, facecolors="white", edgecolors=color, linewidths=1.3, s=22, zorder=3)
+        segments.extend(zip(path, path[1:]))
 
     arrow_len = span * 0.155
 
@@ -311,27 +427,45 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
                 color=C_LOAD, ls="--", lw=2.0, alpha=0.9, zorder=3, path_effects=HALO_THIN)
         _arrow(ax, low, high, C_OUT, lw=3.2, ms=18, zorder=5)
         mid = ((low[0] + high[0]) / 2.0, (low[1] + high[1]) / 2.0)
-        g_end = (mid[0], min(y1 - vh * 0.06, mid[1] + arrow_len * 1.15))
-        _arrow(ax, mid, g_end, C_LOAD, lw=3.0, ms=16, zorder=6)
+        load, contact = pose.get("plates", mid), pose.get("grip", mid)
+        if "plates" in pose:
+            markers = [(load, "Plates", C_LOAD), (contact, "Contact", C_OUT)]
+            if "secondary_plates" in pose:
+                other = pose["secondary_plates"]
+                markers.append((other, "Second stack", C_LOAD))
+                end = (other[0], other[1] + arrow_len * 1.15)
+                _arrow(ax, other, end, C_LOAD, lw=3.0, ms=16, zorder=6)
+                labels.append({"point": end, "text": "m₂g", "color": C_LOAD_TXT})
+                segments.append((other, end))
+                dots.extend([other, end])
+            for point, caption, color in markers:
+                ax.scatter(*point, color=color, edgecolor="white", linewidth=1.5, s=80, zorder=8)
+                labels.append({"point": point, "text": caption, "color": color})
+        g_end = (load[0], load[1] + arrow_len * 1.15)
+        _arrow(ax, load, g_end, C_LOAD, lw=3.0, ms=16, zorder=6)
         ux, uy = _unit(high[0] - low[0], high[1] - low[1])
-        f_end = (mid[0] + ux * arrow_len * 1.15, mid[1] + uy * arrow_len * 1.15)
-        _arrow(ax, mid, f_end, C_OUT, lw=3.2, ms=17, zorder=7)
+        f_end = (contact[0] + ux * arrow_len * 1.15, contact[1] + uy * arrow_len * 1.15)
+        _arrow(ax, contact, f_end, C_OUT, lw=3.2, ms=17, zorder=7)
         ax.scatter([low[0], high[0]], [low[1], high[1]],
                    color=C_PIVOT, edgecolor="white", linewidth=1.8, s=75, zorder=8)
         rise = low[1] - high[1]
         run = abs(high[0] - low[0])
         ang = degrees(atan2(rise, run)) if run or rise else 0.0
-        segments.extend([(low, high), (low, corner), (corner, high), (mid, g_end)])
-        dots.extend([low, high, mid, g_end, f_end])
+        angle_label = f"θ = {ang:.1f}°"
+        if pose_meta and "projected_rail_inclination_deg" in pose_meta:
+            angle_label = f"Rail {pose_meta['rail_inclination_deg']:.1f}° · View {ang:.1f}°"
+        segments.extend([(low, high), (low, corner), (corner, high), (load, g_end), (contact, f_end)])
+        dots.extend([low, high, load, contact, g_end, f_end])
         labels.extend([
             {"point": low, "text": "Rail low", "color": C_PIVOT_TXT},
             {"point": high, "text": "Rail high", "color": C_PIVOT_TXT},
-            {"point": g_end, "text": "Mg", "color": C_LOAD_TXT, "prefer": (0.2, 1.0)},
+            {"point": g_end, "text": "m₁g" if "secondary_plates" in pose else "Mg",
+             "color": C_LOAD_TXT, "prefer": (0.2, 1.0)},
             {"point": f_end, "text": "F = Mg sin θ", "color": C_OUT_TXT, "prefer": (-0.6, -0.8)},
-            {"point": (corner[0], (low[1] + high[1]) / 2.0), "text": f"θ = {ang:.1f}°", "color": C_LOAD_TXT, "prefer": (1.0, 0.0)},
+            {"point": (corner[0], (low[1] + high[1]) / 2.0), "text": angle_label, "color": C_LOAD_TXT, "prefer": (1.0, 0.0)},
         ])
 
-    elif mechanism in ("lever", "belt_cam"):
+    elif mechanism in ROTARY:
         # Optional shaft line when visible plate plane is offset laterally from grip plane
         offset_plane = (mechanism == "lever" and "observed_plate_center" in pose
                         and dist(pivot, plate_pivot) > 8)
@@ -342,17 +476,20 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
 
         # Horizontal gravity moment arm from plate pivot to plate plumb line
         plumb_pt = (plates_vis[0], plate_pivot[1])
-        ax.plot([plate_pivot[0], plumb_pt[0]], [plate_pivot[1], plumb_pt[1]],
-                color=C_LOAD, ls="--", lw=2.0, alpha=0.92, zorder=3, path_effects=HALO_THIN)
-        ax.plot([plates_vis[0], plumb_pt[0]], [plates_vis[1], plumb_pt[1]],
-                color=C_LOAD, ls=":", lw=1.8, alpha=0.8, zorder=3)
+        if first_loaded:
+            ax.plot([plate_pivot[0], plumb_pt[0]], [plate_pivot[1], plumb_pt[1]],
+                    color=C_LOAD, ls="--", lw=2.0, alpha=0.92, zorder=3, path_effects=HALO_THIN)
+            ax.plot([plates_vis[0], plumb_pt[0]], [plates_vis[1], plumb_pt[1]],
+                    color=C_LOAD, ls=":", lw=1.8, alpha=0.8, zorder=3)
         # Load lever arm
         ax.plot([plate_pivot[0], plates_vis[0]], [plate_pivot[1], plates_vis[1]],
                 color=C_LOAD, lw=3.2, zorder=4, path_effects=HALO)
         # Gravity vector downward at plates
-        g_len = min(arrow_len, max(span * 0.09, y1 - vh * 0.07 - plates_vis[1]))
-        g_end = (plates_vis[0], min(y1 - vh * 0.05, plates_vis[1] + g_len))
-        _arrow(ax, plates_vis, g_end, C_LOAD, lw=3.0, ms=16, zorder=6)
+        g_end = (plates_vis[0], plates_vis[1] + arrow_len)
+        if first_loaded:
+            _arrow(ax, plates_vis, g_end, C_LOAD, lw=3.0, ms=16, zorder=6)
+            segments.extend([(plate_pivot, plumb_pt), (plates_vis, g_end)])
+            dots.append(g_end)
 
         # Output arm (axis -> grip)
         ax.plot([axis[0], grip[0]], [axis[1], grip[1]],
@@ -361,21 +498,52 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
         # Exact physics direction for lifter's tangential contact force opposing gravity
         rx, ry = grip[0] - axis[0], grip[1] - axis[1]
         tx, ty = _unit(-ry, rx)  # clockwise unit tangent in y-down coords
+        effort_length = arrow_len
         if "pull_toward" in pose:
             pull = pose["pull_toward"]
             tx, ty = _unit(pull[0] - grip[0], pull[1] - grip[1])
             lift_sign = 1.0
+            effort_length = min(arrow_len, 0.75 * dist(grip, pull))
             pull_color = C_OUT if mechanism == "belt_cam" else C_BELT
             ax.plot([grip[0], pull[0]], [grip[1], pull[1]], color=pull_color, ls="--",
                     lw=2.2, zorder=5, path_effects=HALO_THIN)
             segments.append((grip, pull))
+            ax.scatter(*pull, facecolors="none", edgecolors=pull_color, linewidth=1.8, s=92, zorder=9)
+            dots.append(pull)
             if mechanism == "belt_cam":
                 p_cam_proj = _project_on_line(axis, grip, pull)
                 ax.plot([axis[0], p_cam_proj[0]], [axis[1], p_cam_proj[1]], color=C_OUT, ls=":",
                         lw=1.8, alpha=0.9, zorder=4, path_effects=HALO_THIN)
                 segments.append((axis, p_cam_proj))
-        elif mechanism == "lever":
-            grav_sign = 1.0 if (plates_math[0] - pivot[0]) >= 0 else -1.0
+        elif mechanism == "tie_rod":
+            # Draw the side projection of the 3D tangent. The hand also
+            # moves across the machine as the swivel turns.
+            tx, up, _ = pose_meta["effort_direction"]
+            ty = -up
+            lift_sign = 1.0
+            for start, end, color in [(pose["rod_fixed"], axis, C_BELT),
+                                      (pose["swivel_start"], pose["swivel_end"], C_PIVOT)]:
+                ax.plot(*zip(start, end), color=color, lw=2.6, zorder=5, path_effects=HALO_THIN)
+                ax.scatter(*zip(start, end), color=color, edgecolors="white", s=41, zorder=7)
+                segments.append((start, end))
+                dots.extend([start, end])
+            labels.append({"point": axis, "text": "Tie rod", "color": C_BELT})
+        elif mechanism == "linked_lever":
+            upper, lower = pose["rod_upper"], pose["rod_lower"]
+            # A crossed linkage can reverse the sense of the input moment.
+            speed = moment_arm(pivot, upper, lower) / moment_arm(plate_pivot, upper, lower)
+            lift_sign = -1.0 if (plates_math[0] - plate_pivot[0]) * speed >= 0 else 1.0
+            for a, b, color in [(pivot, upper, C_OUT), (upper, lower, C_BELT),
+                                (plate_pivot, lower, C_LOAD)]:
+                ax.plot(*zip(a, b), color=color, lw=2.6, zorder=5, path_effects=HALO_THIN)
+                segments.append((a, b))
+            ax.scatter(*zip(upper, lower), color=C_BELT, edgecolor="white", s=58, zorder=8)
+            dots.extend([upper, lower])
+            labels.extend([{"point": np.mean([upper, lower], axis=0), "text": "Rod", "color": C_BELT},
+                           {"point": plate_pivot, "text": "Load pivot", "color": C_PIVOT_TXT}])
+        elif mechanism in ("lever", "coupled_crank"):
+            gravity_arm = (pose_meta or {}).get("gravity_arm_px", plates_math[0] - pivot[0])
+            grav_sign = 1.0 if gravity_arm >= 0 else -1.0
             lift_sign = -grav_sign
         else:
             # Belt tension pulls the cam from belt_cam toward belt_load (opposite belt_load -> belt_cam),
@@ -383,14 +551,11 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
             cam_arm = moment_arm(axis, pose["belt_load"], pose["belt_cam"])
             lift_sign = 1.0 if cam_arm >= 0 else -1.0
         fx, fy = tx * lift_sign, ty * lift_sign
-        f_end = (
-            max(x0 + vw * 0.05, min(x1 - vw * 0.05, grip[0] + fx * arrow_len)),
-            max(y0 + vh * 0.05, min(y1 - vh * 0.05, grip[1] + fy * arrow_len)),
-        )
+        f_end = (grip[0] + fx * effort_length, grip[1] + fy * effort_length)
         _arrow(ax, grip, f_end, C_OUT, lw=3.0, ms=16, zorder=6)
 
         segments.extend([
-            (plate_pivot, plates_vis), (plate_pivot, plumb_pt), (plates_vis, g_end),
+            (plate_pivot, plates_vis),
             (axis, grip), (grip, f_end),
         ])
 
@@ -414,10 +579,30 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
             segments.extend([(bl, bc), (pivot, p_proj), (axis, c_proj)])
             dots.extend([bl, bc, bmid])
             labels.append({"point": bmid, "text": "Belt T", "color": C_BELT})
+        elif mechanism == "coupled_crank":
+            for start, end in _crank_links(pose):
+                ax.plot(*zip(start, end), color=C_BELT, lw=2.6, zorder=5, path_effects=HALO_THIN)
+                ax.scatter(*zip(start, end), color=C_BELT, edgecolors="white", s=32, zorder=7)
+                segments.append((start, end))
+                dots.extend([start, end])
+            ax.scatter(*pose["crank"], color=C_PIVOT, edgecolors="white", s=70, zorder=8)
+            roller = pose["roller"]
+            ax.plot(*zip(pivot, roller), color=C_OUT, lw=2.6, zorder=4, path_effects=HALO_THIN)
+            ax.scatter(*roller, color=C_OUT, edgecolors="white", s=66, zorder=7)
+            # Equivalent force pair with equal, opposing moments at the common shaft.
+            tangent = _unit(roller[1] - pivot[1], pivot[0] - roller[0])
+            length = arrow_len * dist(pivot, grip) / dist(pivot, roller)
+            end = np.add(roller, np.multiply(tangent, lift_sign * length))
+            _arrow(ax, roller, end, C_OUT, lw=3, ms=16, zorder=6)
+            segments.extend([(pivot, roller), (roller, end)])
+            dots.extend([roller, end])
+            labels.extend([{"point": pose["crank"], "text": "Crank", "color": C_PIVOT_TXT},
+                           {"point": roller, "text": "Roller", "color": C_OUT_TXT},
+                           {"point": end, "text": "M / r₂", "color": C_OUT_TXT}])
 
         # Landmark dots
         ax.scatter([pivot[0]], [pivot[1]], color=C_PIVOT, edgecolor="white", linewidth=1.8, s=86, zorder=9)
-        if offset_plane:
+        if offset_plane or mechanism == "linked_lever":
             ax.scatter([plate_pivot[0]], [plate_pivot[1]], color=C_PIVOT, edgecolor="white", linewidth=1.5, s=62, zorder=9)
             dots.append(plate_pivot)
         if mechanism == "belt_cam":
@@ -426,26 +611,51 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
         ax.scatter([plates_vis[0]], [plates_vis[1]], color=C_LOAD, edgecolor="white", linewidth=1.7, s=74, zorder=9)
         ax.scatter([grip[0]], [grip[1]], color=C_OUT, edgecolor="white", linewidth=1.7, s=74, zorder=9)
 
-        dots.extend([pivot, plates_vis, grip, g_end, f_end])
+        dots.extend([pivot, plates_vis, grip, f_end])
+        contact_label = "Mount" if (pose_meta or {}).get("mount_only") else "Contact"
+        if mechanism == "coupled_crank":
+            contact_label = "Grip"
+        if "arm_pad" in pose:
+            contact_label = "Bar"
+            pad = pose["arm_pad"]
+            ax.plot(*zip(axis, pad), color=C_OUT, ls="--", lw=1.8, zorder=4, path_effects=HALO_THIN)
+            ax.scatter(*pad, color=C_OUT, edgecolors="white", s=58, zorder=7)
+            segments.append((axis, pad))
+            dots.append(pad)
+            labels.append({"point": pad, "text": "Arm pad", "color": C_OUT_TXT})
+        if "pull_toward" in pose:
+            contact_label = "Handle mount" if mechanism == "belt_cam" else "Mount"
+        gravity_label = "m₁g" if "secondary_plates" in pose else "Mg"
+        projection = " cos α" if (pose_meta or {}).get("axle_inclination_deg") else ""
+        force_label = {"tie_rod": "F (side view)", "coupled_crank": "M / r₁"}.get(mechanism, "F")
+        if "pull_projection" in (pose_meta or {}):
+            force_label = "F (side view)"
         labels.extend([
-            {"point": pivot, "text": "Pivot" if mechanism == "lever" else "Load pivot", "color": C_PIVOT_TXT},
-            {"point": plates_vis, "text": "Plates", "color": C_LOAD_TXT},
-            {"point": g_end, "text": "Mg", "color": C_LOAD_TXT, "prefer": (0.2, 1.0)},
-            {"point": grip, "text": "Handle mount" if (mechanism == "belt_cam" and "pull_toward" in pose) else "Contact", "color": C_OUT_TXT},
-            {"point": f_end, "text": "F", "color": C_OUT_TXT, "prefer": (fx, fy)},
+            {"point": pivot, "text": "Load pivot" if mechanism in ("belt_cam", "tie_rod") else "Pivot", "color": C_PIVOT_TXT},
+            {"point": plates_vis, "text": "Plates" if first_loaded else "Empty sleeve", "color": C_LOAD_TXT},
+            {"point": grip, "text": contact_label, "color": C_OUT_TXT},
+            {"point": f_end, "text": force_label,
+             "color": C_OUT_TXT, "prefer": (fx, fy)},
         ])
+        if first_loaded:
+            labels.append({"point": g_end, "text": gravity_label + projection,
+                           "color": C_LOAD_TXT, "prefer": (0.2, 1.0)})
         if mechanism == "belt_cam":
             labels.append({"point": axis, "text": "Cam pivot", "color": C_PIVOT_TXT})
         if "secondary_plates" in pose:
             secondary = pose["secondary_plates"]
-            end = (secondary[0], min(y1 - vh * 0.05, secondary[1] + arrow_len))
+            end = (secondary[0], secondary[1] + arrow_len)
             ax.plot([pivot[0], secondary[0]], [pivot[1], secondary[1]],
                     color=C_LOAD, lw=2.3, zorder=4, path_effects=HALO_THIN)
-            _arrow(ax, secondary, end, C_LOAD, lw=3.0, ms=16, zorder=6)
             ax.scatter(*secondary, color=C_LOAD, edgecolor="white", linewidth=1.7, s=74, zorder=9)
-            segments.extend([(pivot, secondary), (secondary, end)])
-            dots.extend([secondary, end])
-            labels.append({"point": secondary, "text": "Second stack", "color": C_LOAD_TXT})
+            segments.append((pivot, secondary))
+            dots.append(secondary)
+            labels.append({"point": secondary, "text": second_label, "color": C_LOAD_TXT})
+            if second_loaded:
+                _arrow(ax, secondary, end, C_LOAD, lw=3.0, ms=16, zorder=6)
+                segments.append((secondary, end))
+                dots.append(end)
+                labels.append({"point": end, "text": "m₂g" + projection, "color": C_LOAD_TXT})
 
     # Optional anatomical segments (clean emerald dash-dot, no cluttered purple bar over the limb)
     if all(k in pose for k in ("joint", "proximal", "distal")):
@@ -479,19 +689,42 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
                        color=C_SCALE, edgecolor="white", linewidth=1.1, s=34, zorder=7)
             segments.append((s0, s1))
 
+    # Pad the viewport around the actual vectors. Clamping their components
+    # separately would rotate a tangent or even point gravity upward near an edge.
+    if dots:
+        left, top = np.min(active + dots, axis=0)
+        right, bottom = np.max(active + dots, axis=0)
+        x0, x1 = min(x0, left - vw * .05), max(x1, right + vw * .05)
+        y1 = max(y1, bottom + vh * (.14 if scale_badge else .06))
+        y0 = min(y0, top - (y1 - min(top, y0)) * .15)
+        vw, vh = x1 - x0, y1 - y0
+        fig.set_figheight(max(4.4, min(7.6, fig_w * vh / vw)))
+    ax.set_aspect("equal")
+
     # Top-left HUD badge & optional bottom-right scale badge (reserved as obstacle boxes!)
     hud_boxes = []
     parts = []
     if pose_index is not None:
         parts.append(f"Pose {pose_index}")
+    if pose.get("unoccupied"):
+        parts.append("Unoccupied")
+    elif pose.get("setup_only"):
+        parts.append("Setup only")
     if pose_meta:
         if "travel_pct" in pose_meta:
             pct = 0.0 if abs(pose_meta["travel_pct"]) < 0.05 else pose_meta["travel_pct"]
             parts.append(f"{pct:.0f}% travel")
         if "force_ratio" in pose_meta:
-            parts.append(f"{pose_meta['force_ratio']:.2f} kgf/kg")
+            prefix = "Bar " if "arm_pad" in pose else ""
+            parts.append(f"{prefix}{pose_meta['force_ratio']:.2f} kgf/kg")
         if "angle_deg" in pose_meta:
             parts.append(f"Joint {pose_meta['angle_deg']:.0f}°")
+        if "axle_inclination_deg" in pose_meta:
+            parts.append(f"Axle α = {pose_meta['axle_inclination_deg']:.1f}°")
+        if "pull_projection" in pose_meta:
+            parts.append(f"In-plane pull {pose_meta['pull_projection']:.1%}")
+        if "closure_deg" in pose_meta:
+            parts.append(f"Closure {pose_meta['closure_deg']:.1f}°")
     if parts:
         hud_text = "  ·  ".join(parts)
         ax.text(
@@ -520,24 +753,8 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
     ax.set(xlim=(x0, x1), ylim=(y1, y0))
     ax.axis("off")
 
-    # On review overlays, render a magnified crosshair inset around `plates` to prevent pin-offset mistakes.
-    if review_zoom and photo_arr is not None and mechanism in ("lever", "belt_cam") and "plates" in pose:
-        pl = pose.get("observed_plate_center", pose["plates"])
-        inset = fig.add_axes([0.74, 0.72, 0.24, 0.26])
-        inset.imshow(photo_arr, extent=(0, 1000, 1000, 0))
-        rad = max(55.0, span * 0.085)
-        inset.axhline(pl[1], color="#facc15", lw=1.2, alpha=0.9)
-        inset.axvline(pl[0], color="#facc15", lw=1.2, alpha=0.9)
-        inset.scatter([pl[0]], [pl[1]], facecolors="none", edgecolors="#ef4444", linewidth=1.8, s=90, zorder=5)
-        inset.set(xlim=(max(0, pl[0] - rad), min(1000, pl[0] + rad)),
-                  ylim=(min(1000, pl[1] + rad), max(0, pl[1] - rad)))
-        inset.set_xticks([])
-        inset.set_yticks([])
-        for spine in inset.spines.values():
-            spine.set_edgecolor("#facc15")
-            spine.set_linewidth(1.8)
-        inset.set_title("Plates hub zoom", fontsize=7.5, fontweight="bold", color="#f8fafc",
-                        backgroundcolor="#0f172a", pad=2)
+    if details:
+        _review_details(fig, photo_arr, details, max(55.0, span * 0.085))
 
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -551,11 +768,43 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
         fig.savefig(out_path, dpi=125)
 
 
+def draw_rail_check(poses, views, out_path):
+    """Superimpose the stroke endpoints after registering both fixed rail supports."""
+    if len(views) < 2 or len(views) != len(poses) or "plates" not in poses[0]:
+        return
+    with Image.open(views[0]) as first, Image.open(views[-1]) as last:
+        # Pillow samples the source (finish) in the output (start) coordinate system.
+        origin, right, bottom = [_register_rail(poses[0], poses[-1], point) * last.size / 1000
+                                 for point in [(0, 0), (1000, 0), (0, 1000)]]
+        affine = np.column_stack(((right - origin) / first.width, (bottom - origin) / first.height, origin))
+        finish = last.convert("RGB").transform(first.size, Image.Transform.AFFINE,
+                                               affine.ravel(), resample=Image.Resampling.BILINEAR)
+        ghost = np.asarray(Image.blend(first.convert("RGB"), finish, 0.5))
+    anchor = np.array(poses[0]["rail_low"])
+    fig = Figure(figsize=(7.2, 6.4), dpi=125)
+    FigureCanvasAgg(fig)
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.imshow(ghost, extent=(0, 1000, 1000, 0))
+    high = np.array(poses[0]["rail_high"])
+    ax.plot(*np.array([anchor, high]).T, "--", color=C_PIVOT, lw=2, path_effects=HALO_THIN)
+    active = [anchor, high]
+    for points, color in _stroke_paths(poses, poses[0]):
+        ax.plot(*points.T, "o-", color=color, lw=2.5, path_effects=HALO_THIN)
+        active.extend(points)
+    x0, x1, y0, y1 = _detect_viewport(ghost, active)
+    ax.text(0.02, 0.97, "Start + finish  ·  Rail (red)  ·  Plates (blue)  ·  Contact (orange)",
+            transform=ax.transAxes, ha="left", va="top", fontsize=9, color="white",
+            bbox={"facecolor": "#0f172a", "alpha": 0.86, "boxstyle": "round,pad=0.35"})
+    ax.set(xlim=(x0, x1), ylim=(y1, y0))
+    ax.axis("off")
+    fig.savefig(out_path, dpi=125)
+
+
 def draw_pivot_check(observation, result, views, out_path):
     """Render a 50/50 start+finish ghost overlay comparing the marked pivot against the kinematic center."""
     mechanism = result.get("mechanism")
     poses = observation.get("poses") or []
-    if mechanism not in ("lever", "belt_cam") or len(poses) < 2 or len(views) < len(poses):
+    if mechanism not in ROTARY or len(poses) < 2 or len(views) < len(poses):
         return
     p0, pN = Path(views[0]), Path(views[len(poses) - 1])
     if not (p0.is_file() and pN.is_file()):
@@ -574,26 +823,39 @@ def draw_pivot_check(observation, result, views, out_path):
     shifts = pivs - piv0
     grips = np.array([q["grip"] for q in poses], dtype=float) - shifts
     plts = np.array([q["plates"] for q in poses], dtype=float) - shifts
-    rg = np.hypot(grips[:, 0] - piv0[0], grips[:, 1] - piv0[1])
-    rp = np.hypot(plts[:, 0] - piv0[0], plts[:, 1] - piv0[1])
+    # Each radius must be measured from its own bearing.
+    axis_key = "rod_arm" if mechanism == "tie_rod" else "cam_pivot"
+    axes = np.array([q.get(axis_key, q["pivot"]) for q in poses], dtype=float) - shifts
+    rg = np.linalg.norm(grips - axes, axis=1)
+    load_axes = np.array([q.get("lever_pivot", q["pivot"]) for q in poses]) - shifts
+    rp = np.linalg.norm(plts - load_axes, axis=1)
     rg_ratio = float(rg.max() / max(1e-6, rg.min()))
     rp_ratio = float(rp.max() / max(1e-6, rp.min()))
 
     # For levers with >= 3 poses, estimate concentric-circle kinematic center via Gauss-Newton / Nelder-Mead
     opt_c = None
-    if mechanism == "lever" and len(poses) >= 3:
-        angs = np.unwrap([atan2(g[1] - piv0[1], g[0] - piv0[0]) for g in grips])
+    if mechanism in ("lever", "tie_rod", "coupled_crank") and len(poses) >= 3:
+        # Swivel bearings ride on the cradle. The converging grips do not.
+        markers = (np.array([q["swivel_start"] for q in poses]) - shifts
+                   if mechanism == "tie_rod" else grips)
+        angs = np.unwrap([atan2(g[1] - piv0[1], g[0] - piv0[0]) for g in markers])
         if abs(degrees(angs[-1] - angs[0])) >= 15.0:
             try:
                 from scipy.optimize import minimize
+                stations = [plts]
+                if "secondary_plates" in poses[0]:
+                    stations.append(np.array([q["secondary_plates"] for q in poses]) - shifts)
+
                 def rms_fn(c):
-                    rg_ = np.hypot(grips[:, 0] - c[0], grips[:, 1] - c[1])
-                    rp_ = np.hypot(plts[:, 0] - c[0], plts[:, 1] - c[1])
-                    ag = np.arctan2(grips[:, 1] - c[1], grips[:, 0] - c[0])
-                    ap = np.arctan2(plts[:, 1] - c[1], plts[:, 0] - c[0])
-                    off = np.unwrap(ap - ag)
-                    off_e = (off - np.mean(off)) * np.mean(rp_)
-                    return float(np.sqrt(np.mean(np.concatenate([(rg_ - rg_.mean()) ** 2, (rp_ - rp_.mean()) ** 2, off_e ** 2]))))
+                    rg_ = np.hypot(markers[:, 0] - c[0], markers[:, 1] - c[1])
+                    ag = np.arctan2(markers[:, 1] - c[1], markers[:, 0] - c[0])
+                    errors = [rg_ - rg_.mean()]
+                    for station in stations:
+                        rp_ = np.linalg.norm(station - c, axis=1)
+                        ap = np.arctan2(station[:, 1] - c[1], station[:, 0] - c[0])
+                        off = np.unwrap(ap - ag)
+                        errors.extend((rp_ - rp_.mean(), (off - off.mean()) * rp_.mean()))
+                    return float(np.sqrt(np.mean(np.square(errors))))
                 res = minimize(rms_fn, piv0, method="Nelder-Mead", options={"xatol": 0.2, "maxiter": 1000})
                 if 0 <= res.x[0] <= 1000 and 0 <= res.x[1] <= 1000:
                     opt_c = res.x
@@ -603,7 +865,9 @@ def draw_pivot_check(observation, result, views, out_path):
     # Photometric rigid-rotation axis verification (cyan circle, stable cameras only)
     photo_c = None
     piv_drift = float(np.max(np.hypot(pivs[:, 0] - piv0[0], pivs[:, 1] - piv0[1])))
-    if piv_drift <= 5.0:
+    # Rendered pixels are generated from the same model as the landmarks.
+    # Only a source photo can independently confirm the axis.
+    if not observation.get("model_source") and piv_drift <= 5.0 and mechanism in ("lever", "belt_cam"):
         try:
             from .photometric import refine_pivot_photometric
             pres = refine_pivot_photometric(observation, views[:len(poses)], search_radius=55)
@@ -612,22 +876,64 @@ def draw_pivot_check(observation, result, views, out_path):
         except Exception:
             photo_c = None
 
-    active = [piv0, grips[0], grips[-1], plts[0], plts[-1]]
+    active = [piv0]
+    arms = []
+    for i, out_color, load_color in ((0, C_OUT, C_LOAD), (-1, "#d97706", "#0284c7")):
+        pose = poses[i]
+        plate_axis, hub = np.asarray(_visible_load_arm(pose)) - shifts[i]
+        arms.append((axes[i], grips[i], out_color, "-"))
+        arms.append((plate_axis, hub, load_color, "-"))
+        if mechanism == "linked_lever":
+            upper = pose["rod_upper"] - shifts[i]
+            lower = pose["rod_lower"] - shifts[i]
+            arms.extend([(piv0, upper, out_color, "-"), (upper, lower, C_BELT, "-"),
+                         (plate_axis, lower, load_color, "-")])
+        elif dist(plate_axis, piv0) > 8:
+            arms.append((piv0, plate_axis, C_PIVOT, "--"))
+        if "secondary_plates" in pose:
+            arms.append((piv0, pose["secondary_plates"] - shifts[i], load_color, "--"))
+        if "pull_toward" in pose:
+            arms.append((grips[i], pose["pull_toward"] - shifts[i], out_color, "--"))
+        if mechanism == "belt_cam":
+            arms.append((pose["belt_load"] - shifts[i], pose["belt_cam"] - shifts[i], C_BELT, "-"))
+            if "arm_pad" in pose:
+                arms.append((axes[i], pose["arm_pad"] - shifts[i], out_color, "--"))
+        if mechanism == "tie_rod":
+            arms.append((pose["rod_fixed"] - shifts[i], axes[i], C_BELT, "-"))
+            arms.append((pose["swivel_start"] - shifts[i], pose["swivel_end"] - shifts[i], C_PIVOT, "--"))
+        if mechanism == "coupled_crank":
+            arms.append((piv0, pose["roller"] - shifts[i], out_color, "-"))
+            for start, end in _crank_links(pose):
+                arms.append((start - shifts[i], end - shifts[i], C_BELT, "-"))
+    for start, end, _, _ in arms:
+        active.extend((start, end))
     if opt_c is not None:
         active.append(opt_c)
     if photo_c is not None:
         active.append(photo_c)
     x0, x1, y0, y1 = _detect_viewport(ghost, active)
+    # Reserve room for the title even if the stretched bar touches the image edge.
+    top = min(p[1] for p in active)
+    y0 = min(y0, top - .13 * max(y1 - top, y1 - y0))
     fig = Figure(figsize=(7.2, 6.4), dpi=125)
     FigureCanvasAgg(fig)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.imshow(ghost, extent=(0, 1000, 1000, 0))
-    for g, col in [(grips[0], C_OUT), (grips[-1], "#d97706")]:
-        ax.plot([piv0[0], g[0]], [piv0[1], g[1]], color=col, lw=2.2, path_effects=HALO_THIN)
-    for pl, col in [(plts[0], C_LOAD), (plts[-1], "#0284c7")]:
-        ax.plot([piv0[0], pl[0]], [piv0[1], pl[1]], color=col, lw=2.2, path_effects=HALO_THIN)
+    for start, end, color, style in arms:
+        ax.plot(*zip(start, end), color=color, ls=style, lw=2.2, path_effects=HALO_THIN)
+    if mechanism == "belt_cam":
+        ax.scatter(axes[[0, -1], 0], axes[[0, -1], 1], facecolors="none",
+                   edgecolors=C_PIVOT, linewidth=2.6, s=160, zorder=8)
+    if mechanism == "coupled_crank":
+        ax.scatter(*poses[0]["crank"], facecolors="none", edgecolors=C_PIVOT, linewidth=2.6, s=160, zorder=8)
+    if mechanism == "linked_lever":
+        ax.scatter(*load_axes[0], facecolors="none", edgecolors=C_PIVOT, linewidth=2.6, s=160, zorder=8)
     ax.scatter([piv0[0]], [piv0[1]], facecolors="none", edgecolors=C_PIVOT, linewidth=2.6, s=160, zorder=8)
     title = f"Start+Finish ghost · rg={rg_ratio:.3f} · rp={rp_ratio:.3f}"
+    if mechanism == "tie_rod":
+        title = f"Start+Finish ghost · 3D hand path · plate radius ratio {rp_ratio:.3f}"
+    if observation.get("model_source"):
+        title = "Model · " + title
     if opt_c is not None:
         shift = hypot(opt_c[0] - piv0[0], opt_c[1] - piv0[1])
         ax.scatter([opt_c[0]], [opt_c[1]], facecolors="none", edgecolors="#22c55e", linewidth=2.2, s=160, zorder=9)
@@ -658,14 +964,19 @@ def draw_report(result, observation, views, folder):
         ys = [evaluate_curve(curve, i / 100) * scale for i in xs]
         ax.plot(xs, ys, color="#0b7a75", linewidth=2.5)
         ax.fill_between(xs, ys, color="#0b7a75", alpha=0.12)
-    if result["mechanism"] == "belt_cam":
+    if result["mechanism"] in ("belt_cam", "tie_rod", "coupled_crank"):
         ax.scatter([s["travel_pct"] for s in samples], [s[field] for s in samples],
                    color="#0b7a75", edgecolor="white", linewidth=1.4, s=42, zorder=5)
     elif not curve:
         ax.plot([s["travel_pct"] for s in samples], [s[field] for s in samples],
                 color="#0b7a75", linewidth=2.5)
+    force = "Mount force" if observation.get("mount_only") else "Contact force"
+    if result["mechanism"] == "coupled_crank":
+        force = "Equivalent force"
+    if "arm_pad" in observation["poses"][0]:
+        force = "Equivalent bar force"
     ax.set(xlim=(-3, 103), xlabel="Travel from first to last pose (%)",
-           ylabel="Contact force (kgf)" if scaled else "Contact force per kg of plates (N/kg)",
+           ylabel=force + (" (kgf)" if scaled else " per kg of plates (N/kg)"),
            title="Resistance from added plates")
     ax.set_ylim(bottom=0)
     ax.grid(axis="y", alpha=.25)
@@ -678,4 +989,7 @@ def draw_report(result, observation, views, folder):
             pose, result["mechanism"], path, folder / f"landmarks-{i:03}.png",
             pose_index=i, pose_meta=meta, review_zoom=True,
         )
-    draw_pivot_check(observation, result, views, folder / "pivot-check.png")
+    if result["mechanism"] == "sled":
+        draw_rail_check(observation["poses"], views, folder / "rail-check.png")
+    else:
+        draw_pivot_check(observation, result, views, folder / "pivot-check.png")

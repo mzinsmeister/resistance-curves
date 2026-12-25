@@ -2,41 +2,75 @@
   "name": "Plate-Loaded Hack Squat",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "Documented rail angle",
   "plate_kg": 40.8233,
-  "source": "Official Life Fitness / Hammer Strength Plate-Loaded Hack Squat demonstration (https://www.youtube.com/watch?v=FioZXSiy98M), level side-view frames at 26.80 s, 28.00 s, and 29.10 s in lifting order. Loaded with one 45 lb (20.41 kg) plate per side (90 lb = 40.82 kg total). Twin linear chrome rails measure 44.9 deg (matching the published 45-degree pressing angle). Bearing friction and dynamic inertia omitted; unloaded carriage starting resistance (125 lbs / 57 kg) recorded separately in base_resistance.",
+  "plate_basis": "total",
+  "source": "Hammer Strength Plate-Loaded Hack Squat demonstration https://www.youtube.com/watch?v=FioZXSiy98M and published pressing angle https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hack-squat. Combined shoulder force along the moving backrest guides with one 45 lb plate on each side, 90 lb total.",
   "observation": {
     "mechanism": "sled",
-    "evidence": "Three level side-view frames extracted from the official Life Fitness / Hammer Strength Plate-Loaded Hack Squat demonstration (YouTube FioZXSiy98M) at 26.80 s (bottom), 28.00 s (middle), and 29.10 s (top) in lifting order. The carriage holding both the back/shoulder pads and the loading horns slides smoothly along two parallel straight fixed chrome guide rails inclined at ~45 degrees. rail_low and rail_high mark widely separated centerline points along the upper (near-side) chrome guide rail in each pose (camera is tripod-mounted and stationary). One 45 lb (20.41 kg) Hammer Strength Olympic plate is loaded on each side of the carriage (90 lb = 40.823 kg total added plates, verified from the front and close-up shots in the same video). Unloaded carriage starting resistance (125 lbs / 57 kg) is recorded separately in base_resistance from the official Life Fitness product specification.",
+    "evidence": "The loaded horn, backrest and shoulder yoke rise together on fixed straight guides. The front foot support and the two rear tiers of storage plates stay fixed. The near disc center sits just inside the chrome sleeve cap. The contact is under the padded shoulder support. Optical tracking relative to the frame puts the deepest reversal at 26.82 s and the high plateau at 28.99 s. The two fixed guide marks account for camera movement. Added weight resists the uphill push. The manufacturer specifies 45\u00b0 and a separate starting resistance of 57 kgf on the shared carriage. Friction, inertia and the rider's weight are excluded. The guides appear at 45.8\u201345.9\u00b0 in the filmed views. After aligning both support points, the hub and pad each travel about 95 image units and stay within 2 units of a straight path.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=FioZXSiy98M @ 26.818 s (01-frame-26.818s.jpg)",
+      "https://www.youtube.com/watch?v=FioZXSiy98M @ 27.986 s (02-frame-27.986s.jpg)",
+      "https://www.youtube.com/watch?v=FioZXSiy98M @ 28.987 s (03-frame-28.987s.jpg)"
+    ],
+    "rail_inclination": {
+      "degrees": 45,
+      "source": "Hammer Strength specifies a 45-degree pressing angle. https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hack-squat"
+    },
     "poses": [
       {
         "rail_low": [
-          395,
-          659
+          419,
+          660
         ],
         "rail_high": [
-          618,
-          437
+          634,
+          438
+        ],
+        "plates": [
+          493,
+          565
+        ],
+        "grip": [
+          456,
+          518
         ]
       },
       {
         "rail_low": [
-          395,
-          659
+          410,
+          663
         ],
         "rail_high": [
-          618,
-          437
+          626,
+          440
+        ],
+        "plates": [
+          518,
+          531
+        ],
+        "grip": [
+          482,
+          486
         ]
       },
       {
         "rail_low": [
-          395,
-          659
+          400,
+          668
         ],
         "rail_high": [
-          618,
-          437
+          614,
+          448
+        ],
+        "plates": [
+          538,
+          505
+        ],
+        "grip": [
+          504,
+          461
         ]
       }
     ]
@@ -49,7 +83,7 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.705515995805
+      0.707106781187
     ],
     "input": "stroke_fraction",
     "domain": [

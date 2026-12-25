@@ -1,104 +1,945 @@
 {
-  "name": "Ground Base Squat / High Pull (GB-SHP)",
+  "name": "Ground Base Squat / High Pull (GB-SHP), squat",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 20.41165665,
-  "source": "Official Life Fitness / Hammer Strength exercise demonstration (https://www.youtube.com/watch?v=lnWAjXvZeEI, 22.12\u201322.55 s). Squat with low handles, from the start of the visible rise to standing. One independent workarm and its hand are modeled at a 45 lb reference load. The bearing center is estimated within the mounting flange.",
+  "plate_basis": "per_side",
+  "source": "Hammer Strength GB-SHP demonstration (https://www.youtube.com/watch?v=lnWAjXvZeEI). Bilateral squat with one 45 lb disc per arm. The loaded arm sits on its bumper at 28.278 s. The lift at 22.064\u201322.564 s starts 6\u00b0 above this and ends standing with straight arms. The reference mass is per independent workarm. The curve gives force along the path of the hand on that side. The loaded stop and the lift are from separate shots.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Hammer Strength footage shows a bilateral squat on two independently rotating workarms. On the near side, the hand holds the long low handle on the black arm that carries the moving 45 lb plate. The bearing is on the inside of the fixed silver bracket, centered between its two flange fasteners as shown in the loading close-up at 15 s. The plate marks are at the center of the moving disk where it sits on the sleeve. The rear upright and its storage plates stay fixed. The hands lift their respective levers clockwise against the gravity torque, so the estimate applies to one hand and one independent workarm. The modeled arc goes from the start of the observed squat rise to standing with straight arms. Small camera shifts, a slight angle toward the end of the lever and the obscured bearing center limit precision. Close-ups of other takes show different plate stacks. The displayed force uses the visible 45 lb plate as a reference load for the side-shot configuration. Shifting the inferred bearing vertically by 18 px in either direction changes the fitted ratio by less than 0.010 kgf/kg and retains the shallow mid-to-late peak.",
-    "inputs": [
-      "YouTube lnWAjXvZeEI at 22.12 s (lift-22.12.jpg)",
-      "YouTube lnWAjXvZeEI at 22.21 s (lift-22.21.jpg)",
-      "YouTube lnWAjXvZeEI at 22.32 s (lift-22.32.jpg)",
-      "YouTube lnWAjXvZeEI at 22.43 s (lift-22.43.jpg)",
-      "YouTube lnWAjXvZeEI at 22.55 s (lift-22.55.jpg)"
+    "evidence": "One welded workarm carries the long rubber grip and the outboard sleeve. The hand raises this arm against the plates. Both rear storage pegs stay fixed. A perspective fit to the two bearing flanges, grip, end caps and disc contours uses the plan and elevation in the Ground Base manual (https://www.lftechsupport.com/c/document_library/get_file?folderId=4969093&name=DLFE-97838.pdf#page=13). Front and rear views show the loaded rest. The fitted axle rises 2.9\u00b0 and the drawing suggests about 4\u00b0. The plotted positions are projections along the shaft. The palm is about 2.3 in from the handle end, a 40.27 in radius. The 25.31 in hub radius takes the disc from 30\u00b0 below horizontal through level to 12.5\u00b0 above. The bearing bolts, hand, hub and ends of the bar and sleeve fit the moving camera within 1.7 px RMS in the side shot. The disc rim agrees to under 1 px median. Work along the reconstructed grip path gives 17.88 in of lift versus 18.38 in from the sleeve end. Using the printed sleeve depth and tilt shifts the start by about 0.006 kgf/kg. Absolute depth along the sleeve is less certain than the turning radius. Some rear storage and foot edges differ from the drawing by 1\u20132 in. A one-inch change in palm position changes force by about 2\u20133%.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 28.278 s (01-frame-28.278s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.064 s (02-frame-22.064s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.147 s (03-frame-22.147s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.231 s (04-frame-22.231s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.314 s (05-frame-22.314s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.397 s (06-frame-22.397s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.481 s (07-frame-22.481s.jpg)",
+      "https://www.youtube.com/watch?v=lnWAjXvZeEI @ 22.564 s (08-frame-22.564s.jpg)"
     ],
+    "model_source": {
+      "source": "Calibrated axial reconstruction of one GB-SHP arm from the plan and elevation in https://www.lftechsupport.com/c/document_library/get_file?folderId=4969093&name=DLFE-97838.pdf#page=13 and five views in https://www.youtube.com/watch?v=lnWAjXvZeEI. Dimensions come from the drawings and filmed plate geometry. The fixed framework and braces are schematic.",
+      "center_m": [
+        -0.46278686821460724,
+        -0.12995906174182892,
+        0.04548909515142441
+      ],
+      "px_per_m": 749.7689952610882,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "adaaf3d7919b3bf5dd244a4934a34df17d028e1b74c6f18c253cd61b416bf27a",
+          "world_geometry_sha256": "a26cdf8550881f59293be32613e80f780ecb367968779ef302e05dc4265444f7"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "f08b19a12fd2d2c5f75a24ae4f391b45f8f83f41f24ecc2b71e63cf87bbb75bf",
+          "world_geometry_sha256": "05301981e28ba3e113fb1a274a2174ae22de9bd1051ba5fd0011ae9308f2a07e"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "a6b649c709b89143e44e81910df9feebf92bf0592a7191fed09093b3c88850b6",
+          "world_geometry_sha256": "e56a6df6594c46c7237abfdc4637d9f158ac2af831a2ba18b2a12745a601dd3c"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "2140aec8abb6708efdff3ed3efe693a3ac6b40f3869737add781e11b77f90e71",
+          "world_geometry_sha256": "82d5a4d01df8ca0dfdaeb93b7c74ad323d2baf065b2fab22df500d330cf84e0e"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "df05a20c6eb30097c15821da9b752963e4a3a2f1db00b05c0aba56fe818449d3",
+          "world_geometry_sha256": "0bc5f2cd829f4d14b605c6a7a22d21bed2970fd04d3bc0bb2f4fb74cd67fa44e"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "055d79793d8764ebc870f6f85990e54e8931b708e081186b4cabf5aee3042438",
+          "world_geometry_sha256": "9bcf915d7609052ade30db1d80bd78e43d5631b47efb74e1125870be059ced81"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "0f0e153be27db7045d80471f15a0220b6d73ca53c28da337dbec567425235034",
+          "world_geometry_sha256": "9276d2ca348c5fec478e3d6626c4b7011d5d9595b50c23e6c1a137ef503725dc"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "9895d1649f76037b2a12552d8b355e7deda2ec386025fab2e754f91bb525a980",
+          "world_geometry_sha256": "58935c0951bfbd960f44089bc039462cbc38e1581b41b91beda5f31525fe069b"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.933068,
+            -0.418942,
+            -0.077109
+          ],
+          "plates": [
+            -0.55672,
+            -0.321503,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.97206,
+            -0.318164,
+            -0.077109
+          ],
+          "plates": [
+            -0.587532,
+            -0.260974,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.985739,
+            -0.272851,
+            -0.077109
+          ],
+          "plates": [
+            -0.598977,
+            -0.233512,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -1.008474,
+            -0.170614,
+            -0.077109
+          ],
+          "plates": [
+            -0.619717,
+            -0.171034,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -1.022522,
+            -0.024018,
+            -0.077109
+          ],
+          "plates": [
+            -0.637855,
+            -0.080263,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -1.011549,
+            0.151318,
+            -0.077109
+          ],
+          "plates": [
+            -0.642182,
+            0.030076,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.981745,
+            0.286889,
+            -0.077109
+          ],
+          "plates": [
+            -0.632195,
+            0.11675,
+            0.110232
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.971178,
+            0.320846,
+            -0.077109
+          ],
+          "plates": [
+            -0.627754,
+            0.138659,
+            0.110232
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.55672,
+            -0.321503,
+            0.110232
+          ],
+          "grip": [
+            -0.933068,
+            -0.418942,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.587532,
+            -0.260974,
+            0.110232
+          ],
+          "grip": [
+            -0.97206,
+            -0.318164,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.598977,
+            -0.233512,
+            0.110232
+          ],
+          "grip": [
+            -0.985739,
+            -0.272851,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.619717,
+            -0.171034,
+            0.110232
+          ],
+          "grip": [
+            -1.008474,
+            -0.170614,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.637855,
+            -0.080263,
+            0.110232
+          ],
+          "grip": [
+            -1.022522,
+            -0.024018,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.642182,
+            0.030076,
+            0.110232
+          ],
+          "grip": [
+            -1.011549,
+            0.151318,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.632195,
+            0.11675,
+            0.110232
+          ],
+          "grip": [
+            -0.981745,
+            0.286889,
+            -0.077109
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            -0.627754,
+            0.138659,
+            0.110232
+          ],
+          "grip": [
+            -0.971178,
+            0.320846,
+            -0.077109
+          ]
+        }
+      ],
+      "calibration": {
+        "units": "Axle coordinates in metres, Y up. Clockwise from the loaded rest. Projection matrices return full 1920 \u00d7 1080 pixels. Face and sleeve end are separate from stack center.",
+        "clockwise_deg": [
+          0.0,
+          6.05604,
+          8.70777,
+          14.57738,
+          22.83421,
+          32.68758,
+          40.46937,
+          42.4617
+        ],
+        "projection": [
+          [
+            [
+              251.14234485,
+              17.94286711,
+              -943.72773669,
+              855.55740684
+            ],
+            [
+              -118.51133665,
+              -920.0226664,
+              -118.36495956,
+              363.52936544
+            ],
+            [
+              -0.28952703,
+              -0.01033291,
+              -0.20564253,
+              0.99972838
+            ]
+          ],
+          [
+            [
+              426.89276889,
+              -0.05371319,
+              -183.54678595,
+              977.46434911
+            ],
+            [
+              9.1570101,
+              -401.62564352,
+              -137.8731606,
+              705.96497958
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              426.89923132,
+              -0.05223784,
+              -183.60700068,
+              977.71943834
+            ],
+            [
+              9.18228078,
+              -401.61987433,
+              -138.10862418,
+              706.96248015
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              426.91203407,
+              -0.04931503,
+              -183.72629237,
+              978.22479687
+            ],
+            [
+              9.1959328,
+              -401.61675763,
+              -138.23582906,
+              707.50136153
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              426.97257483,
+              -0.03549382,
+              -184.29039056,
+              980.61450087
+            ],
+            [
+              9.23268312,
+              -401.60836768,
+              -138.57825606,
+              708.95199402
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              427.05783207,
+              -0.01602993,
+              -185.08478854,
+              983.97982992
+            ],
+            [
+              9.21973291,
+              -401.61132416,
+              -138.4575904,
+              708.44081489
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              427.20996138,
+              0.01870058,
+              -186.5022776,
+              989.98477615
+            ],
+            [
+              9.21972001,
+              -401.6113271,
+              -138.45747023,
+              708.44030585
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ],
+          [
+            [
+              427.41298882,
+              0.06505092,
+              -188.39401827,
+              997.99880692
+            ],
+            [
+              9.23009156,
+              -401.60895932,
+              -138.55410881,
+              708.84969841
+            ],
+            [
+              0.02533436,
+              0.00578373,
+              -0.23605695,
+              1.00001428
+            ]
+          ]
+        ],
+        "marks_px": [
+          {
+            "sleeve_cap": [
+              379.0,
+              621.0
+            ],
+            "large_face": [
+              511.0,
+              621.0
+            ],
+            "bearing_upper": [
+              732.0,
+              310.0
+            ],
+            "bearing_lower": [
+              738.0,
+              401.0
+            ]
+          },
+          {
+            "plates": [
+              736.5,
+              827.2
+            ],
+            "sleeve_cap": [
+              736.9,
+              831.0
+            ],
+            "handle_end": [
+              558.0,
+              851.0
+            ],
+            "grip": [
+              581.0,
+              842.0
+            ],
+            "bearing_upper": [
+              979.9,
+              689.4
+            ],
+            "bearing_lower": [
+              989.98,
+              730.0
+            ]
+          },
+          {
+            "plates": [
+              731.74,
+              816.6
+            ],
+            "sleeve_cap": [
+              732.14,
+              820.4
+            ],
+            "handle_end": [
+              552.77,
+              833.92
+            ],
+            "grip": [
+              575.77,
+              824.92
+            ],
+            "bearing_upper": [
+              980.16,
+              690.4
+            ],
+            "bearing_lower": [
+              990.24,
+              731.0
+            ]
+          },
+          {
+            "plates": [
+              722.94,
+              790.56
+            ],
+            "sleeve_cap": [
+              722.94,
+              793.96
+            ],
+            "handle_end": [
+              545.11,
+              790.76
+            ],
+            "grip": [
+              567.11,
+              783.76
+            ],
+            "bearing_upper": [
+              980.66,
+              690.94
+            ],
+            "bearing_lower": [
+              990.74,
+              731.54
+            ]
+          },
+          {
+            "plates": [
+              717.25,
+              753.65
+            ],
+            "sleeve_cap": [
+              717.25,
+              756.65
+            ],
+            "handle_end": [
+              540.49,
+              728.49
+            ],
+            "grip": [
+              563.49,
+              725.49
+            ],
+            "bearing_upper": [
+              983.05,
+              692.39
+            ],
+            "bearing_lower": [
+              993.13,
+              732.99
+            ]
+          },
+          {
+            "plates": [
+              718.02,
+              705.81
+            ],
+            "sleeve_cap": [
+              719.02,
+              708.21
+            ],
+            "handle_end": [
+              546.39,
+              652.14
+            ],
+            "grip": [
+              569.39,
+              653.14
+            ],
+            "bearing_upper": [
+              986.42,
+              691.88
+            ],
+            "bearing_lower": [
+              996.5,
+              732.48
+            ]
+          },
+          {
+            "plates": [
+              728.07,
+              668.05
+            ],
+            "sleeve_cap": [
+              729.07,
+              668.25
+            ],
+            "handle_end": [
+              565.55,
+              595.73
+            ],
+            "grip": [
+              587.55,
+              598.73
+            ],
+            "bearing_upper": [
+              992.42,
+              691.88
+            ],
+            "bearing_lower": [
+              1002.5,
+              732.48
+            ]
+          },
+          {
+            "plates": [
+              738.24,
+              658.82
+            ],
+            "sleeve_cap": [
+              739.24,
+              658.82
+            ],
+            "handle_end": [
+              577.2,
+              581.71
+            ],
+            "grip": [
+              599.2,
+              586.71
+            ],
+            "bearing_upper": [
+              1000.43,
+              692.28
+            ],
+            "bearing_lower": [
+              1010.51,
+              732.88
+            ]
+          }
+        ],
+        "reference_m": {
+          "outer_face": [
+            -0.5563753,
+            -0.3206127,
+            0.1358463
+          ],
+          "sleeve_cap": [
+            -0.554041,
+            -0.3145922,
+            0.3090906
+          ],
+          "handle_end": [
+            -0.9840975,
+            -0.44801,
+            -0.0745272
+          ],
+          "grip": [
+            -0.9330684,
+            -0.4189419,
+            -0.0771085
+          ],
+          "plates": [
+            -0.5567204,
+            -0.3215028,
+            0.1102323
+          ],
+          "large_face": [
+            -0.5563753,
+            -0.3206127,
+            0.1358463
+          ],
+          "handle_bend": [
+            -0.653414,
+            -0.2596403,
+            -0.0912548
+          ],
+          "lug": [
+            -0.5430268,
+            -0.2893451,
+            0.0174961
+          ],
+          "handle_weld": [
+            -0.611788,
+            -0.2394437,
+            0.0114709
+          ],
+          "bearing_upper": [
+            -0.0129805,
+            0.050738,
+            0.1513448
+          ],
+          "bearing_lower": [
+            0.0099031,
+            -0.0462239,
+            0.1525662
+          ]
+        },
+        "rotating": [
+          "outer_face",
+          "sleeve_cap",
+          "handle_end",
+          "grip",
+          "plates",
+          "large_face",
+          "handle_bend",
+          "lug",
+          "handle_weld"
+        ],
+        "plates": [
+          {
+            "lb": 45,
+            "diameter_in": 17.054,
+            "thickness_in": 2.018
+          }
+        ]
+      }
+    },
+    "axle_inclination": {
+      "degrees": 2.91805,
+      "source": "Joint fit of two working arms and the stationary flanges in the GB-SHP drawings and five camera views. The force multiplier changes less than 0.2% between 2.9\u00b0 and 4\u00b0."
+    },
     "poses": [
       {
         "pivot": [
-          672,
-          652
+          846.9832452012918,
+          402.5607248527552
         ],
         "plates": [
-          390,
-          768
+          429.5718501595387,
+          643.6137061361808
         ],
         "grip": [
-          218,
-          770
+          147.39778833101866,
+          716.670447265426
+        ],
+        "unoccupied": true
+      },
+      {
+        "pivot": [
+          846.9832452012918,
+          402.5607248527552
+        ],
+        "plates": [
+          406.469967877554,
+          598.2309386220224
+        ],
+        "grip": [
+          118.16279566779826,
+          641.1102274610041
         ]
       },
       {
         "pivot": [
-          674,
-          652
+          846.9832452012918,
+          402.5607248527552
         ],
         "plates": [
-          380,
-          739
+          397.8888617267909,
+          577.6407824741624
         ],
         "grip": [
-          212,
-          731
+          107.90670558162185,
+          607.1359449787384
         ]
       },
       {
         "pivot": [
-          677,
-          654
+          846.9832452012918,
+          402.5607248527552
         ],
         "plates": [
-          375,
-          679
+          382.33865276507595,
+          530.7967151882401
         ],
         "grip": [
-          207,
-          630
+          90.86070747436099,
+          530.4818122102305
         ]
       },
       {
         "pivot": [
-          680,
-          655
+          846.9832452012918,
+          402.5607248527552
         ],
         "plates": [
-          380,
-          628
+          368.73934272903034,
+          462.73943371939595
         ],
         "grip": [
-          217,
-          553
+          80.3279526289333,
+          420.568676580936
         ]
       },
       {
         "pivot": [
-          695,
-          655
+          846.9832452012918,
+          402.5607248527552
         ],
         "plates": [
-          399,
-          592
+          365.4950922865355,
+          380.0106725512827
         ],
         "grip": [
-          243,
-          520
+          88.55516781393317,
+          289.10718002783784
+        ]
+      },
+      {
+        "pivot": [
+          846.9832452012918,
+          402.5607248527552
+        ],
+        "plates": [
+          372.9830352422081,
+          315.02519465602313
+        ],
+        "grip": [
+          110.9012829486947,
+          187.46024757129686
+        ]
+      },
+      {
+        "pivot": [
+          846.9832452012918,
+          402.5607248527552
+        ],
+        "plates": [
+          376.31275935016254,
+          298.59850573884796
+        ],
+        "grip": [
+          118.82409192161862,
+          162.00034179921607
         ]
       }
     ]
   },
   "base_resistance": {
     "starting_kgf": 5.0,
-    "source": "Hammer Strength GB-SHP commercial specifications list 12 lb (5 kg) unloaded starting resistance per workarm.",
+    "source": "Hammer Strength lists 12 lb per arm, rounded to 5 kg in its commercial specifications and 5.5 kg in the older manual. Using the commercial value. No finish measurement is given.",
     "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-squat-high-pull"
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.59649939501,
-      0.135123224461,
-      -0.0942889708768
+      0.543601753783,
+      0.237509123863,
+      -0.16814877077
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -107,6 +948,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.000119
+    "max_sample_error_kgf_per_kg": 0.0003801
   }
 }

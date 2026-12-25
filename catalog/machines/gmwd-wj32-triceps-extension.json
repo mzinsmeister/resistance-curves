@@ -4,86 +4,145 @@
   "movement": "elbow-extension",
   "kind": "Photo estimate",
   "plate_kg": 20.0,
-  "source": "GMWD product overview, triceps setting at 14.69\u201315.40 s (https://www.youtube.com/watch?v=yQmoH1K4huQ). Model and setup: https://gmwdfitness.com/products/bicep-curl-and-tricep-extension-machine-wj32. Reindexed workarm, both hands, plate-only estimate over the filmed repetition.",
+  "plate_basis": "total",
+  "source": "GMWD WJ32 overview (https://www.youtube.com/watch?v=yQmoH1K4huQ), triceps setting, from the high pause through the low reversal at 14.52 to 15.52 s. The modeled force is the combined effort of both hands on the swiveling handle. The 20 kg reference applies to the shared workarm, with an equal split assumed between hands. Setup at https://gmwdfitness.com/products/bicep-curl-and-tricep-extension-machine-wj32.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "GMWD WJ32 product overview, triceps-extension setting. The upper grip arm and the lower loading post are pinned to the same rotary assembly at the silver frame axle. The pin is fixed throughout the rep. The plate centers rise on the right of the axis as the supported elbows extend and the grips travel down, so plate torque opposes the movement throughout. The centers use the white plate silhouette and hub at the plate face. The protruding spring clip is offset by perspective. Both hands share one workarm and the curve gives total tangential force, approximately half per hand with balanced effort. The elbow center is covered by the adjustment sector in the side view, so the record gives contact force only. The 20 kg reference is a normalization load. Hand placement, camera projection and the selected pin hole limit transfer to other setups.",
+    "evidence": "The close-up of the crossbar at 6 s and the change of handle orientation at 13.4 to 14.2 s, while the indexed lever stays still, show a free pivot. The grips hang below their mount during triceps extension. The near hand and crossbar pin define the force line. In the first poses the hand covers part of the pin, located by the intersection of the grip tube and rectangular arm. The silver bolt on the perforated sector is the fixed bearing. The arm is indexed to lift the white stack on the right, with its gravity moment opposing the downward press throughout. The hub center follows the disc rim, inside the spring clip. The plate sits slightly outboard of the hand. The elbow is hidden by the sector. Frames use a common crop around the arm from (310, 298) to (714, 646) in the 1000-unit square. Hand radius varies by 16%, compared with 2.6% at the mount and 2.3% at the hub. The image-based axis is 2 units from the bolt but camera stabilization is uncertain. The concentric fit is also within 2 units. Force integrated along the hand path gives an equivalent rise of 283 image units versus 274 observed relative to the bearing. The first pose is close to the weight hanging directly below the pivot, making its small initial moment sensitive to the hub mark.",
     "image_sources": [
-      "https://www.youtube.com/watch?v=yQmoH1K4huQ&t=14.69s (frame-14.69.jpg)",
-      "https://www.youtube.com/watch?v=yQmoH1K4huQ&t=14.89s (frame-14.89.jpg)",
-      "https://www.youtube.com/watch?v=yQmoH1K4huQ&t=15.02s (frame-15.02.jpg)",
-      "https://www.youtube.com/watch?v=yQmoH1K4huQ&t=15.16s (frame-15.16.jpg)",
-      "https://www.youtube.com/watch?v=yQmoH1K4huQ&t=15.40s (frame-15.40.jpg)"
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 14.520 s (01-frame-14.520s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 14.840 s (02-frame-14.840s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 14.960 s (03-frame-14.960s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 15.080 s (04-frame-15.080s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 15.200 s (05-frame-15.200s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 15.320 s (06-frame-15.320s.jpg)",
+      "https://www.youtube.com/watch?v=yQmoH1K4huQ @ 15.520 s (07-frame-15.520s.jpg)"
     ],
     "poses": [
       {
         "pivot": [
-          408,
-          471
+          450,
+          446
         ],
         "plates": [
-          468,
-          734
+          484,
+          718
         ],
         "grip": [
-          273,
-          300
+          365,
+          231
+        ],
+        "pull_toward": [
+          324,
+          275
         ]
       },
       {
         "pivot": [
-          408,
-          470
+          450,
+          443
         ],
         "plates": [
-          542,
-          701
+          551,
+          698
         ],
         "grip": [
-          223,
-          353
+          306,
+          259
+        ],
+        "pull_toward": [
+          281,
+          307
         ]
       },
       {
         "pivot": [
-          408,
-          470
+          450,
+          443
         ],
         "plates": [
-          600,
-          655
+          617,
+          660
         ],
         "grip": [
-          195,
-          409
+          263,
+          301
+        ],
+        "pull_toward": [
+          238,
+          354
         ]
       },
       {
         "pivot": [
-          410,
-          470
+          450,
+          443
         ],
         "plates": [
-          654,
-          589
+          665,
+          617
         ],
         "grip": [
-          181,
-          486
+          234,
+          345
+        ],
+        "pull_toward": [
+          218,
+          402
         ]
       },
       {
         "pivot": [
-          407,
-          470
+          450,
+          442
         ],
         "plates": [
-          680,
-          483
+          705,
+          550
         ],
         "grip": [
-          191,
-          578
+          216,
+          411
+        ],
+        "pull_toward": [
+          212,
+          470
+        ]
+      },
+      {
+        "pivot": [
+          450,
+          441
+        ],
+        "plates": [
+          720,
+          500
+        ],
+        "grip": [
+          217,
+          459
+        ],
+        "pull_toward": [
+          219,
+          522
+        ]
+      },
+      {
+        "pivot": [
+          448,
+          441
+        ],
+        "plates": [
+          728,
+          439
+        ],
+        "grip": [
+          224,
+          507
+        ],
+        "pull_toward": [
+          237,
+          570
         ]
       }
     ]
@@ -91,10 +150,10 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.265834366584,
-      1.61786519466,
-      -0.385585787396,
-      -0.303165316165
+      0.162868259157,
+      1.74367330164,
+      -0.482974583342,
+      -0.220384567275
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -102,7 +161,7 @@
       1
     ],
     "output": "kgf_per_kg",
-    "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.001599
+    "sample_count": 7,
+    "max_sample_error_kgf_per_kg": 0.01025
   }
 }

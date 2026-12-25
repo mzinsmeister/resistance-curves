@@ -3,7 +3,10 @@
   const DEFAULT_LOAD = 20;
   const KG_TO_LB = 2.20462262;
   const el = id => document.getElementById(id);
-  const m = JSON.parse(el('record').textContent);
+  const reference = JSON.parse(el('record').textContent);
+  const coupled = reference.mechanism === 'coupled_crank';
+  let forceLabel = coupled ? 'Equivalent force' : reference.mount_only ? 'Mount force' : 'Contact force';
+  let m = reference;
 
   let comparing = false;
   let lastRevResult = null;
@@ -297,16 +300,26 @@
 
   function updateKPIs(summary) {
     const g = m.gravity || 9.80665;
+    const units = kgf => coupled
+      ? `${fmt(kgf * g * m.grip_radius_m)} N·m closure torque`
+      : m.contactRadius ? `${fmt(kgf * g * m.contactRadius)} N·m cam torque`
+      : `${fmt(kgf * g, 0)} N`;
     el('kpi-start').textContent = `${fmt(summary.start)} kgf`;
-    el('kpi-start-n').textContent = `${fmt(summary.start * g, 0)} N`;
+    el('kpi-start-n').textContent = units(summary.start);
     el('kpi-peak-label').textContent = `Peak (${summary.peakPct}%)`;
     el('kpi-peak').textContent = `${fmt(summary.peak)} kgf`;
-    el('kpi-peak-n').textContent = `${fmt(summary.peak * g, 0)} N`;
+    el('kpi-peak-n').textContent = units(summary.peak);
     el('kpi-finish').textContent = `${fmt(summary.finish)} kgf`;
-    el('kpi-finish-n').textContent = `${fmt(summary.finish * g, 0)} N`;
+    el('kpi-finish-n').textContent = units(summary.finish);
     const ratio = summary.min > 0.05 ? `${fmt(summary.peak / summary.min, 2)}×` : '—';
     el('kpi-ratio').textContent = ratio;
     el('kpi-mean').textContent = `Avg ${fmt(summary.mean)} kgf`;
+  }
+
+  function stationMasses(kg) {
+    const [first, second] = m.loading_stations;
+    const secondary = kg * m.secondary_fraction;
+    return `${first} ${fmt(kg - secondary, 2)} kg · ${second} ${fmt(secondary, 2)} kg`;
   }
 
   function updateReverseCalculator(loading) {
@@ -321,6 +334,8 @@
       el('rev-kg').textContent = `${fmt(res.requiredKg)} kg (${fmt(lb, 0)} lb)`;
       if (res.coveredByBase) {
         el('rev-detail').textContent = 'Already met by the unloaded machine’s base resistance — 0 kg of plates needed.';
+      } else if (m.loading_options) {
+        el('rev-detail').textContent = stationMasses(res.requiredKg);
       } else {
         const stack = res.suggestedPlates.length ? res.suggestedPlates.join(' + ') + ' kg' : '0 kg';
         const where = modeSel === 'peak' ? `peak (${res.matchedPct}%)`
@@ -363,15 +378,37 @@
     }
   }
 
+  function baseSettings() {
+    const baseStart = number('base-start', 0);
+    const vary = el('vary-base').checked;
+    const baseFinish = vary ? number('base-finish', 0) : baseStart;
+    el('base-pill').textContent = vary ? `${fmt(baseStart)}–${fmt(baseFinish)} kgf` : `${fmt(baseStart)} kgf`;
+    // Keep the editable unloaded rating in bar units when viewing the pads.
+    return {
+      baseStart: baseStart * (m.contactScale ?? 1),
+      baseFinish: baseFinish * (m.contactScale ?? 1),
+      referenceIncludesBase: el('reference-basis')?.value === 'included',
+    };
+  }
+
   function render() {
+    if (reference.pad_radius_m) {
+      const location = el('force-location').value;
+      m = AtlasModel.contactProfile(reference, location);
+      forceLabel = location === 'bar' ? 'Bar force' : 'Pad force';
+    }
     el('controls').hidden = !comparing;
     el('force').setAttribute('aria-pressed', String(!comparing));
     el('compare')?.setAttribute('aria-pressed', String(comparing));
-    el('graph-title').textContent = comparing ? 'Torque demand vs. normal lifter strength' : 'Contact force through the rep';
+    el('graph-title').textContent = comparing ? 'Torque demand vs. normal lifter strength' : `${forceLabel} through the rep`;
     el('comparison-source').replaceChildren();
     el('result').classList.remove('is-warning');
 
     try {
+      if (reference.loading_options) {
+        m = AtlasModel.loadingProfile(reference, el('plate-placement').selectedIndex);
+        el('station-masses').textContent = '';
+      }
       const individual = el('load-mode').value === 'plates';
       el('total-panel').hidden = individual;
       el('plates-panel').hidden = !individual;
@@ -383,19 +420,11 @@
       el('finish-base-panel').hidden = !varyBase;
 
       const load = individual ? AtlasModel.plateTotal(el('plates').value) : number('load', 0);
+      if (m.loading_options) el('station-masses').textContent = stationMasses(load);
       saveLoadPrefs(individual ? 'plates' : 'total', load, el('plates').value);
       highlightActiveLoadChip(load);
 
-      const baseStart = number('base-start', 0);
-      const baseFinish = varyBase ? number('base-finish', 0) : baseStart;
-      el('base-pill').textContent = varyBase ? `${fmt(baseStart)}–${fmt(baseFinish)} kgf` : `${fmt(baseStart)} kgf`;
-
-      const loading = {
-        load,
-        baseStart,
-        baseFinish,
-        referenceIncludesBase: el('reference-basis')?.value === 'included',
-      };
+      const loading = {load, ...baseSettings()};
 
       const summary = AtlasModel.summarizeCurve(m, loading, true);
       updateKPIs(summary);
@@ -406,7 +435,7 @@
       updateReverseCalculator(loading);
 
       el('load-summary').textContent =
-        `${fmt(load, 2)} kg plates (${fmt(load * KG_TO_LB, 0)} lb) · ` +
+        `${fmt(load, 2)} kg (${fmt(load * KG_TO_LB, 0)} lb) ${m.plate_basis === 'per_side' ? 'per side' : 'total'} · ` +
         `Start ${fmt(summary.start)} · Peak ${fmt(summary.peak)} · Finish ${fmt(summary.finish)} kgf`;
 
       if (!comparing) {
@@ -421,9 +450,10 @@
           area: true,
           markers: false,
         }];
-        if (m.mechanism === 'belt_cam' && m.points && m.points.length <= 12) {
+        const showPoses = (m.mechanism === 'belt_cam' || coupled) && m.points?.length <= 16;
+        if (showPoses) {
           series.push({
-            points: m.points.map(([x]) => [x, AtlasModel.contactForce(m, x, loading, true)]),
+            points: m.points.map(([x]) => [x, AtlasModel.contactForce(m, x, loading, false)]),
             color: TEAL,
             line: false,
             markers: true,
@@ -431,18 +461,20 @@
             markerRadius: 4.5,
           });
         }
-        drawChart(series, 'Travel through lifting stroke (%)', 'Contact force (kgf)', {
+        drawChart(series, coupled ? 'Combined closing angle (%)' : 'Travel through lifting stroke (%)', `${forceLabel} (kgf)`, {
           xUnit: '%',
           tooltipFormatter: (pct, [kgf]) => {
             const g = m.gravity || 9.80665;
             return `<strong>${fmt(pct, 0)}% travel</strong>` +
-              `<div class="tt-row"><span>Contact force</span><span>${fmt(kgf)} kgf</span></div>` +
+              (coupled ? `<div class="tt-row"><span>Closure torque</span><span>${fmt(kgf * g * m.grip_radius_m)} N·m</span></div>` : '') +
+              (m.contactRadius ? `<div class="tt-row"><span>Cam torque</span><span>${fmt(kgf * g * m.contactRadius)} N·m</span></div>` : '') +
+              `<div class="tt-row"><span>${forceLabel}</span><span>${fmt(kgf)} kgf</span></div>` +
               `<div class="tt-row"><span>Newtons</span><span>${fmt(kgf * g, 0)} N</span></div>` +
               `<div class="tt-row"><span>Pounds-force</span><span>${fmt(kgf * KG_TO_LB)} lbf</span></div>`;
           },
         });
         const legendItems = [['Machine resistance curve', TEAL]];
-        if (m.mechanism === 'belt_cam') legendItems.push(['Measured cam poses', TEAL]);
+        if (showPoses) legendItems.push([coupled ? 'Reconstructed poses' : 'Measured cam poses', TEAL]);
         setLegend(legendItems);
         el('result').textContent =
           `Peak resistance hits ${fmt(summary.peak)} kgf at ${summary.peakPct}% of the stroke ` +
@@ -577,6 +609,10 @@
           `Load stays within available strength across ${range} — hardest point is ${fmt(100 * r.hardest.d / r.hardest.c, 0)}% of capacity at ${fmt(r.hardest.x, 0)}°.${matchNote}`;
       }
     } catch (err) {
+      lastRevResult = null;
+      el('rev-apply').disabled = true;
+      el('rev-kg').textContent = '—';
+      el('rev-detail').textContent = '';
       el('load-summary').textContent = '';
       el('result').classList.add('is-warning');
       el('result').textContent = err.message;
@@ -617,35 +653,14 @@
       const strength = strengthPoints();
       const fraction = number('capacity', 1, 300) / 100;
       const share = number('share', 1, 100) / 100;
-      const baseStart = number('base-start', 0);
-      const baseFinish = el('vary-base').checked ? number('base-finish', 0) : baseStart;
-      const loadingBase = {
-        baseStart,
-        baseFinish,
-        referenceIncludesBase: el('reference-basis')?.value === 'included',
-      };
+      const loadingBase = baseSettings();
       let geometry = m.geometry;
       if (!geometry.length) {
         const arm = number('arm', 0.001);
         geometry = [[0, number('start', 0, 180), arm], [100, number('finish', 0, 180), arm]];
       }
-      // Binary search for exact plate mass L where max(demand / capacity) == 1.0
-      const evalRatio = L => {
-        const r = AtlasModel.compare(m, {...loadingBase, load: L, strength, fraction, share, geometry, continuous: true});
-        return r.hardest ? r.hardest.d / r.hardest.c : 0;
-      };
-      let lo = 0, hi = 250;
-      if (evalRatio(0) >= 1) {
-        hi = 0;
-      } else {
-        while (evalRatio(hi) < 1 && hi < 2000) hi *= 2;
-        for (let k = 0; k < 28; k++) {
-          const mid = (lo + hi) / 2;
-          if (evalRatio(mid) >= 1) hi = mid;
-          else lo = mid;
-        }
-      }
-      const matchedKg = Math.round(hi * 4) / 4; // nearest 0.25 kg
+      const limit = AtlasModel.platesForStrength(m, {...loadingBase, strength, fraction, share, geometry, continuous: true});
+      const matchedKg = Math.round(limit * 4) / 4; // nearest 0.25 kg
       if (el('load-mode').value === 'plates') {
         const sug = AtlasModel.suggestPlates(matchedKg);
         el('plates').value = sug.plates.length ? sug.plates.join(', ') : '0';
@@ -654,7 +669,10 @@
       }
       if (el('normalize-strength')) el('normalize-strength').checked = false;
       render();
-    } catch (_) {}
+    } catch (err) {
+      el('result').classList.add('is-warning');
+      el('result').textContent = err.message;
+    }
   });
 
   // Restore saved load preference (default 20 kg)
@@ -713,6 +731,13 @@
   el('rev-custom-pct')?.addEventListener('input', () => { revTouched = true; render(); });
   el('rev-apply')?.addEventListener('click', () => {
     if (!lastRevResult) return;
+    if (m.loading_options) {
+      // A rounded stack need not divide between the two stations as specified.
+      el('load-mode').value = 'total';
+      el('load').value = String(Number(lastRevResult.requiredKg.toFixed(5)));
+      render();
+      return;
+    }
     const targetKg = lastRevResult.suggestedTotalKg;
     if (el('load-mode').value === 'plates') {
       el('plates').value = lastRevResult.suggestedPlates.length ? lastRevResult.suggestedPlates.join(', ') : '0';

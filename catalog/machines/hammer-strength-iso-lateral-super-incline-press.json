@@ -4,6 +4,7 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 40.82,
+  "plate_basis": "per_side",
   "source": "Four ordered side-view frames from the official Hammer Strength Iso-Lateral Super Incline Press demonstration (https://www.youtube.com/watch?v=1oiVixExr5k, 0:16.9\u20130:17.6). Near-side independent workarm loaded with two 45 lb (40.82 kg) plates.",
   "observation": {
     "mechanism": "lever",

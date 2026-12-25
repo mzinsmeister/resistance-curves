@@ -1,0 +1,93 @@
+{
+  "name": "GSCR349 Seated Calf Raise",
+  "manufacturer": "Body-Solid",
+  "movement": "ankle-plantarflexion",
+  "kind": "Photo estimate",
+  "plate_kg": 20,
+  "plate_basis": "total",
+  "source": "Body-Solid GSCR349 demonstration (https://www.youtube.com/watch?v=4HGWxpkXhHY), 10.867 to 11.733 s. Reference load of 20 kg total on the shared workarm. Combined tangential force at the thigh pads, divided equally for symmetric use. The manufacturer quotes a nominal 3:1 ratio (https://bodysolid.com/content/GSCR349B_PDS.pdf).",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The silver bearing in the black pillow block beneath the seat is fixed to the upright. The thigh restraint and front weight carriage rise together about that bearing. The catch and toe platform stay on the floor frame. The leading black disc is marked at its circular center. The black knee pad is marked at the middle of its underside. Both legs drive the shared workarm upward as the heels rise. The seat tilts with the beam. The result is the equivalent combined tangential force at the pads from added plates alone. It excludes the rider, hand loads, seat reactions, and the empty lever. No in-plane ankle scale is established. Both independently estimated axes lie within 4 image units of the bearing. The measured rise of 86 units agrees with 88 from integrated pad force. A 5-unit shift in each pad coordinate gives a starting ratio between 2.20 and 2.47 and a finish between 2.04 and 2.25 kgf/kg. Acting vertically instead would use the horizontal arms, giving about 2.8 at the start. The manufacturer does not specify a tangential direction for its nominal weight ratio.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=4HGWxpkXhHY @ 10.867 s (01-frame-10.867s.jpg)",
+      "https://www.youtube.com/watch?v=4HGWxpkXhHY @ 11.333 s (02-frame-11.333s.jpg)",
+      "https://www.youtube.com/watch?v=4HGWxpkXhHY @ 11.500 s (03-frame-11.500s.jpg)",
+      "https://www.youtube.com/watch?v=4HGWxpkXhHY @ 11.733 s (04-frame-11.733s.jpg)"
+    ],
+    "poses": [
+      {
+        "pivot": [
+          615,
+          558
+        ],
+        "plates": [
+          334,
+          531
+        ],
+        "grip": [
+          514,
+          492
+        ]
+      },
+      {
+        "pivot": [
+          615,
+          558
+        ],
+        "plates": [
+          338,
+          503
+        ],
+        "grip": [
+          521,
+          483
+        ]
+      },
+      {
+        "pivot": [
+          615,
+          558
+        ],
+        "plates": [
+          346,
+          473
+        ],
+        "grip": [
+          530,
+          473
+        ]
+      },
+      {
+        "pivot": [
+          615,
+          558
+        ],
+        "plates": [
+          357,
+          445
+        ],
+        "grip": [
+          540,
+          463
+        ]
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      2.32978650382,
+      -0.073922609648,
+      -0.118278403659
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.0001705
+  }
+}

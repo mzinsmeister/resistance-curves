@@ -1,0 +1,8 @@
+{{- /* Link source URLs without interpreting the rest of the record as markup. */ -}}
+{{- range findRE `https?://[^\s<>()]+[^\s<>().,;]|[^h]+|h` . -}}
+  {{- if or (hasPrefix . "https://") (hasPrefix . "http://") -}}
+    <a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a>
+  {{- else -}}
+    {{ . }}
+  {{- end -}}
+{{- end -}}

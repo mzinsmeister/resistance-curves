@@ -2,82 +2,3545 @@
   "name": "Iso-Lateral Front Lat Pulldown",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
-  "plate_kg": 20.41,
-  "source": "Official Hammer Strength Iso-Lateral Front Lat Pulldown demonstration video (https://www.youtube.com/watch?v=WcTbf3RI3Q8, 25.0s-26.5s, 4 side-view frames f_004, f_008, f_010, f_012). Single-arm near workarm modeled with 45 lb (20.41 kg) added plate; static level side view with tight rigid-lever agreement (~2.6% radius-ratio spread).",
+  "kind": "3D reconstruction",
+  "plate_kg": 20.41165665,
+  "plate_basis": "per_side",
+  "source": "Hammer Strength IL-PD (https://www.youtube.com/watch?v=WcTbf3RI3Q8). Tangential force at one hand for the mass on its independent arm. The moving disc reads 45 lb. Arm weight and friction are excluded. Frame, arm and grip in https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf on pages 1 and 7.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Hammer Strength Plate-Loaded Iso-Lateral Front Lat Pulldown demonstration video (YouTube ID WcTbf3RI3Q8, static level side view at 25.0s-26.5s; frames f_004.jpg, f_008.jpg, f_010.jpg, f_012.jpg at 6 fps from 24.5s). Modeled assembly is the near-side (left) independent rigid lever arm rotating clockwise in the side view around the upper fixed bearing housing. One 45 lb (20.41 kg) plate is mounted on the rear weight horn (the lower 45 lb plate rests on a fixed storage horn). Grip is the athlete's left hand on the front handle. Camera is level and side-on; small out-of-plane convergence of the iso-lateral arm introduces minor projection uncertainty (~2-3% on lever radius ratio). Compound multi-joint vertical pull; anatomical joint fields omitted.",
+    "evidence": "The two beams on each arm meet at the upper shaft, centred between the two bearing bolts. The near shaft rises 10\u00b0 towards the outside. The long bent handle is rigid on the front beam. Pulling down lifts the disc on the offset rear beam, while the other arm can move independently. The lower plates stay on the rear uprights. One 45 lb disc moves on each side. Its centre sits 199 mm inboard of the cap and travels at a radius of 584 mm. The palm is about 83 mm along the grip, 729 mm from the shaft. Sliding it 25 mm changes the force by about 1%.\nThe first view at 4.838 s shows both loaded arms resting. The empty front view agrees within 0.3\u00b0. In the alternating pull at 25.150\u201326.276 s the near arm starts 7.7\u00b0 above the stop. The model covers 73.05\u00b0 through that loaded finish. The other demonstrator pulls the bare arms 3\u20137\u00b0 farther. The finish depends on the lifter.\nBoth moving hubs, the handle screws, palms and fixed bearing bolts were checked against 19 original frames. The 134 marks give 2.28 px RMS error at 1920 \u00d7 1080. The weakest mark is the other lifter\u2019s hand, off by 10 px in the front view. Median error on 837 disc outline samples is 0.75 px. During the continuous pull the hub face and cap give 616 and 622 mm of corrected rise, against 619 mm for 831 mm of hand travel. The bracket spacing, shaft and grip come from the assembly views. The disc thickness of about 39 mm is an estimate from the loaded rest frame. The sleeve lies along the shaft, so depth affects projection but leaves the leverage unchanged.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 4.838 s (01-frame-4.838s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.150 s (02-frame-25.150s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.317 s (03-frame-25.317s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.400 s (04-frame-25.400s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.484 s (05-frame-25.484s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.567 s (06-frame-25.567s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.651 s (07-frame-25.651s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.734 s (08-frame-25.734s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.817 s (09-frame-25.817s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.901 s (10-frame-25.901s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 25.984 s (11-frame-25.984s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 26.068 s (12-frame-26.068s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 26.151 s (13-frame-26.151s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 26.235 s (14-frame-26.235s.jpg)",
+      "https://www.youtube.com/watch?v=WcTbf3RI3Q8 @ 26.276 s (15-frame-26.276s.jpg)"
+    ],
+    "model_source": {
+      "source": "One Hammer Strength IL-PD arm viewed along its raised shaft, from pages 1 and 7 of the ILPD-B04 assembly https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf and the plate and grip locations in https://www.youtube.com/watch?v=WcTbf3RI3Q8. The bends, brackets and bearing blocks are simplified.",
+      "center_m": [
+        0.015811681747436523,
+        -0.06711168587207794,
+        -0.0826805830001831
+      ],
+      "px_per_m": 594.0248394708649,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "a8155d8de99721b3020adb4a20a9bf2022a1e90c217004872dc7d01370110335",
+          "world_geometry_sha256": "c75d26c990e309a44f2fc6f871d38481af639ea2da8986447d0e007bed00b937"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "ecb200217b7c27f8c9cc3a764cc54cdb4b5e677fe15bf40d7d84412dadc27b13",
+          "world_geometry_sha256": "094609184565edb6b49af73bfb349f307207a011d5ef555ed584a7f8f9224e62"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "9351c79dc4b1b029b9687569bc345dde4d02f2c12586f43fa1b26408d52b7614",
+          "world_geometry_sha256": "ed141b38fa8264686483148796081686286aa6312d751c10c840bc14bf15f6dc"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "118170867c2f73f7cbfc29c647af2100a5e8963791565f7b25e5d6a9d8ed1d96",
+          "world_geometry_sha256": "6664fc09393751ee243d8cb4a548ed10a2e9656a5213e42e19b55a4f11c8f88c"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "75cfc2392ad62d771472005b16bc97953be21a907cfdd8d59cb45dc865f2e119",
+          "world_geometry_sha256": "7a1797c911b7eecdd197ea1e52142714f3e335ce163dc6a0f4665bc46c9a5c7c"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "2404bf75c0981d0c0aea64350bbf3e844c8cfb237154af65d42d58212a31ffec",
+          "world_geometry_sha256": "c3a2f0c37b2d1ff4881112d6ab54238e7aaa6ca389b1a8e83c98524ff844ddd5"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "20fa5df9f4e47f6f8a2b7e397f88c147dc3a950d95ad48816699aa3e9f84a512",
+          "world_geometry_sha256": "586fe1eff14180e3df8ce2450b56117db90930e1fab45a8fb5ea8a18567d3315"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "23e8ecd8eb918b2a6af0b311c0536f2016bf572f1d81132710814dd91faff7f0",
+          "world_geometry_sha256": "b53cbfac837f3dd99bcfdb5b0cc8b17769edfd0a0d604987d2b75be3b38edc90"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "b48cdfd4ee12b4d673ab7c1d36d2f09cac06991244afbf773b777ffd5aff3c16",
+          "world_geometry_sha256": "2cf80850aea20d2a2fcd015a9b888446ea4adcd1cfce13cd977d92f6f480267a"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "286ed4879661f643be072ddeec8ecbe11d6d7dfb10b841c061c68d9198f4160c",
+          "world_geometry_sha256": "bef34eb7629a7d86244efe525a9ae2ca9e1ee47bb8a9a6df81222c5baab3bea7"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "7bca499bbc59d145b1850ccf4b41bc284929bdca7c95dadb7243331ae556ea01",
+          "world_geometry_sha256": "b67c15edf8ecae5783fbed95f25de3a1bc14b5341e53b94de0fd79fcaabdb652"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "3b9206d5083d7c5db9456d642e81f5d6bf17fa428c353c601fecbbb7aec9f2f5",
+          "world_geometry_sha256": "71093207c9cdec85d3b08fa38200e1718c318f38f84b2aa6f19b80519cce6f5f"
+        },
+        {
+          "file": "measured-013.glb",
+          "units": "m",
+          "sha256": "2ffb86895cdaf8cf655290ee41ec6e0b5db2eeb13d49d4e139ffdf22ce43b0d0",
+          "world_geometry_sha256": "f222837fa1f4148e5e58ea9edff1bdff3b4ec96c98c35dbe8d04823acc33ba20"
+        },
+        {
+          "file": "measured-014.glb",
+          "units": "m",
+          "sha256": "da07c84e5f16daa58bc65bc18b2d96fa0218c851c400d396fbf89e1ade18c73d",
+          "world_geometry_sha256": "6639c264d65c80ceccf2f111e089eee826f074afed8328b1e773a8485b5b3def"
+        },
+        {
+          "file": "measured-015.glb",
+          "units": "m",
+          "sha256": "e366ebe8585a0eb72921ec743f2071f2ccda6995fdadfbfb0bea024fca974fef",
+          "world_geometry_sha256": "17948bae82cf07ca7f62806c0a1138e49ed4ba25fb1a337a3f3ac8238ba9d2e8"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6206996,
+            0.3822215,
+            -0.1972786
+          ],
+          "plates": [
+            0.4149366,
+            -0.4112386,
+            -0.1246883
+          ],
+          "unoccupied": true
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6665418,
+            0.295099,
+            -0.1972786
+          ],
+          "plates": [
+            0.4665653,
+            -0.3515772,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6762599,
+            0.2720917,
+            -0.1972786
+          ],
+          "plates": [
+            0.4783356,
+            -0.3353874,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6884371,
+            0.2396157,
+            -0.1972786
+          ],
+          "plates": [
+            0.4937476,
+            -0.3122546,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.7051405,
+            0.1847652,
+            -0.1972786
+          ],
+          "plates": [
+            0.5167625,
+            -0.2724814,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.7190136,
+            0.1199198,
+            -0.1972786
+          ],
+          "plates": [
+            0.5393865,
+            -0.2243923,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.7273441,
+            0.0482898,
+            -0.1972786
+          ],
+          "plates": [
+            0.5589185,
+            -0.1699993,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.7278927,
+            -0.0391597,
+            -0.1972786
+          ],
+          "plates": [
+            0.5752543,
+            -0.1018435,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.716124,
+            -0.1361168,
+            -0.1972786
+          ],
+          "plates": [
+            0.5837057,
+            -0.0240263,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6963634,
+            -0.2154978,
+            -0.1972786
+          ],
+          "plates": [
+            0.5827222,
+            0.0415264,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.672107,
+            -0.282194,
+            -0.1972786
+          ],
+          "plates": [
+            0.5759222,
+            0.097996,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.6409403,
+            -0.3472131,
+            -0.1972786
+          ],
+          "plates": [
+            0.5634235,
+            0.1544138,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.5992269,
+            -0.4150765,
+            -0.1972786
+          ],
+          "plates": [
+            0.5432103,
+            0.2149701,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.5571175,
+            -0.4700866,
+            -0.1972786
+          ],
+          "plates": [
+            0.5203501,
+            0.2655663,
+            -0.1246883
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.5465793,
+            -0.4822991,
+            -0.1972786
+          ],
+          "plates": [
+            0.5143464,
+            0.2770153,
+            -0.1246883
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.4149366,
+            -0.4112386,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6206996,
+            0.3822215,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.4665653,
+            -0.3515772,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6665418,
+            0.295099,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.4783356,
+            -0.3353874,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6762599,
+            0.2720917,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.4937476,
+            -0.3122546,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6884371,
+            0.2396157,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5167625,
+            -0.2724814,
+            -0.1246883
+          ],
+          "grip": [
+            -0.7051405,
+            0.1847652,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5393865,
+            -0.2243923,
+            -0.1246883
+          ],
+          "grip": [
+            -0.7190136,
+            0.1199198,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5589185,
+            -0.1699993,
+            -0.1246883
+          ],
+          "grip": [
+            -0.7273441,
+            0.0482898,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5752543,
+            -0.1018435,
+            -0.1246883
+          ],
+          "grip": [
+            -0.7278927,
+            -0.0391597,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5837057,
+            -0.0240263,
+            -0.1246883
+          ],
+          "grip": [
+            -0.716124,
+            -0.1361168,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5827222,
+            0.0415264,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6963634,
+            -0.2154978,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5759222,
+            0.097996,
+            -0.1246883
+          ],
+          "grip": [
+            -0.672107,
+            -0.282194,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5634235,
+            0.1544138,
+            -0.1246883
+          ],
+          "grip": [
+            -0.6409403,
+            -0.3472131,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5432103,
+            0.2149701,
+            -0.1246883
+          ],
+          "grip": [
+            -0.5992269,
+            -0.4150765,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5203501,
+            0.2655663,
+            -0.1246883
+          ],
+          "grip": [
+            -0.5571175,
+            -0.4700866,
+            -0.1972786
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.5143464,
+            0.2770153,
+            -0.1246883
+          ],
+          "grip": [
+            -0.5465793,
+            -0.4822991,
+            -0.1972786
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Local coordinates in metres, Y up. Rotate the moving points clockwise about Z then apply the projection and divide by depth. The matrix includes the inclination and any opposite arm reflection. Zero-based 1920 \u00d7 1080 video frames at 24000/1001 fps. Rim entries are signed distances from the image origin along the given normal index times 360/96 degrees clockwise. Assembly coordinates are PDF points from the upper left. The two isometric views use 6 and 9 points per inch based on the 1.875 inch loading sleeve and the 1 inch shaft.",
+        "projection": [
+          [
+            [
+              496.433926141,
+              -101.589411479,
+              139.238929941,
+              1042.60044627
+            ],
+            [
+              15.146796778,
+              -465.161888558,
+              -96.4871938,
+              167.425419037
+            ],
+            [
+              0.199444614,
+              -0.045711186,
+              -0.194622609,
+              0.933341383
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ],
+          [
+            [
+              609.417875758,
+              3.576544018,
+              -177.667773074,
+              1015.231556993
+            ],
+            [
+              -4.984574099,
+              -598.866363319,
+              -141.54668317,
+              222.063495737
+            ],
+            [
+              0.003501328,
+              0.011538403,
+              -0.195894155,
+              0.929280252
+            ]
+          ]
+        ],
+        "reference_m": {
+          "up": [
+            -0.0076985,
+            0.0486066,
+            0.1331977
+          ],
+          "dn": [
+            0.0076985,
+            -0.0486066,
+            0.1331977
+          ],
+          "extra": [
+            0.0275558,
+            -0.1739803,
+            0.1331977
+          ],
+          "store": [
+            0.3405349,
+            -0.92628,
+            -0.0553381
+          ],
+          "iup": [
+            -0.0076985,
+            0.0486066,
+            -0.2957648
+          ],
+          "idn": [
+            0.0076985,
+            -0.0486066,
+            -0.2957648
+          ],
+          "storeTip": [
+            0.3405349,
+            -0.92628,
+            0.0642459
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "cap": [
+            -0.5842,
+            0.0,
+            -0.0
+          ],
+          "mount": [
+            -0.5588,
+            -0.0,
+            0.02921
+          ],
+          "end": [
+            0.635,
+            -0.0,
+            -0.1905
+          ],
+          "shaft": [
+            0.0,
+            -0.0,
+            0.084328
+          ],
+          "gripEnd": [
+            -0.7288498,
+            -0.1862609,
+            -0.275063
+          ],
+          "gripBase": [
+            -0.6966578,
+            -0.1508758,
+            -0.1427828
+          ],
+          "grip": [
+            -0.70992,
+            -0.1654535,
+            -0.1972786
+          ],
+          "hole": [
+            0.5842,
+            -0.0,
+            0.06985
+          ],
+          "tip": [
+            0.5842,
+            -0.0,
+            0.0744326
+          ],
+          "inner": [
+            0.5842,
+            -0.0,
+            -0.1443284
+          ],
+          "face": [
+            0.5842,
+            -0.0,
+            -0.1050483
+          ],
+          "plates": [
+            0.5842,
+            -0.0,
+            -0.1246883
+          ],
+          "back": [
+            0.5842,
+            -0.0,
+            -0.2110096
+          ],
+          "backPin": [
+            -0.5588,
+            -0.0,
+            -0.04064
+          ],
+          "gripOuter": [
+            -0.6916468,
+            -0.1453679,
+            -0.1221923
+          ],
+          "plateRoot": [
+            0.5842,
+            -0.0,
+            -0.1905
+          ]
+        },
+        "rotating": [
+          "pivot",
+          "cap",
+          "mount",
+          "end",
+          "shaft",
+          "gripEnd",
+          "gripBase",
+          "grip",
+          "hole",
+          "tip",
+          "inner",
+          "face",
+          "plates",
+          "back",
+          "backPin",
+          "gripOuter",
+          "plateRoot"
+        ],
+        "clockwise_deg": [
+          44.743543,
+          36.999611,
+          35.036416,
+          32.309974,
+          27.802036,
+          22.58799,
+          16.917539,
+          10.039662,
+          2.357056,
+          -4.07616,
+          -9.656677,
+          -15.326356,
+          -21.590694,
+          -27.037985,
+          -28.305898
+        ],
+        "marks_px": [
+          {
+            "up": [
+              1161.0,
+              144.5
+            ],
+            "dn": [
+              1173.0,
+              193.5
+            ],
+            "extra": [
+              1187.0,
+              258.4
+            ],
+            "iup": [
+              1006.3,
+              172.5
+            ],
+            "idn": [
+              1017.3,
+              219.6
+            ],
+            "face": [
+              1207.7,
+              355.4
+            ],
+            "tip": [
+              1274.0,
+              351.0
+            ],
+            "store": [
+              1231.0,
+              578.0
+            ],
+            "storeTip": [
+              1275.0,
+              579.0
+            ]
+          },
+          {
+            "mount": [
+              797.3,
+              20.0
+            ],
+            "grip": [
+              664.0,
+              78.0
+            ],
+            "face": [
+              1387.3,
+              469.5
+            ],
+            "tip": [
+              1410.0,
+              461.0
+            ],
+            "up": [
+              1092.9,
+              190.5
+            ],
+            "dn": [
+              1105.0,
+              255.8
+            ],
+            "extra": [
+              1118.5,
+              340.8
+            ],
+            "store": [
+              1321.0,
+              841.0
+            ]
+          },
+          {
+            "mount": [
+              790.4,
+              30.5
+            ],
+            "grip": [
+              658.0,
+              92.0
+            ],
+            "face": [
+              1395.0,
+              459.0
+            ],
+            "tip": [
+              1417.5,
+              449.6
+            ]
+          },
+          {
+            "mount": [
+              781.1,
+              45.0
+            ],
+            "grip": [
+              652.0,
+              112.0
+            ],
+            "face": [
+              1404.7,
+              444.0
+            ],
+            "tip": [
+              1427.0,
+              434.2
+            ]
+          },
+          {
+            "mount": [
+              767.5,
+              69.8
+            ],
+            "grip": [
+              642.0,
+              148.0
+            ],
+            "face": [
+              1418.4,
+              419.2
+            ],
+            "tip": [
+              1441.0,
+              407.5
+            ]
+          },
+          {
+            "mount": [
+              753.5,
+              99.4
+            ],
+            "grip": [
+              634.0,
+              186.0
+            ],
+            "face": [
+              1432.8,
+              388.5
+            ],
+            "tip": [
+              1455.0,
+              375.6
+            ]
+          },
+          {
+            "mount": [
+              742.0,
+              134.0
+            ],
+            "grip": [
+              629.0,
+              233.0
+            ],
+            "face": [
+              1444.0,
+              355.4
+            ],
+            "tip": [
+              1466.5,
+              339.3
+            ]
+          },
+          {
+            "mount": [
+              732.4,
+              175.8
+            ],
+            "grip": [
+              629.0,
+              285.0
+            ],
+            "face": [
+              1454.0,
+              311.0
+            ],
+            "tip": [
+              1476.0,
+              294.1
+            ]
+          },
+          {
+            "mount": [
+              726.9,
+              224.9
+            ],
+            "grip": [
+              636.0,
+              348.0
+            ],
+            "face": [
+              1459.3,
+              262.8
+            ],
+            "tip": [
+              1480.0,
+              243.2
+            ]
+          },
+          {
+            "mount": [
+              728.6,
+              265.0
+            ],
+            "grip": [
+              652.0,
+              398.0
+            ],
+            "face": [
+              1456.6,
+              220.3
+            ],
+            "tip": [
+              1479.0,
+              200.5
+            ]
+          },
+          {
+            "mount": [
+              733.0,
+              300.6
+            ],
+            "grip": [
+              667.0,
+              439.0
+            ],
+            "face": [
+              1451.0,
+              186.0
+            ],
+            "tip": [
+              1474.0,
+              163.4
+            ]
+          },
+          {
+            "mount": [
+              741.0,
+              335.1
+            ],
+            "grip": [
+              688.0,
+              479.0
+            ],
+            "face": [
+              1442.0,
+              149.3
+            ],
+            "tip": [
+              1465.0,
+              126.0
+            ]
+          },
+          {
+            "mount": [
+              753.3,
+              374.7
+            ],
+            "grip": [
+              714.0,
+              522.0
+            ],
+            "face": [
+              1428.3,
+              113.1
+            ],
+            "tip": [
+              1452.0,
+              87.5
+            ]
+          },
+          {
+            "mount": [
+              767.4,
+              405.8
+            ],
+            "grip": [
+              739.0,
+              557.0
+            ],
+            "face": [
+              1414.3,
+              80.0
+            ],
+            "tip": [
+              1436.0,
+              53.1
+            ]
+          },
+          {
+            "mount": [
+              771.0,
+              413.5
+            ],
+            "grip": [
+              746.0,
+              564.0
+            ],
+            "face": [
+              1411.0,
+              73.4
+            ],
+            "tip": [
+              1431.0,
+              46.0
+            ]
+          }
+        ],
+        "frame": [
+          116,
+          603,
+          607,
+          609,
+          611,
+          613,
+          615,
+          617,
+          619,
+          621,
+          623,
+          625,
+          627,
+          629,
+          630
+        ],
+        "controls": [
+          {
+            "frame": 739,
+            "clockwise_deg": 44.977724,
+            "projection": [
+              [
+                148.95831431,
+                -96.87422696,
+                444.820844038,
+                1141.004264606
+              ],
+              [
+                34.558326889,
+                -453.19328607,
+                -79.745729569,
+                228.013512892
+              ],
+              [
+                0.160748554,
+                -0.018708589,
+                -0.001377828,
+                1.000686372
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                994.8,
+                58.4
+              ],
+              "mount": [
+                1135.4,
+                35.8
+              ],
+              "tip": [
+                1186.6,
+                393.3
+              ],
+              "up": [
+                1197.7,
+                195.2
+              ],
+              "dn": [
+                1203.6,
+                240.2
+              ]
+            }
+          },
+          {
+            "frame": 739,
+            "clockwise_deg": 44.938545,
+            "projection": [
+              [
+                148.95831431,
+                61.105692613,
+                -451.127801704,
+                810.929624249
+              ],
+              [
+                34.558326889,
+                -453.137032567,
+                -80.06475904,
+                227.895979885
+              ],
+              [
+                0.160748554,
+                -0.018051568,
+                -0.005103979,
+                0.999313628
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                969.2,
+                58.1
+              ],
+              "mount": [
+                821.8,
+                36.3
+              ],
+              "tip": [
+                756.8,
+                391.7
+              ],
+              "up": [
+                756.5,
+                196.0
+              ],
+              "dn": [
+                747.8,
+                240.2
+              ]
+            }
+          },
+          {
+            "frame": 345,
+            "clockwise_deg": 31.629202,
+            "projection": [
+              [
+                178.849577876,
+                -77.698332468,
+                359.160399535,
+                1170.708678062
+              ],
+              [
+                55.679407155,
+                -376.370952423,
+                -69.065927661,
+                285.515473234
+              ],
+              [
+                0.165736983,
+                -0.013273201,
+                -0.011176744,
+                0.99684279
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                1060.0,
+                205.0
+              ],
+              "grip": [
+                1086.0,
+                198.0
+              ],
+              "mount": [
+                1173.0,
+                161.0
+              ],
+              "tip": [
+                1210.4,
+                391.7
+              ],
+              "dn": [
+                1227.5,
+                294.5
+              ],
+              "up": [
+                1222.1,
+                259.8
+              ]
+            }
+          },
+          {
+            "frame": 345,
+            "clockwise_deg": 31.547538,
+            "projection": [
+              [
+                178.849577876,
+                49.827541658,
+                -364.074771928,
+                904.263061733
+              ],
+              [
+                55.679407155,
+                -377.294945148,
+                -63.82570452,
+                287.446013312
+              ],
+              [
+                0.165736983,
+                -0.0162954,
+                0.005963002,
+                1.00315721
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                1010.0,
+                205.0
+              ],
+              "grip": [
+                978.5,
+                199.0
+              ],
+              "mount": [
+                894.3,
+                162.0
+              ],
+              "tip": [
+                871.0,
+                390.0
+              ],
+              "dn": [
+                849.8,
+                295.4
+              ],
+              "up": [
+                855.4,
+                259.8
+              ]
+            }
+          },
+          {
+            "frame": 365,
+            "clockwise_deg": -31.270476,
+            "projection": [
+              [
+                192.179729161,
+                -77.642065673,
+                357.019508938,
+                1145.96723209
+              ],
+              [
+                61.260510709,
+                -377.108047187,
+                -69.856376738,
+                286.493538741
+              ],
+              [
+                0.175246021,
+                -0.013501223,
+                -0.013694608,
+                0.995957525
+              ]
+            ],
+            "marks_px": {
+              "grip": [
+                1111.0,
+                514.0
+              ],
+              "mount": [
+                1187.0,
+                398.0
+              ],
+              "tip": [
+                1153.2,
+                184.6
+              ],
+              "dn": [
+                1204.0,
+                295.0
+              ],
+              "up": [
+                1197.5,
+                260.3
+              ]
+            }
+          },
+          {
+            "frame": 365,
+            "clockwise_deg": -35.00909,
+            "projection": [
+              [
+                192.179729161,
+                49.148187442,
+                -362.043748455,
+                881.05858224
+              ],
+              [
+                61.260510709,
+                -378.257937165,
+                -63.335026613,
+                288.896056237
+              ],
+              [
+                0.175246021,
+                -0.017370831,
+                0.008251032,
+                1.004042475
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                922.0,
+                532.0
+              ],
+              "grip": [
+                894.0,
+                522.0
+              ],
+              "mount": [
+                827.0,
+                409.0
+              ],
+              "tip": [
+                891.0,
+                173.0
+              ],
+              "dn": [
+                823.0,
+                296.0
+              ],
+              "up": [
+                832.0,
+                261.3
+              ]
+            }
+          },
+          {
+            "frame": 116,
+            "clockwise_deg": 44.733067,
+            "projection": [
+              [
+                496.433926141,
+                -47.840301542,
+                -165.587420066,
+                930.299983148
+              ],
+              [
+                15.146796778,
+                -470.109758001,
+                -68.42643178,
+                177.76322799
+              ],
+              [
+                0.199444614,
+                -0.109519317,
+                0.167251283,
+                1.066658617
+              ]
+            ],
+            "marks_px": {
+              "iup": [
+                964.4,
+                174.1
+              ],
+              "idn": [
+                962.5,
+                219.1
+              ],
+              "back": [
+                1023.0,
+                335.5
+              ]
+            }
+          },
+          {
+            "frame": 603,
+            "clockwise_deg": -22.48691,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "grip": [
+                735.0,
+                492.0
+              ],
+              "back": [
+                1396,
+                120
+              ]
+            },
+            "rim": {
+              "0": 1513.841,
+              "1": 1517.445,
+              "2": 1515.588,
+              "3": 1507.782,
+              "4": 1493.566,
+              "51": -1256.889,
+              "52": -1244.137,
+              "53": -1225.01,
+              "54": -1200.088,
+              "55": -1169.473,
+              "56": -1133.293,
+              "57": -1092.201,
+              "82": 881.446,
+              "83": 959.48,
+              "84": 1030.914,
+              "85": 1098.441,
+              "86": 1161.274,
+              "87": 1220.64,
+              "88": 1274.291,
+              "89": 1323.495,
+              "90": 1367.044,
+              "91": 1405.752,
+              "92": 1438.957,
+              "93": 1466.02,
+              "94": 1487.827,
+              "95": 1503.789
+            }
+          },
+          {
+            "frame": 607,
+            "clockwise_deg": -21.713179,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1397,
+                125
+              ]
+            },
+            "rim": {
+              "0": 1515.38,
+              "1": 1519.758,
+              "2": 1517.667,
+              "3": 1509.617,
+              "4": 1496.647,
+              "5": 1477.317,
+              "50": -1266.389,
+              "51": -1259.822,
+              "52": -1247.319,
+              "53": -1227.931,
+              "54": -1203.734,
+              "55": -1173.332,
+              "56": -1137.351,
+              "82": 879.458,
+              "83": 957.253,
+              "84": 1029.457,
+              "85": 1096.762,
+              "86": 1160.379,
+              "87": 1219.036,
+              "88": 1273.481,
+              "89": 1322.982,
+              "90": 1367.33,
+              "91": 1405.837,
+              "92": 1439.34,
+              "93": 1467.199,
+              "94": 1489.298,
+              "95": 1505.047
+            }
+          },
+          {
+            "frame": 609,
+            "clockwise_deg": -15.37506,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1409,
+                161
+              ],
+              "backPin": [
+                762,
+                322
+              ]
+            },
+            "rim": {
+              "0": 1525.709,
+              "1": 1532.383,
+              "2": 1532.529,
+              "3": 1527.148,
+              "4": 1515.267,
+              "50": -1283.053,
+              "51": -1278.172,
+              "52": -1267.283,
+              "53": -1250.928,
+              "54": -1228.175,
+              "55": -1199.618,
+              "56": -1165.375,
+              "57": -1126.09,
+              "79": 610.868,
+              "80": 696.357,
+              "81": 779.87,
+              "82": 860.131,
+              "83": 937.476,
+              "84": 1010.813,
+              "85": 1080.826,
+              "86": 1146.715,
+              "87": 1208.198,
+              "88": 1265.014,
+              "89": 1316.419,
+              "90": 1363.195,
+              "91": 1404.643,
+              "92": 1440.088,
+              "93": 1470.381,
+              "94": 1494.895,
+              "95": 1513.529
+            }
+          },
+          {
+            "frame": 611,
+            "clockwise_deg": -9.202149,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1414,
+                198
+              ],
+              "backPin": [
+                758,
+                290
+              ]
+            },
+            "rim": {
+              "0": 1531.809,
+              "1": 1540.788,
+              "2": 1543.696,
+              "3": 1540.027,
+              "4": 1530.799,
+              "51": -1291.371,
+              "52": -1283.15,
+              "53": -1268.401,
+              "54": -1248.182,
+              "55": -1221.577,
+              "56": -1189.196,
+              "57": -1151.675,
+              "74": 123.544,
+              "75": 217.023,
+              "79": 580.868,
+              "80": 667.845,
+              "81": 752.964,
+              "82": 834.861,
+              "83": 913.941,
+              "84": 989.706,
+              "85": 1061.734,
+              "86": 1128.716,
+              "87": 1192.862,
+              "88": 1251.899,
+              "89": 1306.076,
+              "90": 1354.663,
+              "91": 1398.452,
+              "92": 1436.758,
+              "93": 1468.92,
+              "94": 1496.303,
+              "95": 1517.294
+            }
+          },
+          {
+            "frame": 613,
+            "clockwise_deg": -3.437931,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1418,
+                230
+              ],
+              "backPin": [
+                749,
+                257
+              ]
+            },
+            "rim": {
+              "0": 1533.948,
+              "1": 1545.114,
+              "2": 1550.187,
+              "3": 1548.649,
+              "4": 1541.51,
+              "5": 1528.306,
+              "6": 1509.097,
+              "54": -1264.235,
+              "55": -1240.07,
+              "56": -1209.558,
+              "80": 638.567,
+              "81": 725.002,
+              "82": 808.328,
+              "83": 889.273,
+              "84": 966.686,
+              "85": 1040.455,
+              "86": 1110.265,
+              "87": 1175.316,
+              "88": 1236.327,
+              "89": 1292.54,
+              "90": 1343.714,
+              "91": 1389.632,
+              "92": 1429.601,
+              "93": 1464.95,
+              "94": 1493.534,
+              "95": 1517.232
+            }
+          },
+          {
+            "frame": 615,
+            "clockwise_deg": 2.642374,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "backPin": [
+                748,
+                225
+              ]
+            },
+            "rim": {
+              "52": -1303.7,
+              "53": -1289.743,
+              "54": -1273.222,
+              "55": -1254.701,
+              "56": -1226.773,
+              "75": 148.045,
+              "77": 335.442,
+              "78": 427.205,
+              "79": 517.644,
+              "80": 606.864,
+              "81": 694.481,
+              "82": 779.619,
+              "83": 861.413,
+              "84": 940.275,
+              "85": 1015.716,
+              "86": 1087.3,
+              "87": 1154.72,
+              "88": 1217.689,
+              "89": 1275.436,
+              "90": 1328.714,
+              "91": 1376.796,
+              "92": 1419.48,
+              "93": 1456.084
+            }
+          },
+          {
+            "frame": 619,
+            "clockwise_deg": 15.733831,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "backPin": [
+                755,
+                152
+              ]
+            }
+          },
+          {
+            "frame": 621,
+            "clockwise_deg": 21.568276,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1388,
+                375
+              ],
+              "backPin": [
+                768,
+                122
+              ]
+            },
+            "rim": {
+              "49": -1276.883
+            }
+          },
+          {
+            "frame": 623,
+            "clockwise_deg": 27.283872,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1371,
+                402
+              ],
+              "backPin": [
+                782,
+                92
+              ]
+            },
+            "rim": {
+              "0": 1488.315,
+              "89": 1174.953,
+              "90": 1235.301,
+              "91": 1290.836,
+              "92": 1341.32
+            }
+          },
+          {
+            "frame": 625,
+            "clockwise_deg": 31.178584,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1361,
+                423
+              ],
+              "backPin": [
+                792,
+                73
+              ]
+            },
+            "rim": {
+              "1": 1500.72,
+              "2": 1518.574,
+              "78": 261.565,
+              "79": 352.579,
+              "80": 443.579,
+              "81": 533.172,
+              "82": 621.471,
+              "83": 706.595,
+              "84": 789.675,
+              "85": 870.352,
+              "86": 947.318,
+              "87": 1021.083,
+              "88": 1090.954,
+              "89": 1156.631,
+              "90": 1217.333,
+              "91": 1274.298
+            }
+          },
+          {
+            "frame": 627,
+            "clockwise_deg": 33.368784,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1357,
+                435
+              ],
+              "backPin": [
+                797,
+                63
+              ]
+            },
+            "rim": {
+              "31": -91.271,
+              "32": -182.307,
+              "33": -271.05,
+              "34": -358.621,
+              "35": -443.149,
+              "75": -28.417,
+              "76": 63.938,
+              "77": 157.034,
+              "78": 248.972,
+              "79": 340.849,
+              "80": 430.768,
+              "81": 520.335,
+              "82": 608.162,
+              "83": 693.869,
+              "84": 777.586,
+              "85": 857.954,
+              "86": 935.625,
+              "87": 1009.64,
+              "88": 1079.359,
+              "89": 1145.432,
+              "90": 1207.078,
+              "91": 1264.031,
+              "92": 1315.551,
+              "93": 1362.414
+            }
+          },
+          {
+            "frame": 629,
+            "clockwise_deg": 35.25581,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1349,
+                444
+              ],
+              "backPin": [
+                804,
+                53
+              ]
+            },
+            "rim": {
+              "2": 1507.47,
+              "27": 283.821,
+              "28": 192.249,
+              "29": 100.879,
+              "30": 7.1,
+              "31": -85.199,
+              "32": -176.133,
+              "33": -265.82,
+              "34": -353.381,
+              "35": -438.445,
+              "36": -523.15,
+              "37": -601.642,
+              "38": -677.08,
+              "76": 53.597,
+              "77": 145.961,
+              "78": 238.21,
+              "79": 329.946,
+              "80": 420.77,
+              "81": 509.289,
+              "82": 597.115,
+              "83": 682.869,
+              "84": 766.68,
+              "85": 847.188,
+              "86": 925.046,
+              "87": 998.719,
+              "88": 1069.214,
+              "89": 1135.107,
+              "90": 1197.113,
+              "91": 1254.967,
+              "92": 1306.925,
+              "93": 1354.263
+            }
+          },
+          {
+            "frame": 630,
+            "clockwise_deg": 36.04007,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "grip": [
+                676.0,
+                89.0
+              ],
+              "back": [
+                1346,
+                449
+              ],
+              "backPin": [
+                807,
+                50
+              ]
+            },
+            "rim": {
+              "2": 1505.172,
+              "26": 377.568,
+              "27": 286.318,
+              "28": 194.866,
+              "29": 100.601,
+              "30": 7.408,
+              "31": -80.324,
+              "32": -171.209,
+              "33": -260.865,
+              "34": -348.415,
+              "35": -433.488,
+              "36": -515.72,
+              "37": -594.759,
+              "38": -677.262,
+              "76": 49.339,
+              "78": 234.264,
+              "79": 325.434,
+              "80": 415.712,
+              "81": 504.705,
+              "82": 593.024,
+              "83": 678.791,
+              "84": 762.134,
+              "85": 842.694,
+              "86": 920.622,
+              "87": 994.355,
+              "88": 1062.458,
+              "89": 1131.478,
+              "90": 1193.628,
+              "91": 1251.143,
+              "92": 1303.278,
+              "93": 1350.808
+            }
+          },
+          {
+            "frame": 653,
+            "clockwise_deg": 36.822676,
+            "projection": [
+              [
+                609.417875758,
+                3.576544018,
+                -177.667773074,
+                1015.231556993
+              ],
+              [
+                -4.984574099,
+                -598.866363319,
+                -141.54668317,
+                222.063495737
+              ],
+              [
+                0.003501328,
+                0.011538403,
+                -0.195894155,
+                0.929280252
+              ]
+            ],
+            "marks_px": {
+              "mount": [
+                797.4,
+                20.7
+              ],
+              "grip": [
+                663.0,
+                81.0
+              ],
+              "face": [
+                1388.0,
+                469.0
+              ],
+              "tip": [
+                1411.0,
+                460.0
+              ]
+            },
+            "rim": {
+              "0": 1528.012,
+              "1": 1555.813,
+              "5": 1605.453,
+              "6": 1601.7,
+              "7": 1592.169,
+              "8": 1576.399,
+              "25": 515.755,
+              "42": -963.96,
+              "43": -1023.222,
+              "47": -1219.702,
+              "48": -1253.412,
+              "74": -146.608,
+              "75": -51.903,
+              "76": 43.617,
+              "77": 140.042,
+              "78": 235.964,
+              "79": 331.473,
+              "80": 425.659,
+              "81": 519.618,
+              "82": 611.451,
+              "83": 701.264,
+              "84": 788.673,
+              "85": 873.303,
+              "86": 954.793,
+              "87": 1032.793,
+              "88": 1106.968,
+              "89": 1177.0,
+              "90": 1242.09,
+              "91": 1303.454,
+              "92": 1358.831,
+              "93": 1409.482,
+              "94": 1454.688,
+              "95": 1494.255
+            }
+          },
+          {
+            "frame": 653,
+            "clockwise_deg": -24.394108,
+            "projection": [
+              [
+                609.417875758,
+                -57.405105189,
+                168.176345407,
+                1142.643293781
+              ],
+              [
+                -4.984574099,
+                -611.162119313,
+                -71.813985744,
+                247.753578683
+              ],
+              [
+                0.003501328,
+                -0.056157195,
+                0.188026659,
+                1.070719748
+              ]
+            ],
+            "marks_px": {
+              "back": [
+                1390,
+                111
+              ]
+            },
+            "rim": {
+              "0": 1509.291,
+              "1": 1512.726,
+              "2": 1509.722,
+              "3": 1501.794,
+              "4": 1486.982,
+              "49": -1260.139,
+              "50": -1258.115,
+              "51": -1250.161,
+              "52": -1236.804,
+              "53": -1217.102,
+              "54": -1191.634,
+              "55": -1160.507,
+              "56": -1124.349,
+              "84": 1035.49,
+              "85": 1102.326,
+              "86": 1164.451,
+              "87": 1222.598,
+              "88": 1276.02,
+              "89": 1324.489,
+              "90": 1367.3,
+              "91": 1405.271,
+              "92": 1437.743,
+              "93": 1464.079,
+              "94": 1485.169,
+              "95": 1500.427
+            }
+          }
+        ],
+        "assemblies": [
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf#page=1",
+            "clockwise_deg": 45.0,
+            "projection": [
+              [
+                167.033097918,
+                -29.004993064,
+                164.495489839,
+                399.968265776
+              ],
+              [
+                -96.436604047,
+                -206.689071232,
+                61.479434233,
+                251.301273427
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "mount": [
+                327.36,
+                209.52
+              ],
+              "gripEnd": [
+                235.76,
+                217.1
+              ],
+              "gripBase": [
+                265.46,
+                220.16
+              ],
+              "hole": [
+                492.44,
+                301.14
+              ],
+              "up": [
+                418.24,
+                250.46
+              ],
+              "dn": [
+                423.62,
+                269.06
+              ],
+              "extra": [
+                430.34,
+                293.53
+              ]
+            }
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf#page=1",
+            "clockwise_deg": 45.0,
+            "projection": [
+              [
+                167.033097918,
+                29.004993064,
+                -164.495489839,
+                278.925726972
+              ],
+              [
+                -96.436604047,
+                -173.196990125,
+                -128.463596445,
+                181.417331065
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "gripEnd": [
+                227.37,
+                212.98
+              ],
+              "gripBase": [
+                213.61,
+                191.01
+              ]
+            }
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf#page=7",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                250.549646877,
+                0.0,
+                250.549646877,
+                363.271103706
+              ],
+              [
+                -144.65490607,
+                -289.30981214,
+                144.65490607,
+                329.142603874
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "mount": [
+                230.45,
+                414.27
+              ],
+              "gripEnd": [
+                111.76,
+                448.94
+              ],
+              "gripBase": [
+                152.95,
+                453.15
+              ],
+              "hole": [
+                526.93,
+                254.8
+              ],
+              "shaft": [
+                384.26,
+                341.42
+              ],
+              "cap": [
+                216.9,
+                413.65
+              ],
+              "end": [
+                473.75,
+                209.7
+              ]
+            }
+          }
+        ],
+        "yaw_deg": 0.0,
+        "contact": "grip",
+        "disc_radius_m": 0.2149015,
+        "disc_thickness_m": 0.0392801,
+        "rim": [
+          {
+            "34": -362.061,
+            "35": -441.552,
+            "36": -516.909,
+            "37": -590.284,
+            "38": -660.339,
+            "48": -1139.93,
+            "49": -1160.11,
+            "50": -1174.672
+          },
+          {
+            "0": 1526.843,
+            "1": 1554.706,
+            "2": 1576.496,
+            "6": 1601.437,
+            "7": 1591.979,
+            "12": 1452.849,
+            "13": 1407.488,
+            "25": 516.223,
+            "43": -1023.291,
+            "46": -1179.413,
+            "47": -1218.473,
+            "48": -1252.241,
+            "71": -423.199,
+            "72": -333.386,
+            "73": -241.559,
+            "74": -148.11,
+            "75": -53.438,
+            "76": 42.053,
+            "77": 137.954,
+            "78": 233.856,
+            "79": 329.849,
+            "80": 424.025,
+            "81": 517.979,
+            "82": 609.811,
+            "83": 699.129,
+            "84": 787.047,
+            "85": 871.692,
+            "86": 953.2,
+            "87": 1031.224,
+            "88": 1105.427,
+            "89": 1175.492,
+            "90": 1241.118,
+            "91": 1302.023,
+            "92": 1357.446,
+            "93": 1408.145,
+            "94": 1453.904,
+            "95": 1493.527
+          },
+          {
+            "0": 1534.1,
+            "1": 1561.769,
+            "2": 1582.836,
+            "6": 1604.663,
+            "7": 1594.388,
+            "8": 1577.367,
+            "9": 1555.169,
+            "40": -839.993,
+            "41": -907.576,
+            "46": -1187.978,
+            "47": -1226.41,
+            "70": -501.306,
+            "71": -413.85,
+            "73": -231.26,
+            "74": -137.404,
+            "75": -42.373,
+            "76": 53.427,
+            "77": 149.587,
+            "78": 246.195,
+            "79": 341.842,
+            "80": 436.619,
+            "81": 530.119,
+            "82": 621.943,
+            "83": 711.699,
+            "84": 799.002,
+            "85": 883.477,
+            "86": 965.264,
+            "87": 1042.514,
+            "88": 1116.393,
+            "89": 1186.085,
+            "90": 1251.29,
+            "91": 1311.728,
+            "92": 1367.14,
+            "93": 1417.287,
+            "94": 1461.954,
+            "95": 1500.947
+          },
+          {
+            "0": 1544.069,
+            "1": 1570.748,
+            "5": 1612.846,
+            "6": 1607.732,
+            "7": 1596.315,
+            "8": 1577.642,
+            "9": 1554.289,
+            "10": 1524.357,
+            "32": -175.063,
+            "33": -268.998,
+            "34": -360.677,
+            "35": -451.207,
+            "36": -537.204,
+            "41": -925.137,
+            "45": -1156.087,
+            "66": -812.738,
+            "73": -214.906,
+            "74": -121.027,
+            "75": -25.541,
+            "77": 167.617,
+            "78": 263.966,
+            "79": 359.78,
+            "80": 455.148,
+            "81": 548.165,
+            "82": 639.931,
+            "83": 729.553,
+            "84": 817.148,
+            "85": 901.343,
+            "86": 982.276,
+            "87": 1059.102,
+            "88": 1132.988,
+            "89": 1201.619,
+            "90": 1265.699,
+            "91": 1325.951,
+            "92": 1381.117,
+            "93": 1429.962,
+            "94": 1474.274,
+            "95": 1511.865
+          },
+          {
+            "0": 1558.117,
+            "1": 1582.603,
+            "5": 1618.463,
+            "6": 1611.463,
+            "7": 1597.644,
+            "8": 1578.063,
+            "9": 1551.803,
+            "10": 1520.475,
+            "11": 1482.713,
+            "12": 1438.681,
+            "53": -1342.148,
+            "54": -1335.269,
+            "66": -792.219,
+            "77": 196.139,
+            "78": 292.766,
+            "79": 388.734,
+            "80": 483.633,
+            "81": 577.056,
+            "82": 668.605,
+            "83": 757.888,
+            "84": 844.521,
+            "85": 928.135,
+            "86": 1008.371,
+            "87": 1084.884,
+            "88": 1157.847,
+            "89": 1225.449,
+            "90": 1289.397,
+            "91": 1347.418,
+            "92": 1400.762,
+            "93": 1448.698,
+            "94": 1491.02,
+            "95": 1527.546
+          },
+          {
+            "0": 1571.774,
+            "1": 1594.723,
+            "2": 1610.429,
+            "3": 1620.321,
+            "4": 1623.856,
+            "5": 1621.518,
+            "6": 1611.818,
+            "7": 1596.294,
+            "9": 1546.567,
+            "10": 1512.576,
+            "11": 1472.185,
+            "12": 1426.564,
+            "49": -1319.821,
+            "51": -1344.483,
+            "52": -1348.594,
+            "65": -843.661,
+            "69": -522.985,
+            "70": -435.6,
+            "72": -250.865,
+            "73": -155.798,
+            "74": -58.969,
+            "75": 35.214,
+            "77": 229.488,
+            "78": 325.749,
+            "79": 422.208,
+            "80": 517.455,
+            "81": 610.083,
+            "82": 701.695,
+            "83": 789.901,
+            "84": 875.821,
+            "85": 958.587,
+            "86": 1038.344,
+            "87": 1113.252,
+            "88": 1184.988,
+            "89": 1251.746,
+            "90": 1313.239,
+            "91": 1370.201,
+            "92": 1422.387,
+            "93": 1468.074,
+            "94": 1509.063,
+            "95": 1543.179
+          },
+          {
+            "0": 1583.35,
+            "1": 1604.009,
+            "2": 1617.384,
+            "3": 1625.414,
+            "4": 1626.566,
+            "5": 1621.334,
+            "6": 1609.24,
+            "7": 1591.332,
+            "8": 1567.187,
+            "9": 1536.907,
+            "10": 1500.621,
+            "11": 1457.486,
+            "46": -1251.349,
+            "47": -1283.745,
+            "48": -1309.581,
+            "50": -1342.651,
+            "66": -739.313,
+            "68": -579.238,
+            "70": -403.922,
+            "71": -311.608,
+            "73": -122.621,
+            "78": 362.564,
+            "79": 458.285,
+            "81": 645.72,
+            "82": 736.136,
+            "83": 823.998,
+            "84": 908.93,
+            "85": 990.567,
+            "86": 1068.061,
+            "87": 1142.576,
+            "88": 1212.295,
+            "89": 1277.419,
+            "90": 1337.667,
+            "91": 1392.78,
+            "92": 1442.522,
+            "93": 1486.678,
+            "94": 1525.058,
+            "95": 1557.495
+          },
+          {
+            "0": 1593.167,
+            "1": 1610.474,
+            "2": 1621.469,
+            "3": 1626.102,
+            "4": 1623.852,
+            "5": 1615.726,
+            "6": 1601.259,
+            "7": 1580.51,
+            "8": 1554.069,
+            "9": 1520.049,
+            "10": 1481.094,
+            "41": -1026.732,
+            "42": -1086.056,
+            "43": -1136.145,
+            "72": -174.275,
+            "73": -78.5,
+            "74": 18.2,
+            "75": 115.912,
+            "76": 212.723,
+            "77": 310.215,
+            "78": 406.474,
+            "79": 502.09,
+            "80": 595.656,
+            "81": 687.27,
+            "82": 776.542,
+            "83": 863.089,
+            "84": 946.04,
+            "85": 1026.538,
+            "86": 1102.739,
+            "87": 1174.817,
+            "88": 1242.462,
+            "89": 1305.384,
+            "90": 1363.312,
+            "91": 1415.997,
+            "92": 1463.211,
+            "93": 1504.752,
+            "94": 1539.94,
+            "95": 1569.621
+          },
+          {
+            "0": 1597.316,
+            "1": 1611.392,
+            "2": 1619.148,
+            "3": 1620.551,
+            "4": 1615.594,
+            "5": 1604.297,
+            "6": 1586.706,
+            "7": 1562.398,
+            "8": 1532.473,
+            "9": 1496.559,
+            "10": 1453.31,
+            "52": -1338.113,
+            "53": -1327.995,
+            "69": -404.701,
+            "70": -313.834,
+            "71": -220.04,
+            "72": -125.218,
+            "73": -29.271,
+            "74": 67.39,
+            "75": 164.354,
+            "76": 261.705,
+            "77": 358.031,
+            "78": 453.419,
+            "79": 547.463,
+            "80": 639.759,
+            "81": 729.914,
+            "82": 817.541,
+            "83": 902.764,
+            "84": 983.722,
+            "85": 1061.565,
+            "86": 1135.958,
+            "87": 1205.085,
+            "88": 1270.146,
+            "89": 1330.362,
+            "90": 1385.974,
+            "91": 1435.245,
+            "92": 1479.46,
+            "93": 1517.928,
+            "94": 1550.483,
+            "95": 1576.984
+          },
+          {
+            "0": 1595.672,
+            "1": 1607.043,
+            "2": 1612.112,
+            "3": 1610.856,
+            "4": 1602.78,
+            "5": 1588.916,
+            "6": 1568.821,
+            "7": 1542.581,
+            "8": 1510.808,
+            "28": -24.471,
+            "29": -120.349,
+            "30": -213.62,
+            "31": -308.881,
+            "32": -396.733,
+            "33": -483.287,
+            "36": -736.929,
+            "37": -812.623,
+            "38": -883.754,
+            "50": -1336.149,
+            "53": -1312.954,
+            "54": -1292.602,
+            "55": -1267.144,
+            "68": -454.044,
+            "69": -363.981,
+            "73": 12.245,
+            "74": 109.041,
+            "75": 204.964,
+            "76": 301.603,
+            "77": 396.548,
+            "78": 490.891,
+            "79": 584.229,
+            "80": 675.164,
+            "82": 849.28,
+            "83": 932.713,
+            "84": 1012.251,
+            "85": 1088.054,
+            "86": 1159.795,
+            "87": 1227.167,
+            "88": 1289.881,
+            "89": 1347.666,
+            "90": 1400.274,
+            "91": 1447.478,
+            "92": 1489.075,
+            "93": 1524.385,
+            "94": 1554.253,
+            "95": 1578.05
+          },
+          {
+            "0": 1590.489,
+            "1": 1599.543,
+            "2": 1601.826,
+            "3": 1598.325,
+            "4": 1588.555,
+            "5": 1572.055,
+            "6": 1549.894,
+            "7": 1521.166,
+            "22": 512.144,
+            "48": -1314.085,
+            "49": -1324.718,
+            "50": -1326.614,
+            "51": -1322.764,
+            "52": -1313.181,
+            "53": -1296.908,
+            "54": -1274.514,
+            "55": -1246.592,
+            "66": -590.054,
+            "72": -48.098,
+            "73": 47.248,
+            "74": 143.484,
+            "75": 238.7,
+            "76": 334.487,
+            "77": 428.44,
+            "78": 522.154,
+            "79": 613.73,
+            "82": 875.264,
+            "83": 955.967,
+            "84": 1034.176,
+            "85": 1108.057,
+            "86": 1177.793,
+            "87": 1242.583,
+            "88": 1303.149,
+            "89": 1358.228,
+            "90": 1409.082,
+            "91": 1453.994,
+            "92": 1493.269,
+            "93": 1526.238,
+            "94": 1553.757,
+            "95": 1575.205
+          },
+          {
+            "0": 1581.207,
+            "1": 1587.959,
+            "2": 1588.486,
+            "3": 1582.285,
+            "4": 1570.38,
+            "5": 1552.82,
+            "7": 1498.069,
+            "46": -1273.408,
+            "47": -1292.025,
+            "48": -1306.535,
+            "49": -1313.384,
+            "50": -1313.545,
+            "51": -1307.515,
+            "52": -1294.82,
+            "75": 271.627,
+            "77": 459.573,
+            "81": 814.932,
+            "82": 897.473,
+            "83": 976.77,
+            "84": 1052.483,
+            "85": 1124.286,
+            "86": 1191.872,
+            "87": 1254.95,
+            "88": 1313.249,
+            "89": 1366.517,
+            "90": 1414.526,
+            "91": 1456.569,
+            "92": 1493.46,
+            "93": 1524.542,
+            "94": 1549.679,
+            "95": 1568.762
+          },
+          {
+            "0": 1567.495,
+            "1": 1571.789,
+            "2": 1569.927,
+            "3": 1561.916,
+            "4": 1547.288,
+            "5": 1527.104,
+            "6": 1500.948,
+            "7": 1468.933,
+            "8": 1431.195,
+            "9": 1388.396,
+            "14": 1094.009,
+            "47": -1283.577,
+            "50": -1295.301,
+            "51": -1286.484,
+            "52": -1272.591,
+            "53": -1253.182,
+            "54": -1226.843,
+            "55": -1195.184,
+            "56": -1157.343,
+            "86": 1203.072,
+            "87": 1264.116,
+            "88": 1320.338,
+            "89": 1370.499,
+            "90": 1415.88,
+            "91": 1455.785,
+            "92": 1490.042,
+            "93": 1518.502,
+            "94": 1541.042,
+            "95": 1557.064
+          },
+          {
+            "0": 1552.277,
+            "1": 1555.03,
+            "2": 1551.201,
+            "3": 1540.803,
+            "4": 1524.878,
+            "5": 1502.993,
+            "6": 1475.242,
+            "7": 1441.743,
+            "8": 1402.139,
+            "9": 1358.098,
+            "13": 1129.305,
+            "44": -1207.156,
+            "47": -1268.689,
+            "48": -1278.118,
+            "49": -1280.01,
+            "50": -1276.357,
+            "51": -1266.175,
+            "52": -1251.006,
+            "53": -1228.919,
+            "54": -1201.006,
+            "88": 1322.473,
+            "89": 1370.342,
+            "90": 1413.93,
+            "91": 1451.549,
+            "92": 1483.536,
+            "93": 1509.754,
+            "94": 1530.089,
+            "95": 1544.45
+          },
+          {
+            "0": 1548.31,
+            "1": 1550.104,
+            "2": 1545.832,
+            "3": 1536.014,
+            "4": 1519.19,
+            "5": 1496.932,
+            "6": 1468.832,
+            "7": 1435.512,
+            "8": 1395.615,
+            "13": 1121.353,
+            "46": -1252.81,
+            "47": -1265.753,
+            "48": -1274.209,
+            "49": -1275.646,
+            "50": -1271.556,
+            "51": -1261.458,
+            "52": -1245.395,
+            "53": -1222.939,
+            "54": -1194.683,
+            "89": 1370.448,
+            "90": 1413.002,
+            "91": 1450.092,
+            "92": 1481.557,
+            "93": 1507.261,
+            "94": 1526.591,
+            "95": 1540.461
+          }
+        ]
+      }
+    },
+    "axle_inclination": {
+      "degrees": 10.0,
+      "source": "The two bearing brackets, sleeves and mirrored grips in https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fILPD-B04_Pull_Down.pdf on pages 1 and 7 give a 10\u00b0 upward inclination. The front views confirm the outward swing of the grips during the pull."
+    },
     "poses": [
       {
         "pivot": [
-          573,
-          353
+          490.6074682882146,
+          460.13399157321976
         ],
         "plates": [
-          728,
-          468
+          737.090115493801,
+          704.419934922443
         ],
         "grip": [
-          340,
-          260
+          121.89648803858455,
+          233.0849263934066
+        ],
+        "unoccupied": true
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          767.7588457233906,
+          668.9795813648359
+        ],
+        "grip": [
+          94.66508254259332,
+          284.83785547020705
         ]
       },
       {
         "pivot": [
-          573,
-          353
+          490.6074682882146,
+          460.13399157321976
         ],
         "plates": [
-          762,
-          376
+          774.7506962914144,
+          659.3624380187705
         ],
         "grip": [
-          325,
-          372
+          88.89228975013145,
+          298.5047631593651
         ]
       },
       {
         "pivot": [
-          573,
-          353
+          490.6074682882146,
+          460.13399157321976
         ],
         "plates": [
-          752,
-          297
+          783.9058071173395,
+          645.6209802122589
         ],
         "grip": [
-          356,
-          475
+          81.65873047492681,
+          317.7963138460209
         ]
       },
       {
         "pivot": [
-          573,
-          353
+          490.6074682882146,
+          460.13399157321976
         ],
         "plates": [
-          743,
-          272
+          797.5772293952774,
+          621.9947114670163
         ],
         "grip": [
-          373,
-          505
+          71.73649597130924,
+          350.37887330341755
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          811.0164473634663,
+          593.4285915592179
+        ],
+        "grip": [
+          63.49552997084595,
+          388.89865162884155
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          822.6189405280112,
+          561.1177984658792
+        ],
+        "grip": [
+          58.54700604563391,
+          431.4486508801396
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          832.3228115006393,
+          520.6315603118708
+        ],
+        "grip": [
+          58.22112401870021,
+          483.39582607944703
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          837.3431530289434,
+          474.4062105737986
+        ],
+        "grip": [
+          65.21202414698098,
+          540.9907518425076
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          836.7589295993239,
+          435.46627847941687
+        ],
+        "grip": [
+          76.95031138982898,
+          588.1450376245443
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          832.719560690922,
+          401.92193340443293
+        ],
+        "grip": [
+          91.35921550597004,
+          627.764237122861
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          825.2950224298274,
+          368.40835881613356
+        ],
+        "grip": [
+          109.87300947030661,
+          666.3871975629012
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          813.287879544635,
+          332.436412429684
+        ],
+        "grip": [
+          134.65180520909058,
+          706.6997428538482
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          799.7083529093632,
+          302.38101284684825
+        ],
+        "grip": [
+          159.665834784305,
+          739.3771086756244
+        ]
+      },
+      {
+        "pivot": [
+          490.6074682882146,
+          460.13399157321976
+        ],
+        "plates": [
+          796.1420059806319,
+          295.58002245974626
+        ],
+        "grip": [
+          165.9257873476169,
+          746.6316370276624
         ]
       }
     ]
   },
   "base_resistance": {
     "starting_kgf": 0.5,
-    "source": "Hammer Strength specifies 1 lb (0.5 kg) starting resistance per arm for the Plate-Loaded Iso-Lateral Front Lat Pulldown (IL-PD). Its variation across travel is unknown; the default holds this force constant.",
+    "source": "Hammer Strength lists 1 lb (0.5 kg) starting resistance per arm for the IL-PD. The finish is unspecified.",
     "url": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-iso-lateral-front-lat-pulldown"
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.609918771777,
-      0.481641454095,
-      -0.389511985226
+      0.560580870527,
+      0.744957499128,
+      -0.610654629811
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -86,6 +3549,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.001137
+    "max_sample_error_kgf_per_kg": 0.002633
   }
 }

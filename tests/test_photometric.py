@@ -49,6 +49,58 @@ def _render_synthetic_lever(pivot, angle_deg, shift=(0.0, 0.0)):
 
 
 class PhotometricPivotTest(unittest.TestCase):
+    def test_inconsistent_radius_prompts_independent_load_fit(self):
+        from unittest.mock import patch
+
+        rejected = {"pivot": [610, 540], "radius_ratio_after": 1.33,
+                    "radii_consistent": False, "reliable": False}
+        load = {"pivot": [538, 498], "radius_ratio_after": 1.03,
+                "radii_consistent": True, "reliable": True}
+        with patch("resistance_curves.photometric._fit_rotation",
+                   side_effect=[rejected, load]) as fit:
+            result = refine_pivot_photometric({"mechanism": "lever"}, [])
+        self.assertEqual([c.kwargs["use_grip"] for c in fit.call_args_list], [True, False])
+        self.assertEqual(result["pivot"], load["pivot"])
+        self.assertEqual(result["rejected_pivot"], rejected["pivot"])
+
+    def test_good_image_fit_cannot_override_impossible_measured_radii(self):
+        pivot = (500, 480)
+        with tempfile.TemporaryDirectory() as tmp:
+            views, poses = [], []
+            for idx, angle in enumerate([0, -18, -36]):
+                im, plates, grip = _render_synthetic_lever(pivot, angle)
+                path = Path(tmp) / f"pose-{idx}.png"
+                im.save(path)
+                views.append(path)
+                if idx == 2:
+                    grip = [(x + p) / 2 for x, p in zip(grip, pivot)]
+                poses.append(dict(pivot=pivot, plates=plates, grip=grip))
+            result = refine_pivot_photometric(dict(mechanism="lever", poses=poses), views,
+                                              stabilize_camera=False, search_radius=30)
+            self.assertLess(math.dist(result["pivot"], pivot), 2)
+            self.assertFalse(result["radii_consistent"])
+            self.assertFalse(result["reliable"])
+
+    def test_cam_handle_position_does_not_change_load_axis_fit(self):
+        pivot = (500, 480)
+        with tempfile.TemporaryDirectory() as tmp:
+            views, poses = [], []
+            for idx, angle in enumerate([0, -18, -36]):
+                im, plates, grip = _render_synthetic_lever(pivot, angle)
+                path = Path(tmp) / f"pose-{idx}.png"
+                im.save(path)
+                views.append(path)
+                poses.append(dict(pivot=pivot, plates=plates, grip=grip, cam_pivot=[350, 350]))
+
+            obs = {"mechanism": "belt_cam", "poses": poses}
+            first = refine_pivot_photometric(obs, views, search_radius=30, stabilize_camera=False)
+            for pose, grip in zip(poses, [[200, 350], [260, 230], [350, 200]]):
+                pose["grip"] = grip
+            second = refine_pivot_photometric(obs, views, search_radius=30, stabilize_camera=False)
+            self.assertLess(math.dist(first["pivot"], pivot), 2)
+            self.assertEqual(first["samples"], second["samples"])
+            self.assertEqual(first["pivot"], second["pivot"])
+
     def test_recovers_true_pivot_on_stable_camera(self):
         true_pivot = (500.0, 480.0)
         angles = [0.0, -18.0, -36.0]

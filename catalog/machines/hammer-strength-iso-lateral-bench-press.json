@@ -2,91 +2,184 @@
   "name": "Iso-Lateral Bench Press (IL-BP)",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 20.0,
-  "source": "Official Hammer Strength upright seated IL-BP demonstration (https://www.youtube.com/watch?v=yxGgZSMC8SU, 20.46\u201321.15 s). Plate force per independent near-side workarm. Reference mass 20 kg. IL-BP is the upright seated machine. Hammer Strength identifies the supine model separately as IL-HBP.",
+  "plate_basis": "per_side",
+  "source": "Upright seated IL-BP with diagonal grips. The loaded arms rest on the stops at 4.00 s in the Hammer Strength demonstration (https://www.youtube.com/watch?v=yxGgZSMC8SU). The right arm then follows the stroke filmed at 3.52 to 4.46 s (https://www.youtube.com/watch?v=Dig5Q7kuMhA). The moving sleeves are empty in that clip. A two-view reconstruction places the reference disc at the hub seen in the loaded clip. Each hand moves one independent workarm with a reference of 20 kg per arm.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Hammer Strength upright IL-BP demonstration, near-side workarm, from the retracted position to the filmed press finish. Gravity on the moving horn at the top of the lever acts about the shaft centered between the two fasteners on the near top bracket, consistent with the two-bolt bearing in the ILBP-H movement-arm parts drawing (page 5, https://www.gympart.com/TSB/LifeFitness/Hammer_Iso-Lateral%20IL/ILBP-H-D04_Lateral_Bench_Press_Horizontal_Handles/S/ILBP-H-D04_Lateral_Bench_Press_Horizontal_Handles.pdf). Using either fastener in place of the bearing center gives a rising curve but shifts estimated endpoint ratios by roughly 0.06 kgf/kg. The rigid triangular workarm transmits that torque to the center of the hand on the fitted handle. The large plates behind the forearm remain fixed on storage horns. One hand drives this independent workarm. Gravity opposes the forward/upward press. The camera pans slightly, so the axle is marked separately in every frame. The plate face and hand are at different depths on the converging workarm. This planar projection varies by about 7% in apparent plate-radius to grip-radius ratio across the stroke. It limits force accuracy beyond the numerical curve-fit error. The reference calculation uses 20 kg on the moving horn for normalization, since the filmed plate's mass is not conclusively legible.",
-    "inputs": [
-      "YouTube yxGgZSMC8SU at 20.46 s (lift-20.46.jpg)",
-      "YouTube yxGgZSMC8SU at 20.66 s (lift-20.66.jpg)",
-      "YouTube yxGgZSMC8SU at 20.80 s (lift-20.80.jpg)",
-      "YouTube yxGgZSMC8SU at 20.93 s (lift-20.93.jpg)",
-      "YouTube yxGgZSMC8SU at 21.15 s (lift-21.15.jpg)"
+    "evidence": "Both upper flange bearings carry a shaft with the loading horn and diagonal grip on one welded arm. The lower storage pegs are fixed. A rigid fit to the two moving arms in two views of Dig5Q7kuMhA uses both bare sleeves, bolts, arm ends, handles and the fixed frame. Building edges constrain gravity. Both cameras are oblique. The reported points are views along the axle. The sleeve axis agrees with the axle within 2.2\u00b0. The model fits within 1.2 to 1.8 pixels RMS, with two far frame bolts 6 to 10 pixels out. The same arm fits the official loaded front view to 2.1 pixels RMS and the side view at 19.6 s mostly within 3 pixels, worst 7. The disc hub is at its loaded position on the sleeve in the official view. An assumed 450 mm diameter for the stored plates gives 0.73 m to the hub and 0.94 m to the palm. The force ratio is independent of the assumed scale. Both loaded arms rest around 34.9\u00b0 below horizontal. The five filmed repetitions turn about 2\u00b0 short of the stop at the bottom and reach within 1\u00b0 of horizontal at the top. Gravity opposes the press throughout. Omitting one arm in one view at a time gives radius ratios of 0.772 to 0.781. Allowing 4 cm of hand shift gives about 0.62 to 0.65 kgf/kg at the start and 0.76 to 0.78 at the finish. Force is tangent to the hand path. Friction and unloaded arm weight are excluded from the plate component. The automatic axis check on the reconstructed images only tests the projection. The comparison with the physical machine uses the model overlaid on the original video.",
+    "axle_inclination": {
+      "degrees": 3.7,
+      "source": "Two-view rigid-body fit of Dig5Q7kuMhA with gravity from building verticals. Both axles slope down toward the machine centre. The bearing bolts alone give 3.9 degrees. Refits give 3.3 to 4.1 degrees."
+    },
+    "image_sources": [
+      "https://www.youtube.com/watch?v=yxGgZSMC8SU&t=4.00s (axial/pose-1.png; raw frame raw/1-4.00.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=03.52s (axial/pose-2.png; raw frame raw/2-03.52.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=03.86s (axial/pose-3.png; raw frame raw/3-03.86.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=04.02s (axial/pose-4.png; raw frame raw/4-04.02.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=04.16s (axial/pose-5.png; raw frame raw/5-04.16.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=04.28s (axial/pose-6.png; raw frame raw/6-04.28.jpg)",
+      "https://www.youtube.com/watch?v=Dig5Q7kuMhA&t=04.46s (axial/pose-7.png; raw frame raw/7-04.46.jpg)"
     ],
     "poses": [
       {
         "pivot": [
-          497,
-          135
+          700.0,
+          450.0
         ],
         "plates": [
-          232,
-          332
+          369.9,
+          680.3
         ],
         "grip": [
-          397,
-          553
+          535.7,
+          943.3
+        ],
+        "unoccupied": true
+      },
+      {
+        "pivot": [
+          700.0,
+          450.0
+        ],
+        "plates": [
+          361.1,
+          667.1
+        ],
+        "grip": [
+          516.4,
+          936.5
         ]
       },
       {
         "pivot": [
-          506,
-          135
+          700.0,
+          450.0
         ],
         "plates": [
-          225,
-          301
+          338.7,
+          627.3
         ],
         "grip": [
-          374,
-          531
+          462.4,
+          912.5
         ]
       },
       {
         "pivot": [
-          513,
-          137
+          700.0,
+          450.0
         ],
         "plates": [
-          213,
-          258
+          313.7,
+          563.1
         ],
         "grip": [
-          338,
-          507
+          387.1,
+          865.3
         ]
       },
       {
         "pivot": [
-          520,
-          137
+          700.0,
+          450.0
         ],
         "plates": [
-          211,
-          205
+          301.2,
+          504.6
         ],
         "grip": [
-          300,
-          463
+          329.0,
+          814.3
         ]
       },
       {
         "pivot": [
-          539,
-          137
+          700.0,
+          450.0
         ],
         "plates": [
-          227,
-          141
+          298.0,
+          469.2
         ],
         "grip": [
-          271,
-          406
+          298.2,
+          780.1
+        ]
+      },
+      {
+        "pivot": [
+          700.0,
+          450.0
+        ],
+        "plates": [
+          297.5,
+          448.3
+        ],
+        "grip": [
+          281.6,
+          758.8
         ]
       }
-    ]
+    ],
+    "reconstruction": {
+      "frame": "x lateral (lifter left +), y down, z to the back; origin on mirror plane; right arm listed, left arm is x mirrored; pose of Dig5Q7kuMhA frame 177 (3.52 s)",
+      "unit_m": 0.6999,
+      "axle_point": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "axle_dir": [
+        0.93832,
+        0.06438,
+        0.33972
+      ],
+      "axle_elevation_deg": 3.69,
+      "axle_yaw_deg": 19.9,
+      "rho_plate_m": 0.7266,
+      "rho_grip_m": 0.9387,
+      "ratio": 0.774,
+      "horn_deg_in_pose": -32.74,
+      "grip_deg_in_pose": -69.41,
+      "focal_px": {
+        "oblique": 1972,
+        "front": 1553
+      },
+      "radial_k": -0.0327,
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "plate_center": [
+        0.335466,
+        0.565173,
+        -0.807252
+      ],
+      "grip": [
+        0.49655,
+        1.28125,
+        -0.3218
+      ],
+      "horn_root": [
+        0.52337,
+        0.57679,
+        -0.74728
+      ],
+      "horn_tip": [
+        0.07598,
+        0.54913,
+        -0.89007
+      ],
+      "handle_cap": [
+        0.69991,
+        1.20002,
+        -0.3529
+      ],
+      "method": "Coordinates of the moving landmarks are offsets from axle_point. Intersect the loaded disc center with the horn at 42% of the distance from the inboard beam to the tip in the official front view. Project the hub and palm perpendicular to axle_dir. The assumed 450 mm diameter of the stored discs only sets the scale."
+    }
   },
   "base_resistance": {
     "starting_kgf": 3.2,
@@ -96,9 +189,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.636684539857,
-      0.264176863234,
-      -0.110771241336
+      0.633497486108,
+      0.276451418556,
+      -0.13752035145
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -107,6 +200,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0003965
+    "max_sample_error_kgf_per_kg": 0.0004599
   }
 }

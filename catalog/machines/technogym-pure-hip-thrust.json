@@ -2,103 +2,1956 @@
   "name": "Pure Strength Hip Thrust (MG80)",
   "manufacturer": "Technogym",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 20.0,
-  "source": "Technogym-branded demonstration published by Bolton Arena, https://www.youtube.com/watch?v=xtIZ9pjcA_8. Frames at 30.640\u201331.320 s in the matching 720p mirror https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/. Single shared pelvic pad. The contact point is estimated through partial occlusion.",
+  "plate_basis": "total",
+  "source": "Technogym Pure Strength Hip Thrust MG80. Technogym demonstration from Bolton Arena (https://www.youtube.com/watch?v=xtIZ9pjcA_8), measured in its 720p copy (https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/). The single moving sleeve holds one 20 kg disc. The force is the combined tangential equivalent at the transverse pelvic pad axis. The plate contribution excludes the empty mechanism and friction.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Technogym-branded live Hip Thrust demonstration published by Bolton Arena, 30.640\u201331.320 s, using the matching 720p Rutube copy. The near circular axle cap at the bench end stays fixed. The yellow workarm carries the moving plate sleeve and the locked transverse pelvic pad support. The demonstration's earlier close-ups show the pad release and placement before the repetition. The plate landmark is at the center of its bore. The contact landmark estimates the force application point at the lower side of the compressed pelvic pad from the visible cushion, with the near beam obscuring part of the interface. The hands hold the pad assembly while the pelvis raises it. The single shared pad transfers load to both legs; 20 kg is total added mass on the moving assembly. The plate rises on the right of the axle under counterclockwise rotation in the frame, so gravity resists the thrust. The frame stays level with a near-side view; the angle of the sleeve and different depths of the plate and pad leave some foreshortening and uncertain pad location. This is a plate-only, quasi-static equivalent tangential force at the pad over the observed stroke. Hip and knee angles change in this compound movement. Shifting the estimated contact 6 pixels toward the bench and 3 pixels upward gives fitted start and finish ratios of 3.196 and 3.001 kgf/kg, compared with 3.082 and 2.921. Both fits peak around 35% travel. The pad contact and plate rotate about 35 and 32 degrees in projection.",
-    "photo_ids": [
-      "source-30.640s.jpg",
-      "source-30.860s.jpg",
-      "source-31.000s.jpg",
-      "source-31.135s.jpg",
-      "source-31.320s.jpg"
+    "evidence": "The yellow beam turns on the horizontal shaft behind the shoulders. The pad hinges open for entry and latches across the pelvis. Its handle and axle follow the workarm throughout both lifts. The support post at mid-arm carries the extended parking pin before the lift. The pin retracts to let the arm pass below this height. The plate rises as the hips extend. Its centre sits 239 mm in from the chrome sleeve tip.\nThe ten poses are one continuous repetition from the loaded bottom at 27.840 s to the reversal at 28.720 s. This starts 10.4\u00b0 below the parked position and covers 31.2\u00b0. The next repetition begins 0.6\u00b0 deeper and finishes 2.8\u00b0 lower. These are the lifter\u2019s limits.\nThe diagrams show an axial reconstruction. The plate centre and pad midpoint are about 507 mm apart along the shaft. Reading the oblique lifting view directly makes the pad appear much closer to the pivot. The parked views at 2.200 and 3.480 s and the handle close-up at 6.000 s constrain the pad geometry. One model fits 148 video marks across 20 frames to 1.14 px RMS. Seventeen product image marks give 3.53 px RMS, with a 13 px miss at the sleeve tip. Refitting without that image changes force by less than 1%.\nThe fitted radii are 1.199 m to the plate centre and 0.659 m to the pad axle. Scale assumes a 450 mm disc, plausibly 430\u2013465 mm. Overall scale cancels in the ratio. Independently back-projecting the handle pin and visible hub at their fitted depths gives equivalent rises of 640 vs 647 mm on the first repetition and 601 vs 601 mm on the second.\nThe pad obscures the actual pressure distribution. The force is a tangential equivalent at its mount. A vertical push through this axis would add about 5% at the bottom and 3% at the top. A 25 mm shift in effective radius changes force by roughly 4%. The video cannot separate the hands\u2019 contribution from the pelvic load.",
+    "image_sources": [
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 27.840 s (01-frame-27.840s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.000 s (02-frame-28.000s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.080 s (03-frame-28.080s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.160 s (04-frame-28.160s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.240 s (05-frame-28.240s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.320 s (06-frame-28.320s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.400 s (07-frame-28.400s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.480 s (08-frame-28.480s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.560 s (09-frame-28.560s.jpg)",
+      "https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/ @ 28.720 s (10-frame-28.720s.jpg)"
     ],
+    "model_source": {
+      "source": "Technogym MG80. Reconstructed about the bench-end shaft from three camera views of the machine (https://rutube.ru/video/fd96853c9b410a1bbf0504a066a91e6a/) and a product view (https://www.renewfit.com/photos_grd/ph1678808544643.jpg). Dimensions and starting load from Technogym (https://www.technogym.com/en-GB/product/pure-strength-hip-thrust_MG80.html). The transverse pad and lever are shown locked in their working positions.",
+      "center_m": [
+        0.6591992229223251,
+        0.03520679473876953,
+        -0.25729186832904816
+      ],
+      "px_per_m": 608.0161441290455,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "e91791d7fd46d5cb953ae222ac89bdb60a40be06657d489cc2d7471be8c1ac41",
+          "world_geometry_sha256": "0d715404ec4956304842bcadc049edca92fb4bf7c9ccbe489e0998203be9ce49"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "ab624b698e4828ec3c1ed3553b9cd8cafbf6d6ce95e94321828f18b387baaa37",
+          "world_geometry_sha256": "bc74556481f0f67ae2ba122e8d57cf7ac4c6e6d6575294468286d075e37839aa"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "6c70c505e9d5c854221801cb4179c5f99d530aeb1ce528516840261aa71521cb",
+          "world_geometry_sha256": "1beaff43e536cc79ecc2867b35c3432614352c4f6d2f151d4e370681a82b232c"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "33ba90b33a5f28677872b5a9eae741c998df2f719e76d0c6450633c43e60a783",
+          "world_geometry_sha256": "1f3c039dd048c8381699d0f6f446c9ac679a36065540125215d5691bc91dc17b"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "2a88c0fb0c0f3929e04dabb83b81938a1aad645b879a05b70e281c314b52571b",
+          "world_geometry_sha256": "b34aab8340423e49e8eb3a5c85963879cf6be5f620083372e785f0139df69290"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "e38be741d2ca30366e91fbad453007128d6f4a2c3a6a4efd12830415f7789d08",
+          "world_geometry_sha256": "bbb04acaf0e313ec1b8389ca64c7b11cdbdc33717ff7bc5867d91f2a56f21a14"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "14787b8c81e5a6228a3d79b3a316444b596556e200350ec1ae2f8b0d2f56442a",
+          "world_geometry_sha256": "9b196b66a261eaee2c3f64985214c449ae1fab13e2fcda3c73f5b8d5ec4e1080"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "041394a16eba8618ac0dff47458a26a5fe9b820084d6f6e141b278889ca3d604",
+          "world_geometry_sha256": "62064ae3b8ecad2ea98d55c37aedb7e7335585ccef3c75455861889ebc06e80f"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "42262c4ab04eb63c80058d23781b8b2590e042407b25f4011f4876cb5a5db5cb",
+          "world_geometry_sha256": "89911dbe1cc2a54027db1774e17a83b637fb03adc0e744941f277c31605f2960"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "17146b041fff6641307b4bbf5cc784caa941ddb96f854bda909a4198d7361921",
+          "world_geometry_sha256": "7feb7f21f45474c3659bb7304cf32df5c5bfe392d895bdead541219fc26b39df"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1644138,
+            -0.2871977,
+            0.0156143
+          ],
+          "grip": [
+            0.6292653,
+            -0.1954485,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.173161,
+            -0.2490688,
+            0.0156143
+          ],
+          "grip": [
+            0.6353049,
+            -0.1748218,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1825135,
+            -0.2000096,
+            0.0156143
+          ],
+          "grip": [
+            0.6420325,
+            -0.14822,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.192739,
+            -0.1253618,
+            0.0156143
+          ],
+          "grip": [
+            0.6500727,
+            -0.1076126,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.198927,
+            -0.0302656,
+            0.0156143
+          ],
+          "grip": [
+            0.6565646,
+            -0.0556587,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.196968,
+            0.0748969,
+            0.0156143
+          ],
+          "grip": [
+            0.6589162,
+            0.0020814,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1858758,
+            0.178999,
+            0.0156143
+          ],
+          "grip": [
+            0.6562242,
+            0.0595375,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1696906,
+            0.2648886,
+            0.0156143
+          ],
+          "grip": [
+            0.6501456,
+            0.1071709,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1552129,
+            0.322219,
+            0.0156143
+          ],
+          "grip": [
+            0.6440731,
+            0.1390853,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1447595,
+            0.357586,
+            0.0156143
+          ],
+          "grip": [
+            0.6394922,
+            0.1588229,
+            -0.491385
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1644138,
+            -0.2871977,
+            0.0156143
+          ],
+          "grip": [
+            0.6292653,
+            -0.1954485,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.173161,
+            -0.2490688,
+            0.0156143
+          ],
+          "grip": [
+            0.6353049,
+            -0.1748218,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1825135,
+            -0.2000096,
+            0.0156143
+          ],
+          "grip": [
+            0.6420325,
+            -0.14822,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.192739,
+            -0.1253618,
+            0.0156143
+          ],
+          "grip": [
+            0.6500727,
+            -0.1076126,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.198927,
+            -0.0302656,
+            0.0156143
+          ],
+          "grip": [
+            0.6565646,
+            -0.0556587,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.196968,
+            0.0748969,
+            0.0156143
+          ],
+          "grip": [
+            0.6589162,
+            0.0020814,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1858758,
+            0.178999,
+            0.0156143
+          ],
+          "grip": [
+            0.6562242,
+            0.0595375,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1696906,
+            0.2648886,
+            0.0156143
+          ],
+          "grip": [
+            0.6501456,
+            0.1071709,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1552129,
+            0.322219,
+            0.0156143
+          ],
+          "grip": [
+            0.6440731,
+            0.1390853,
+            -0.491385
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1447595,
+            0.357586,
+            0.0156143
+          ],
+          "grip": [
+            0.6394922,
+            0.1588229,
+            -0.491385
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Coordinates in metres about the horizontal bench-end shaft, Y up. Rotate moving points clockwise about Z. Multiply [x,y,z,1] by each projection matrix and divide by depth for source pixels. The three video cameras use 1280 \u00d7 720, frame zero at 0 s, 25 frames/s. The separate product view is 1000 \u00d7 1000. The marks stop and peg describe the end of the parking pin before and after release.",
+        "projection": [
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ],
+          [
+            [
+              353.072666142,
+              -12.408166841,
+              105.531809214,
+              549.709165799
+            ],
+            [
+              16.852994912,
+              -354.179267075,
+              -22.122904112,
+              349.691652248
+            ],
+            [
+              0.107418575,
+              -0.02079652,
+              -0.150983498,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "b1": [
+            0.0973215,
+            -0.8090113,
+            0.0278619
+          ],
+          "b2": [
+            0.1924808,
+            -0.8090113,
+            0.0278619
+          ],
+          "b3": [
+            0.0973215,
+            -0.8520566,
+            0.0278619
+          ],
+          "b4": [
+            0.1924808,
+            -0.8520566,
+            0.0278619
+          ],
+          "pole1": [
+            0.4536468,
+            -0.830534,
+            0.0407754
+          ],
+          "pole2": [
+            0.6338901,
+            -0.830534,
+            0.0407754
+          ],
+          "b5": [
+            0.1454344,
+            -0.3594339,
+            -0.0296326
+          ],
+          "b6": [
+            0.1454344,
+            -0.4857868,
+            -0.0296326
+          ],
+          "s1": [
+            -0.1029318,
+            -0.1016351,
+            -0.0043292
+          ],
+          "s2": [
+            -0.1068715,
+            -0.1290399,
+            -0.0043292
+          ],
+          "s3": [
+            -0.0326434,
+            -0.1211074,
+            -0.0043292
+          ],
+          "s4": [
+            -0.036583,
+            -0.1485122,
+            -0.0043292
+          ],
+          "plates": [
+            1.1971301,
+            -0.0722604,
+            0.0156143
+          ],
+          "tip": [
+            1.1934208,
+            -0.0503208,
+            0.25368
+          ],
+          "face": [
+            1.1969168,
+            -0.0709985,
+            0.0293062
+          ],
+          "stop": [
+            0.5495683,
+            -0.0592233,
+            0.0131984
+          ],
+          "logo": [
+            0.306106,
+            -0.0362656,
+            -0.0358148
+          ],
+          "peg": [
+            0.5495683,
+            -0.0592233,
+            -0.035724
+          ],
+          "bolt1": [
+            0.6238011,
+            -0.0813683,
+            -0.0288506
+          ],
+          "bolt2": [
+            0.685934,
+            -0.0903004,
+            -0.0288506
+          ],
+          "near": [
+            0.6542109,
+            -0.0786322,
+            -0.2629899
+          ],
+          "outer": [
+            0.6542109,
+            -0.0786322,
+            -0.7197801
+          ],
+          "grip": [
+            0.6542109,
+            -0.0786322,
+            -0.491385
+          ],
+          "bar": [
+            0.6645333,
+            0.0468482,
+            -0.2629899
+          ],
+          "far": [
+            0.6645333,
+            0.0468482,
+            -0.7197801
+          ],
+          "inner": [
+            1.1973434,
+            -0.0735222,
+            0.0019224
+          ]
+        },
+        "rotating": [
+          "plates",
+          "tip",
+          "face",
+          "stop",
+          "logo",
+          "peg",
+          "bolt1",
+          "bolt2",
+          "near",
+          "outer",
+          "grip",
+          "bar",
+          "far",
+          "inner"
+        ],
+        "clockwise_deg": [
+          10.400962,
+          8.531992,
+          6.145856,
+          2.545737,
+          -2.008197,
+          -7.034711,
+          -12.037827,
+          -16.214262,
+          -19.039429,
+          -20.801383
+        ],
+        "marks_px": [
+          {
+            "logo": [
+              628.5,
+              373.8
+            ],
+            "tip": [
+              905.7703,
+              418.5448
+            ],
+            "face": [
+              859.0092,
+              417.2251
+            ],
+            "bar": [
+              680.2,
+              352.7
+            ],
+            "peg": [
+              689.9,
+              387.8
+            ]
+          },
+          {
+            "logo": [
+              628.9755,
+              370.1763
+            ],
+            "tip": [
+              908.0783,
+              406.0668
+            ],
+            "face": [
+              861.1808,
+              405.1779
+            ],
+            "bar": [
+              680.7268,
+              345.8539
+            ],
+            "peg": [
+              690.2,
+              382.4
+            ]
+          },
+          {
+            "logo": [
+              629.2557,
+              365.5849
+            ],
+            "tip": [
+              910.6125,
+              389.7384
+            ],
+            "face": [
+              863.8148,
+              389.4203
+            ],
+            "bar": [
+              681.3895,
+              337.0571
+            ],
+            "peg": [
+              690.6,
+              375.3
+            ]
+          },
+          {
+            "logo": [
+              629.4421,
+              358.951
+            ],
+            "tip": [
+              913.4277,
+              366.1266
+            ],
+            "face": [
+              866.3776,
+              366.6522
+            ],
+            "bar": [
+              681.549,
+              324.5206
+            ]
+          },
+          {
+            "logo": [
+              630.1588,
+              350.6071
+            ],
+            "tip": [
+              915.4141,
+              335.9506
+            ],
+            "face": [
+              868.3089,
+              337.3192
+            ],
+            "bar": [
+              680.4,
+              307.1
+            ]
+          },
+          {
+            "logo": [
+              630.2221,
+              341.279
+            ],
+            "tip": [
+              915.8278,
+              302.2547
+            ],
+            "face": [
+              868.4855,
+              304.4103
+            ],
+            "bar": [
+              678.5485,
+              291.2784
+            ],
+            "peg": [
+              696.0821,
+              335.4791
+            ]
+          },
+          {
+            "logo": [
+              629.5463,
+              332.28
+            ],
+            "tip": [
+              914.067,
+              269.3655
+            ],
+            "face": [
+              866.4595,
+              272.3407
+            ],
+            "bar": [
+              675.3044,
+              273.6278
+            ],
+            "peg": [
+              695.3517,
+              319.4808
+            ]
+          },
+          {
+            "logo": [
+              628.2908,
+              324.8848
+            ],
+            "tip": [
+              910.8868,
+              242.2876
+            ],
+            "face": [
+              862.9742,
+              245.5662
+            ],
+            "bar": [
+              671.588,
+              258.9754
+            ],
+            "bolt1": [
+              716.4786,
+              305.5621
+            ],
+            "bolt2": [
+              731.6997,
+              301.5954
+            ],
+            "peg": [
+              694.1416,
+              306.4868
+            ]
+          },
+          {
+            "logo": [
+              627.4031,
+              319.8117
+            ],
+            "tip": [
+              907.9144,
+              224.1503
+            ],
+            "face": [
+              859.7863,
+              227.5305
+            ],
+            "bar": [
+              668.7308,
+              249.0984
+            ],
+            "bolt1": [
+              714.81,
+              295.5454
+            ],
+            "bolt2": [
+              730.2671,
+              290.5235
+            ],
+            "peg": [
+              692.9312,
+              297.4966
+            ]
+          },
+          {
+            "logo": [
+              626.752,
+              316.9071
+            ],
+            "tip": [
+              905.9352,
+              213.0917
+            ],
+            "face": [
+              857.5825,
+              216.4928
+            ],
+            "bar": [
+              666.0,
+              243.1
+            ],
+            "bolt1": [
+              713.4,
+              289.6
+            ],
+            "bolt2": [
+              729.2,
+              284.1
+            ],
+            "peg": [
+              691.9,
+              292.3
+            ]
+          }
+        ],
+        "frame": [
+          696,
+          700,
+          702,
+          704,
+          706,
+          708,
+          710,
+          712,
+          714,
+          718
+        ],
+        "controls": [
+          {
+            "frame": 55,
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                298.964210935,
+                -9.087988847,
+                -144.098314423,
+                455.676060266
+              ],
+              [
+                -4.969708943,
+                -308.892844832,
+                -56.827958018,
+                347.458291178
+              ],
+              [
+                -0.009640915,
+                -0.010667806,
+                -0.202658412,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                455.6,
+                347.4
+              ],
+              "b1": [
+                487.39,
+                594.24
+              ],
+              "b2": [
+                515.94,
+                594.46
+              ],
+              "b3": [
+                487.24,
+                607.01
+              ],
+              "b4": [
+                516.16,
+                607.32
+              ],
+              "pole1": [
+                595.36,
+                601.18
+              ],
+              "pole2": [
+                650.08,
+                601.1
+              ],
+              "b5": [
+                502.61,
+                455.82
+              ],
+              "b6": [
+                502.76,
+                493.47
+              ],
+              "s1": [
+                424.4,
+                378.5
+              ],
+              "s2": [
+                423.5,
+                387.1
+              ],
+              "s3": [
+                447.5,
+                383.8
+              ],
+              "s4": [
+                445.8,
+                392.5
+              ],
+              "logo": [
+                550.7,
+                358.3
+              ],
+              "bar": [
+                662.5,
+                329.4
+              ],
+              "far": [
+                665.1,
+                325.7
+              ],
+              "tip": [
+                829.0,
+                367.6
+              ],
+              "face": [
+                824.5,
+                367.4
+              ],
+              "bolt1": [
+                646.2,
+                371.1
+              ],
+              "bolt2": [
+                665.4,
+                372.9
+              ],
+              "stop": [
+                624.3,
+                365.0
+              ]
+            }
+          },
+          {
+            "frame": 87,
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                351.996080216,
+                -11.824724284,
+                99.612714592,
+                630.483899934
+              ],
+              [
+                13.757983581,
+                -353.341871947,
+                -20.220100059,
+                348.675223297
+              ],
+              [
+                0.095582315,
+                -0.018986726,
+                -0.144619347,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                630.5,
+                348.6
+              ],
+              "b1": [
+                663.3,
+                622.24
+              ],
+              "b2": [
+                689.99,
+                618.31
+              ],
+              "b3": [
+                662.9,
+                636.64
+              ],
+              "b4": [
+                690.09,
+                632.81
+              ],
+              "pole1": [
+                763.09,
+                614.57
+              ],
+              "pole2": [
+                810.52,
+                607.17
+              ],
+              "b5": [
+                666.45,
+                466.63
+              ],
+              "b6": [
+                666.38,
+                509.12
+              ],
+              "s1": [
+                599.5,
+                386.5
+              ],
+              "s2": [
+                598.3,
+                395.6
+              ],
+              "s3": [
+                620.5,
+                391.4
+              ],
+              "s4": [
+                618.4,
+                400.5
+              ],
+              "logo": [
+                710.6,
+                354.7
+              ],
+              "bar": [
+                762.0,
+                315.2
+              ],
+              "far": [
+                678.3,
+                307.1
+              ],
+              "tip": [
+                997.9,
+                349.8
+              ],
+              "face": [
+                951.9,
+                349.8
+              ],
+              "stop": [
+                785.6,
+                358.3
+              ]
+            }
+          },
+          {
+            "frame": 683,
+            "clockwise_deg": 0.93366,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                549.7,
+                349.7
+              ],
+              "b1": [
+                583.74,
+                622.48
+              ],
+              "b2": [
+                610.39,
+                618.58
+              ],
+              "b3": [
+                583.51,
+                636.81
+              ],
+              "b4": [
+                610.47,
+                632.97
+              ],
+              "pole1": [
+                683.69,
+                613.87
+              ],
+              "pole2": [
+                730.67,
+                606.2
+              ],
+              "b5": [
+                586.07,
+                467.0
+              ],
+              "b6": [
+                586.1,
+                509.48
+              ],
+              "s1": [
+                519.2,
+                387.0
+              ],
+              "s2": [
+                517.7,
+                396.6
+              ],
+              "s3": [
+                539.1,
+                392.4
+              ],
+              "s4": [
+                537.6,
+                402.5
+              ],
+              "logo": [
+                630.7,
+                355.8
+              ],
+              "bar": [
+                681.4,
+                317.5
+              ],
+              "tip": [
+                914.0,
+                357.1
+              ],
+              "face": [
+                867.0,
+                357.7
+              ]
+            }
+          },
+          {
+            "frame": 762,
+            "clockwise_deg": 10.954207,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                628.9,
+                374.7
+              ],
+              "tip": [
+                905.4177,
+                422.8752
+              ],
+              "face": [
+                857.5979,
+                422.4319
+              ],
+              "bar": [
+                680.0,
+                354.2
+              ]
+            }
+          },
+          {
+            "frame": 766,
+            "clockwise_deg": 9.834295,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                629.2596,
+                372.803
+              ],
+              "tip": [
+                906.9185,
+                415.6103
+              ],
+              "face": [
+                858.8592,
+                414.8501
+              ],
+              "bar": [
+                679.9674,
+                350.6626
+              ]
+            }
+          },
+          {
+            "frame": 772,
+            "clockwise_deg": 1.075594,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                629.9057,
+                356.8799
+              ],
+              "tip": [
+                914.3956,
+                357.3163
+              ],
+              "face": [
+                866.3286,
+                358.8117
+              ],
+              "bar": [
+                681.1273,
+                319.235
+              ]
+            }
+          },
+          {
+            "frame": 776,
+            "clockwise_deg": -7.614339,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                629.4125,
+                341.5713
+              ],
+              "tip": [
+                915.8772,
+                299.6065
+              ],
+              "face": [
+                867.3578,
+                302.5415
+              ],
+              "bar": [
+                677.8302,
+                288.0209
+              ],
+              "peg": [
+                696.0227,
+                334.7791
+              ]
+            }
+          },
+          {
+            "frame": 779,
+            "clockwise_deg": -13.334365,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                628.0758,
+                331.5433
+              ],
+              "tip": [
+                913.3422,
+                262.0399
+              ],
+              "face": [
+                864.3639,
+                265.5041
+              ],
+              "bar": [
+                673.8259,
+                268.2699
+              ],
+              "bolt2": [
+                733.5857,
+                312.3629
+              ],
+              "peg": [
+                695.5273,
+                316.511
+              ]
+            }
+          },
+          {
+            "frame": 783,
+            "clockwise_deg": -17.635388,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                625.881,
+                324.3246
+              ],
+              "tip": [
+                909.8754,
+                234.4029
+              ],
+              "face": [
+                860.4086,
+                238.3603
+              ],
+              "bar": [
+                669.6274,
+                253.0845
+              ],
+              "bolt1": [
+                714.2869,
+                301.4086
+              ],
+              "bolt2": [
+                730.1324,
+                296.9228
+              ],
+              "peg": [
+                693.6806,
+                303.0002
+              ]
+            }
+          },
+          {
+            "frame": 785,
+            "clockwise_deg": -17.995103,
+            "projection": [
+              [
+                353.072666142,
+                -12.408166841,
+                105.531809214,
+                549.709165799
+              ],
+              [
+                16.852994912,
+                -354.179267075,
+                -22.122904112,
+                349.691652248
+              ],
+              [
+                0.107418575,
+                -0.02079652,
+                -0.150983498,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "logo": [
+                625.0299,
+                324.0117
+              ],
+              "tip": [
+                909.5962,
+                232.3358
+              ],
+              "face": [
+                860.1707,
+                236.0168
+              ],
+              "bar": [
+                668.5,
+                251.0
+              ],
+              "bolt1": [
+                714.0,
+                300.4
+              ],
+              "bolt2": [
+                730.0,
+                295.6
+              ],
+              "peg": [
+                693.7,
+                302.0
+              ]
+            }
+          }
+        ],
+        "photo": [
+          {
+            "image": "https://www.renewfit.com/photos_grd/ph1678808544643.jpg",
+            "clockwise_deg": -2.016179,
+            "projection": [
+              [
+                244.539467179,
+                -20.94073988,
+                -399.065925284,
+                136.253234658
+              ],
+              [
+                23.439311143,
+                -467.670030822,
+                15.06715904,
+                260.522789588
+              ],
+              [
+                -0.136976409,
+                -0.05169788,
+                -0.128896881,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                136.7,
+                260.3
+              ],
+              "s1": [
+                113.2,
+                300.3
+              ],
+              "s2": [
+                111.6,
+                311.8
+              ],
+              "s3": [
+                132.1,
+                312.1
+              ],
+              "s4": [
+                130.2,
+                323.2
+              ],
+              "b1": [
+                160.8,
+                627.2
+              ],
+              "b2": [
+                186.8,
+                635.5
+              ],
+              "b3": [
+                162.0,
+                645.5
+              ],
+              "b4": [
+                187.1,
+                653.3
+              ],
+              "bar": [
+                429.1,
+                257.6
+              ],
+              "far": [
+                583.0,
+                233.5
+              ],
+              "logo": [
+                234.2,
+                290.5
+              ],
+              "bolt1": [
+                328.6,
+                329.4
+              ],
+              "bolt2": [
+                347.4,
+                335.5
+              ],
+              "peg": [
+                308.1,
+                311.0
+              ],
+              "face": [
+                502.0,
+                365.5
+              ],
+              "tip": [
+                418.4,
+                374.7
+              ]
+            }
+          }
+        ],
+        "yaw_deg": 0.0,
+        "disc_radius_m": 0.224842,
+        "disc_thickness_m": 0.027503
+      }
+    },
+    "mount_only": true,
     "poses": [
       {
         "pivot": [
-          323,
-          388
+          99.19623026590477,
+          521.4062995842094
         ],
         "plates": [
-          800,
-          494
+          807.1786191125543,
+          696.0271377409398
         ],
         "grip": [
-          475,
-          423
+          481.7996916061118,
+          640.2421429300152
         ]
       },
       {
         "pivot": [
-          323,
-          388
+          99.19623026590477,
+          521.4062995842094
         ],
         "plates": [
-          811,
-          422
+          812.4970579284799,
+          672.8441509830578
         ],
         "grip": [
-          477,
-          401
+          485.47186591019357,
+          627.7007763299086
         ]
       },
       {
         "pivot": [
-          323,
-          388
+          99.19623026590477,
+          521.4062995842094
         ],
         "plates": [
-          816,
-          362
+          818.1835289164469,
+          643.0153653650021
         ],
         "grip": [
-          480,
-          382
+          489.5623553214362,
+          611.5264524670165
         ]
       },
       {
         "pivot": [
-          323,
-          388
+          99.19623026590477,
+          521.4062995842094
         ],
         "plates": [
-          810,
-          275
+          824.4007979982384,
+          597.628297841286
         ],
         "grip": [
-          477,
-          350
+          494.4509267234625,
+          586.8364976959108
         ]
       },
       {
         "pivot": [
-          323,
-          388
+          99.19623026590477,
+          521.4062995842094
         ],
         "plates": [
-          800,
-          220
+          828.163201898109,
+          539.8082729959615
         ],
         "grip": [
-          470,
-          329
+          498.3981067295339,
+          555.2476877454448
+        ]
+      },
+      {
+        "pivot": [
+          99.19623026590477,
+          521.4062995842094
+        ],
+        "plates": [
+          826.9720982717602,
+          475.8677752389907
+        ],
+        "grip": [
+          499.8279174940677,
+          520.1407747818192
+        ]
+      },
+      {
+        "pivot": [
+          99.19623026590477,
+          521.4062995842094
+        ],
+        "plates": [
+          820.2278615978519,
+          412.5720178012544
+        ],
+        "grip": [
+          498.19113803407237,
+          485.2065384031264
+        ]
+      },
+      {
+        "pivot": [
+          99.19623026590477,
+          521.4062995842094
+        ],
+        "plates": [
+          810.3869987018945,
+          360.34975438846834
+        ],
+        "grip": [
+          494.4952511003695,
+          456.2446622033699
+        ]
+      },
+      {
+        "pivot": [
+          99.19623026590477,
+          521.4062995842094
+        ],
+        "plates": [
+          801.5843233720374,
+          325.4919456390925
+        ],
+        "grip": [
+          490.8030730651459,
+          436.8401917731779
+        ]
+      },
+      {
+        "pivot": [
+          99.19623026590477,
+          521.4062995842094
+        ],
+        "plates": [
+          795.2284874109988,
+          303.9882386696805
+        ],
+        "grip": [
+          488.01781191050515,
+          424.83941232681644
         ]
       }
     ]
   },
   "base_resistance": {
     "starting_kgf": 35,
-    "source": "Technogym MG80 specifications list 35 kg starting resistance without plates, equivalent to 35 kgf for the single shared pelvic pad. The finish resistance is unmeasured.",
-    "url": "https://www.technogym.com/en-GB/product/pure-strength-hip-thrust_MG80.html"
+    "source": "Technogym lists 35 kg of starting resistance for the MG80. The measurement point, direction and value at the finish are unspecified.",
+    "url": "https://www.technogym.com/en-GB/product/pure-strength-hip-thrust_MG80.html",
+    "reference_only": true
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      3.08176676699,
-      0.415198910326,
-      -0.576274818006
+      1.76715631562,
+      0.238043458357,
+      -0.267871525967
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -107,6 +1960,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0006503
+    "max_sample_error_kgf_per_kg": 0.0001397
   }
 }

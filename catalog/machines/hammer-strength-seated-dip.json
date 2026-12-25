@@ -4,10 +4,11 @@
   "movement": "compound",
   "kind": "Photo estimate",
   "plate_kg": 40.8233133,
-  "source": "Four ordered side-view frames from the official Hammer Strength Plate-Loaded Seated Dip demonstration (https://www.youtube.com/watch?v=zL9e9j2rM2w, t=20.5 s). Near-side workarm loaded with two 45 lb (40.82 kg) plates.",
+  "plate_basis": "per_side",
+  "source": "Four ordered side-view frames from the official Hammer Strength Plate-Loaded Seated Dip demonstration (https://www.youtube.com/watch?v=_gAO5z8kpC0, t=20.5 s). Two 45 lb plates (40.82 kg combined) load one independent workarm. Force is per pressing hand.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Four level near-side frames (10 fps from t=20.5 s: frames 3, 6, 9, 13, cropped 1260x1080 at x=380..1640, letterboxed vertically to 1260x1260 and resized to 1000x1000) from Hammer Strength's official Plate-Loaded Seated Dip (PL-DIP) demonstration video (https://www.youtube.com/watch?v=_gAO5z8kpC0). The machine uses independent iso-lateral rigid rotating lever arms; the near-side arm carries two 45 lb Olympic plates (40.82 kg total on one arm) on the rear loading horn and the pressing handle on the opposite side of the fixed frame pivot bearing (pivot at [482.6, 446.0]). Pressing the handle downward rotates the lever clockwise, raising the rear plate stack as its angle approaches horizontal (144 deg to 168 deg), producing a smooth ascending resistance profile from 0.79 to 0.94 kgf/kg per arm. Radius ratios (0.96-0.99) and rigid angular offset (147-150 deg) agree within 3% and 3 deg across all four frames. Uncertainty: pivot +/-3 px, plate COM +/-4 px, grip center +/-6 px. Classified as compound (multi-joint shoulder and elbow extension), so anatomical joint fields are omitted. Pivot verified by 50/50 motion overlay and concentric-circle fit at the axle bearing (near [511, 455]), reducing rigid-lever RMS 3x. Axis refined via Cauchy photometric rigid-rotation optimization to [507.25, 439.68] (loss improved 18.9% across 3000 moving rigid-arm pixels).",
+    "evidence": "Four near-side views from the Hammer Strength Plate-Loaded Seated Dip (PL-DIP) demonstration, frames 3, 6, 9 and 13 at 10 fps from 20.5 s. The crop spans x = 380 to 1640, padded to a square and resized to 1000 px. The near workarm carries two 45 lb plates (40.82 kg combined) opposite the pressing hand. Its fixed axle near [507, 440] agrees with the image-based rotation fit within 2 px. The hand contact is the middle of the grasp on the round handle just beyond the end of the rectangular tube. Pressing down rotates this arm clockwise about 22 degrees, raising the stack against gravity. The other workarm is independent and the lower stored discs stay fixed. The projected hand radius varies by less than 1%, the load radius by about 2% and the angular offset by about 1 degree. The hand covers the handle and the horn is at a different depth. Both limit precision.",
     "poses": [
       {
         "pivot": [
@@ -19,8 +20,8 @@
           671.4
         ],
         "grip": [
-          871.7,
-          424.6
+          891,
+          418
         ]
       },
       {
@@ -33,8 +34,8 @@
           598.6
         ],
         "grip": [
-          867.5,
-          495.7
+          885,
+          497
         ]
       },
       {
@@ -47,8 +48,8 @@
           563.4
         ],
         "grip": [
-          858.9,
-          530.0
+          878,
+          530
         ]
       },
       {
@@ -61,8 +62,8 @@
           524.9
         ],
         "grip": [
-          854.6,
-          564.3
+          872,
+          561
         ]
       }
     ]
@@ -75,9 +76,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.906988028861,
-      0.2438543989,
-      -0.0749389743219
+      0.864922985779,
+      0.22746837417,
+      -0.0683098734551
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -86,6 +87,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.00021
+    "max_sample_error_kgf_per_kg": 0.0001892
   }
 }

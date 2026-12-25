@@ -30,9 +30,44 @@ python -m resistance_curves prepare bottom.jpg top.jpg --out work/poses
 python -m resistance_curves estimate work/poses/observation.json --plate-kg 31.75 --out work/review
 python -m resistance_curves record work/poses/observation.json --slug machine-id \
   --name 'Machine name' --manufacturer 'Manufacturer' --movement elbow-flexion \
-  --plate-kg 31.75 --source 'Photo identifiers, setup and uncertainties'
+  --plate-kg 31.75 --plate-basis per_side --source 'Photo identifiers, setup and uncertainties'
 python scripts/build_site.py
 ```
+
+Keep the views ordered from the full stretched position to peak contraction. On a
+rigid lever, flag an empty stop at either end with `"unoccupied": true`. If
+the lifter moves the arm into position before sitting down, mark each of
+those views with `"setup_only": true`. Setup views can also follow the last
+exercise pose. Keep them outside the continuous exercise sequence. Leave
+anatomical landmarks out of those views. The force curve covers the whole
+stroke. A measured strength comparison covers only the poses with the lifter
+in position and needs at least two of them.
+
+For a swivelling pad or a flexible belt whose pressure direction is unknown,
+mark `grip` at its mounting pin and put `"mount_only": true` on the lever
+observation. The curve shows the tangential component of force at the pin.
+Actual contact force depends on the angle and fit. For a belt spanning two
+parallel pins, check that they follow the same path in side view and report
+the combined force. Omit joint geometry in these cases.
+
+Inspect the magnified hub, contact and bearing in every landmark overlay.
+Compare the bearing against the start and finish in `pivot-check.png`.
+On a sled, mark the same two fixed rail points and, when available, the
+moving `plates` and `grip` in every pose. The estimator registers to the
+guide and checks that both points advance together. Inspect `rail-check.png`
+for alignment. A documented physical rail angle can be supplied as
+`"rail_inclination": {"degrees": 45, "source": "…"}`. The output retains
+the apparent camera angle for comparison. For a metric model with multiple
+poses, keep the guide fixed in world coordinates. The solver checks that
+the contact and each marked stack translate together in 3D and reports
+their displacement in metres (`travel_m`) and percent of the stroke.
+
+To publish a path diagram from registered poses, run
+`python scripts/render_evidence.py --paths --schematic MACHINE-ID`.
+The dotted paths connect the recorded positions. Omit `--schematic` only for
+views cleared for redistribution. The renderer looks in
+`work/MACHINE-ID/reviewed-poses` first. Keep original footage, identifying
+photos and private review overlays in the ignored work directory.
 
 ## Manufacturer 3D models
 
@@ -64,11 +99,79 @@ A straight sled requires one pose. With metric points the solver uses vertical r
 
 The sample leg press is an unbranded layout model. The catalog contains its derived curve and a side render under its public-domain license. [Original model and STEP download](https://www.innerscene.com/tools/library/3d-parts/leg-press-gym-equipment-75e948fb)
 
+### Reconstructed mechanisms
+
+An oblique photograph can place an outboard loading sleeve well away from
+the plane of the hand or pad. For these records, first solve a common 3D
+mechanism using the camera views, fixed bearings, measured outlines and
+available drawings. Check that the solution projects back onto the footage,
+including the loaded disc centre and the start and finish. A pivot check
+on the computed axial views only verifies the rendering. The machine JSON
+stores the geometry and, where available, source camera measurements under
+`observation.reconstruction` or `observation.model_source.calibration`.
+The reconstruction tests use these points without loading video files.
+
+For a lever viewed along an inclined axle, record `axle_inclination` with
+`degrees` above horizontal and a `source`. The component of gravity in the
+rotation plane is multiplied by the cosine of this angle. Camera yaw and
+roll must be corrected separately. With metric anatomy, `model-observation`
+derives scale from the projected length between `scale_start` and `scale_end`.
+
+When a free handle hangs from a ball joint, mark `grip` at the joint and
+`pull_toward` at the palm. If the pull leaves the rotation plane, set
+`"spatial_pull": true` and supply at least three metric poses in an axle
+view with X right, Y up. The solver divides the in-plane force by the
+ratio of projected to actual link length to recover total hand force.
+The arrow shows its projection. Use this only for a two-force link with
+negligible weight and wrist moment. A pinned yoke can also support lateral
+moments. Planar anatomy is unavailable for a spatial pull.
+
+The earlier single-grip Gymleco 021 uses a `tie_rod` mechanism. Supply at
+least three metric poses with X right, Y up and the cradle shaft along Z.
+Each pose needs `pivot`, `plates`, `grip`, the two points `swivel_start` and
+`swivel_end` on the moving bearing axis, and the rod eyes `rod_fixed` on the
+frame and `rod_arm` on the hand arm. The solver differentiates the fixed
+rod length to obtain the swivel speed, then checks the rigid members and
+hand work against the rise of the plates on each interval.
+
+For a four-bar mechanism such as the Panatta 1FW080, use `linked_lever`
+with at least three metric poses. The two fixed shafts run parallel to Z.
+Mark `pivot`, `grip` and `rod_upper` on the contact arm. Mark `lever_pivot`,
+`plates` and `rod_lower` on the loaded arm. Both ends of the connecting
+rod have the same velocity along the rod. This determines the relative
+angular speeds, which can vary through the lift. The solver checks the
+rod length and rigid members in 3D, then checks work at the contact
+against the rise of the plates on each interval. For the fitted curve
+it solves the linkage at 101 positions along the contact arc using
+the branch seen in the first pose. Springs and friction are excluded.
+
+A pullover can have a rigid bar and two upper-arm pads on the same
+`belt_cam` output shaft. Supply `grip` at the hand bar and `arm_pad`
+at the pad centre in every metric pose. The two assumed contact
+settings each apply the entire cam moment to one radius. Their forces
+are alternatives and must not be added together. The catalog curve
+uses the bar. The calculator converts between radii and shows the
+common shaft torque for both settings. An unloaded force entered at
+the bar scales by the same radius ratio.
+
+For the centred Hammer Strength PL-AB crunch, `coupled_crank` models a
+pair of opposing workarms on a common shaft. Use the same metric axes.
+Mark the common `pivot`, the upper arm's `plates` and `grip`, the seat's
+`roller` and the fixed bell-crank shaft `crank`. One rod connects
+`upper_pin` to `crank_upper` and the other connects `crank_lower` to
+`lower_pin`. The two rod lengths constrain the relative speeds of the
+arms. Travel is the change in angle between them. The solver divides
+the plates' change in potential energy by the change in closing angle
+in radians to obtain the equal and opposite moments on the two arms.
+It reports this torque in N·m and an equivalent tangential force at the
+grip radius. The distribution of forces on the back, arms and legs
+cannot be measured from these poses.
+
 ## Resistance functions
 
 Every new machine record and estimate includes a `resistance_curve` object. Its input `t` is lifting travel divided by 100%, from bottom (0) to top (1) for a bottom-to-top lift. Its output is contact force in kgf per kilogram of plates. Multiply by plate mass for kgf, then by 9.80665 for newtons. Evaluate only inside the fitted stroke.
 
-The fitter tries an endpoint-preserving polynomial of degree 0 through 3 in order of increasing complexity. At every reference sample, the absolute error must be at most 1% of the peak sampled resistance. It also checks interior extrema for negative resistance and overshoot beyond neighboring sample values by more than that tolerance. If those checks fail, it uses a shape-preserving piecewise cubic Hermite interpolator (PCHIP) through the samples. The tolerance describes approximation of the input data. Photo error and uncertainty between sparse observations are separate.
+The fitter tries an endpoint-preserving polynomial of degree 0 through 3 in order of increasing complexity. At every reference sample the absolute error must be at most 1% of peak resistance and 5% of the sampled range, allowing for floating-point roundoff. The range limit preserves small peaks in nearly constant profiles, for example when a short lever stroke crosses horizontal. The fitter also checks interior extrema for negative resistance and overshoot beyond neighboring samples by more than that tolerance. If those checks fail, it uses a shape-preserving piecewise cubic Hermite interpolator (PCHIP) through the samples. The tolerance describes approximation of the input data. Photo error and uncertainty between sparse observations are separate.
 
 Polynomial coefficients are ordered constant first. For a spline, interval `i` has its own coefficient array in powers of `t - knots[i]`. The record includes the domain, units, sample count and maximum residual at the reference positions. A rigid lever’s samples come from its geometry model. A cam’s samples come from photographed positions. Two endpoints yield at most a line, with no independent evidence about the middle.
 
@@ -85,9 +188,35 @@ Use `python -m resistance_curves fit catalog/machines/MACHINE-ID.json` to inspec
 
 ## Custom plates and unloaded resistance
 
-On a machine page enter total added kilograms or list individual plates on one moving assembly (for example, `20, 10, 2.5`). Zero plates shows the unloaded handle force. Both the resistance chart and predicted strength limit use the selected load. Strength comparisons apply limb share to the combined force.
+Enter kilograms or list individual plates on the machine page (for example,
+`20, 10, 2.5`). The `plate_basis` field fixes the meaning of the input and
+the resulting contact force. The same basis applies to unloaded resistance.
+
+| Record value | Enter | Force shown | Default share for one limb |
+| --- | --- | --- | --- |
+| `total` (default) | All plates on the shared assembly | Combined contact force | 50% |
+| `per_side` | Plates on one side | Force for that side | 100% |
+
+For the coupled Gymleco 021, load both sides equally and enter one side.
+Zero plates shows the assumed unloaded resistance.
+
+On a lever with two resisting stations, use **Plate placement** to compare
+the reference distribution with equal loading or all the mass on either
+station. The graph and reverse calculator use the selected distribution.
+The source diagrams, sample table and saved curve describe the reference.
+For a custom distribution set `secondary_plate_fraction` in the observation
+to the fraction of plate mass on the second station, from 0 to 1, then rerun
+`estimate`. Set `loading_stations` on the machine record to two labels in
+the order `plates`, `secondary_plates` to enable the selector. Leave it out
+for counterweights and for sleds, where all stations travel the same distance.
 
 The optional machine record field `base_resistance` holds `starting_kgf`, a `source` and optionally `url` and `finish_kgf`. One value assumes constant unloaded force. A different finish value gives a linear estimate between the two. The site starts unknown machines at zero and allows either endpoint to be edited. Hammer Strength specifies approximately 2 kg starting resistance per workarm for the PL-BI. Its change across travel is unknown. [Manufacturer specifications](https://shop.lifefitness.com/products/hammer-strength-plate-loaded-seated-biceps)
+
+Set `reference_only` to true inside `base_resistance` when the quoted
+rating has an unspecified contact point or includes a contribution from
+the user's weight. Record that proportion as `user_weight_fraction` if
+known. The site displays the source and excludes the rating from the
+calculation until the user supplies a compatible measurement.
 
 For a plate-only reference force R, total force at each position is B + R × L/Lref, with unloaded handle force B and custom plate mass L. For a reported force that already includes B, use B + (R − B) × L/Lref. Reported records may set the boolean `reference_includes_base`. The default for records without this field preserves the reference values by assuming the base was included. The Git record and its fitted coefficients always describe the original reference.
 
@@ -108,6 +237,7 @@ Plate mass is in kg. Contact force is a magnitude in N and kgf (1 kgf = 9.80665 
 | Rigid lever | Plate weight times horizontal pivot-to-plate offset divided by pivot-to-contact radius | Continuous model over the photographed grip-angle sweep |
 | Two fixed axles with a single belt span | Balance gravity torque at the loading axle to find belt tension. Multiply tension by the perpendicular distance from the output axle to the belt line and divide by grip radius. | Observed grip angles only. Each pose has its own belt tangent. |
 | Straight sled | Plate weight times the vertical rise per unit travel along the rail | Constant along the rail |
+| Cradle with tie rods | Plate weight per side times the vertical speed of its hub divided by the full 3D hand speed | Travel along the converging hand path |
 
 Rotary results describe force tangent to the grip path unless the observation specifies a direct pull line, as on a chain-actuated belt squat. When two loading stations share a lever, their gravity moments are weighted by their fractions of the added plate mass. Sled results describe force along the rail. Zero and 100% refer to the first and last photos. The solver assumes quasi-static balance, a level side projection and ideal bearings and belt. Machine self-weight, counterweights, friction and acceleration require additional measurements. Anatomical joint torque also requires the user's joint positions and force direction.
 

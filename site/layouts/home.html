@@ -9,7 +9,7 @@
   <div class="hero-copy">
     <span class="eyebrow">Empirical Machine Mechanics</span>
     <h1>Resistance Curve Library</h1>
-    <p>Inspect how handle force evolves from start to finish, solve the exact plates needed for any target force, and compare machine demand against empirical adult strength curves.</p>
+    <p>Explore force from start to finish, estimate the plate load for a target force, and compare machine demand with measured adult strength curves.</p>
   </div>
   <div class="hero-metrics" aria-label="Catalog summary">
     <div class="hero-stat">
@@ -100,6 +100,7 @@
     <div class="card-meta">
       <span class="meta-chip">{{ humanize $m.movement }}</span>
       <span class="meta-chip subtle">{{ $m.kind }}</span>
+      <span class="meta-chip">{{ if eq $m.plate_basis "per_side" }}Per side{{ else }}Total load{{ end }}</span>
       {{ if gt (len $m.evidence_images) 0 }}
       <span class="meta-chip evidence-chip">{{ len $m.evidence_images }} diagram{{ if gt (len $m.evidence_images) 1 }}s{{ end }}</span>
       {{ end }}

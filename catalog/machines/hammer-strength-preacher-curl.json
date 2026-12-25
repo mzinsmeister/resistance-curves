@@ -2,272 +2,3972 @@
   "name": "Plate-Loaded Seated Biceps (PL-BI)",
   "manufacturer": "Hammer Strength",
   "movement": "elbow-flexion",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 31.7514659,
-  "source": "Five level near-side frames (frames 2-6 at 4 fps from t=17.0 s) from Hammer Strength's official Plate-Loaded Seated Biceps (PL-BI) demonstration video (https://www.youtube.com/watch?v=B27-cHMnlPE&t=17s). Two plates (45 lb + 25 lb, 31.75 kg total) rest on the shared lower loading arm coupled by a single taut flat belt to the upper shaped cam (CAM2). The handle yoke pivots freely on the rigid cam-arm mounting pin (R = 200.4 px about the cam axle) and acts as a two-force link along mount -> hand (pull_toward), giving the exact cam moment arm r_mount * sin(alpha) and exact elbow moment arm to the handle force line; force represents combined handle force across both hands.",
+  "plate_basis": "total",
+  "source": "Hammer Strength Plate-Loaded Seated Biceps (PL-BI) demonstration, https://www.youtube.com/watch?v=B27-cHMnlPE, first side-view lift at 17.35\u201318.52 s. Geometry from the PLBI-D03 parts drawing, https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLBI-D03+Bicep+Curl.pdf. The shared weight arm carries 45 lb and 25 lb plates, 31.75 kg together. Force is the combined pull of both hands along the free yoke. Friction and the arm\u2019s own weight are excluded. The filmed machine is a later version than the drawing.",
   "observation": {
     "mechanism": "belt_cam",
-    "evidence": "Five level near-side frames (frames 2-6 at 4 fps from t=17.0s, cropped 1080x1080 and resized to 1000x1000) from Hammer Strength's official Plate-Loaded Seated Biceps (PL-BI) demonstration video. The added plates (45 lb + 25 lb = 31.75 kg on the single shared lower loading horn) are marked at their mass-weighted center of mass along the loading sleeve (64.3% 45 lb, 35.7% 25 lb) rotating around the fixed lower bearing (pivot, near [530, 621]). A single taut flat belt connects the visible lower-arm clevis bolt (belt_load, radius 246-253 px from pivot) upward along the measured centerline between the two bright belt edges to the upper shaped cam (belt_cam), which rotates around the upper cam axle (cam_pivot, near [452, 357], verified to <1.4 px residual by circular-arc fit to the rigid cam-arm handle mount). Because the handle yoke pivots freely on the rigid cam-arm mounting pin (grip, R = 200.4 +/- 1.4 px about cam_pivot), it behaves as a two-force link transmitting force along mount -> hand (pull_toward). The exact cam moment arm is moment_arm(cam_pivot, mount, hand) = r_mount * sin(alpha) (178-201 px, with alpha = 63-88 deg), giving combined handle force 0.84 -> 0.86 -> 0.81 -> 0.73 -> 0.67 kgf/kg (forearm-tangential component 0.79 -> 0.83 -> 0.80 -> 0.73 -> 0.66 kgf/kg, matching direct conservation of work at the hand 0.76-0.84 kgf/kg and kinematic d(theta_load)/d(theta_cam) within 1-4%). The lifter's elbow joint center (near [529, 358]) is constrained to <0.7 px residual by circular-arc fits to both the hand (R = 256.5 px) and handle cap (R = 277.6 px), yielding 53.5-133.6 deg elbow flexion and exact elbow moment arm distance from the elbow to the mount -> hand force line (0.39-0.42 m using the 25 lb plate 0.343 m reference, cross-checked against the 45 lb 0.450 m plate in poses 1-3; ~7-10% near-side arm-plane perspective uncertainty).",
+    "evidence": "One continuous loaded curl runs from the lowest hold at 17.351 s to the reversal at 18.518 s. The lower arm starts 43.7\u00b0 below horizontal, close to the 45\u00b0 rest position in the drawing. It rises 42.4\u00b0 as the upper arm rotates 116.5\u00b0. Eight fixed bolts locate a camera for each frame. The silver bushing tracks the upper arm and the clevis bolt tracks the lower one. The load point is the mass-weighted centre of the 45 lb and 25 lb discs on the inclined sleeve.\nThe bronze hinge sits in the inner hole on this version. The two hands turn a shared yoke freely about that pin. The palm sits about 91 mm inboard of the grip cap, consistent with the front view. The hinge-to-cap length is fixed. The cap projects within 3.2 px of its marks. Using the outer hole shown on PLBI-D03 would lower the force by about 11%.\nTwo strands run from the clevis to the eccentric cam. The guard hides contact, so the tangent uses the drawn outline and the midline of the belt loop, 2.8 mm outside the contour. That offset was fitted to the rotation ratio. Omitting it lowers the force by 1\u20135%. The static belt arms predict 99% of the total load-arm turn and agree within 5% on every interval. A further 86 frames of lowering and a second lift follow the gearing within 0.4\u00b0. Work along the yoke line predicts 462 mm of plate rise against 469 mm from the plate centres.\nThe near elbow is behind the cam. A fit to the moving limb outlines permits the elbow to slide and the wrist to bend. The forearm spans 242\u2013245 mm and the upper arm about 278 mm. Allow about 20 mm on the elbow moment arm and 10\u00b0 on flexion. The hand force does not use this joint estimate. The elbow calculation assumes equal effort from both arms at a symmetric grip.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.351 s (source frame 416, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.517 s (source frame 420, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.601 s (source frame 422, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.684 s (source frame 424, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.768 s (source frame 426, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.851 s (source frame 428, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 17.935 s (source frame 430, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.018 s (source frame 432, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.101 s (source frame 434, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.185 s (source frame 436, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.268 s (source frame 438, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.352 s (source frame 440, 0-based, 24000/1001 fps)",
+      "https://www.youtube.com/watch?v=B27-cHMnlPE @ 18.518 s (source frame 444, 0-based, 24000/1001 fps)"
+    ],
+    "model_source": {
+      "source": "Hammer Strength PL-BI. The PLBI-D03 frame and cam drawing (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fPLBI-D03+Bicep+Curl.pdf) supplies the reference geometry. The pose, loading and inner yoke hole come from the filmed machine (https://www.youtube.com/watch?v=B27-cHMnlPE). The model omits the far upright and guard so the belt and both pivots remain visible.",
+      "center_m": [
+        -0.4160769563168287,
+        0.12126749753952026,
+        -0.4852681867778301
+      ],
+      "px_per_m": 682.1918478069822,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "6fa789dc5a9e2ae83f14611429974b773a1ee203d7d52989b1ef70122656db7f",
+          "world_geometry_sha256": "0a197e6c2aefd87ce700d560b32eb3f98dc6bff8e2db3d3f4dd7d6d74b0c7d9f"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "412769767bdd539919de76e112fbc6d08a42fb2b7806ee29753f4bca3601c634",
+          "world_geometry_sha256": "cb62b4240f22773ae2ceda3954cccb8313b0f1e3d70afbb33e0e09249e1420e2"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "6889d8d74e0a9d13499a84b61b080dcd212e883cb1e2ed8f0c990ab984aae2cc",
+          "world_geometry_sha256": "1ed86aceb747ddd6c14a31093b88f91234db83a2f610e511ba97eee93c96b149"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "5e05a50666bc4a3942a9a92bead74afc3dffdac56af4911b189520f03dcacb32",
+          "world_geometry_sha256": "8e2b8c1b6914da5f489f928ed659fcef0e767da51ca6bfe2d2afc3d7b0276949"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "4af6000f2bc385ca5e722ccf70b2cc15c20f818738ad1d60785173a49f5a452f",
+          "world_geometry_sha256": "5763d8bf9a7dcfecc959295eb2c289240405ff737834a8515469c3481d4e2b1c"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "d731914aa912cc70c8603b7cf589b6f6fbc97857a4aae0f2dbe800573fc8217d",
+          "world_geometry_sha256": "223140e1cebaceb9da02e511daceea4ac5c78d94984b54c5afe676770f2d193b"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "e0798180eddbcc2c123499411d3641140b9a0180bcfe510f3d3478080b01677d",
+          "world_geometry_sha256": "bb8f81972e031f40ac409ef4eda7fe9fa61ae8a665f151024bc64333b9db0203"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "a3b1bf49a10d0cb8ba96a1d17891e7dec42330b749a97464d6c654c8fb51aa41",
+          "world_geometry_sha256": "4534084b5f2ea6306189795e4f43834a18b6cc5b82289eb8ea4eca87703ff2c8"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "a1714a2640ccbe84ffd39bdf103285d60550cd4fee350baa0ebf7aac447307c5",
+          "world_geometry_sha256": "43f15151ea9235d56a5ef614898c38f288f954e7318e8be05e05b300ecd4fe0e"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "2fd60d1d5fafc5aa25073be92b693e89035c3f3f3402f766dfdb97a2254dd02c",
+          "world_geometry_sha256": "c3a3fd4e9f7f30229685160ac38c1750edab77d0a8478847c30869f87a7bbddb"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "ce0af32d13717993d08838012970bdb904edcec86a771b3edb6465a78f50c53f",
+          "world_geometry_sha256": "6791817eca18ca54a5fa485386b559d74572c368025c6ecac8e716990205f2a3"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "4866f688fdc8dc859456c5960a066d5ab721ce78563ffc8ab48825d9f6da3bf1",
+          "world_geometry_sha256": "9bbb1aca922689bb19e5fe31a516e0581d9a0d86c4b9630377fde383f5de40c1"
+        },
+        {
+          "file": "measured-013.glb",
+          "units": "m",
+          "sha256": "a5dbf9f89fdd76478a265d660cf426ea7b6327a4478db623bfabfc3890193d9b",
+          "world_geometry_sha256": "fe34aff295eb9b12cc649135f2a4e545907d5d28f84c77a8d98f0fe1ff17da94"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.5456603,
+            -0.3866153,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.315148,
+            -0.229009,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.231819,
+            0.381082,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.2470264,
+            0.0899369,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3787137,
+            0.228423,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1115216,
+            0.4005479,
+            -0.38862
+          ],
+          "proximal": [
+            0.0318946,
+            0.6404563,
+            -0.38862
+          ],
+          "distal": [
+            -0.3113317,
+            0.2606256,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.562028,
+            -0.3623904,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.324848,
+            -0.21501,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.231848,
+            0.386901,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.2774718,
+            0.10578,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.387526,
+            0.2620107,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1025278,
+            0.3956266,
+            -0.38862
+          ],
+          "proximal": [
+            0.0345655,
+            0.6365931,
+            -0.38862
+          ],
+          "distal": [
+            -0.3175958,
+            0.2817302,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.5825114,
+            -0.3284258,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.337011,
+            -0.195365,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.233345,
+            0.384545,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3149926,
+            0.131941,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3982255,
+            0.3039649,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0966403,
+            0.3949036,
+            -0.38862
+          ],
+          "proximal": [
+            0.0440774,
+            0.633037,
+            -0.38862
+          ],
+          "distal": [
+            -0.3260691,
+            0.3145009,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6056619,
+            -0.2834296,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.350803,
+            -0.169313,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.235851,
+            0.380946,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3575912,
+            0.1740154,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.4017203,
+            0.3599524,
+            -0.3907114
+          ],
+          "joint": [
+            -0.090744,
+            0.3955195,
+            -0.38862
+          ],
+          "proximal": [
+            0.0559376,
+            0.6298722,
+            -0.38862
+          ],
+          "distal": [
+            -0.3295567,
+            0.3581881,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6276366,
+            -0.23066,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.363963,
+            -0.138725,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.236344,
+            0.38773,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3960136,
+            0.2323795,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3984201,
+            0.4234663,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0871072,
+            0.397684,
+            -0.38862
+          ],
+          "proximal": [
+            0.0652489,
+            0.6281674,
+            -0.38862
+          ],
+          "distal": [
+            -0.3296762,
+            0.4073174,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6453382,
+            -0.1750525,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.374654,
+            -0.106455,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238423,
+            0.390311,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4212036,
+            0.3011335,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3847892,
+            0.4887339,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0854711,
+            0.4017046,
+            -0.38862
+          ],
+          "proximal": [
+            0.0718892,
+            0.6278333,
+            -0.38862
+          ],
+          "distal": [
+            -0.3213856,
+            0.4571327,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6574813,
+            -0.1216494,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.382092,
+            -0.07543,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238212,
+            0.39853,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4295866,
+            0.371486,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3636614,
+            0.5508566,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0852003,
+            0.4073815,
+            -0.38862
+          ],
+          "proximal": [
+            0.0796685,
+            0.6282464,
+            -0.38862
+          ],
+          "distal": [
+            -0.3082174,
+            0.5039607,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6647794,
+            -0.0716027,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.386684,
+            -0.046328,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.23796,
+            0.405012,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4228376,
+            0.4371882,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3297878,
+            0.6041064,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0849531,
+            0.4150545,
+            -0.38862
+          ],
+          "proximal": [
+            0.0906967,
+            0.6284185,
+            -0.38862
+          ],
+          "distal": [
+            -0.2889178,
+            0.5457583,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6681134,
+            -0.0257697,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.388939,
+            -0.019653,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.240377,
+            0.403355,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4041878,
+            0.4957806,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2927463,
+            0.6510248,
+            -0.3907114
+          ],
+          "joint": [
+            -0.086136,
+            0.4230531,
+            -0.38862
+          ],
+          "proximal": [
+            0.1025097,
+            0.6257817,
+            -0.38862
+          ],
+          "distal": [
+            -0.2678163,
+            0.583995,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6684559,
+            0.0138105,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.389409,
+            0.0034,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238898,
+            0.410528,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3794205,
+            0.5419996,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2557165,
+            0.6876611,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0892266,
+            0.4306171,
+            -0.38862
+          ],
+          "proximal": [
+            0.1116649,
+            0.6204086,
+            -0.38862
+          ],
+          "distal": [
+            -0.2467499,
+            0.6162604,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6670811,
+            0.0448892,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.38882,
+            0.021513,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238217,
+            0.415105,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3529614,
+            0.5770056,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2208305,
+            0.7150686,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0932022,
+            0.4384792,
+            -0.38862
+          ],
+          "proximal": [
+            0.1190784,
+            0.6167385,
+            -0.38862
+          ],
+          "distal": [
+            -0.2271092,
+            0.6425911,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.665282,
+            0.0663639,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.387919,
+            0.034034,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.239197,
+            0.414183,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3327516,
+            0.5980573,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.1955368,
+            0.7310688,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0989462,
+            0.4456148,
+            -0.38862
+          ],
+          "proximal": [
+            0.1204503,
+            0.6157254,
+            -0.38862
+          ],
+          "distal": [
+            -0.2154662,
+            0.6602452,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6634546,
+            0.0826223,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.386965,
+            0.043517,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238546,
+            0.416373,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3151907,
+            0.6134939,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.1799577,
+            0.7485198,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1126101,
+            0.4577303,
+            -0.38862
+          ],
+          "proximal": [
+            0.1144197,
+            0.6178076,
+            -0.38862
+          ],
+          "distal": [
+            -0.2157653,
+            0.6802307,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ],
+          "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%."
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.5456603,
+            -0.3866153,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.315148,
+            -0.229009,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.231819,
+            0.381082,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.2470264,
+            0.0899369,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3787137,
+            0.228423,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1115216,
+            0.4005479,
+            -0.38862
+          ],
+          "proximal": [
+            0.0318946,
+            0.6404563,
+            -0.38862
+          ],
+          "distal": [
+            -0.3113317,
+            0.2606256,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.562028,
+            -0.3623904,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.324848,
+            -0.21501,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.231848,
+            0.386901,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.2774718,
+            0.10578,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.387526,
+            0.2620107,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1025278,
+            0.3956266,
+            -0.38862
+          ],
+          "proximal": [
+            0.0345655,
+            0.6365931,
+            -0.38862
+          ],
+          "distal": [
+            -0.3175958,
+            0.2817302,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.5825114,
+            -0.3284258,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.337011,
+            -0.195365,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.233345,
+            0.384545,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3149926,
+            0.131941,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3982255,
+            0.3039649,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0966403,
+            0.3949036,
+            -0.38862
+          ],
+          "proximal": [
+            0.0440774,
+            0.633037,
+            -0.38862
+          ],
+          "distal": [
+            -0.3260691,
+            0.3145009,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6056619,
+            -0.2834296,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.350803,
+            -0.169313,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.235851,
+            0.380946,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3575912,
+            0.1740154,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.4017203,
+            0.3599524,
+            -0.3907114
+          ],
+          "joint": [
+            -0.090744,
+            0.3955195,
+            -0.38862
+          ],
+          "proximal": [
+            0.0559376,
+            0.6298722,
+            -0.38862
+          ],
+          "distal": [
+            -0.3295567,
+            0.3581881,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6276366,
+            -0.23066,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.363963,
+            -0.138725,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.236344,
+            0.38773,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3960136,
+            0.2323795,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3984201,
+            0.4234663,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0871072,
+            0.397684,
+            -0.38862
+          ],
+          "proximal": [
+            0.0652489,
+            0.6281674,
+            -0.38862
+          ],
+          "distal": [
+            -0.3296762,
+            0.4073174,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6453382,
+            -0.1750525,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.374654,
+            -0.106455,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238423,
+            0.390311,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4212036,
+            0.3011335,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3847892,
+            0.4887339,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0854711,
+            0.4017046,
+            -0.38862
+          ],
+          "proximal": [
+            0.0718892,
+            0.6278333,
+            -0.38862
+          ],
+          "distal": [
+            -0.3213856,
+            0.4571327,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6574813,
+            -0.1216494,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.382092,
+            -0.07543,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238212,
+            0.39853,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4295866,
+            0.371486,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3636614,
+            0.5508566,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0852003,
+            0.4073815,
+            -0.38862
+          ],
+          "proximal": [
+            0.0796685,
+            0.6282464,
+            -0.38862
+          ],
+          "distal": [
+            -0.3082174,
+            0.5039607,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6647794,
+            -0.0716027,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.386684,
+            -0.046328,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.23796,
+            0.405012,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4228376,
+            0.4371882,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.3297878,
+            0.6041064,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0849531,
+            0.4150545,
+            -0.38862
+          ],
+          "proximal": [
+            0.0906967,
+            0.6284185,
+            -0.38862
+          ],
+          "distal": [
+            -0.2889178,
+            0.5457583,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6681134,
+            -0.0257697,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.388939,
+            -0.019653,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.240377,
+            0.403355,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.4041878,
+            0.4957806,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2927463,
+            0.6510248,
+            -0.3907114
+          ],
+          "joint": [
+            -0.086136,
+            0.4230531,
+            -0.38862
+          ],
+          "proximal": [
+            0.1025097,
+            0.6257817,
+            -0.38862
+          ],
+          "distal": [
+            -0.2678163,
+            0.583995,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6684559,
+            0.0138105,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.389409,
+            0.0034,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238898,
+            0.410528,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3794205,
+            0.5419996,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2557165,
+            0.6876611,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0892266,
+            0.4306171,
+            -0.38862
+          ],
+          "proximal": [
+            0.1116649,
+            0.6204086,
+            -0.38862
+          ],
+          "distal": [
+            -0.2467499,
+            0.6162604,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6670811,
+            0.0448892,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.38882,
+            0.021513,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238217,
+            0.415105,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3529614,
+            0.5770056,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.2208305,
+            0.7150686,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0932022,
+            0.4384792,
+            -0.38862
+          ],
+          "proximal": [
+            0.1190784,
+            0.6167385,
+            -0.38862
+          ],
+          "distal": [
+            -0.2271092,
+            0.6425911,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.665282,
+            0.0663639,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.387919,
+            0.034034,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.239197,
+            0.414183,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3327516,
+            0.5980573,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.1955368,
+            0.7310688,
+            -0.3907114
+          ],
+          "joint": [
+            -0.0989462,
+            0.4456148,
+            -0.38862
+          ],
+          "proximal": [
+            0.1204503,
+            0.6157254,
+            -0.38862
+          ],
+          "distal": [
+            -0.2154662,
+            0.6602452,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.000145,
+            -0.000196,
+            -0.13335
+          ],
+          "plates": [
+            -0.6634546,
+            0.0826223,
+            -0.13335
+          ],
+          "belt_load": [
+            -0.386965,
+            0.043517,
+            -0.13335
+          ],
+          "belt_cam": [
+            -0.238546,
+            0.416373,
+            -0.13335
+          ],
+          "cam_pivot": [
+            -0.119177,
+            0.372798,
+            -0.13335
+          ],
+          "grip": [
+            -0.3151907,
+            0.6134939,
+            -0.53594
+          ],
+          "pull_toward": [
+            -0.1799577,
+            0.7485198,
+            -0.3907114
+          ],
+          "joint": [
+            -0.1126101,
+            0.4577303,
+            -0.38862
+          ],
+          "proximal": [
+            0.1144197,
+            0.6178076,
+            -0.38862
+          ],
+          "distal": [
+            -0.2157653,
+            0.6802307,
+            -0.38862
+          ],
+          "scale_start": [
+            -0.119177,
+            0.372798,
+            0.0
+          ],
+          "scale_end": [
+            0.000145,
+            -0.000196,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Pinhole camera per frame with one shared focal length. Metres from the weight-arm axis on the outer face of the left upright. X points to the seat, Y up, Z toward the side camera. Project [x,y,z,1] and divide by depth for 1920 x 1080 video pixels. Eight frame bolts located on the PLBI-D03 drawing fix each camera. The silver bushing, bronze yoke bolt and belt clevis fix the two rotations. Frames start at zero. Rotate the cam outline by cam_deg minus 180\u00b0 counterclockwise about the cam axis. The midpoint between the two belt strands lies belt_offset_m outside this outline. Load angle is measured to the clevis, with the angular lead to the sleeve base given in stack. The visible faces of the yoke bolt, grip cap and clevis are at separate depths.",
+        "frames": [
+          416,
+          420,
+          422,
+          424,
+          426,
+          428,
+          430,
+          432,
+          434,
+          436,
+          438,
+          440,
+          444
+        ],
+        "focal_px": 2887.6,
+        "principal_px": [
+          959.5,
+          539.5
+        ],
+        "projection": [
+          [
+            [
+              2843.585924,
+              -158.858287,
+              -1071.326075,
+              4252.9235
+            ],
+            [
+              -67.955069,
+              -2927.81957,
+              -229.414678,
+              2651.555765
+            ],
+            [
+              -0.042769,
+              -0.105426,
+              -0.993507,
+              3.967004
+            ]
+          ],
+          [
+            [
+              2842.513731,
+              -159.810499,
+              -1074.026401,
+              4263.496282
+            ],
+            [
+              -69.10796,
+              -2927.807256,
+              -229.227362,
+              2657.987196
+            ],
+            [
+              -0.043749,
+              -0.105454,
+              -0.993461,
+              3.978377
+            ]
+          ],
+          [
+            [
+              2842.593302,
+              -160.54247,
+              -1073.706596,
+              4268.913216
+            ],
+            [
+              -69.692346,
+              -2927.822956,
+              -228.849592,
+              2661.512509
+            ],
+            [
+              -0.043666,
+              -0.105575,
+              -0.993452,
+              3.984419
+            ]
+          ],
+          [
+            [
+              2843.124051,
+              -160.85441,
+              -1072.253658,
+              4274.150637
+            ],
+            [
+              -68.979705,
+              -2928.02857,
+              -226.421985,
+              2663.960826
+            ],
+            [
+              -0.043184,
+              -0.106419,
+              -0.993383,
+              3.989503
+            ]
+          ],
+          [
+            [
+              2841.502256,
+              -160.14894,
+              -1076.649278,
+              4279.986139
+            ],
+            [
+              -68.807184,
+              -2927.998618,
+              -226.861382,
+              2666.753603
+            ],
+            [
+              -0.044691,
+              -0.106242,
+              -0.993336,
+              3.995079
+            ]
+          ],
+          [
+            [
+              2841.937077,
+              -160.071042,
+              -1075.512589,
+              4285.446898
+            ],
+            [
+              -69.485142,
+              -2927.803483,
+              -229.161519,
+              2670.383745
+            ],
+            [
+              -0.044278,
+              -0.10546,
+              -0.993437,
+              4.001218
+            ]
+          ],
+          [
+            [
+              2842.153413,
+              -161.26181,
+              -1074.762776,
+              4290.37457
+            ],
+            [
+              -69.826744,
+              -2927.966022,
+              -226.970522,
+              2673.600297
+            ],
+            [
+              -0.044072,
+              -0.106203,
+              -0.993367,
+              4.006793
+            ]
+          ],
+          [
+            [
+              2841.037826,
+              -161.562311,
+              -1077.663264,
+              4296.191579
+            ],
+            [
+              -69.364411,
+              -2928.189032,
+              -224.218628,
+              2676.232978
+            ],
+            [
+              -0.045112,
+              -0.107121,
+              -0.993222,
+              4.012258
+            ]
+          ],
+          [
+            [
+              2841.754233,
+              -159.637246,
+              -1076.060059,
+              4302.827051
+            ],
+            [
+              -68.758538,
+              -2927.88936,
+              -228.281796,
+              2679.597685
+            ],
+            [
+              -0.044458,
+              -0.105765,
+              -0.993397,
+              4.018746
+            ]
+          ],
+          [
+            [
+              2842.034711,
+              -159.748049,
+              -1075.3026,
+              4308.858619
+            ],
+            [
+              -68.81521,
+              -2927.885897,
+              -228.309134,
+              2682.963057
+            ],
+            [
+              -0.044197,
+              -0.10576,
+              -0.993409,
+              4.024974
+            ]
+          ],
+          [
+            [
+              2845.139099,
+              -159.129471,
+              -1067.154037,
+              4313.905306
+            ],
+            [
+              -67.998823,
+              -2927.789307,
+              -229.78763,
+              2685.83877
+            ],
+            [
+              -0.04132,
+              -0.105328,
+              -0.993579,
+              4.030275
+            ]
+          ],
+          [
+            [
+              2841.57691,
+              -158.674095,
+              -1076.670617,
+              4320.339907
+            ],
+            [
+              -68.595485,
+              -2927.730943,
+              -230.353214,
+              2689.241054
+            ],
+            [
+              -0.044625,
+              -0.105061,
+              -0.993464,
+              4.036691
+            ]
+          ],
+          [
+            [
+              2841.929285,
+              -159.835153,
+              -1075.568261,
+              4331.217049
+            ],
+            [
+              -68.493055,
+              -2927.984144,
+              -227.143069,
+              2695.676729
+            ],
+            [
+              -0.0443,
+              -0.106159,
+              -0.993362,
+              4.048331
+            ]
+          ]
+        ],
+        "cam_deg": [
+          245.6395992,
+          239.3014127,
+          230.8509791,
+          219.7822528,
+          206.8571899,
+          193.3101486,
+          180.2040941,
+          167.989882,
+          156.6216397,
+          146.9313551,
+          138.8251379,
+          133.4366799,
+          129.1199942
+        ],
+        "load_deg": [
+          215.9689872,
+          213.4639507,
+          210.0652649,
+          205.7288044,
+          200.8298703,
+          195.828477,
+          191.1349872,
+          186.8007911,
+          182.8628457,
+          179.4711401,
+          176.8055851,
+          174.9591964,
+          173.5574283
+        ],
+        "frame_bolts_m": {
+          "780": [
+            -0.10907,
+            0.42157,
+            0.00635
+          ],
+          "782": [
+            -0.1275,
+            0.32337,
+            0.00635
+          ],
+          "783": [
+            -0.15053,
+            0.19636,
+            0.01143
+          ],
+          "781": [
+            -0.16934,
+            0.09663,
+            0.01143
+          ],
+          "803": [
+            -0.04563,
+            0.02111,
+            0.01905
+          ],
+          "804": [
+            0.04507,
+            -0.02142,
+            0.01905
+          ],
+          "845": [
+            -0.07526,
+            -0.57296,
+            0.00889
+          ],
+          "844": [
+            0.03933,
+            -0.57245,
+            0.00889
+          ]
+        },
+        "radii_m": {
+          "yoke_bolt": 0.31041241,
+          "silver_bushing": 0.34825425104456903,
+          "clevis": 0.38957024719337646,
+          "stack": 0.66874758,
+          "pin_to_cap_in_plane": 0.21331396
+        },
+        "stack": {
+          "along_arm_m": 0.661543,
+          "above_arm_m": 0.09789886,
+          "plate_centres_above_arm_m": {
+            "45 lb": 0.08229600000000001,
+            "25 lb": 0.12598399999999998
+          },
+          "arm_lead_deg": 7.7466054
+        },
+        "belt_offset_m": 0.002794,
+        "bushing_z_m": -0.5368245163533066,
+        "clevis_z_m": -0.1004004904323991,
+        "grip_cap_z_m": -0.29927141,
+        "hand_inboard_of_cap_m": 0.09144,
+        "marks_px": [
+          {
+            "bolts": {
+              "780": [
+                986.75,
+                362.98
+              ],
+              "782": [
+                974.6,
+                435.4
+              ],
+              "783": [
+                959.43,
+                528.8
+              ],
+              "781": [
+                947.12,
+                601.44
+              ],
+              "803": [
+                1038.42,
+                655.74
+              ],
+              "804": [
+                1105.29,
+                685.56
+              ],
+              "845": [
+                1024.51,
+                1077.15
+              ],
+              "844": [
+                1106.9,
+                1076.2
+              ]
+            },
+            "silver_bushing": [
+              903.67,
+              583.76
+            ],
+            "clevis": [
+              852.96,
+              820.19
+            ],
+            "grip_cap": [
+              783.3,
+              495
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.47,
+                363.62
+              ],
+              "782": [
+                974.44,
+                435.81
+              ],
+              "783": [
+                959.26,
+                528.94
+              ],
+              "781": [
+                947.04,
+                601.39
+              ],
+              "803": [
+                1038.07,
+                655.45
+              ],
+              "804": [
+                1104.82,
+                685.19
+              ],
+              "845": [
+                1024.33,
+                1075.69
+              ],
+              "844": [
+                1106.56,
+                1074.77
+              ]
+            },
+            "silver_bushing": [
+              882.04,
+              572.72
+            ],
+            "clevis": [
+              846.26,
+              809.94
+            ],
+            "grip_cap": [
+              777.5,
+              468.7
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.22,
+                363.98
+              ],
+              "782": [
+                974.26,
+                436.03
+              ],
+              "783": [
+                959.17,
+                529.01
+              ],
+              "781": [
+                946.99,
+                601.46
+              ],
+              "803": [
+                1037.86,
+                655.32
+              ],
+              "804": [
+                1104.5,
+                685.03
+              ],
+              "845": [
+                1024.28,
+                1074.95
+              ],
+              "844": [
+                1106.25,
+                1074.02
+              ]
+            },
+            "silver_bushing": [
+              854.78,
+              554.5
+            ],
+            "clevis": [
+              837.5,
+              796.21
+            ],
+            "grip_cap": [
+              770,
+              436.5
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.34,
+                364.13
+              ],
+              "782": [
+                974.4,
+                436.08
+              ],
+              "783": [
+                959.29,
+                529.0
+              ],
+              "781": [
+                947.1,
+                601.27
+              ],
+              "803": [
+                1037.86,
+                655.07
+              ],
+              "804": [
+                1104.37,
+                684.83
+              ],
+              "845": [
+                1024.09,
+                1074.12
+              ],
+              "844": [
+                1106.21,
+                1073.16
+              ]
+            },
+            "silver_bushing": [
+              823.65,
+              524.64
+            ],
+            "clevis": [
+              827.61,
+              777.85
+            ],
+            "yoke_bolt": [
+              839.95,
+              511.51
+            ],
+            "grip_cap": [
+              768,
+              393
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.48,
+                364.29
+              ],
+              "782": [
+                974.55,
+                436.11
+              ],
+              "783": [
+                959.43,
+                528.99
+              ],
+              "781": [
+                947.22,
+                601.09
+              ],
+              "803": [
+                1037.87,
+                654.85
+              ],
+              "804": [
+                1104.28,
+                684.51
+              ],
+              "845": [
+                1024.1,
+                1073.37
+              ],
+              "844": [
+                1105.96,
+                1072.37
+              ]
+            },
+            "silver_bushing": [
+              796.12,
+              483.38
+            ],
+            "clevis": [
+              818.35,
+              756.37
+            ],
+            "yoke_bolt": [
+              815.1,
+              473.51
+            ],
+            "grip_cap": [
+              772,
+              344.5
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.28,
+                364.67
+              ],
+              "782": [
+                974.34,
+                436.38
+              ],
+              "783": [
+                959.27,
+                529.03
+              ],
+              "781": [
+                947.15,
+                601.08
+              ],
+              "803": [
+                1037.61,
+                654.81
+              ],
+              "804": [
+                1103.97,
+                684.35
+              ],
+              "845": [
+                1024.02,
+                1072.68
+              ],
+              "844": [
+                1105.75,
+                1071.78
+              ]
+            },
+            "silver_bushing": [
+              776.75,
+              435.14
+            ],
+            "clevis": [
+              810.41,
+              734.12
+            ],
+            "yoke_bolt": [
+              799.17,
+              428.68
+            ],
+            "grip_cap": [
+              783,
+              296
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.13,
+                364.96
+              ],
+              "782": [
+                974.18,
+                436.65
+              ],
+              "783": [
+                959.12,
+                529.1
+              ],
+              "781": [
+                947.07,
+                601.07
+              ],
+              "803": [
+                1037.34,
+                654.77
+              ],
+              "804": [
+                1103.64,
+                684.19
+              ],
+              "845": [
+                1023.93,
+                1071.95
+              ],
+              "844": [
+                1105.49,
+                1070.99
+              ]
+            },
+            "silver_bushing": [
+              769.41,
+              384.89
+            ],
+            "clevis": [
+              804.81,
+              712.55
+            ],
+            "yoke_bolt": [
+              793.54,
+              384.38
+            ],
+            "grip_cap": [
+              799,
+              251
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.29,
+                365.12
+              ],
+              "782": [
+                974.3,
+                436.72
+              ],
+              "783": [
+                959.29,
+                529.04
+              ],
+              "781": [
+                947.26,
+                600.9
+              ],
+              "803": [
+                1037.41,
+                654.44
+              ],
+              "804": [
+                1103.63,
+                683.97
+              ],
+              "845": [
+                1023.86,
+                1071.03
+              ],
+              "844": [
+                1105.31,
+                1070.1
+              ]
+            },
+            "silver_bushing": [
+              773.92,
+              337.55
+            ],
+            "clevis": [
+              801.28,
+              692.07
+            ],
+            "yoke_bolt": [
+              796.19,
+              342.41
+            ],
+            "grip_cap": [
+              825,
+              211
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.46,
+                365.31
+              ],
+              "782": [
+                974.43,
+                436.78
+              ],
+              "783": [
+                959.42,
+                529.0
+              ],
+              "781": [
+                947.33,
+                600.81
+              ],
+              "803": [
+                1037.47,
+                654.11
+              ],
+              "804": [
+                1103.41,
+                683.73
+              ],
+              "845": [
+                1023.87,
+                1070.29
+              ],
+              "844": [
+                1105.07,
+                1069.39
+              ]
+            },
+            "silver_bushing": [
+              786.33,
+              295.9
+            ],
+            "clevis": [
+              799.54,
+              673.5
+            ],
+            "yoke_bolt": [
+              807.33,
+              305.25
+            ],
+            "grip_cap": [
+              852,
+              178
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.46,
+                365.6
+              ],
+              "782": [
+                974.44,
+                436.93
+              ],
+              "783": [
+                959.42,
+                529.0
+              ],
+              "781": [
+                947.37,
+                600.7
+              ],
+              "803": [
+                1037.3,
+                654.0
+              ],
+              "804": [
+                1103.17,
+                683.5
+              ],
+              "845": [
+                1023.77,
+                1069.53
+              ],
+              "844": [
+                1104.95,
+                1068.53
+              ]
+            },
+            "silver_bushing": [
+              803.23,
+              262.65
+            ],
+            "clevis": [
+              798.99,
+              657.42
+            ],
+            "yoke_bolt": [
+              822.77,
+              275.67
+            ],
+            "grip_cap": [
+              878.5,
+              152
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.44,
+                365.86
+              ],
+              "782": [
+                974.42,
+                437.08
+              ],
+              "783": [
+                959.42,
+                529.0
+              ],
+              "781": [
+                947.35,
+                600.65
+              ],
+              "803": [
+                1037.23,
+                653.88
+              ],
+              "804": [
+                1103.05,
+                683.27
+              ],
+              "845": [
+                1023.65,
+                1068.95
+              ],
+              "844": [
+                1104.75,
+                1067.87
+              ]
+            },
+            "silver_bushing": [
+              820.56,
+              237.34
+            ],
+            "clevis": [
+              799.29,
+              644.91
+            ],
+            "yoke_bolt": [
+              838.45,
+              254.03
+            ],
+            "grip_cap": [
+              902.5,
+              133
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.45,
+                366.06
+              ],
+              "782": [
+                974.42,
+                437.2
+              ],
+              "783": [
+                959.55,
+                529.0
+              ],
+              "781": [
+                947.49,
+                600.44
+              ],
+              "803": [
+                1037.13,
+                653.69
+              ],
+              "804": [
+                1102.86,
+                683.05
+              ],
+              "845": [
+                1023.63,
+                1068.08
+              ],
+              "844": [
+                1104.48,
+                1067.08
+              ]
+            },
+            "silver_bushing": [
+              836.31,
+              222.52
+            ],
+            "clevis": [
+              800.09,
+              635.96
+            ],
+            "yoke_bolt": [
+              851.99,
+              240.23
+            ],
+            "grip_cap": [
+              921.5,
+              121.5
+            ]
+          },
+          {
+            "bolts": {
+              "780": [
+                986.3,
+                366.6
+              ],
+              "782": [
+                974.3,
+                437.6
+              ],
+              "783": [
+                959.5,
+                529.1
+              ],
+              "781": [
+                947.5,
+                600.3
+              ],
+              "803": [
+                1036.8,
+                653.4
+              ],
+              "804": [
+                1102.3,
+                682.7
+              ],
+              "845": [
+                1023.3,
+                1066.5
+              ],
+              "844": [
+                1104.1,
+                1065.5
+              ]
+            },
+            "silver_bushing": [
+              848.61,
+              211.51
+            ],
+            "clevis": [
+              801.0,
+              629.14
+            ],
+            "yoke_bolt": [
+              862.92,
+              230.74
+            ],
+            "grip_cap": [
+              930.5,
+              112
+            ]
+          }
+        ],
+        "cam_outline_m": [
+          [
+            -0.0112662,
+            -0.1139545
+          ],
+          [
+            0.0155857,
+            -0.0958243
+          ],
+          [
+            0.0285282,
+            -0.0856852
+          ],
+          [
+            0.0409952,
+            -0.0757236
+          ],
+          [
+            0.0534622,
+            -0.0653467
+          ],
+          [
+            0.0659292,
+            -0.0545546
+          ],
+          [
+            0.0779167,
+            -0.0435262
+          ],
+          [
+            0.0894207,
+            -0.0322526
+          ],
+          [
+            0.1009327,
+            -0.0205677
+          ],
+          [
+            0.1033302,
+            -0.0176139
+          ],
+          [
+            0.1057277,
+            -0.0142448
+          ],
+          [
+            0.1076457,
+            -0.0110512
+          ],
+          [
+            0.1090802,
+            -0.0072006
+          ],
+          [
+            0.1109982,
+            0.0005609
+          ],
+          [
+            0.1109982,
+            0.0084508
+          ],
+          [
+            0.1105227,
+            0.0124259
+          ],
+          [
+            0.1086007,
+            0.019197
+          ],
+          [
+            0.1066827,
+            0.0255578
+          ],
+          [
+            0.1047647,
+            0.0319118
+          ],
+          [
+            0.1018877,
+            0.0383334
+          ],
+          [
+            0.0990107,
+            0.0443397
+          ],
+          [
+            0.0956582,
+            0.0501685
+          ],
+          [
+            0.0923017,
+            0.0555841
+          ],
+          [
+            0.0879862,
+            0.0614792
+          ],
+          [
+            0.0841502,
+            0.066304
+          ],
+          [
+            0.0793552,
+            0.0716083
+          ],
+          [
+            0.0745602,
+            0.0764974
+          ],
+          [
+            0.0649702,
+            0.0846144
+          ],
+          [
+            0.0596957,
+            0.0884975
+          ],
+          [
+            0.0544212,
+            0.09155
+          ],
+          [
+            0.0486672,
+            0.0948422
+          ],
+          [
+            0.0429132,
+            0.0977192
+          ],
+          [
+            0.0371592,
+            0.100181
+          ],
+          [
+            0.0309257,
+            0.1024672
+          ],
+          [
+            0.0251717,
+            0.1040984
+          ],
+          [
+            0.0189382,
+            0.1055541
+          ],
+          [
+            0.0122252,
+            0.1068343
+          ],
+          [
+            -0.0002417,
+            0.1080847
+          ],
+          [
+            -0.0131842,
+            0.1079118
+          ],
+          [
+            -0.0194177,
+            0.1072912
+          ],
+          [
+            -0.0256512,
+            0.1062554
+          ],
+          [
+            -0.0381182,
+            0.1033532
+          ],
+          [
+            -0.0443517,
+            0.1014903
+          ],
+          [
+            -0.0558597,
+            0.0964476
+          ],
+          [
+            -0.0616137,
+            0.0935109
+          ],
+          [
+            -0.0673677,
+            0.0901591
+          ],
+          [
+            -0.0726422,
+            0.0865674
+          ],
+          [
+            -0.0827117,
+            0.0787291
+          ],
+          [
+            -0.0870272,
+            0.0742427
+          ],
+          [
+            -0.0956582,
+            0.0644394
+          ],
+          [
+            -0.1033262,
+            0.0541546
+          ],
+          [
+            -0.1095597,
+            0.043156
+          ],
+          [
+            -0.1143547,
+            0.0314347
+          ],
+          [
+            -0.1162727,
+            0.0253343
+          ],
+          [
+            -0.1191497,
+            0.012654
+          ],
+          [
+            -0.1201087,
+            0.0064894
+          ],
+          [
+            -0.1205882,
+            8.5e-05
+          ],
+          [
+            -0.1210677,
+            -0.0067346
+          ],
+          [
+            -0.1210677,
+            -0.0129635
+          ],
+          [
+            -0.1205882,
+            -0.0198474
+          ],
+          [
+            -0.1196292,
+            -0.0261405
+          ],
+          [
+            -0.1181907,
+            -0.0330887
+          ],
+          [
+            -0.1167522,
+            -0.0392028
+          ],
+          [
+            -0.1148342,
+            -0.0455602
+          ],
+          [
+            -0.1124367,
+            -0.051742
+          ],
+          [
+            -0.1100432,
+            -0.0575066
+          ],
+          [
+            -0.1066827,
+            -0.0637547
+          ],
+          [
+            -0.1033262,
+            -0.0695856
+          ],
+          [
+            -0.0999737,
+            -0.0749992
+          ],
+          [
+            -0.0961337,
+            -0.0802412
+          ],
+          [
+            -0.0918182,
+            -0.0853058
+          ],
+          [
+            -0.0870272,
+            -0.0901928
+          ],
+          [
+            -0.0822322,
+            -0.0946666
+          ],
+          [
+            -0.0774372,
+            -0.0987252
+          ],
+          [
+            -0.0721627,
+            -0.1026082
+          ],
+          [
+            -0.0664087,
+            -0.106731
+          ],
+          [
+            -0.0611342,
+            -0.1097835
+          ],
+          [
+            -0.0549007,
+            -0.1129002
+          ],
+          [
+            -0.0429132,
+            -0.1180634
+          ],
+          [
+            -0.0395567,
+            -0.1189112
+          ],
+          [
+            -0.0357207,
+            -0.1195834
+          ],
+          [
+            -0.0285282,
+            -0.1198576
+          ],
+          [
+            -0.0246922,
+            -0.119284
+          ],
+          [
+            -0.0213357,
+            -0.1184707
+          ],
+          [
+            -0.0146227,
+            -0.1160136
+          ]
+        ],
+        "grip_caps_m": [
+          [
+            -0.4187568,
+            0.2164734,
+            -0.2992714
+          ],
+          [
+            -0.4288848,
+            0.2560363,
+            -0.2992714
+          ],
+          [
+            -0.4400055,
+            0.3047837,
+            -0.2992714
+          ],
+          [
+            -0.4423382,
+            0.3697724,
+            -0.2992714
+          ],
+          [
+            -0.435908,
+            0.4419297,
+            -0.2992714
+          ],
+          [
+            -0.4177513,
+            0.5144195,
+            -0.2992714
+          ],
+          [
+            -0.3920953,
+            0.5814794,
+            -0.2992714
+          ],
+          [
+            -0.3531069,
+            0.638783,
+            -0.2992714
+          ],
+          [
+            -0.3119674,
+            0.6881299,
+            -0.2992714
+          ],
+          [
+            -0.2718547,
+            0.7262072,
+            -0.2992714
+          ],
+          [
+            -0.2346526,
+            0.7545045,
+            -0.2992714
+          ],
+          [
+            -0.2078705,
+            0.7709953,
+            -0.2992714
+          ],
+          [
+            -0.1928804,
+            0.7882596,
+            -0.2992714
+          ]
+        ],
+        "yoke_mark_z_m": -0.52031452,
+        "limb_estimates_px": [
+          {
+            "frame": 416,
+            "shoulder": [
+              1092,
+              197
+            ],
+            "elbow": [
+              997,
+              378
+            ],
+            "wrist": [
+              865,
+              453
+            ]
+          },
+          {
+            "frame": 422,
+            "shoulder": [
+              1103,
+              204
+            ],
+            "elbow": [
+              1005,
+              357
+            ],
+            "wrist": [
+              858,
+              425
+            ]
+          },
+          {
+            "frame": 428,
+            "shoulder": [
+              1116,
+              216
+            ],
+            "elbow": [
+              1018,
+              343
+            ],
+            "wrist": [
+              864,
+              337
+            ]
+          },
+          {
+            "frame": 434,
+            "shoulder": [
+              1124,
+              222
+            ],
+            "elbow": [
+              1007,
+              345
+            ],
+            "wrist": [
+              880,
+              251
+            ]
+          },
+          {
+            "frame": 440,
+            "shoulder": [
+              1139,
+              224
+            ],
+            "elbow": [
+              992,
+              333
+            ],
+            "wrist": [
+              911,
+              186
+            ]
+          },
+          {
+            "frame": 444,
+            "shoulder": [
+              1139,
+              222
+            ],
+            "elbow": [
+              987,
+              333
+            ],
+            "wrist": [
+              910,
+              181
+            ]
+          }
+        ],
+        "limb_method": "The side outlines and the offset from the upper arm to the sleeve give approximate joint centres at six poses. Track shoulder, sleeve and wrist displacement between frames and fit near-constant upper arm, forearm and wrist-to-hand lengths at fixed depth. The hidden elbow is allowed to slide along the pad."
+      }
+    },
     "poses": [
       {
         "pivot": [
-          530,
-          621
+          783.9432254776144,
+          582.8614078275841
         ],
         "plates": [
-          186,
-          835
+          411.59929932777015,
+          846.4735041228648
         ],
         "belt_load": [
-          324,
-          756
+          568.8529112070075,
+          738.9557710998432
         ],
         "belt_cam": [
-          363,
-          400
+          625.6992756929156,
+          322.75666447943365
         ],
         "cam_pivot": [
-          452,
-          357
+          702.5427298135896,
+          328.40794174666667
         ],
         "grip": [
-          375,
-          541
+          615.3249113865756,
+          521.3734782283822
+        ],
+        "pull_toward": [
+          525.4889088668633,
+          426.8993897737997
         ],
         "joint": [
-          529,
-          359
+          707.7651812852912,
+          309.47718618920766
         ],
         "proximal": [
-          575,
-          195
+          805.602543768747,
+          145.8136314887911
         ],
         "distal": [
-          292,
-          449
+          571.4563599557933,
+          404.93103857561056
         ],
         "scale_start": [
-          92,
-          892
+          702.5427298135896,
+          328.40794174666667
         ],
         "scale_end": [
-          238,
-          744
+          783.9432254776144,
+          582.8614078275841
         ],
-        "scale_m": 0.343,
-        "scale_source": "Hammer Strength 25 lb urethane plate outer diameter (0.343 m / 13.5 in), calibrated directly against the stacked 45 lb Olympic plate (0.450 m) visible in poses 1-3 (206 px vs 270 px; ~7-10% near-side arm-plane perspective uncertainty noted in evidence)",
-        "pull_toward": [
-          292,
-          449
-        ]
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
       },
       {
         "pivot": [
-          530,
-          620
+          783.9432254776144,
+          582.8614078275841
         ],
         "plates": [
-          160,
-          799
+          400.43338782041985,
+          829.9474748289254
         ],
         "belt_load": [
-          307,
-          728
+          562.2356502832798,
+          729.4057674223933
         ],
         "belt_cam": [
-          360,
-          400
+          625.6794921293292,
+          318.78699011704475
         ],
         "cam_pivot": [
-          452,
-          356
+          702.5427298135896,
+          328.40794174666667
         ],
         "grip": [
-          330,
-          515
+          594.555307703353,
+          510.56544456439144
+        ],
+        "pull_toward": [
+          519.4772296464338,
+          403.98613464721313
         ],
         "joint": [
-          529,
-          358
+          713.9006783260977,
+          312.83445692982013
         ],
         "proximal": [
-          575,
-          194
+          807.4246099750546,
+          148.449075035239
         ],
         "distal": [
-          277,
-          403
+          567.1830420019456,
+          390.5336525043833
         ],
         "scale_start": [
-          64,
-          845
+          702.5427298135896,
+          328.40794174666667
         ],
         "scale_end": [
-          224,
-          712
+          783.9432254776144,
+          582.8614078275841
         ],
-        "scale_m": 0.343,
-        "scale_source": "Hammer Strength 25 lb urethane plate outer diameter (0.343 m / 13.5 in), calibrated directly against the stacked 45 lb Olympic plate (0.450 m) visible in poses 1-3 (206 px vs 270 px; ~7-10% near-side arm-plane perspective uncertainty noted in evidence)",
-        "pull_toward": [
-          277,
-          403
-        ]
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
       },
       {
         "pivot": [
-          530,
-          619
+          783.9432254776144,
+          582.8614078275841
         ],
         "plates": [
-          115,
-          700
+          386.45977932505025,
+          806.7771015949004
         ],
         "belt_load": [
-          284,
-          672
+          553.9381508384035,
+          716.004108572225
         ],
         "belt_cam": [
-          358.5,
-          400
+          624.6582509331622,
+          320.394234110478
         ],
         "cam_pivot": [
-          452,
-          355
+          702.5427298135896,
+          328.40794174666667
         ],
         "grip": [
-          257,
-          404
+          568.9589238201568,
+          492.71862363391296
+        ],
+        "pull_toward": [
+          512.178117970823,
+          375.36532142594945
         ],
         "joint": [
-          529,
-          357
+          717.9170828300613,
+          313.32768163578464
         ],
         "proximal": [
-          575,
-          193
+          813.9135506122099,
+          150.87501746522543
         ],
         "distal": [
-          284,
-          283
+          561.4026258179227,
+          368.17774811745505
         ],
         "scale_start": [
-          15,
-          726
+          702.5427298135896,
+          328.40794174666667
         ],
         "scale_end": [
-          204,
-          636
+          783.9432254776144,
+          582.8614078275841
         ],
-        "scale_m": 0.343,
-        "scale_source": "Hammer Strength 25 lb urethane plate outer diameter (0.343 m / 13.5 in), calibrated directly against the stacked 45 lb Olympic plate (0.450 m) visible in poses 1-3 (206 px vs 270 px; ~7-10% near-side arm-plane perspective uncertainty noted in evidence)",
-        "pull_toward": [
-          284,
-          283
-        ]
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
       },
       {
         "pivot": [
-          529,
-          619
+          783.9432254776144,
+          582.8614078275841
         ],
         "plates": [
-          101,
-          601
+          370.6666969523948,
+          776.0810607726078
         ],
         "belt_load": [
-          276,
-          617
+          544.5293608734496,
+          698.2316465531576
         ],
         "belt_cam": [
-          352,
-          400
+          622.9486781625578,
+          322.8494425707354
         ],
         "cam_pivot": [
-          451,
-          355
+          702.5427298135896,
+          328.40794174666667
         ],
         "grip": [
-          268,
-          275
+          539.8985061721663,
+          464.0158109525429
+        ],
+        "pull_toward": [
+          509.79399390110717,
+          337.17110534685605
         ],
         "joint": [
-          528,
-          357
+          721.9394906222856,
+          312.9075196767203
         ],
         "proximal": [
-          574,
-          193
+          822.0044823655703,
+          153.03401822516497
         ],
         "distal": [
-          341,
-          182
+          559.0234135295111,
+          338.3746964239418
         ],
         "scale_start": [
-          1,
-          598
+          702.5427298135896,
+          328.40794174666667
         ],
         "scale_end": [
-          205,
-          562
+          783.9432254776144,
+          582.8614078275841
         ],
-        "scale_m": 0.343,
-        "scale_source": "Hammer Strength 25 lb urethane plate outer diameter (0.343 m / 13.5 in), calibrated directly against the stacked 45 lb Olympic plate (0.450 m) visible in poses 1-3 (206 px vs 270 px; ~7-10% near-side arm-plane perspective uncertainty noted in evidence)",
-        "pull_toward": [
-          341,
-          182
-        ]
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
       },
       {
         "pivot": [
-          529,
-          618
+          783.9432254776144,
+          582.8614078275841
         ],
         "plates": [
-          106,
-          563
+          355.67573575439064,
+          740.0820698405726
         ],
         "belt_load": [
-          278,
-          585
+          535.5517161563098,
+          677.3647623124376
         ],
         "belt_cam": [
-          349,
-          400
+          622.612357581589,
+          318.22145307521276
         ],
         "cam_pivot": [
-          451,
-          354
+          702.5427298135896,
+          328.40794174666667
         ],
         "grip": [
-          313,
-          207
+          513.6870581189872,
+          424.20029772795135
+        ],
+        "pull_toward": [
+          512.0453634372398,
+          293.8424405444281
         ],
         "joint": [
-          528,
-          356
+          724.4204859343901,
+          311.4309154221421
         ],
         "proximal": [
-          574,
-          192
+          828.3565753180553,
+          154.19701888730629
         ],
         "distal": [
-          396,
-          134
+          558.9418916036982,
+          304.8590884754783
         ],
         "scale_start": [
-          1,
-          540
+          702.5427298135896,
+          328.40794174666667
         ],
         "scale_end": [
-          207,
-          536
+          783.9432254776144,
+          582.8614078275841
         ],
-        "scale_m": 0.343,
-        "scale_source": "Hammer Strength 25 lb urethane plate outer diameter (0.343 m / 13.5 in), calibrated directly against the stacked 45 lb Olympic plate (0.450 m) visible in poses 1-3 (206 px vs 270 px; ~7-10% near-side arm-plane perspective uncertainty noted in evidence)",
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          343.5998485412506,
+          702.1470866636457
+        ],
+        "belt_load": [
+          528.2584031114053,
+          655.3504313837063
+        ],
+        "belt_cam": [
+          621.1940807299983,
+          316.460715916023
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          496.5026454727294,
+          377.2968794238301
+        ],
         "pull_toward": [
-          396,
-          134
-        ]
+          521.344252295512,
+          249.31741589850114
+        ],
+        "joint": [
+          725.536620016587,
+          308.6880948788493
+        ],
+        "proximal": [
+          832.8865338450481,
+          154.42493918365858
+        ],
+        "distal": [
+          564.5976713371267,
+          270.8754969194191
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          335.3159247141456,
+          665.7159271960247
+        ],
+        "belt_load": [
+          523.1842601474169,
+          634.1854293054946
+        ],
+        "belt_cam": [
+          621.3380232098856,
+          310.85378111889736
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          490.7838312125635,
+          329.30297745098943
+        ],
+        "pull_toward": [
+          535.7574652176083,
+          206.9378163947423
+        ],
+        "joint": [
+          725.7213575689732,
+          304.8153599780339
+        ],
+        "proximal": [
+          838.193508886693,
+          154.14312573132958
+        ],
+        "distal": [
+          573.5809100274187,
+          238.92981707031373
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          330.33722038966545,
+          631.574476446383
+        ],
+        "belt_load": [
+          520.0516351822873,
+          614.3322821506158
+        ],
+        "belt_cam": [
+          621.5099355555329,
+          306.4318135614125
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          495.3879439934128,
+          284.4814722280055
+        ],
+        "pull_toward": [
+          558.8657589934829,
+          170.61123693739006
+        ],
+        "joint": [
+          725.8899953937511,
+          299.5809019298109
+        ],
+        "proximal": [
+          845.7168570226779,
+          154.02572051432196
+        ],
+        "distal": [
+          586.7469398133543,
+          210.41583509241667
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          328.06279276907696,
+          600.3075774858456
+        ],
+        "belt_load": [
+          518.5132925654825,
+          596.1348146103646
+        ],
+        "belt_cam": [
+          619.8610778593834,
+          307.56220545322867
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          508.11068551664346,
+          244.51021460455968
+        ],
+        "pull_toward": [
+          584.1351683240252,
+          138.603886945243
+        ],
+        "joint": [
+          725.0830306569802,
+          294.12432221594196
+        ],
+        "proximal": [
+          853.7755893208218,
+          155.82452397861942
+        ],
+        "distal": [
+          601.1422110898533,
+          184.3310700653754
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          327.82914206120313,
+          573.3062877112757
+        ],
+        "belt_load": [
+          518.1926623970132,
+          580.4082459428703
+        ],
+        "belt_cam": [
+          620.8700396022899,
+          302.66884332890925
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          525.0067356688334,
+          212.97998959076875
+        ],
+        "pull_toward": [
+          609.3965960099482,
+          113.61090175143204
+        ],
+        "joint": [
+          722.974648532148,
+          288.96422307912997
+        ],
+        "proximal": [
+          860.0211921258642,
+          159.49000899607114
+        ],
+        "distal": [
+          615.5135374324943,
+          162.31987721914402
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          328.76701941356816,
+          552.1046519308368
+        ],
+        "belt_load": [
+          518.5944733953716,
+          568.0517050035423
+        ],
+        "belt_cam": [
+          621.3346122506465,
+          299.54645124149664
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          543.056917989143,
+          189.09918176643754
+        ],
+        "pull_toward": [
+          633.1955408125426,
+          94.91372868266211
+        ],
+        "joint": [
+          720.2625266220065,
+          283.6007625524867
+        ],
+        "proximal": [
+          865.0786213895814,
+          161.99372129670752
+        ],
+        "distal": [
+          628.9122628577169,
+          144.35728833209276
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          329.9943507669576,
+          537.4547866567362
+        ],
+        "belt_load": [
+          519.2091282502456,
+          559.5099808771512
+        ],
+        "belt_cam": [
+          620.6660642397957,
+          300.17543212517467
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          556.8438787949526,
+          174.73788364395926
+        ],
+        "pull_toward": [
+          650.450696753418,
+          83.99852267938093
+        ],
+        "joint": [
+          716.3440166482033,
+          278.73291440327523
+        ],
+        "proximal": [
+          866.0145203855877,
+          162.6848498577208
+        ],
+        "distal": [
+          636.8550225417337,
+          132.3138052317235
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
+      },
+      {
+        "pivot": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "plates": [
+          331.24098814964015,
+          526.3634387183512
+        ],
+        "belt_load": [
+          519.8599392730536,
+          553.0407555843975
+        ],
+        "belt_cam": [
+          621.110171132718,
+          298.6814319784774
+        ],
+        "cam_pivot": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "grip": [
+          568.8237816151062,
+          164.20716096610204
+        ],
+        "pull_toward": [
+          661.0786317695879,
+          72.09359274330126
+        ],
+        "joint": [
+          707.0226154589534,
+          270.46781907116974
+        ],
+        "proximal": [
+          861.9004942282029,
+          161.26438999221705
+        ],
+        "distal": [
+          636.6509789600545,
+          118.67986005737703
+        ],
+        "scale_start": [
+          702.5427298135896,
+          328.40794174666667
+        ],
+        "scale_end": [
+          783.9432254776144,
+          582.8614078275841
+        ],
+        "scale_source": "Fixed distance between the cam axis and the weight-arm axis, 15.42 in on the PLBI-D03 left-frame drawing. The same drawing gives 42.5 in across the uprights against 43 in published for the machine. Allow 1.5%.",
+        "scale_m": 0.39161494317760653
       }
     ]
   },
@@ -275,12 +3975,12 @@
     "source": "Hammer Strength Plate Loaded Seated Biceps demonstration, 1920 \u00d7 1080. Near-side view of a single lifting stroke. Original frames have no analysis overlays.",
     "url": "https://www.youtube.com/watch?v=B27-cHMnlPE&t=17s",
     "gallery_url": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-seated-biceps",
-    "extraction": "Seek to 17.00 s, apply ffmpeg fps=4 for 5.8 s, use output frames 2\u20136 (1-based). Crop x=499, y=0, width=1080, height=1080 and resize to 1000 \u00d7 1000. Coordinates use top-left origin and y down.",
-    "landmarks": "anchor = near-side load-arm bearing cap. plates = estimated added-mass center between two plates. hand = estimated grip contact hidden by the hand. handle_cap = visible rigid end of the handle. rocker_pin = visible silver pin on the cam rocker.",
-    "uncertainty": "Anchor \u00b12 px, plate center approximately \u00b15 to 10 px, hand contact \u00b18 to 10 px, handle cap \u00b13 px. This calculation assumes a level, nearly side-on camera and comparable image scales at the hand and plates. The bearing corrects image translation. Parallax, rotating grips, unknown plate mass sharing and the chord approximation affect the result. The handle cap provides a sensitivity check. The rocker pin and grip cap sweep about different apparent centers. The work estimate follows the contact path directly because using grip radius about the cam axle would assume a rigid grip attachment.",
+    "extraction": "Zero-based source frames at 24000/1001 fps. Crop x=499, y=0, width=1080, height=1080 and resize to 1000 \u00d7 1000. Coordinates use the top-left origin and y down.",
+    "landmarks": "anchor = near-side load-arm bearing cap. plates = estimated added-mass center between two plates. hand = estimated grip contact hidden by the hand. handle_cap = visible rigid end of the handle. rocker_pin = silver reference opening on the rocker, distinct from the gold handle hinge.",
+    "uncertainty": "Anchor \u00b12 px, stacked plate centre \u00b15\u201310 px, hand \u00b18\u201310 px and cap \u00b13 px. This check uses the unrectified images with the bearing as a reference for camera translation. The stack and hands are at different depths. The chords between hand positions approximate the path, and the yoke can pull at an angle to the path. Plate rise divided by hand travel checks the mean tangential force. The cap path tests sensitivity to contact position.",
     "poses": [
       {
-        "frame": 2,
+        "frame": 416,
         "anchor": [
           530,
           622
@@ -303,7 +4003,7 @@
         ]
       },
       {
-        "frame": 3,
+        "frame": 422,
         "anchor": [
           530,
           621
@@ -326,7 +4026,7 @@
         ]
       },
       {
-        "frame": 4,
+        "frame": 428,
         "anchor": [
           530,
           620
@@ -349,7 +4049,7 @@
         ]
       },
       {
-        "frame": 5,
+        "frame": 434,
         "anchor": [
           529,
           619
@@ -372,7 +4072,7 @@
         ]
       },
       {
-        "frame": 6,
+        "frame": 440,
         "anchor": [
           529,
           619
@@ -393,6 +4093,29 @@
           313,
           207
         ]
+      },
+      {
+        "frame": 444,
+        "anchor": [
+          529,
+          619
+        ],
+        "plates": [
+          105,
+          561
+        ],
+        "hand": [
+          405,
+          122
+        ],
+        "handle_cap": [
+          399,
+          104
+        ],
+        "rocker_pin": [
+          326,
+          193
+        ]
       }
     ]
   },
@@ -402,12 +4125,95 @@
     "url": "https://shop.lifefitness.com/products/hammer-strength-plate-loaded-seated-biceps"
   },
   "resistance_curve": {
-    "type": "polynomial",
+    "type": "pchip",
+    "knots": [
+      0.0,
+      0.054395765178468516,
+      0.1269196040663959,
+      0.22191410027541403,
+      0.3328401651983579,
+      0.44910432418729607,
+      0.5615836872066876,
+      0.6664090675251916,
+      0.7639740328515601,
+      0.8471385867079728,
+      0.9167081132498487,
+      0.9629531384284286,
+      1.0
+    ],
     "coefficients": [
-      0.840468447897,
-      0.177760162878,
-      -0.643971870473,
-      0.297225711241
+      [
+        0.760255134754,
+        0.460835936377,
+        -0.747510585948,
+        -10.9610623874
+      ],
+      [
+        0.78134664919,
+        0.282215077306,
+        -1.79032833812,
+        12.3239840655
+      ],
+      [
+        0.797098402092,
+        0.216993752831,
+        1.37445568128,
+        -14.4930309457
+      ],
+      [
+        0.81769083674,
+        0.0857718556381,
+        -0.128837342969,
+        -1.54925947586
+      ],
+      [
+        0.82350529605,
+        0.0,
+        -0.44318159125,
+        0.95596006243
+      ],
+      [
+        0.819017024716,
+        -0.0642861163427,
+        -2.31102097619,
+        10.7712907991
+      ],
+      [
+        0.79787606227,
+        -0.175348033377,
+        0.381485786417,
+        -2.65809008015
+      ],
+      [
+        0.780625296152,
+        -0.182993403084,
+        -0.405437436815,
+        1.79591530368
+      ],
+      [
+        0.760580114102,
+        -0.210820846457,
+        -0.641836910379,
+        6.94357072343
+      ],
+      [
+        0.742602032484,
+        -0.173504656376,
+        0.458402944266,
+        -0.966701317335
+      ],
+      [
+        0.732424529971,
+        -0.123759173067,
+        -0.7049440124,
+        22.1110604681
+      ],
+      [
+        0.727380466655,
+        -0.0470991823883,
+        0.0463308780012,
+        10.6052971791
+      ]
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -415,7 +4221,7 @@
       1
     ],
     "output": "kgf_per_kg",
-    "sample_count": 5,
-    "max_sample_error_kgf_per_kg": 0.003751
+    "sample_count": 13,
+    "max_sample_error_kgf_per_kg": 0.0
   }
 }

@@ -1,0 +1,520 @@
+{
+  "name": "Iso-Lateral Leg Extension (IL-LE, single horn)",
+  "manufacturer": "Hammer Strength",
+  "movement": "knee-extension",
+  "kind": "3D reconstruction",
+  "plate_kg": 11.33980925,
+  "plate_basis": "per_side",
+  "source": "Current IL-LE with one sleeve per workarm and separate shin pads. The right leg lifts one 25 lb plate in the Hammer Strength demonstration (https://www.youtube.com/watch?v=c8Ts_F-TYOM, 23.273\u201325.484 s). The stroke starts against the rubber stop with the range limiter clear and ends at the held contraction. The top depends on the lifter. Enter plate mass per arm. The plate curve excludes the empty lever and friction.",
+  "observation": {
+    "mechanism": "lever",
+    "poses": [
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          306.891,
+          914.505
+        ],
+        "grip": [
+          192.676,
+          878.857
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          316.79,
+          908.227
+        ],
+        "grip": [
+          200.756,
+          879.041
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          369.092,
+          857.701
+        ],
+        "grip": [
+          250.082,
+          870.056
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          399.483,
+          797.083
+        ],
+        "grip": [
+          290.699,
+          846.902
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          408.919,
+          735.777
+        ],
+        "grip": [
+          319.557,
+          815.34
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          399.057,
+          671.566
+        ],
+        "grip": [
+          338.455,
+          774.732
+        ]
+      },
+      {
+        "pivot": [
+          200.0,
+          735.0
+        ],
+        "plates": [
+          348.797,
+          588.347
+        ],
+        "grip": [
+          341.446,
+          707.77
+        ]
+      }
+    ],
+    "image_sources": [
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 23.273 s, right arm, axial reconstruction pose-1.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 23.398 s, right arm, axial reconstruction pose-2.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 23.857 s, right arm, axial reconstruction pose-3.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 24.149 s, right arm, axial reconstruction pose-4.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 24.441 s, right arm, axial reconstruction pose-5.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 24.733 s, right arm, axial reconstruction pose-6.png",
+      "https://www.youtube.com/watch?v=c8Ts_F-TYOM at 25.484 s, right arm, axial reconstruction pose-7.png"
+    ],
+    "reconstruction": {
+      "method": "Reconstruction from render and two cameras. Distances in inches. Right-hand shaft origin (\u2212H,0,0) in world axes pointing to the user\u2019s left, back and up. Rotate local (x,z) by the arm angle and map x along (sin 4\u00b0, cos 4\u00b0, 0), w along (\u2212cos 4\u00b0, sin 4\u00b0, 0) and z up. Project from the camera centre with the saved rotation, perspective and one radial coefficient. of = c8Ts_F-TYOM, jf = jf47-mRqHSc. The three off-axis hub checks in each clip use the outer face at w = 3.4 in. The centre of mass is at w = 2.65 in.",
+      "geometry": {
+        "half_distance_between_shafts": 20.145586552826288,
+        "toe_out_deg": 4,
+        "loaded_plate_centre_xwz": [
+          -18.1584913,
+          2.65,
+          0.5552826
+        ],
+        "horn_axis_slope_dz_dw": 0.053100792565920325,
+        "pad_face_centre_xwz": [
+          -10.629648246731303,
+          -13.351506645154574,
+          -6.625606042662616
+        ],
+        "pad_normal": [
+          0.588743884892783,
+          0.0,
+          -0.8083196385102577
+        ],
+        "shaft_to_plate_centre": 18.166979477399003,
+        "shaft_to_pad_face_centre": 12.525497087213953,
+        "radius_ratio": 1.450399880412242,
+        "lever_arm_of_pad_normal_force": 12.492938469615329,
+        "horn_axis_slope_dx_dw": -9.737950080079827e-06
+      },
+      "frames": [
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -78.731577592,
+            -72.55280985,
+            -6.999865241
+          ],
+          "world_to_camera": [
+            [
+              0.648335064,
+              -0.761233163,
+              0.01362779
+            ],
+            [
+              0.08888803,
+              0.057903857,
+              -0.99435711
+            ],
+            [
+              0.756148506,
+              0.645887928,
+              0.105205617
+            ]
+          ],
+          "arm_deg_user_right": 60.978792768,
+          "camera_frame": "of559"
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -78.815777174,
+            -71.590638995,
+            -6.314961532
+          ],
+          "world_to_camera": [
+            [
+              0.641991342,
+              -0.766491293,
+              0.018390618
+            ],
+            [
+              0.089428455,
+              0.051037013,
+              -0.994684761
+            ],
+            [
+              0.761478607,
+              0.640223649,
+              0.101311453
+            ]
+          ],
+          "arm_deg_user_right": 57.763584124,
+          "camera_frame": "of562"
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -78.554666689,
+            -72.461431422,
+            -6.283906602
+          ],
+          "world_to_camera": [
+            [
+              0.64905662,
+              -0.760564964,
+              0.016322953
+            ],
+            [
+              0.088960614,
+              0.054573461,
+              -0.994538962
+            ],
+            [
+              0.75552069,
+              0.646964197,
+              0.103081593
+            ]
+          ],
+          "arm_deg_user_right": 37.718018422,
+          "camera_frame": "of573"
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -77.9455638,
+            -71.855838464,
+            -5.882017192
+          ],
+          "world_to_camera": [
+            [
+              0.652997088,
+              -0.757215788,
+              0.014800458
+            ],
+            [
+              0.08805612,
+              0.056497973,
+              -0.99451199
+            ],
+            [
+              0.752223985,
+              0.650716704,
+              0.103570496
+            ]
+          ],
+          "arm_deg_user_right": 19.038671412,
+          "camera_frame": "of580",
+          "outer_hub_px": [
+            495.5,
+            516
+          ]
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -77.318826046,
+            -71.593638874,
+            -6.053740152
+          ],
+          "world_to_camera": [
+            [
+              0.658426031,
+              -0.752589119,
+              0.009207549
+            ],
+            [
+              0.087583178,
+              0.064462934,
+              -0.994069272
+            ],
+            [
+              0.747532172,
+              0.655327512,
+              0.108358221
+            ]
+          ],
+          "arm_deg_user_right": 1.964512256,
+          "camera_frame": "of587"
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -76.649092389,
+            -71.853272346,
+            -5.656901761
+          ],
+          "world_to_camera": [
+            [
+              0.666719873,
+              -0.745226564,
+              0.01104441
+            ],
+            [
+              0.088521694,
+              0.064465205,
+              -0.993985989
+            ],
+            [
+              0.740032784,
+              0.663687882,
+              0.108948951
+            ]
+          ],
+          "arm_deg_user_right": -15.924183229,
+          "camera_frame": "of594",
+          "outer_hub_px": [
+            511,
+            296.5
+          ]
+        },
+        {
+          "focal_px": 1622.102400959,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.018356389,
+          "centre_in": [
+            -75.106658967,
+            -71.540454869,
+            -4.136479835
+          ],
+          "world_to_camera": [
+            [
+              0.686659175,
+              -0.726880621,
+              0.01198918
+            ],
+            [
+              0.083160151,
+              0.062153658,
+              -0.994596055
+            ],
+            [
+              0.722207427,
+              0.683945528,
+              0.103125881
+            ]
+          ],
+          "arm_deg_user_right": -42.83265712,
+          "camera_frame": "of612",
+          "outer_hub_px": [
+            479,
+            178
+          ]
+        }
+      ],
+      "comparison": [
+        {
+          "focal_px": 1006.679993585,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.011401763,
+          "centre_in": [
+            -77.333574507,
+            -57.839809734,
+            17.818491117
+          ],
+          "world_to_camera": [
+            [
+              0.614339379,
+              -0.787523919,
+              0.048920394
+            ],
+            [
+              -0.097898859,
+              -0.137597012,
+              -0.985638309
+            ],
+            [
+              0.782945044,
+              0.600727175,
+              -0.161628956
+            ]
+          ],
+          "arm_deg_user_right": -33.619661662,
+          "camera_frame": "jf138",
+          "outer_hub_px": [
+            609.5,
+            300.5
+          ]
+        },
+        {
+          "focal_px": 1006.679993585,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.011401763,
+          "centre_in": [
+            -76.959654312,
+            -56.929437112,
+            17.863007468
+          ],
+          "world_to_camera": [
+            [
+              0.575976584,
+              -0.816231731,
+              0.044908082
+            ],
+            [
+              -0.097950957,
+              -0.123450726,
+              -0.987504698
+            ],
+            [
+              0.811576604,
+              0.564380793,
+              -0.151055407
+            ]
+          ],
+          "arm_deg_user_right": -27.802477438,
+          "camera_frame": "jf525",
+          "outer_hub_px": [
+            580,
+            340.7
+          ]
+        },
+        {
+          "focal_px": 1006.679993585,
+          "principal_point_px": [
+            640.0,
+            360.0
+          ],
+          "radial_k1": 0.011401763,
+          "centre_in": [
+            -76.769700366,
+            -56.916352343,
+            17.787279667
+          ],
+          "world_to_camera": [
+            [
+              0.570163321,
+              -0.820267683,
+              0.045549035
+            ],
+            [
+              -0.096565417,
+              -0.121975437,
+              -0.987824434
+            ],
+            [
+              0.815836324,
+              0.558822799,
+              -0.148755411
+            ]
+          ],
+          "arm_deg_user_right": 59.757289531,
+          "camera_frame": "jf602",
+          "outer_hub_px": [
+            498,
+            661
+          ]
+        }
+      ]
+    },
+    "evidence": "The fixed flange bearings carry a rigid arm for each leg. A bent rod carries a flat, bolted shin pad on the middle setting. The shaft angles out 4\u00b0 in plan and stays horizontal. The product render, the official video and a second machine (https://www.youtube.com/watch?v=jf47-mRqHSc) constrain one 3D model. The scale comes from the 6.5 \u00d7 3 in backing plate in the earlier parts manual (https://s3-us-west-2.amazonaws.com/files-hydra/Life%20Fitness/Diagrams/Manuals/PM+IL-LE+Iso-Lateral+Leg+Extension.pdf, pp. 3, 5\u20136, 11\u201312). The old arm has a second horn, so the load location comes from the current footage. The two clips independently give radius ratios 1.44 and 1.46. Six metal hub rings excluded from the fit lie within 0.30 in of the fitted sleeve axes. The official clip shows a 25 lb disc. Its two rims put the centre about 2.65 in outboard in the arm frame. A half-inch shift along this nearly axial sleeve changes the curve by less than 0.4%. In the reconstructed axial views the disc centre is 18.17 in from the bearing and the centre of the pad is 12.53 in away. The full projected arm, plate rims and pad were checked on the original frames. The curve gives tangential force at the pad. A push normal to its face differs by 0.3%. Contact an inch nearer the knee raises resistance about 9%, an inch farther lowers it about 7%. The other demonstrator stops 9\u201316\u00b0 earlier. The lever and plate hide the knee in mid-stroke, so knee angles and joint torques are omitted."
+  },
+  "base_resistance": {
+    "starting_kgf": 1.8,
+    "source": "Hammer Strength specifies 4 lb (1.8 kg) per workarm for the IL-LE. Only the starting value is published.",
+    "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/iso-lateral-leg-extension"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.742076112693,
+      2.38611431872,
+      -1.92176249098,
+      -0.173422019376
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.007155
+  }
+}

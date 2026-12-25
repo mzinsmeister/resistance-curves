@@ -37,7 +37,10 @@ def fit_curve(points):
     x, y = data.T
     if x[0] != 0 or x[-1] != 1 or np.any(np.diff(x) <= 0) or np.any(y < 0):
         raise ValueError("Travel must increase from 0 to 1 and force ratios must be nonnegative.")
-    tolerance = float(np.max(y)) * 0.01
+    # A short lever stroke can pass through horizontal while staying within
+    # 1% of its peak. A line through the endpoints would erase the whole peak.
+    peak = float(np.max(y))
+    tolerance = min(peak * 0.01, max(peak * 1e-12, float(np.ptp(y)) * 0.05))
     line = Polynomial([y[0], y[-1] - y[0]])
     basis = Polynomial([0, 1, -1])  # x(1-x) preserves both endpoint values.
     for degree in range(min(3, len(x) - 1) + 1):

@@ -1,4 +1,8 @@
 {{ define "main" }}{{ $m := .Params.machine }}
+{{ $perSide := eq $m.plate_basis "per_side" }}
+{{ $force := "contact force" }}
+{{ if $m.mount_only }}{{ $force = "mount force" }}{{ end }}
+{{ if or $m.pad_radius_m (eq $m.mechanism "coupled_crank") }}{{ $force = "equivalent force" }}{{ end }}
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="{{ "index.html" | relURL }}">← Machine Library</a>
   <span aria-hidden="true">/</span>
@@ -9,12 +13,19 @@
   <div class="page-head-main">
     <div class="head-badges">
       <span class="meta-chip">{{ humanize $m.movement }}</span>
-      <span class="shape-badge shape-{{ $m.curve_shape | urlize }}">{{ $m.curve_shape }}</span>
+      <span class="shape-badge shape-{{ $m.curve_shape | urlize }}">{{ if $m.loading_options }}Reference · {{ end }}{{ $m.curve_shape }}</span>
       <span class="meta-chip subtle">{{ $m.kind }}</span>
       {{ if $m.is_example }}<span class="meta-chip warn-chip">Example model</span>{{ end }}
     </div>
     <h1>{{ .Title }}</h1>
-    <p class="page-subtitle">{{ $m.manufacturer }} · Reference measurement at {{ printf "%.1f" (float $m.plate_kg) }} kg added plates</p>
+    <p class="page-subtitle">{{ $m.manufacturer }} · Reference load of {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side · Force per side{{ else }}total · Combined {{ $force }}{{ end }}</p>
+    {{ if $m.mount_only }}
+    <p class="help-text">The curve shows the force component along the mount’s path. Force against the body depends on the angle and fit of the pad or belt.</p>
+    {{ else if eq $m.mechanism "coupled_crank" }}
+    <p class="help-text">The handles and seat turn toward one another through {{ printf "%.1f" (float $m.closure_deg) }}° combined. The torque assumes equal and opposite moments on the two arms. The curve expresses it as an equivalent tangential force at the {{ printf "%.3f" (float $m.grip_radius_m) }} m grip radius. The share carried by each pad or hand is unknown.</p>
+    {{ else if $m.pad_radius_m }}
+    <p class="help-text">The bar and pads turn together. Each setting shows the total tangential force if that contact carries the entire load. The torque is the same in both cases. The actual split between hands and upper arms is unknown.</p>
+    {{ end }}
   </div>
 </section>
 
@@ -45,8 +56,8 @@
   <div class="plotpanel">
     <div class="plot-header">
       <div>
-        <h2 id="graph-title">Contact force through the rep</h2>
-        <p class="plot-hint">Hover or drag across the curve to inspect exact values</p>
+        <h2 id="graph-title">{{ $force | strings.FirstUpper }} through the rep</h2>
+        <p class="plot-hint">Hover or drag across the curve to inspect the force estimate</p>
       </div>
       <div class="tabs" role="tablist">
         <button type="button" id="force" aria-pressed="true">Resistance Curve</button>
@@ -58,7 +69,7 @@
 
     <div class="chart-stage">
       <div id="chart">
-        <svg class="spark" role="img" aria-label="Contact force across the lifting stroke" viewBox="-2 0 104 100" preserveAspectRatio="none">
+        <svg class="spark" role="img" aria-label="{{ $force | strings.FirstUpper }} across the lifting stroke" viewBox="-2 0 104 100" preserveAspectRatio="none">
           {{ partial "spark.html" (dict "m" $m "id" .Params.slugid) }}
         </svg>
       </div>
@@ -75,18 +86,18 @@
       <div class="rail-head">
         <h2>Added plates</h2>
         <div class="mini-seg" role="group" aria-label="Plate entry mode">
-          <button type="button" class="seg-btn is-active" data-load-mode="total">Total kg</button>
+          <button type="button" class="seg-btn is-active" data-load-mode="total">{{ if $perSide }}kg per side{{ else }}Total kg{{ end }}</button>
           <button type="button" class="seg-btn" data-load-mode="plates">Plates</button>
         </div>
       </div>
       <select id="load-mode" class="sr-only" aria-label="Plate entry mode">
-        <option value="total">Total plate mass</option>
+        <option value="total">Plate mass{{ if $perSide }} per side{{ end }}</option>
         <option value="plates">Individual plates</option>
       </select>
 
       <div id="total-panel">
         <label class="field">
-          <span>Mass on moving assembly (kg)</span>
+          <span>{{ if $perSide }}Mass on one side{{ else }}Total plate mass{{ end }} (kg)</span>
           <input id="load" type="number" min="0" step="any" value="20">
         </label>
         <div class="preset-chips" id="total-presets" aria-label="Quick plate loads">
@@ -101,7 +112,7 @@
 
       <div id="plates-panel" hidden>
         <label class="field">
-          <span>Plates on moving arm (kg, comma-separated)</span>
+          <span>{{ if $perSide }}Plates on one side{{ else }}All added plates{{ end }} (kg, comma-separated)</span>
           <input id="plates" type="text" value="20" placeholder="20, 10, 2.5">
         </label>
         <div class="preset-chips" id="plate-adders" aria-label="Add standard plates">
@@ -114,11 +125,34 @@
         </div>
       </div>
 
+      {{ with $m.loading_options }}
+      <label class="field">
+        <span>Plate placement{{ if $perSide }} on each arm{{ end }}</span>
+        <select id="plate-placement">
+          {{ range $i, $option := . }}
+          <option value="{{ $i }}">{{ $option.label }}{{ if eq $i 0 }} · {{ printf "%.1f" (mul 100.0 (sub 1.0 $option.secondary_fraction)) }}% {{ lower (index $m.loading_stations 0) }} / {{ printf "%.1f" (mul 100.0 $option.secondary_fraction) }}% {{ lower (index $m.loading_stations 1) }}{{ end }}</option>
+          {{ end }}
+        </select>
+      </label>
+      <p class="help-text" id="station-masses" aria-live="polite"></p>
+      {{ end }}
+      {{ if eq $m.mechanism "tie_rod" }}
+      <p class="help-text">Both arms move together. Load both sides equally. Force is shown for one hand along its converging path.</p>
+      {{ end }}
+      {{ if $m.pad_radius_m }}
+      <label class="field">
+        <span>Assumed contact</span>
+        <select id="force-location">
+          <option value="bar">Hand bar only · {{ printf "%.0f" (mul $m.grip_radius_m 1000.0) }} mm radius</option>
+          <option value="pads">Arm pads only · {{ printf "%.0f" (mul $m.pad_radius_m 1000.0) }} mm radius</option>
+        </select>
+      </label>
+      {{ end }}
       <output id="load-summary" class="load-summary" aria-live="polite"></output>
 
       <details class="base-accordion">
         <summary>
-          <span>Unloaded handle force</span>
+          <span>Unloaded {{ if $m.pad_radius_m }}force at bar{{ else }}{{ $force }}{{ end }}{{ if $perSide }} per side{{ end }}</span>
           <span class="summary-pill" id="base-pill">{{ with $m.base_resistance }}{{ printf "%.1f" (float .starting_kgf) }} kgf{{ else }}0 kgf{{ end }}</span>
         </summary>
         <div class="accordion-body">
@@ -144,7 +178,7 @@
           </label>
           {{ end }}
           <p class="help-text">
-            {{ with $m.base_resistance }}{{ .source }} {{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">Specs ↗</a>{{ end }}{{ else }}Unloaded machine resistance is unknown. Enter a measured value to include it.{{ end }}
+            {{ with or $m.base_resistance $m.base_rating }}{{ partial "sources.html" .source }} {{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">Source ↗</a>{{ end }}{{ else }}Unloaded machine resistance is unknown. Enter a measured value to include it.{{ end }}
           </p>
         </div>
       </details>
@@ -155,7 +189,7 @@
         <h2>Reverse calculator</h2>
         <span class="mini-tag">Force → Plates</span>
       </div>
-      <p class="help-text">Find how much plate weight you need to hit a target handle force.</p>
+      <p class="help-text">Find the plate mass needed for a target {{ $force }}{{ if $perSide }} on one side{{ end }}.</p>
       <div class="rev-grid">
         <label class="field">
           <span>Target force (kgf)</span>
@@ -179,7 +213,7 @@
       </label>
       <div class="rev-output" id="rev-output" aria-live="polite">
         <div class="rev-main">
-          <span class="rev-label">Required plates</span>
+          <span class="rev-label">Required plates{{ if $perSide }} per side{{ end }}</span>
           <strong class="rev-kg" id="rev-kg">—</strong>
         </div>
         <div class="rev-detail" id="rev-detail">—</div>
@@ -220,7 +254,12 @@
         </div>
         <input id="share" type="number" min="1" max="100" value="100">
       </label>
-      {{ if not $m.geometry }}
+      {{ if $m.geometry }}
+      {{ $start := index $m.geometry 0 0 }}{{ $end := index $m.geometry (sub (len $m.geometry) 1) 0 }}
+      {{ if or (gt $start 0) (lt $end 100) }}
+      <p class="hint">Strength comparison covers {{ printf "%.0f" (float $start) }}–{{ printf "%.0f" (float $end) }}% of travel, where joint positions were measured.</p>
+      {{ end }}
+      {{ else }}
       <details class="base-accordion">
         <summary><span>Assumed joint geometry</span><span class="summary-pill">Edit</span></summary>
         <div class="accordion-body">
@@ -239,7 +278,7 @@
   <div class="section-head">
     <div>
       <h2>Visual evidence &amp; force diagrams</h2>
-      <p>Landmarks, gravity lines, moment arms, and contact force vectors drawn directly onto the measured views.</p>
+      <p>Diagrams show how the load reaches the contact point. Where shown, dotted paths connect the sampled positions.{{ if $m.loading_options }} The diagrams, fitted function and sample table use the reference split.{{ end }}{{ if $m.pad_radius_m }} The diagrams, fitted function and sample table use the hand bar.{{ end }}</p>
     </div>
     <div class="diagram-legend" aria-label="Diagram color key">
       <span><i class="swatch swatch-load"></i>Load arm &amp; Mg</span>
@@ -264,13 +303,16 @@
 <section class="details-grid">
   <div class="detail-card">
     <h2>Evidence &amp; assumptions</h2>
-    <p>{{ $m.source }}</p>
+    <p>{{ partial "sources.html" $m.source }}</p>
+    {{ with $m.observation_evidence }}
+    <details class="inline-details"><summary>Landmarks and load path</summary><p>{{ partial "sources.html" . }}</p></details>
+    {{ end }}
     <p id="comparison-source" class="comparison-source"></p>
     <p class="muted">Plate-induced force scales linearly with added mass on the modeled assembly. Unloaded resistance is applied to the same moving assembly. Inertial acceleration, friction, and individual limb posture can shift the sticking point.</p>
 
     {{ with $m.model_origin }}
     <h3>3D model geometry</h3>
-    <p>{{ $m.model_evidence }} {{ if or (hasPrefix . "https://") (hasPrefix . "http://") }}<a href="{{ . }}" target="_blank" rel="noopener">Source model ↗</a>{{ else }}{{ . }}{{ end }}</p>
+    <p>{{ partial "sources.html" $m.model_evidence }} {{ if or (hasPrefix . "https://") (hasPrefix . "http://") }}<a href="{{ . }}" target="_blank" rel="noopener">Source model ↗</a>{{ else }}{{ partial "sources.html" . }}{{ end }}</p>
     {{ $preview := printf "model-views/%s.jpg" $.Params.slugid }}
     {{ if and (eq (len $m.evidence_images) 0) (fileExists (printf "static/%s" $preview)) }}
     <img class="model-preview" src="{{ $preview | relURL }}" width="1000" height="1000" alt="Orthographic side view of {{ $.Title }}">
@@ -283,7 +325,7 @@
     <details class="inline-details"><summary>Measurement uncertainty</summary><p>{{ .uncertainty }}</p></details>
     {{ end }}
 
-    <h3>Fitted resistance function</h3>
+    <h3>Fitted resistance function{{ if $m.loading_options }} · reference split{{ end }}</h3>
     {{ if eq $m.resistance_curve.type "polynomial" }}
     <pre class="formula-box"><code>R(t) = L_ref × ({{ $m.formula }})</code></pre>
     {{ else }}
@@ -301,7 +343,7 @@
 
   <div class="detail-card">
     <h2>Reference curve samples</h2>
-    <p class="muted">Evaluated at reference load ({{ printf "%.1f" (float $m.plate_kg) }} kg added plates, plates only).</p>
+    <p class="muted">Evaluated at {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side{{ else }}total{{ end }} from added plates alone.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Travel</th><th>Force ratio</th><th>At ref load</th></tr></thead>

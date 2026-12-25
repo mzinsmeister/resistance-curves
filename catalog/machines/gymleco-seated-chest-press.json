@@ -1,89 +1,921 @@
 {
-  "name": "Seated Chest Press (021)",
+  "name": "Seated Chest Press (021, single handle)",
   "manufacturer": "Gymleco",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D linkage reconstruction",
   "plate_kg": 20.0,
-  "source": "Official Gymleco video https://www.youtube.com/watch?v=kGi96Jehc9Y (30.04\u201330.84 s) and model specifications https://gymleco.com/products/021-seated-chest-press. Near-side independent workarm during the seated press, with a 20 kg per-arm reference load. Photographic estimate with camera perspective and partial pivot occlusion.",
+  "plate_basis": "per_side",
+  "source": "Gymleco 021 single-handle version, 29.80\u201331.10 s (https://www.youtube.com/watch?v=kGi96Jehc9Y). Shaft and flange bearings at 24.3 s (https://www.youtube.com/watch?v=QEV9oQreRyE). Dimensions and front beam in the equipment sheet (https://www.klubben.no/media/multicase/documents/gs-51021_datasheet_gymleco_chest_press.pdf). Both hands press a common cradle with converging handles. Enter the per-side mass with both sides loaded equally. Force is per hand along its 3D path. The unloaded mechanism and friction are excluded. The current dual-grip version uses different arms.",
   "observation": {
-    "mechanism": "lever",
-    "evidence": "Official Gymleco demonstration kGi96Jehc9Y (30.04\u201330.84 s), model 021. The near grip and rear moving horn are carried on a rigid V-shaped workarm about the shaft in the lower frame. Gravity acts through the near yellow loaded disc to the rear branch of that lever and is transmitted through the front branch to the hand. The entry-assist pedal is clear of the lifter's feet during the recorded press. The load is per near hand and independent workarm. The near shaft center is partly obscured by the lower frame and sits close to the image boundary at the start; it is traced from the visible steel hub and both branches of the workarm. The grip is estimated immediately inside the upper lever end when the palm is hidden. The plates rise as the grip advances and resistance points back toward the chest. Perspective, slight camera roll and the partially obscured shaft limit this side-view estimate. A 20 kg per-arm reference load is used to display the force.",
-    "photo_ids": [
-      "chest-30.04s.jpg",
-      "chest-30.28s.jpg",
-      "chest-30.43s.jpg",
-      "chest-30.58s.jpg",
-      "chest-30.84s.jpg"
+    "mechanism": "tie_rod",
+    "evidence": "A single cradle carries both horns and turns on a transverse shaft through the fixed post. The two hand arms turn inward on separate shafts in that same cradle. Each ball-ended tie rod links the fixed post to a crank on a hand arm. The cradle couples the two sides. With equal loads and equal effort the resisting force follows the 3D tangent back toward the chest and outward. The assist pedal is clear during the press. A mirror-symmetric fit used seven stills including the single-handle equipment view, the bearing close-up at 24.3 s, and three views with the newer handles for the common frame only. The shaft stays within about 2 cm when any one view or bearing cue is omitted. The fitted mechanism projects onto the two arms and yellow plate rims of four held-out frames at 29.80, 30.30, 30.70 and 31.10 s with 3.5 to 8.0 px RMS error at 1280 \u00d7 720. The far arm and rod eye can miss by 15 px near lockout. The poses are computed side projections at increasing cradle angles, with the arc constrained by the bottom reversal and held lockout in the clip. Start is 2\u00b0 \u00b1 2\u00b0 between the unloaded and loaded views. Different gravity references give 29\u00b0 to 33\u00b0 at lockout, modeled at 31\u00b0. The grip lies 45% of the way along each rubber handle from its root. The plate center sits inside the yellow disc just outside the beam. Scale is about 0.98 \u00b1 0.04 cm per fitted unit from the nominal 45 cm rims and 104 cm overall width. This scale cancels from the force ratio. The side view alone conceals convergence. Virtual work uses the full spatial grip speed. Restricting hand force to the fore-aft vertical plane instead gives 1.03 to 0.84 kgf/kg. Refitting geometry and varying grip, plate center, camera level and end angles gives approximate 95% sensitivity ranges of 0.98\u20131.07 at the start and 0.56\u20130.78 at lockout. Empty cradle, arms and friction are excluded. The eight poses integrate to 418.8 mm of equivalent plate rise over 490.1 mm of hand travel. The plate centers rise by 419.2 mm. The independent camera projections check the physical axis. The side-view ghost checks the reconstructed cradle only.",
+    "image_sources": [
+      "Reconstructed cradle at 2\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 6\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 10\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 14\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 18\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 22\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 26.5\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills.",
+      "Reconstructed cradle at 31\u00b0 from https://www.youtube.com/watch?v=kGi96Jehc9Y (29.80\u201331.10 s), https://www.youtube.com/watch?v=QEV9oQreRyE (24.3 s) and equipment stills."
     ],
+    "model_source": {
+      "source": "Photogrammetric model of Gymleco 021. Single-grip machine at https://www.youtube.com/watch?v=kGi96Jehc9Y, shaft at https://www.youtube.com/watch?v=QEV9oQreRyE, equipment view in https://www.klubben.no/media/multicase/documents/gs-51021_datasheet_gymleco_chest_press.pdf",
+      "center_m": [
+        -0.4906259849667549,
+        0.5226264852099121,
+        0.0
+      ],
+      "px_per_m": 643.2661280152834,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "40605b7f722cafb86bc0ee6e707c36d78179d17c35919ab9e4428686ecafdeb8",
+          "world_geometry_sha256": "4c22b56dcbbf96c9b4474bd4a90ee05b9236e16f84cb4913161056574a0b9857"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "9aab337eeb4abdd3efa2c958e67fc7f4643a7a60db5f5833ec89af35379ce365",
+          "world_geometry_sha256": "d74c6bb01868e255f0edf2533c9712b014e001b1fef0c6f8f7d3673520cc82ec"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "29501ab108b322763b23626b5521ee7f7c3b932254eb07128e5f732a4bb8ac74",
+          "world_geometry_sha256": "9360063ea1ea5d13bf15882eefe70c3ee8a0ebb6368becbbeb11f64f7fb31d43"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "d48e6f1159c699860076bfa0598588c0b2efdf11d632a849bbbd92efd4ec5a25",
+          "world_geometry_sha256": "4c4a1a295aa5ea50c7c361f41815ef37eafe860935dc33cc29f1eab125ee46a5"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "3de10bfaa9ba4724fd1c9498395ad7efe82b097442f216ae964e699b0c776ce7",
+          "world_geometry_sha256": "828f237bf5515ac898e56ff1ef89a0af94dbcd3f36d4cd3a57562636146b298c"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "00da1b1cf7e38707d4204ae009f85cc47115062feee417e4ef7b19d7af857a0b",
+          "world_geometry_sha256": "6ba8cbb75ddbbf556b0f4da9f335c0f2a103cfda3d8ca53dbce80bbe63fd024d"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "1c3e7524df412606c7b3fb9f46e49fc3b07339476c4d538fe20d7ad0f04651a8",
+          "world_geometry_sha256": "90c0b02f9619e91887f4580a6fb595fc247d2c1e3211c890a6cc5e513ac86420"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "75f3c5f0199fd24d23d9f053c2e9532fdd0e63d6cc5227239009d43e5497ddbd",
+          "world_geometry_sha256": "f24380caa3759b54120df7f57a2fbc8540a2f6ca77e674da374187e4723f77e0"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.99049941,
+            0.24123602,
+            -0.147
+          ],
+          "grip": [
+            -0.27526782,
+            1.00279322,
+            -0.387917
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.21805612,
+            0.32463392,
+            -0.34060111
+          ],
+          "swivel_start": [
+            -0.19193916,
+            0.15998443,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00106377,
+            0.19412925,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.98306409,
+            0.30272886,
+            -0.147
+          ],
+          "grip": [
+            -0.21676957,
+            1.01555132,
+            -0.37551996
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.20693802,
+            0.33443594,
+            -0.33814082
+          ],
+          "swivel_start": [
+            -0.19211692,
+            0.16597045,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00279769,
+            0.1865689,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.97135736,
+            0.36355325,
+            -0.147
+          ],
+          "grip": [
+            -0.15733791,
+            1.02491578,
+            -0.35902991
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.19502131,
+            0.34417631,
+            -0.33482745
+          ],
+          "swivel_start": [
+            -0.19187668,
+            0.17195429,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.004,
+            0.17890601,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.95543626,
+            0.42341286,
+            -0.147
+          ],
+          "grip": [
+            -0.09711854,
+            1.03065629,
+            -0.33799069
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.18220953,
+            0.35381368,
+            -0.33053329
+          ],
+          "swivel_start": [
+            -0.19121961,
+            0.1779068,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00466485,
+            0.17117792,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.93537834,
+            0.48201605,
+            -0.147
+          ],
+          "grip": [
+            -0.03631801,
+            1.03244423,
+            -0.31189146
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.16840678,
+            0.3632731,
+            -0.32510393
+          ],
+          "swivel_start": [
+            -0.19014893,
+            0.18379897,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00478899,
+            0.16342227,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.91128133,
+            0.53907732,
+            -0.147
+          ],
+          "grip": [
+            0.02475503,
+            1.02983182,
+            -0.28019041
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.15352751,
+            0.37243506,
+            -0.31835908
+          ],
+          "swivel_start": [
+            -0.18866983,
+            0.1896021,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00437182,
+            0.15567686,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.87949113,
+            0.60108236,
+            -0.147
+          ],
+          "grip": [
+            0.09320149,
+            1.02090497,
+            -0.23717585
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.13542854,
+            0.38216473,
+            -0.30894787
+          ],
+          "swivel_start": [
+            -0.18652671,
+            0.19598902,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00325811,
+            0.14702248,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.84293408,
+            0.66040203,
+            -0.147
+          ],
+          "grip": [
+            0.1603993,
+            1.0046516,
+            -0.18579414
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.11588104,
+            0.39093897,
+            -0.2973199
+          ],
+          "swivel_start": [
+            -0.1838891,
+            0.20218809,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00146881,
+            0.13848215,
+            -0.17501308
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.99049941,
+            0.24123602,
+            -0.147
+          ],
+          "grip": [
+            -0.27526782,
+            1.00279322,
+            -0.387917
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.21805612,
+            0.32463392,
+            -0.34060111
+          ],
+          "swivel_start": [
+            -0.19193916,
+            0.15998443,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00106377,
+            0.19412925,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.98306409,
+            0.30272886,
+            -0.147
+          ],
+          "grip": [
+            -0.21676957,
+            1.01555132,
+            -0.37551996
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.20693802,
+            0.33443594,
+            -0.33814082
+          ],
+          "swivel_start": [
+            -0.19211692,
+            0.16597045,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00279769,
+            0.1865689,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.97135736,
+            0.36355325,
+            -0.147
+          ],
+          "grip": [
+            -0.15733791,
+            1.02491578,
+            -0.35902991
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.19502131,
+            0.34417631,
+            -0.33482745
+          ],
+          "swivel_start": [
+            -0.19187668,
+            0.17195429,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.004,
+            0.17890601,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.95543626,
+            0.42341286,
+            -0.147
+          ],
+          "grip": [
+            -0.09711854,
+            1.03065629,
+            -0.33799069
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.18220953,
+            0.35381368,
+            -0.33053329
+          ],
+          "swivel_start": [
+            -0.19121961,
+            0.1779068,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00466485,
+            0.17117792,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.93537834,
+            0.48201605,
+            -0.147
+          ],
+          "grip": [
+            -0.03631801,
+            1.03244423,
+            -0.31189146
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.16840678,
+            0.3632731,
+            -0.32510393
+          ],
+          "swivel_start": [
+            -0.19014893,
+            0.18379897,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00478899,
+            0.16342227,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.91128133,
+            0.53907732,
+            -0.147
+          ],
+          "grip": [
+            0.02475503,
+            1.02983182,
+            -0.28019041
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.15352751,
+            0.37243506,
+            -0.31835908
+          ],
+          "swivel_start": [
+            -0.18866983,
+            0.1896021,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00437182,
+            0.15567686,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.87949113,
+            0.60108236,
+            -0.147
+          ],
+          "grip": [
+            0.09320149,
+            1.02090497,
+            -0.23717585
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.13542854,
+            0.38216473,
+            -0.30894787
+          ],
+          "swivel_start": [
+            -0.18652671,
+            0.19598902,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00325811,
+            0.14702248,
+            -0.17501308
+          ]
+        },
+        {
+          "pivot": [
+            -0.10631939,
+            0.16552262,
+            -0.0
+          ],
+          "plates": [
+            -0.84293408,
+            0.66040203,
+            -0.147
+          ],
+          "grip": [
+            0.1603993,
+            1.0046516,
+            -0.18579414
+          ],
+          "rod_fixed": [
+            -0.25326927,
+            0.29561645,
+            -0.01998637
+          ],
+          "rod_arm": [
+            -0.11588104,
+            0.39093897,
+            -0.2973199
+          ],
+          "swivel_start": [
+            -0.1838891,
+            0.20218809,
+            -0.17501308
+          ],
+          "swivel_end": [
+            0.00146881,
+            0.13848215,
+            -0.17501308
+          ]
+        }
+      ]
+    },
     "poses": [
       {
         "pivot": [
-          563,
-          775
+          747.2114153150022,
+          729.7128206728718
         ],
         "plates": [
-          836,
-          660
+          178.4483573811264,
+          681.0089550159994
         ],
         "grip": [
-          567,
-          391
+          638.532612914641,
+          191.12500370983867
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          675.334961650813,
+          627.3619107983936
+        ],
+        "swivel_start": [
+          692.1351173855431,
+          733.2753507103847
+        ],
+        "swivel_end": [
+          816.2873648622478,
+          711.3111445572059
         ]
       },
       {
         "pivot": [
-          551,
-          768
+          747.2114153150022,
+          729.7128206728718
         ],
         "plates": [
-          791,
-          606
+          183.23124688808105,
+          641.4526939285361
         ],
         "grip": [
-          468,
-          391
+          676.1625556878112,
+          182.91815012200692
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          682.4868587886998,
+          621.0566033462653
+        ],
+        "swivel_start": [
+          692.0207703986271,
+          729.4247468027627
+        ],
+        "swivel_end": [
+          817.4027368669362,
+          716.1744616281462
         ]
       },
       {
         "pivot": [
-          546,
-          760
+          747.2114153150022,
+          729.7128206728718
         ],
         "plates": [
-          779,
-          575
+          190.76178976690142,
+          602.3264240843446
         ],
         "grip": [
-          422,
-          394
+          714.3929294975319,
+          176.89431019685293
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          690.1524746890808,
+          614.7909532509291
+        ],
+        "swivel_start": [
+          692.1753086532215,
+          725.5755452152997
+        ],
+        "swivel_end": [
+          818.1761421653102,
+          721.1037392078533
         ]
       },
       {
         "pivot": [
-          545,
-          752
+          747.2114153150022,
+          729.7128206728718
         ],
         "plates": [
-          758,
-          529
+          201.00329411764545,
+          563.8207645351397
         ],
         "grip": [
-          366,
-          402
+          753.1300104689517,
+          173.20163455631985
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          698.3938588026645,
+          608.5915595667784
+        ],
+        "swivel_start": [
+          692.5979795279566,
+          721.7464971556275
+        ],
+        "swivel_end": [
+          818.6038176505211,
+          726.0749577391069
         ]
       },
       {
         "pivot": [
-          543,
-          746
+          747.2114153150022,
+          729.7128206728718
         ],
         "plates": [
-          739,
-          495
+          213.90587465208586,
+          526.1233174144957
         ],
         "grip": [
-          341,
-          409
+          792.2409319833287,
+          172.05151331539616
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          707.2727003511275,
+          602.506635090108
+        ],
+        "swivel_start": [
+          693.2867117059,
+          717.9562637741196
+        ],
+        "swivel_end": [
+          818.6836727076529,
+          731.0639046848487
+        ]
+      },
+      {
+        "pivot": [
+          747.2114153150022,
+          729.7128206728718
+        ],
+        "plates": [
+          229.40666497153137,
+          489.417735201961
+        ],
+        "grip": [
+          831.5271499502512,
+          173.73198818088457
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          716.8440307517213,
+          596.6130565558772
+        ],
+        "swivel_start": [
+          694.2381666358473,
+          714.2233068086504
+        ],
+        "swivel_end": [
+          818.4153213770289,
+          736.0462645854395
+        ]
+      },
+      {
+        "pivot": [
+          747.2114153150022,
+          729.7128206728718
+        ],
+        "plates": [
+          249.85622383436282,
+          449.53199320372823
+        ],
+        "grip": [
+          875.5564392508043,
+          179.47432841575795
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          728.4864851046862,
+          590.3542894081107
+        ],
+        "swivel_start": [
+          695.6167631401195,
+          710.1148175103069
+        ],
+        "swivel_end": [
+          817.698909457597,
+          741.6133340984125
+        ]
+      },
+      {
+        "pivot": [
+          747.2114153150022,
+          729.7128206728718
+        ],
+        "plates": [
+          273.37213583952393,
+          411.3736587676839
+        ],
+        "grip": [
+          918.782514300611,
+          189.9295708028576
+        ],
+        "rod_fixed": [
+          652.6835349950917,
+          646.0278663700933
+        ],
+        "rod_arm": [
+          741.060729742065,
+          584.7101180170339
+        ],
+        "swivel_start": [
+          697.3134483120338,
+          706.1271657541113
+        ],
+        "swivel_end": [
+          816.5479133747392,
+          747.1070391094852
         ]
       }
     ]
@@ -91,9 +923,9 @@
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.716312709307,
-      -0.172272980549,
-      -0.0913352799848
+      1.01749869884,
+      -0.240469857657,
+      -0.12559440005
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -101,7 +933,7 @@
       1
     ],
     "output": "kgf_per_kg",
-    "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.0006638
+    "sample_count": 8,
+    "max_sample_error_kgf_per_kg": 0.008227
   }
 }

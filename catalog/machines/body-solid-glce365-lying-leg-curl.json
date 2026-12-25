@@ -2,98 +2,284 @@
   "name": "GLCE365 Lying Leg Curl",
   "manufacturer": "Body-Solid",
   "movement": "knee-flexion",
-  "kind": "Photo estimate",
+  "kind": "Rectified photo estimate",
   "plate_kg": 20.0,
-  "source": "Body-Solid GLCE365 manufacturer demo, prone curl at 28.33\u201329.02 s (https://www.youtube.com/watch?v=rYea7FEwjq4). Assembly diagram: https://bodysolid.com/content/manuals/GLCE365.pdf. Near-side view rectified from the frame geometry, shared ankle roller, plate-only estimate over the filmed repetition.",
+  "plate_basis": "total",
+  "source": "Body-Solid GLCE365B leg curl (https://www.youtube.com/watch?v=buNrUoBzJH0), 17.58 to 19.12 s. The black frame matches the pivot, horn and roller layout in the GLCE365 manual (https://bodysolid.com/content/manuals/GLCE365.pdf, step 2). The 20 kg reference is total added weight. Both legs share one roller shaft. The displayed force is combined, with an equal split assumed between legs.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Body-Solid GLCE365 prone leg curl. The active upper ankle roller, central plate horn and unused lower roller move together with the forked assembly about the fixed axle on the front upright. The added plates rise as the knees flex. Their center stays ahead of the axle, so gravity opposes the lifting stroke. Grip marks the midpoint of the active roller axis as a proxy for the shared pad contact. The pivot marks the center plane of the axle, inferred inward from the visible near-side bolt. Both legs share the one moving assembly, so the curve gives total pad force and approximately half per leg under symmetric loading. The camera is fixed but oblique. The views were approximately rectified using longitudinal and transverse floor-rail slopes of +0.23 and -0.31 and the near-vertical frame upright. The inverse affine map from the 1080 by 780 rectified image to the 1280 by 720 video is x = 0.758u + 240, y = 0.17434u + 0.964v - 55 before square preparation. Perspective and uncertainty in the center-plane axle and roller centers remain. The sagittal anatomy in this oblique source lies off the marked center plane and lacks a calibrated in-plane length reference, so this is a contact-force estimate. The 20 kg reference normalizes plate resistance. Moving the projected axle center among nearby positions [632,387], [640,389], and [632,393] retains the mid-stroke peak. The alternative curves span 0.84\u20130.88 at the start, 1.24\u20131.28 at the peak and 0.81\u20130.82 kgf/kg at the finish. The diagram shows the contact tangent, whose physical plate reaction points clockwise about the axle in these views.",
+    "evidence": "The black fork rotates about the bolt on the front upright. Both roller shafts and the plate post turn with it. The upper rollers resist knee flexion. The lower pair is idle. The full lowering and lifting transitions repeat within 2\u00b0 over three repetitions. The measured sweep runs from nearly extended knees through 116\u00b0 of roller travel. The load stays ahead of the bearing throughout. A fixed camera model fits the arm label, both roller caps and the visible bolt. The rectified image is level in the central plane. The near bolt cap is about 47 mm outboard, roughly 9 image units below and to the right of the central axis. The near roller cap protrudes about 234 mm. Grip is at the center of the active roller bar across the machine. The GLCE365 manual drawing gives a radius of 440 mm to the main disc and about 67\u00b0 between it and the active roller. Video gives 440 mm and 66\u00b0. The stack close-up at 2.47 s and the side views show two smaller discs outside the large one. Their masses are unclear. Assuming similar densities and using their relative diameters and thicknesses puts the combined hub approximately 5 image units farther out along the sleeve. The knee, hip direction and ankle are projected from the near leg, about 115 mm outboard. Knee position is uncertain by about 15 mm. The assumed roller dimensions allow a roughly 5% scale error (0.34 to 0.375 m axle to roller). Moving the roller to the 0.39 m setting in the drawing would scale force by 0.91. A normal force perpendicular to the shin instead of tangent to the roller path would be about 3% higher at the start and 12% higher at the finish. Lever weight, limb weight, friction and foam compression are excluded. Varying the center offset from 0 to 12 units gives 0.81\u20130.85 kgf/kg at the start and 0.43\u20130.47 at the finish. Image registration of the moving steel and plates gives an axis within 7 units of the central bearing. A fit that also tracked the calves was rejected because it changed the apparent rigid radii by more than 30%.",
     "image_sources": [
-      "https://www.youtube.com/watch?v=rYea7FEwjq4&t=28.33s (rectified-frame-28.33.jpg)",
-      "https://www.youtube.com/watch?v=rYea7FEwjq4&t=28.46s (rectified-frame-28.46.jpg)",
-      "https://www.youtube.com/watch?v=rYea7FEwjq4&t=28.58s (rectified-frame-28.58.jpg)",
-      "https://www.youtube.com/watch?v=rYea7FEwjq4&t=28.71s (rectified-frame-28.71.jpg)",
-      "https://www.youtube.com/watch?v=rYea7FEwjq4&t=29.02s (rectified-frame-29.02.jpg)"
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=17.58s (rectified-17.58.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=17.88s (rectified-17.88.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=18.05s (rectified-18.05.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=18.22s (rectified-18.22.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=18.42s (rectified-18.42.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=18.65s (rectified-18.65.jpg)",
+      "https://www.youtube.com/watch?v=buNrUoBzJH0&t=19.12s (rectified-19.12.jpg)"
     ],
     "poses": [
       {
         "pivot": [
-          636,
-          390
+          538,
+          492
         ],
         "plates": [
-          776,
-          537
+          309.5,
+          743.8
         ],
         "grip": [
-          779,
-          320
-        ]
+          276,
+          411
+        ],
+        "joint": [
+          580,
+          496
+        ],
+        "proximal": [
+          753,
+          470
+        ],
+        "distal": [
+          314,
+          476
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          276,
+          411
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
       },
       {
         "pivot": [
-          636,
-          390
+          538,
+          492
         ],
         "plates": [
-          824,
-          482
+          244.4,
+          661.5
         ],
         "grip": [
-          762,
-          275
-        ]
-      },
-      {
-        "pivot": [
-          636,
-          390
+          313,
+          335
         ],
-        "plates": [
-          836,
-          409
+        "joint": [
+          585,
+          497
         ],
-        "grip": [
-          715,
-          242
-        ]
-      },
-      {
-        "pivot": [
-          636,
-          390
-        ],
-        "plates": [
-          830,
-          332
-        ],
-        "grip": [
-          659,
-          224
-        ]
-      },
-      {
-        "pivot": [
-          636,
-          390
-        ],
-        "plates": [
+        "proximal": [
           759,
-          214
+          470
+        ],
+        "distal": [
+          329,
+          414
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          313,
+          335
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
+      },
+      {
+        "pivot": [
+          538,
+          492
+        ],
+        "plates": [
+          203.8,
+          551.5
         ],
         "grip": [
-          551,
-          254
-        ]
+          380,
+          268
+        ],
+        "joint": [
+          595,
+          497
+        ],
+        "proximal": [
+          769,
+          471
+        ],
+        "distal": [
+          386,
+          347
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          380,
+          268
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
+      },
+      {
+        "pivot": [
+          538,
+          492
+        ],
+        "plates": [
+          203.5,
+          434.0
+        ],
+        "grip": [
+          466,
+          227
+        ],
+        "joint": [
+          602,
+          500
+        ],
+        "proximal": [
+          777,
+          474
+        ],
+        "distal": [
+          456,
+          304
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          466,
+          227
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
+      },
+      {
+        "pivot": [
+          538,
+          492
+        ],
+        "plates": [
+          241.1,
+          328.1
+        ],
+        "grip": [
+          557,
+          218
+        ],
+        "joint": [
+          604,
+          497
+        ],
+        "proximal": [
+          779,
+          471
+        ],
+        "distal": [
+          543,
+          303
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          557,
+          218
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
+      },
+      {
+        "pivot": [
+          538,
+          492
+        ],
+        "plates": [
+          329.0,
+          225.0
+        ],
+        "grip": [
+          662,
+          247
+        ],
+        "joint": [
+          609,
+          500
+        ],
+        "proximal": [
+          783,
+          474
+        ],
+        "distal": [
+          608,
+          266
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          662,
+          247
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
+      },
+      {
+        "pivot": [
+          538,
+          492
+        ],
+        "plates": [
+          414.0,
+          176.0
+        ],
+        "grip": [
+          727,
+          293
+        ],
+        "joint": [
+          618,
+          496
+        ],
+        "proximal": [
+          792,
+          470
+        ],
+        "distal": [
+          676,
+          296
+        ],
+        "scale_start": [
+          538,
+          492
+        ],
+        "scale_end": [
+          727,
+          293
+        ],
+        "scale_m": 0.357,
+        "scale_source": "Axle to active roller at the filmed setting. Assumed 0.234 m half-span of the roller assembly using 4 by 8 inch rollers and center tube in the GLCE365 manual. The assembly drawing and video agree on the radius to the main disc. Plausible scale range 0.34 to 0.375 m."
       }
     ]
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.861593952065,
-      1.58551711866,
-      -1.63617899154
+      0.831054264824,
+      2.03628577522,
+      -2.7059873869,
+      0.290544278084
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -102,6 +288,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.00556
+    "max_sample_error_kgf_per_kg": 0.00949
   }
 }

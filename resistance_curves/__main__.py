@@ -55,6 +55,8 @@ def main():
     record.add_argument("--manufacturer", required=True)
     record.add_argument("--movement", required=True, help="e.g. elbow-flexion or compound")
     record.add_argument("--plate-kg", required=True, type=float)
+    record.add_argument("--plate-basis", choices=("total", "per_side"), default="total",
+                        help="Use per_side when mass and contact force refer to one side.")
     record.add_argument("--source", required=True)
     record.add_argument("--catalog", default=Path("catalog/machines"), type=Path)
     fit = commands.add_parser("fit", help="Calculate a machine's polynomial or cubic spline")
@@ -111,7 +113,8 @@ def main():
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.slug):
                 raise ValueError("Use a lowercase hyphenated slug.")
             data = dict(name=args.name, manufacturer=args.manufacturer, movement=args.movement,
-                        kind="Photo estimate", plate_kg=args.plate_kg, source=args.source,
+                        kind="Photo estimate", plate_kg=args.plate_kg, plate_basis=args.plate_basis,
+                        source=args.source,
                         observation=json.loads(args.observation.read_text()))
             if data["observation"].get("model_source"):
                 data["kind"] = "3D model estimate"

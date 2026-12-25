@@ -1,0 +1,92 @@
+{
+  "name": "Leg Press 45\u00b0 (1HP586)",
+  "manufacturer": "Panatta",
+  "movement": "compound",
+  "kind": "Documented rail angle",
+  "plate_kg": 100,
+  "plate_basis": "total",
+  "source": "Panatta technical video for the 1HP586 (https://www.youtube.com/watch?v=gGuUu007aRA), 46.80 to 48.20 s. The specified 45\u00b0 guide gives a constant plate contribution along the rail. The 100 kg reference is total added weight on the shared carriage, with both legs pressing one footboard. See https://www.panattagymequipment.com.au/product/leg-press-45-degrees-1hp586.",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "From the deep knee bend at 46.80 s to extension at 48.20 s the footboard, red trolley and upper and lower plate stations advance together on the two straight chrome rails. The seat and curved rack remain fixed. Each view marks the near straight guide from its lower bearing to the top cross member. Perspective steepens its image, so the independently specified angle supplies the slope. The exposed black pin tips carry no weight. Both feet support the combined downhill component of added weight. Friction, the safety lever during setup and empty trolley weight are excluded. The bottom near red disc and the shoe contact are tracked as fixed points on the same carriage. Moving weight between its uprights does not change the ratio. The near guide appears at 49.5 degrees in this view. The catalog uses the specified 45 degrees from horizontal.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=gGuUu007aRA @ 46.800 s (01-frame-46.800s.jpg)",
+      "https://www.youtube.com/watch?v=gGuUu007aRA @ 47.480 s (02-frame-47.480s.jpg)",
+      "https://www.youtube.com/watch?v=gGuUu007aRA @ 48.200 s (03-frame-48.200s.jpg)"
+    ],
+    "rail_inclination": {
+      "degrees": 45,
+      "source": "Panatta 1HP586 product designation in the technical video (https://www.youtube.com/watch?v=gGuUu007aRA) and Panatta Australia model listing (https://www.panattagymequipment.com.au/product/leg-press-45-degrees-1hp586)."
+    },
+    "poses": [
+      {
+        "rail_low": [
+          477,
+          607
+        ],
+        "rail_high": [
+          691,
+          356
+        ],
+        "plates": [
+          575,
+          551
+        ],
+        "grip": [
+          463,
+          478
+        ]
+      },
+      {
+        "rail_low": [
+          477,
+          607
+        ],
+        "rail_high": [
+          691,
+          356
+        ],
+        "plates": [
+          609,
+          510
+        ],
+        "grip": [
+          493,
+          441
+        ]
+      },
+      {
+        "rail_low": [
+          477,
+          607
+        ],
+        "rail_high": [
+          691,
+          356
+        ],
+        "plates": [
+          637,
+          476
+        ],
+        "grip": [
+          518,
+          410
+        ]
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.707106781187
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

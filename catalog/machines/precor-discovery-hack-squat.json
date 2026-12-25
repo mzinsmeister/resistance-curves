@@ -1,0 +1,97 @@
+{
+  "name": "Discovery Hack Squat (DPL0603)",
+  "manufacturer": "Precor",
+  "movement": "compound",
+  "kind": "Photo estimate",
+  "plate_kg": 40,
+  "plate_basis": "total",
+  "source": "Skullbellz TV demonstration (https://www.youtube.com/watch?v=NwXMfnokExM), 32.60 to 34.36 s. Combined force along the guide at the hip seat. Total reference load 40 kg on the shared sled. The inclination is estimated relative to the base. Excludes rider weight. Precor lists 40 kg starting weight (https://www.precor.com/en-US/products/DPL0603).",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The brown hip cushion and the high plate carrier slide together on the grey incline. The feet stay on the curved fixed platform and the rear storage disc stays on its post. The hip pad transmits the full downhill load to the rider. The near plate bore remains visible at extension even as its outer edge leaves the image. This is the deepest reversal of four consecutive descents. The disc advances 135 units right and 150 up, close to the guide direction. The floor rail rises about 5 degrees to the right in this low camera view. Measuring the rail relative to the base gives about 44 degrees. A three-degree perspective allowance gives 0.66 to 0.73 kgf/kg. The machine also lifts the rider. Their weight, bearing friction and acceleration are excluded.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=NwXMfnokExM @ 32.600 s (01-frame-32.600s.jpg)",
+      "https://www.youtube.com/watch?v=NwXMfnokExM @ 33.600 s (02-frame-33.600s.jpg)",
+      "https://www.youtube.com/watch?v=NwXMfnokExM @ 34.360 s (03-frame-34.360s.jpg)"
+    ],
+    "rail_inclination": {
+      "degrees": 44,
+      "source": "Skullbellz TV side view, https://www.youtube.com/watch?v=NwXMfnokExM at 32.60 s. Projected rails rise about 49 degrees to the right. The frame base and its shadow rise approximately 5 degrees to the right between the front and rear feet, giving about 44 degrees relative to the floor."
+    },
+    "poses": [
+      {
+        "rail_low": [
+          355,
+          710
+        ],
+        "rail_high": [
+          768,
+          237
+        ],
+        "plates": [
+          553,
+          405
+        ],
+        "grip": [
+          422,
+          560
+        ]
+      },
+      {
+        "rail_low": [
+          355,
+          710
+        ],
+        "rail_high": [
+          768,
+          237
+        ],
+        "plates": [
+          609,
+          342
+        ],
+        "grip": [
+          480,
+          496
+        ]
+      },
+      {
+        "rail_low": [
+          355,
+          710
+        ],
+        "rail_high": [
+          768,
+          237
+        ],
+        "plates": [
+          688,
+          255
+        ],
+        "grip": [
+          558,
+          407
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 40,
+    "source": "Precor DPL0603 lists 89 lb / 40 kg starting weight. Treated as 40 kgf along the shared hip sled, held constant. The measurement method is unspecified.",
+    "url": "https://www.precor.com/en-US/products/DPL0603"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.694658370459
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}

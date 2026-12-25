@@ -1,104 +1,2832 @@
 {
-  "name": "Signature Series Plate-Loaded Row (SPLROW)",
+  "name": "Signature Series Plate-Loaded Row (SPLROW) \u2013 overhand grip",
   "manufacturer": "Life Fitness",
   "movement": "compound",
-  "kind": "Photo estimate",
+  "kind": "3D reconstruction",
   "plate_kg": 20.0,
-  "source": "Life Fitness / Hammer Strength, Signature Series Plate-Loaded Row Instructions (https://www.youtube.com/watch?v=Xnqc7wcYhb0&t=73s, 73.367\u201374.700 s). Five frames of the near left workarm using the taller grip. Reference is 20 kg of added plates on one independent workarm, chosen to scale the video-derived ratio. The plotted force is per hand and includes the added-plate contribution only.",
+  "plate_basis": "per_side",
+  "source": "Life Fitness Signature Series Plate-Loaded Row, SPLROW, overhand grip (https://www.youtube.com/watch?v=Xnqc7wcYhb0). Tangential force at one hand for the mass on its independent arm. The 20 kg reference scales the result. The actual plate marking is unreadable. The plate contribution excludes the arm, empty-machine resistance and friction.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "The camera stays on the exerciser's left side. The near black workarm rotates on the low axle at the fixed red frame beside the foot support. The axle center is partly masked by the near end of the lever and the shoe, so its location is checked against the arcs of the horn and grip. The plate center is the dark hub on the low forward end of this same workarm. Hand contact is the center of the left palm on the taller near grip. The same weldment connects the grip to the loading horn; the opposite arm has its own load path. The left horn rises as the near grip travels back toward the torso. Gravity on the left horn acts counterclockwise in the image and opposes the clockwise pull. The small remaining side-view perspective error and the dark lower hardware limit precision. Shifting the estimated pivot by 5 px along either direction of the image diagonal kept the late-midstroke crest, with peak ratios of 0.552-0.567 kgf/kg. The two-point center-of-rotation check placed the pivot near the selected point across the stroke.",
-    "photo_ids": [
-      "YouTube Xnqc7wcYhb0 @ 73.367 s (frame-73.367.jpg)",
-      "YouTube Xnqc7wcYhb0 @ 73.733 s (frame-73.733.jpg)",
-      "YouTube Xnqc7wcYhb0 @ 74.000 s (frame-74.000.jpg)",
-      "YouTube Xnqc7wcYhb0 @ 74.300 s (frame-74.300.jpg)",
-      "YouTube Xnqc7wcYhb0 @ 74.700 s (frame-74.700.jpg)"
+    "evidence": "Two bent bars are welded to each workarm. The arms turn independently on low shafts beside the footplates. Each triangular frame raises a single dark disc on the forward sleeve as the hand pulls back. The two shafts are each about 11.5\u00b0 from a transverse line in plan. The diagrams look along one shaft. The fitted radius to the disc is 398 mm. Its centre sits about 197 mm inboard of the sleeve tip. The disc is partly below the picture at full stretch. The visible rim, sleeve shoulder in the drawing and uncropped hub later in the stroke constrain its location.\nThe hand wraps over the transverse bar closer to the camera. The unoccupied upright grip projects across it. The palm is about 778 mm from the shaft. The first three positions show the initial reach from the loaded stop at 69.570 s. After settling back, she starts the first full pull 15.9\u00b0 above that stop at 73.373 s. The last eight positions follow that pull to its reversal at 75.576 s, 51.1\u00b0 from the stop. Integrated hand work gives 334.1 mm of equivalent rise versus 334.4 mm from the plate path. Moving the hand 35 mm along this bar changes force by about 1.3%.\nBoth setups match the resting arms at 62.729 s. The finish is the lifter\u2019s own limit. One 3D arm and its mirror fit 170 video marks across both grips with 2.6 px RMS error. The largest misses are about 7 px on the far palm and the dark plate face near contraction. Fourteen product image marks give 2.6 px RMS. That photograph has a different plate stack and only constrains the hardware. Refitting without it changes force by less than 1.3%. Allowing up to 1.5\u00b0 of shaft tilt in either direction changes force by less than 2.2%.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 69.570 s (01-frame-69.570s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 69.903 s (02-frame-69.903s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 70.103 s (03-frame-70.103s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 73.373 s (04-frame-73.373s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 73.640 s (05-frame-73.640s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 73.874 s (06-frame-73.874s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 74.107 s (07-frame-74.107s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 74.308 s (08-frame-74.308s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 74.541 s (09-frame-74.541s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 74.808 s (10-frame-74.808s.jpg)",
+      "https://www.youtube.com/watch?v=Xnqc7wcYhb0 @ 75.576 s (11-frame-75.576s.jpg)"
     ],
+    "model_source": {
+      "source": "Life Fitness Signature Row. Along-shaft reconstruction from the owner\u2019s manual (https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=19), arm assemblies (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLROW_Low-Row+Diagram+and+Parts+List.PDF), a product image (https://www.gymcompany.pt/media/catalog/product/l/i/life_fitness_row.jpg) and Life Fitness instruction video (https://www.youtube.com/watch?v=Xnqc7wcYhb0).",
+      "center_m": [
+        0.016862452030181885,
+        0.24178922176361084,
+        -0.10809460282325745
+      ],
+      "px_per_m": 728.6842165730103,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "cab3024a378cc1d4525a7f0eb5878e5042426fd4c84bf1d93a1a3fa7690f05d8",
+          "world_geometry_sha256": "401efd9b41907daafcb6e98b6fb45ad6757dd1bfa6ffb6b5c90745b518688228"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "6e719acead2b5c008b35495b1c1db24ff30c75f06ea58d010012b8f1322e60a5",
+          "world_geometry_sha256": "a43d233d34e6d5385d8717ea04a0e4cd56e19f129de724d1f1d7562cc855fe8f"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "247119d94406fb3ba43e28574d06f0798146263a9a994d7fe0644c97dcbcfd9d",
+          "world_geometry_sha256": "742bb998e339c359a39cc368dccb536d54d1d77cc1d9b467b62f6fc345148073"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "a43a1ddd7a8872c18d5b9aac1c2a7c05d28021453af8dba1ad475c02636077b5",
+          "world_geometry_sha256": "053ba4c819a835df589aac6dbba2328ff1c1e6e5976c5621e9f5324d1230b297"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "9206e45184ad0aace604b2cf5afeee22748b2427ff9ffb9709d8aef95c771f48",
+          "world_geometry_sha256": "18a6cd3538bada4ef9bc9bcc0f57f8508d8dd90057734539d468d8a278fa9dea"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "778d0d862d5c3fb6149832baad0439f18eaba482b89e8c6a74088c4dfa6e5b2f",
+          "world_geometry_sha256": "ba48fd37a381aeb9afbd74c36436822764061dac89cf28388bb804cc7942a976"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "fd10b8b87ce5d4226340519e07ff364015524eb2475bf62187f4dbc37b623c51",
+          "world_geometry_sha256": "8fb52127cc86f13879221981933c28a0f0a9656775499cc6574f1fa78fd3c558"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "d02465ca9e7011cb1f87d325eadff0f215674862982bb63fe2a30cfa0cd7da76",
+          "world_geometry_sha256": "d6340d9c26655096faf17e94f2236189e7d856566a819c5331bc60ff1fb85ce1"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "51c6e903d65f3d6ea84d2f9032422f780f34594e4477936ba51688e9593a5bd4",
+          "world_geometry_sha256": "4e48653d9d0951a603e591526848730b7cda89acb629ea42730a5f2cd44aad8f"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "ead5104a13d84728afe11ad2bccac3d2240adbf52863e34cd4f9b9b67ebce950",
+          "world_geometry_sha256": "869ea76aebf4c97187060e36cbbacd17bd16447955a0cf5cd99cd1a55830f461"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "77f26793025e3f4f606ecb4f5b6a6ca267bacb97581c15820df4acc89914e2e3",
+          "world_geometry_sha256": "d2102593bb2920bdb2433b68a27999a09060edc0fdd80fd7e34a4e2daf48798d"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            0.2451088,
+            0.7388716,
+            -0.2644845
+          ],
+          "plates": [
+            0.3115208,
+            -0.2469479,
+            0.0289579
+          ],
+          "setup_only": true
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            0.1649535,
+            0.760789,
+            -0.2644845
+          ],
+          "plates": [
+            0.336069,
+            -0.2123349,
+            0.0289579
+          ],
+          "setup_only": true
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            0.0858016,
+            0.7737232,
+            -0.2644845
+          ],
+          "plates": [
+            0.3561322,
+            -0.1766304,
+            0.0289579
+          ],
+          "setup_only": true
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            0.0333888,
+            0.7777498,
+            -0.2644845
+          ],
+          "plates": [
+            0.3672408,
+            -0.152193,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.0278427,
+            0.7779681,
+            -0.2644845
+          ],
+          "plates": [
+            0.3780665,
+            -0.1228584,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.1221272,
+            0.7688267,
+            -0.2644845
+          ],
+          "plates": [
+            0.3901897,
+            -0.0760295,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.2212224,
+            0.7463713,
+            -0.2644845
+          ],
+          "plates": [
+            0.3967684,
+            -0.0245618,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.2730866,
+            0.7289946,
+            -0.2644845
+          ],
+          "plates": [
+            0.3975137,
+            0.0033599,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.3202527,
+            0.7095405,
+            -0.2644845
+          ],
+          "plates": [
+            0.3964399,
+            0.0293917,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.3594577,
+            0.6905068,
+            -0.2644845
+          ],
+          "plates": [
+            0.3941739,
+            0.051531,
+            0.0289579
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "grip": [
+            -0.4212755,
+            0.6546269,
+            -0.2644845
+          ],
+          "plates": [
+            0.387786,
+            0.0874673,
+            0.0289579
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3115208,
+            -0.2469479,
+            0.0289579
+          ],
+          "grip": [
+            0.2451088,
+            0.7388716,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.336069,
+            -0.2123349,
+            0.0289579
+          ],
+          "grip": [
+            0.1649535,
+            0.760789,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3561322,
+            -0.1766304,
+            0.0289579
+          ],
+          "grip": [
+            0.0858016,
+            0.7737232,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3672408,
+            -0.152193,
+            0.0289579
+          ],
+          "grip": [
+            0.0333888,
+            0.7777498,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3780665,
+            -0.1228584,
+            0.0289579
+          ],
+          "grip": [
+            -0.0278427,
+            0.7779681,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3901897,
+            -0.0760295,
+            0.0289579
+          ],
+          "grip": [
+            -0.1221272,
+            0.7688267,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3967684,
+            -0.0245618,
+            0.0289579
+          ],
+          "grip": [
+            -0.2212224,
+            0.7463713,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3975137,
+            0.0033599,
+            0.0289579
+          ],
+          "grip": [
+            -0.2730866,
+            0.7289946,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3964399,
+            0.0293917,
+            0.0289579
+          ],
+          "grip": [
+            -0.3202527,
+            0.7095405,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.3941739,
+            0.051531,
+            0.0289579
+          ],
+          "grip": [
+            -0.3594577,
+            0.6905068,
+            -0.2644845
+          ]
+        },
+        {
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "plates": [
+            0.387786,
+            0.0874673,
+            0.0289579
+          ],
+          "grip": [
+            -0.4212755,
+            0.6546269,
+            -0.2644845
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Shaft coordinates in metres, Y up. Rotate the moving points clockwise about Z. Multiply [x,y,z,1] by each 3 \u00d7 4 matrix and divide by depth for 1280 \u00d7 720 video pixels. Frame numbers are zero-based at 30000/1001 fps. The control matrices include reflection for the opposite arm. Product marks use the 1000 \u00d7 1000 image. Manual plan and oblique views are in PDF points from the upper left on pages 19 and 20.",
+        "projection": [
+          [
+            [
+              -420.190945592,
+              -15.076431139,
+              -230.102656548,
+              470.003208645
+            ],
+            [
+              -1.32657182,
+              -454.447418148,
+              -43.872533023,
+              502.780167956
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.208225054,
+              -15.076834,
+              -230.108710183,
+              470.012226805
+            ],
+            [
+              -1.326121033,
+              -454.465982061,
+              -43.876733329,
+              502.808135399
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.18700212,
+              -15.064164065,
+              -230.103914,
+              469.998998158
+            ],
+            [
+              -1.337631286,
+              -454.44486404,
+              -43.883880855,
+              502.805842714
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.203157293,
+              -14.9820671,
+              -230.108616285,
+              469.936873138
+            ],
+            [
+              -1.415475864,
+              -454.464917349,
+              -43.920437904,
+              502.889040196
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.217096329,
+              -15.033706848,
+              -230.114302208,
+              469.988662575
+            ],
+            [
+              -1.36672404,
+              -454.477957052,
+              -43.901271185,
+              502.869032092
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.19433627,
+              -15.044373585,
+              -230.097015769,
+              469.95829863
+            ],
+            [
+              -1.356142939,
+              -454.451352631,
+              -43.886385974,
+              502.808647169
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.221260256,
+              -15.074512093,
+              -230.11053288,
+              470.008718581
+            ],
+            [
+              -1.328814632,
+              -454.478859846,
+              -43.873959549,
+              502.80901362
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.226163524,
+              -14.974138038,
+              -230.12583503,
+              469.96915096
+            ],
+            [
+              -1.424968751,
+              -454.490141472,
+              -43.922096586,
+              502.909567213
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.194201571,
+              -14.979775507,
+              -230.115237947,
+              469.959494509
+            ],
+            [
+              -1.418592097,
+              -454.45687754,
+              -43.921499075,
+              502.883915409
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.194099785,
+              -15.014998867,
+              -230.110826991,
+              469.975357808
+            ],
+            [
+              -1.38492833,
+              -454.454670914,
+              -43.904723465,
+              502.850372115
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ],
+          [
+            [
+              -420.191303175,
+              -15.025957042,
+              -230.103191739,
+              469.963167583
+            ],
+            [
+              -1.374956385,
+              -454.449213025,
+              -43.889697649,
+              502.806602551
+            ],
+            [
+              0.034107794,
+              -0.034079634,
+              -0.271433419,
+              0.853074915
+            ]
+          ]
+        ],
+        "reference_m": {
+          "axis": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "pivot": [
+            -0.0,
+            0.0,
+            -0.13716
+          ],
+          "cap": [
+            -0.3958597,
+            0.5492209,
+            -0.142449
+          ],
+          "tip": [
+            0.3910891,
+            0.0158072,
+            0.2253102
+          ],
+          "tall": [
+            -0.2617833,
+            0.8339444,
+            -0.4265452
+          ],
+          "short": [
+            -0.2512399,
+            0.7704426,
+            -0.3614548
+          ],
+          "bolt": [
+            -0.2817538,
+            0.5401943,
+            -0.0792182
+          ],
+          "elbow": [
+            -0.2755967,
+            0.536275,
+            -0.4176832
+          ],
+          "stem": [
+            -0.3039165,
+            0.673793,
+            -0.1372344
+          ],
+          "handP": [
+            -0.2740214,
+            0.7286438,
+            -0.2644845
+          ],
+          "handN": [
+            -0.2691718,
+            0.6747281,
+            -0.4218051
+          ],
+          "plates": [
+            0.3975091,
+            0.0038698,
+            0.0289579
+          ],
+          "face": [
+            0.3970219,
+            0.0047757,
+            0.043859
+          ],
+          "inner": [
+            0.3979963,
+            0.0029639,
+            0.0140568
+          ],
+          "root": [
+            0.403434,
+            -0.007147,
+            -0.1522513
+          ],
+          "bend": [
+            -0.004318,
+            0.547878,
+            -0.141224
+          ],
+          "cross": [
+            -0.1143,
+            0.217424,
+            -0.054864
+          ],
+          "riser": [
+            -0.2794,
+            0.5461,
+            -0.056388
+          ],
+          "tee": [
+            -0.2794,
+            0.544068,
+            -0.141732
+          ],
+          "grip": [
+            -0.2740214,
+            0.7286438,
+            -0.2644845
+          ]
+        },
+        "rotating": [
+          "cap",
+          "tip",
+          "tall",
+          "short",
+          "bolt",
+          "elbow",
+          "stem",
+          "handP",
+          "handN",
+          "plates",
+          "face",
+          "inner",
+          "root",
+          "bend",
+          "cross",
+          "riser",
+          "tee",
+          "grip"
+        ],
+        "clockwise_deg": [
+          38.962229,
+          32.843252,
+          26.937726,
+          23.067994,
+          18.560113,
+          11.583843,
+          4.10012,
+          0.073485,
+          -3.682347,
+          -6.890373,
+          -12.152915
+        ],
+        "marks_px": [
+          {
+            "axis": [
+              550.75,
+              590.09
+            ],
+            "tall": [
+              442,
+              158
+            ],
+            "short": [
+              449.0,
+              186.0
+            ],
+            "cap": [
+              550,
+              232
+            ],
+            "handP": [
+              459,
+              193
+            ]
+          },
+          {
+            "axis": [
+              550.8,
+              589.86
+            ],
+            "tall": [
+              483,
+              145
+            ],
+            "short": [
+              487,
+              174
+            ],
+            "handP": [
+              500,
+              186
+            ]
+          },
+          {
+            "axis": [
+              550.68,
+              589.8
+            ],
+            "tall": [
+              523,
+              137
+            ],
+            "short": [
+              527,
+              166
+            ],
+            "handP": [
+              537,
+              182
+            ]
+          },
+          {
+            "axis": [
+              550.7,
+              589.6
+            ],
+            "tall": [
+              550,
+              133
+            ],
+            "short": [
+              553,
+              164
+            ],
+            "cap": [
+              644,
+              243
+            ],
+            "handP": [
+              563,
+              181
+            ],
+            "tip": [
+              330.0,
+              687.0
+            ],
+            "face": [
+              362.0,
+              661.0
+            ]
+          },
+          {
+            "axis": [
+              550.81,
+              589.55
+            ],
+            "tall": [
+              582,
+              132
+            ],
+            "short": [
+              583,
+              164
+            ],
+            "cap": [
+              670,
+              250
+            ],
+            "handP": [
+              592,
+              181
+            ],
+            "tip": [
+              324.88,
+              670.74
+            ],
+            "face": [
+              356.78,
+              645.2
+            ]
+          },
+          {
+            "axis": [
+              550.81,
+              589.43
+            ],
+            "tall": [
+              631,
+              134
+            ],
+            "short": [
+              630,
+              168
+            ],
+            "cap": [
+              709,
+              267
+            ],
+            "handP": [
+              640,
+              186
+            ],
+            "tip": [
+              319.25,
+              645.63
+            ],
+            "face": [
+              351.74,
+              621.32
+            ]
+          },
+          {
+            "axis": [
+              550.91,
+              589.34
+            ],
+            "tall": [
+              685,
+              144
+            ],
+            "short": [
+              680.0,
+              177.0
+            ],
+            "handP": [
+              687,
+              199
+            ],
+            "tip": [
+              316.41,
+              618.32
+            ],
+            "face": [
+              349.25,
+              595.22
+            ]
+          },
+          {
+            "axis": [
+              551.14,
+              589.34
+            ],
+            "tall": [
+              714,
+              153
+            ],
+            "short": [
+              706.0,
+              185.0
+            ],
+            "handP": [
+              710,
+              207
+            ],
+            "tip": [
+              316.42,
+              603.64
+            ],
+            "face": [
+              348.88,
+              580.41
+            ]
+          },
+          {
+            "axis": [
+              551.33,
+              589.44
+            ],
+            "tall": [
+              740,
+              162
+            ],
+            "short": [
+              730.0,
+              194.0
+            ],
+            "handP": [
+              734,
+              218
+            ],
+            "tip": [
+              317.27,
+              590.81
+            ],
+            "face": [
+              349.76,
+              567.57
+            ]
+          },
+          {
+            "axis": [
+              551.43,
+              589.44
+            ],
+            "tall": [
+              761,
+              172
+            ],
+            "short": [
+              750.0,
+              204.0
+            ],
+            "handP": [
+              755,
+              228
+            ],
+            "tip": [
+              318.82,
+              580.17
+            ],
+            "face": [
+              350.91,
+              556.67
+            ]
+          },
+          {
+            "axis": [
+              551.56,
+              589.31
+            ],
+            "tall": [
+              795,
+              188
+            ],
+            "short": [
+              784,
+              220
+            ],
+            "handP": [
+              784,
+              245
+            ],
+            "tip": [
+              322.47,
+              562.41
+            ],
+            "face": [
+              354.39,
+              538.48
+            ]
+          }
+        ],
+        "frame": [
+          2085,
+          2095,
+          2101,
+          2199,
+          2207,
+          2214,
+          2221,
+          2227,
+          2234,
+          2242,
+          2265
+        ],
+        "controls": [
+          {
+            "frame": 1880,
+            "clockwise_deg": 38.987797,
+            "projection": [
+              [
+                -420.236994914,
+                -15.01846414,
+                -230.119365501,
+                469.980482004
+              ],
+              [
+                -1.381364731,
+                -454.499167554,
+                -43.908599573,
+                502.900342924
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.73,
+                590.03
+              ],
+              "tall": [
+                441,
+                158
+              ],
+              "short": [
+                448.0,
+                185.0
+              ],
+              "cap": [
+                550,
+                232
+              ]
+            }
+          },
+          {
+            "frame": 2085,
+            "clockwise_deg": 19.571421,
+            "projection": [
+              [
+                -476.704928509,
+                -11.4725348,
+                48.536111966,
+                622.614760853
+              ],
+              [
+                -20.602162834,
+                -453.218213829,
+                51.164600539,
+                554.832380747
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                574,
+                136
+              ],
+              "short": [
+                567,
+                164
+              ]
+            }
+          },
+          {
+            "frame": 2095,
+            "clockwise_deg": 20.436258,
+            "projection": [
+              [
+                -476.723202966,
+                -11.47287421,
+                48.534964095,
+                622.626465919
+              ],
+              [
+                -20.60347744,
+                -453.236665163,
+                51.169104397,
+                554.865115495
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                568,
+                136
+              ],
+              "short": [
+                562,
+                164
+              ]
+            }
+          },
+          {
+            "frame": 2101,
+            "clockwise_deg": 19.962581,
+            "projection": [
+              [
+                -476.701724647,
+                -11.460220561,
+                48.538501119,
+                622.612547627
+              ],
+              [
+                -20.61675621,
+                -453.215434364,
+                51.170676435,
+                554.86759855
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                571,
+                136
+              ],
+              "short": [
+                565,
+                164
+              ]
+            }
+          },
+          {
+            "frame": 2199,
+            "clockwise_deg": 25.353734,
+            "projection": [
+              [
+                -476.71802155,
+                -11.378114557,
+                48.534497628,
+                622.550805339
+              ],
+              [
+                -20.702792256,
+                -453.234965303,
+                51.174506921,
+                554.972916443
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                534,
+                138
+              ],
+              "short": [
+                535,
+                166
+              ]
+            }
+          },
+          {
+            "frame": 2207,
+            "clockwise_deg": 20.766911,
+            "projection": [
+              [
+                -476.73333442,
+                -11.429666696,
+                48.535585307,
+                622.606304704
+              ],
+              [
+                -20.650491547,
+                -453.248231318,
+                51.176176082,
+                554.943324858
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                564,
+                136
+              ],
+              "short": [
+                563,
+                164
+              ]
+            }
+          },
+          {
+            "frame": 2214,
+            "clockwise_deg": 14.6378,
+            "projection": [
+              [
+                -476.705692385,
+                -11.440644757,
+                48.528801458,
+                622.562757368
+              ],
+              [
+                -20.63481383,
+                -453.221951909,
+                51.165932733,
+                554.869176923
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                604,
+                137
+              ],
+              "short": [
+                600,
+                165
+              ],
+              "handP": [
+                596.0,
+                182.0
+              ]
+            }
+          },
+          {
+            "frame": 2221,
+            "clockwise_deg": 8.466528,
+            "projection": [
+              [
+                -476.735906597,
+                -11.470573447,
+                48.531506609,
+                622.622062316
+              ],
+              [
+                -20.604942568,
+                -453.249621288,
+                51.165821271,
+                554.862676324
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                644,
+                142
+              ],
+              "short": [
+                636,
+                171
+              ],
+              "handP": [
+                629.0,
+                186.0
+              ]
+            }
+          },
+          {
+            "frame": 2227,
+            "clockwise_deg": 4.419734,
+            "projection": [
+              [
+                -476.745877731,
+                -11.369876214,
+                48.541191265,
+                622.596180067
+              ],
+              [
+                -20.712308347,
+                -453.260187946,
+                51.172962645,
+                554.99350612
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                669,
+                148
+              ],
+              "short": [
+                659,
+                176
+              ],
+              "handP": [
+                652.0,
+                190.0
+              ]
+            }
+          },
+          {
+            "frame": 2234,
+            "clockwise_deg": -1.311618,
+            "projection": [
+              [
+                -476.712341363,
+                -11.375614084,
+                48.54402579,
+                622.582272032
+              ],
+              [
+                -20.70603515,
+                -453.226917416,
+                51.174070245,
+                554.968133694
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                703,
+                159
+              ],
+              "short": [
+                691,
+                186
+              ],
+              "handP": [
+                682.0,
+                199.0
+              ]
+            }
+          },
+          {
+            "frame": 2242,
+            "clockwise_deg": -5.195373,
+            "projection": [
+              [
+                -476.710706788,
+                -11.41093519,
+                48.540879423,
+                622.593996156
+              ],
+              [
+                -20.66848504,
+                -453.224958622,
+                51.171684478,
+                554.924095638
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                727,
+                169
+              ],
+              "short": [
+                710,
+                195
+              ],
+              "handP": [
+                703.0,
+                206.0
+              ]
+            }
+          },
+          {
+            "frame": 2265,
+            "clockwise_deg": -11.107218,
+            "projection": [
+              [
+                -476.705212013,
+                -11.422065427,
+                48.535211534,
+                622.574519747
+              ],
+              [
+                -20.653420122,
+                -453.219825513,
+                51.161599698,
+                554.866572902
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                759,
+                185
+              ],
+              "short": [
+                741,
+                210
+              ],
+              "handP": [
+                733.0,
+                224.0
+              ]
+            }
+          },
+          {
+            "frame": 2580,
+            "clockwise_deg": 39.00392,
+            "projection": [
+              [
+                -420.181454486,
+                -15.074846736,
+                -230.095309314,
+                469.985181853
+              ],
+              [
+                -1.326230237,
+                -454.438156807,
+                -43.881807171,
+                502.800312107
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.46,
+                589.77
+              ],
+              "tall": [
+                441,
+                158
+              ],
+              "short": [
+                447,
+                186
+              ],
+              "cap": [
+                550,
+                232
+              ],
+              "handN": [
+                493,
+                216
+              ]
+            }
+          },
+          {
+            "frame": 2580,
+            "clockwise_deg": 27.521063,
+            "projection": [
+              [
+                -476.693317171,
+                -11.471085604,
+                48.533005529,
+                622.591008544
+              ],
+              [
+                -20.605414351,
+                -453.208723356,
+                51.173041955,
+                554.862227782
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                520,
+                141
+              ],
+              "short": [
+                522,
+                168
+              ]
+            }
+          },
+          {
+            "frame": 2593,
+            "clockwise_deg": 32.460155,
+            "projection": [
+              [
+                -420.179184926,
+                -15.053838292,
+                -230.098749349,
+                469.979380215
+              ],
+              [
+                -1.346676074,
+                -454.437011341,
+                -43.889971544,
+                502.812627407
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.48,
+                589.55
+              ],
+              "tall": [
+                486,
+                144
+              ],
+              "short": [
+                490,
+                174
+              ],
+              "cap": [
+                587,
+                233
+              ],
+              "handN": [
+                523,
+                209
+              ]
+            }
+          },
+          {
+            "frame": 2593,
+            "clockwise_deg": 28.15619,
+            "projection": [
+              [
+                -476.692461156,
+                -11.449987018,
+                48.536534887,
+                622.589024071
+              ],
+              [
+                -20.627419453,
+                -453.207478455,
+                51.172565441,
+                554.878753752
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                516,
+                141
+              ],
+              "short": [
+                518,
+                168
+              ]
+            }
+          },
+          {
+            "frame": 2599,
+            "clockwise_deg": 28.481801,
+            "projection": [
+              [
+                -420.162199512,
+                -15.05152564,
+                -230.088080482,
+                469.954918817
+              ],
+              [
+                -1.348129553,
+                -454.418472819,
+                -43.888415354,
+                502.791999474
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.41,
+                589.38
+              ],
+              "tall": [
+                514,
+                141
+              ],
+              "short": [
+                517,
+                168
+              ],
+              "cap": [
+                608,
+                235
+              ],
+              "handN": [
+                547,
+                209
+              ]
+            }
+          },
+          {
+            "frame": 2599,
+            "clockwise_deg": 27.038303,
+            "projection": [
+              [
+                -476.672650013,
+                -11.447854563,
+                48.533271668,
+                622.556932014
+              ],
+              [
+                -20.628058469,
+                -453.188991872,
+                51.170105966,
+                554.855926423
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                523,
+                140
+              ]
+            }
+          },
+          {
+            "frame": 2606,
+            "clockwise_deg": 20.355082,
+            "projection": [
+              [
+                -420.187986732,
+                -15.041425231,
+                -230.102703514,
+                469.97620172
+              ],
+              [
+                -1.358723569,
+                -454.446829203,
+                -43.895695876,
+                502.831213853
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.47,
+                589.29
+              ],
+              "tall": [
+                569,
+                132
+              ],
+              "short": [
+                572,
+                164
+              ],
+              "cap": [
+                657,
+                246
+              ],
+              "handN": [
+                598,
+                206
+              ],
+              "tip": [
+                324.33,
+                675.9
+              ]
+            }
+          },
+          {
+            "frame": 2606,
+            "clockwise_deg": 21.533257,
+            "projection": [
+              [
+                -476.702045348,
+                -11.437524064,
+                48.536438228,
+                622.587958346
+              ],
+              [
+                -20.640794477,
+                -453.217211661,
+                51.173386407,
+                554.900925084
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                560,
+                136
+              ],
+              "short": [
+                557,
+                165
+              ]
+            }
+          },
+          {
+            "frame": 2612,
+            "clockwise_deg": 13.948384,
+            "projection": [
+              [
+                -420.229396476,
+                -15.024369282,
+                -230.111015989,
+                469.964606077
+              ],
+              [
+                -1.37604541,
+                -454.489127515,
+                -43.896656553,
+                502.859468477
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.53,
+                589.17
+              ],
+              "tall": [
+                615,
+                134
+              ],
+              "short": [
+                614.0,
+                166.0
+              ],
+              "handN": [
+                637,
+                209
+              ],
+              "tip": [
+                318.51,
+                653.18
+              ]
+            }
+          },
+          {
+            "frame": 2612,
+            "clockwise_deg": 14.176114,
+            "projection": [
+              [
+                -476.74333553,
+                -11.42047574,
+                48.527536264,
+                622.576039838
+              ],
+              [
+                -20.657335074,
+                -453.259559793,
+                51.168573859,
+                554.927070023
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                608,
+                135
+              ],
+              "short": [
+                601,
+                164
+              ]
+            }
+          },
+          {
+            "frame": 2619,
+            "clockwise_deg": 5.717275,
+            "projection": [
+              [
+                -420.242680628,
+                -15.024444408,
+                -230.107276234,
+                469.946399554
+              ],
+              [
+                -1.375475602,
+                -454.501777739,
+                -43.895271965,
+                502.866045977
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.65,
+                589.03
+              ],
+              "tall": [
+                674,
+                142
+              ],
+              "short": [
+                668.0,
+                175.0
+              ],
+              "handN": [
+                687,
+                217
+              ],
+              "tip": [
+                313.99,
+                622.01
+              ]
+            }
+          },
+          {
+            "frame": 2619,
+            "clockwise_deg": 6.768288,
+            "projection": [
+              [
+                -476.754113648,
+                -11.420710675,
+                48.518920169,
+                622.551065968
+              ],
+              [
+                -20.656334653,
+                -453.272237477,
+                51.167835337,
+                554.932484687
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                656,
+                144
+              ],
+              "short": [
+                643,
+                172
+              ]
+            }
+          },
+          {
+            "frame": 2625,
+            "clockwise_deg": 0.588891,
+            "projection": [
+              [
+                -420.253617817,
+                -15.025860665,
+                -230.124871024,
+                469.993966447
+              ],
+              [
+                -1.375543089,
+                -454.51543575,
+                -43.89941992,
+                502.88955101
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                550.84,
+                588.97
+              ],
+              "tall": [
+                710,
+                152
+              ],
+              "short": [
+                702.0,
+                185.0
+              ],
+              "handN": [
+                715,
+                226
+              ],
+              "tip": [
+                313.52,
+                604.19
+              ]
+            }
+          },
+          {
+            "frame": 2625,
+            "clockwise_deg": 1.420382,
+            "projection": [
+              [
+                -476.771047936,
+                -11.421744498,
+                48.530893708,
+                622.614827552
+              ],
+              [
+                -20.658081473,
+                -453.285788398,
+                51.17196723,
+                554.960524625
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                687,
+                155
+              ],
+              "short": [
+                674,
+                182
+              ],
+              "handN": [
+                691.0,
+                225.0
+              ]
+            }
+          },
+          {
+            "frame": 2632,
+            "clockwise_deg": -3.143647,
+            "projection": [
+              [
+                -420.249037731,
+                -15.044397095,
+                -230.120108772,
+                469.997497187
+              ],
+              [
+                -1.356881327,
+                -454.510159541,
+                -43.896278831,
+                502.885932576
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                551.03,
+                589.0
+              ],
+              "tall": [
+                735,
+                162
+              ],
+              "short": [
+                726.0,
+                193.0
+              ],
+              "handN": [
+                737,
+                236
+              ],
+              "tip": [
+                314.19,
+                590.13
+              ]
+            }
+          },
+          {
+            "frame": 2632,
+            "clockwise_deg": -2.381617,
+            "projection": [
+              [
+                -476.765067965,
+                -11.440370199,
+                48.528753917,
+                622.614578016
+              ],
+              [
+                -20.639643969,
+                -453.280497887,
+                51.176214007,
+                554.957511782
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                709,
+                166
+              ],
+              "short": [
+                694,
+                190
+              ],
+              "handN": [
+                711.0,
+                232.0
+              ]
+            }
+          },
+          {
+            "frame": 2641,
+            "clockwise_deg": -6.24369,
+            "projection": [
+              [
+                -420.254059425,
+                -15.040997318,
+                -230.116902526,
+                469.982472589
+              ],
+              [
+                -1.360392441,
+                -454.514147527,
+                -43.891621419,
+                502.873473716
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                551.16,
+                589.1
+              ],
+              "tall": [
+                757,
+                169
+              ],
+              "short": [
+                747,
+                199
+              ],
+              "handN": [
+                754,
+                242
+              ],
+              "tip": [
+                315.55,
+                579.88
+              ]
+            }
+          },
+          {
+            "frame": 2641,
+            "clockwise_deg": -5.389247,
+            "projection": [
+              [
+                -476.768426763,
+                -11.437076464,
+                48.523761353,
+                622.595062896
+              ],
+              [
+                -20.641083453,
+                -453.284617981,
+                51.170657376,
+                554.93945865
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                728,
+                169
+              ],
+              "short": [
+                711,
+                194
+              ],
+              "handN": [
+                721.0,
+                241.0
+              ]
+            }
+          },
+          {
+            "frame": 2852,
+            "clockwise_deg": -6.424512,
+            "projection": [
+              [
+                -420.209741644,
+                -15.046530031,
+                -230.115529403,
+                470.006798094
+              ],
+              [
+                -1.355074981,
+                -454.470043462,
+                -43.894030218,
+                502.847286898
+              ],
+              [
+                0.034107794,
+                -0.034079634,
+                -0.271433419,
+                0.853074915
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                551.06,
+                588.99
+              ],
+              "tall": [
+                758,
+                169
+              ],
+              "short": [
+                748,
+                200
+              ],
+              "handN": [
+                756,
+                242
+              ],
+              "tip": [
+                315.89,
+                578.49
+              ]
+            }
+          },
+          {
+            "frame": 2852,
+            "clockwise_deg": 30.589409,
+            "projection": [
+              [
+                -476.727103495,
+                -11.442418217,
+                48.539898741,
+                622.627474847
+              ],
+              [
+                -20.636902264,
+                -453.240441456,
+                51.17385089,
+                554.91634024
+              ],
+              [
+                -0.074496545,
+                -0.027153935,
+                0.264033696,
+                1.146352366
+              ]
+            ],
+            "marks_px": {
+              "tall": [
+                500,
+                144
+              ],
+              "short": [
+                504,
+                172
+              ],
+              "handN": [
+                536.0,
+                206.0
+              ]
+            }
+          }
+        ],
+        "parts": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLROW_Low-Row+Diagram+and+Parts+List.PDF",
+        "photo": [
+          {
+            "image": "https://www.gymcompany.pt/media/catalog/product/l/i/life_fitness_row.jpg",
+            "clockwise_deg": 35.768024,
+            "projection": [
+              [
+                280.258637509,
+                -51.432668673,
+                -512.663932446,
+                188.947531477
+              ],
+              [
+                -37.351132786,
+                -580.468264501,
+                -75.339350426,
+                462.888582917
+              ],
+              [
+                -0.281823655,
+                -0.134118674,
+                -0.366920831,
+                0.831303244
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                227.94,
+                556.12
+              ],
+              "bolt": [
+                291.6,
+                151.8
+              ],
+              "cap": [
+                283.0,
+                102.0
+              ],
+              "tip": [
+                259.0,
+                815.3
+              ],
+              "tall": [
+                554.0,
+                6.0
+              ],
+              "short": [
+                511.4,
+                40.5
+              ],
+              "elbow": [
+                451.6,
+                165.2
+              ],
+              "stem": [
+                353.6,
+                62.2
+              ]
+            }
+          },
+          {
+            "image": "https://www.gymcompany.pt/media/catalog/product/l/i/life_fitness_row.jpg",
+            "clockwise_deg": 35.768024,
+            "projection": [
+              [
+                58.146386333,
+                -37.268571797,
+                582.447063903,
+                788.744142281
+              ],
+              [
+                -66.673381277,
+                -578.598384897,
+                69.232219085,
+                542.071001595
+              ],
+              [
+                -0.403167775,
+                -0.126380561,
+                0.231359,
+                1.158983467
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                655.0,
+                132.0
+              ],
+              "root": [
+                707.0,
+                636.1
+              ],
+              "tall": [
+                621.0,
+                16.8
+              ],
+              "short": [
+                645.3,
+                61.45
+              ],
+              "elbow": [
+                558.0,
+                172.8
+              ],
+              "stem": [
+                706.7,
+                107.8
+              ]
+            }
+          }
+        ],
+        "plan": [
+          {
+            "image": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=19",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                146.158415037,
+                0.383350736,
+                29.639136931,
+                276.872549901
+              ],
+              [
+                29.641615944,
+                -1.890245664,
+                -146.146191388,
+                232.125154711
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                276.85,
+                232.35
+              ],
+              "cap": [
+                215.2,
+                240.2
+              ],
+              "tip": [
+                340.82,
+                210.14
+              ],
+              "tall": [
+                225.97,
+                284.43
+              ],
+              "short": [
+                229.45,
+                276.6
+              ],
+              "bolt": [
+                233.86,
+                234.9
+              ]
+            }
+          }
+        ],
+        "oblique": [
+          {
+            "image": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=20",
+            "clockwise_deg": 36.501556,
+            "projection": [
+              [
+                190.826529354,
+                20.647823968,
+                205.903610157,
+                434.965558393
+              ],
+              [
+                -15.573675456,
+                -311.304930487,
+                45.650680114,
+                369.632488795
+              ],
+              [
+                0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                435.43,
+                369.28
+              ],
+              "cap": [
+                422.2,
+                151.8
+              ],
+              "tip": [
+                539.21,
+                443.91
+              ],
+              "tall": [
+                418.0,
+                89.84
+              ],
+              "short": [
+                424.24,
+                107.2
+              ],
+              "bolt": [
+                449.33,
+                177.27
+              ]
+            }
+          },
+          {
+            "image": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=20",
+            "clockwise_deg": 36.501556,
+            "projection": [
+              [
+                256.063813829,
+                16.487642743,
+                -115.744868135,
+                258.797418548
+              ],
+              [
+                1.871673803,
+                -312.4174203,
+                -40.36255737,
+                322.522699468
+              ],
+              [
+                0.0,
+                -0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "cap": [
+                290.25,
+                116.5
+              ],
+              "tall": [
+                394.65,
+                83.5
+              ],
+              "short": [
+                377.03,
+                97.3
+              ]
+            }
+          }
+        ],
+        "yaw_deg": -11.464367,
+        "disc_radius_m": 0.148802,
+        "disc_thickness_m": 0.029873,
+        "contact": "handP"
+      }
+    },
+    "axle_inclination": {
+      "degrees": 0.741019,
+      "source": "Bearing and mirrored arm fit to the SPLROW drawings (https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=19), photograph and demonstration. The outer end is slightly lower in this fit. A level shaft is plausible."
+    },
     "poses": [
       {
         "pivot": [
-          439,
-          692
+          487.712597352887,
+          676.1879896366146
         ],
         "plates": [
-          260,
-          752
+          714.7128874470843,
+          856.1350266824647
         ],
         "grip": [
-          433,
-          355
+          666.3195112560376,
+          137.783916642568
+        ],
+        "setup_only": true
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          732.600773332362,
+          830.9130798942231
+        ],
+        "grip": [
+          607.911609271363,
+          121.81305319425064
+        ],
+        "setup_only": true
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          747.2205105063096,
+          804.895774283592
+        ],
+        "grip": [
+          550.2348690295978,
+          112.38810580025199
+        ],
+        "setup_only": true
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          755.3151719945325,
+          787.0886266095108
+        ],
+        "grip": [
+          512.0424889231999,
+          109.45398593379912
         ]
       },
       {
         "pivot": [
-          439,
-          692
+          487.712597352887,
+          676.1879896366146
         ],
         "plates": [
-          254,
-          730
+          763.203688717887,
+          765.7129665900281
         ],
         "grip": [
-          480,
-          357
+          467.4240613161096,
+          109.29491416932126
         ]
       },
       {
         "pivot": [
-          439,
-          692
+          487.712597352887,
+          676.1879896366146
         ],
         "plates": [
-          251,
-          707
+          772.0376732122448,
+          731.5894862805523
         ],
         "grip": [
-          515,
-          365
+          398.72043429863163,
+          115.9561080667018
         ]
       },
       {
         "pivot": [
-          439,
-          692
+          487.712597352887,
+          676.1879896366146
         ],
         "plates": [
-          251,
-          681
+          776.8314680678137,
+          694.0857856272376
         ],
         "grip": [
-          559,
-          376
+          326.5113261204858,
+          132.31900362353542
         ]
       },
       {
         "pivot": [
-          439,
-          692
+          487.712597352887,
+          676.1879896366146
         ],
         "plates": [
-          254,
-          659
+          777.3745564144256,
+          673.739683537351
         ],
         "grip": [
-          589,
-          392
+          288.7187021752999,
+          144.98113064965958
+        ]
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          776.5920953026696,
+          654.7707217483656
+        ],
+        "grip": [
+          254.34950954799564,
+          159.15702626729257
+        ]
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          774.9408968679151,
+          638.6381632723908
+        ],
+        "grip": [
+          225.78144483725077,
+          173.0265830402783
+        ]
+      },
+      {
+        "pivot": [
+          487.712597352887,
+          676.1879896366146
+        ],
+        "plates": [
+          770.2861349608684,
+          612.4519486603582
+        ],
+        "grip": [
+          180.73578967398373,
+          199.17169986249627
         ]
       }
     ]
   },
   "base_resistance": {
-    "starting_kgf": 5,
-    "source": "Life Fitness lists 12 lb (5 kg) of starting resistance per independent SPLROW workarm. The unloaded force at the end of the stroke has not been measured.",
-    "url": "https://www.lifefitness.com.au/commercial/row-splrow"
+    "starting_kgf": 5.0,
+    "reference_only": true,
+    "url": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=18",
+    "source": "Life Fitness lists 12 lb (5 kg as published) per workarm. The SPLROW manual does not identify which grip the rating applies to."
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.530754550306,
-      0.086347163231,
-      -0.0642987209156
+      0.400139115282,
+      0.292341736815,
+      -0.194381431448
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -107,6 +2835,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 5.274e-05
+    "max_sample_error_kgf_per_kg": 0.0007538
   }
 }

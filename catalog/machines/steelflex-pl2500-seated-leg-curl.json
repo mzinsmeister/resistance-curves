@@ -1,0 +1,1749 @@
+{
+  "name": "PL2500 Seated Leg Curl",
+  "manufacturer": "Steelflex",
+  "movement": "knee-flexion",
+  "kind": "3D model estimate",
+  "plate_kg": 20.0,
+  "plate_basis": "total",
+  "source": "Steelflex PL2500 seated leg curl from the manufacturer demonstration (https://www.youtube.com/watch?v=8fOLVthaQFI), 30.733\u201332.000 s and peak flexion at 39.100 s. Dimensions from https://www.steelflexfitness.com/leg-extension-leg-curl-pl2500.html. The front views in https://dumbbellsdirect.com/products/steelflex-pl2500-leg-extension-leg-curl-machine show the stop and loading sleeve. Enter total plate mass. The 20 kg reference is illustrative since the label is obscured. Both legs share the roller. Empty-arm resistance and friction are unknown.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The silver roller arm and red weight arm lock to one shaft. The sector sets their relative angle. Moving a transverse pin under the post switches which side supports the rubber stop. The roller contacts both calves. This is the combined force along the roller path. The blue disc moves on the far sleeve. The small yellow disc below the seat is stored. One camera about 40\u00b0 off the axle fits both settings. The 21 frames constrain the bearing bolt, stop bolt, roller end and exposed arcs of the blue disc. The red bumper bolt is about 44% farther from the pivot than the weight hub. The roller and plate radii are approximately 329 and 405 mm. Median edge error is 0.8 px on the clear arcs. The end-cap fit is within 4.1 px. The viewed product hardware confirms that the red beam and silver arm have separate depths. After the pin change at 26.9 s, the loaded arm begins 10.5\u00b0 behind downward vertical. The first curl covers 97.6\u00b0. The last pull reaches 4\u00b0 farther. The legs hide the hub in midstroke, so the locked arms carry the location between exposed rim arcs. Integrating force along the separately marked roller end gives 547 mm of equivalent rise versus 551 mm from the hub. Varying camera constraints gives peak ratios of about 1.20 to 1.23. The near knee, thigh under the shorts and tibia or ankle above the shoe are estimates. A 5 px knee shift changes angles up to 6\u00b0 and depth uncertainty of 3 cm changes joint moment arms by up to 3 cm. The assumed knee plane gives 8\u201311 cm from the lower-leg axis to the roller centre. Knee torque assumes tangential contact. The pose renders illustrate this reconstruction.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 30.733 s (01-frame-30.733s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.133 s (02-frame-31.133s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.233 s (03-frame-31.233s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.333 s (04-frame-31.333s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.433 s (05-frame-31.433s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.533 s (06-frame-31.533s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.633 s (07-frame-31.633s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.733 s (08-frame-31.733s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 31.833 s (09-frame-31.833s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 32.000 s (10-frame-32.000s.jpg)",
+      "https://www.youtube.com/watch?v=8fOLVthaQFI @ 39.100 s (11-frame-39.100s.jpg)"
+    ],
+    "model_source": {
+      "source": "Rigid reconstruction of the indexed PL2500 in the Steelflex demonstration https://www.youtube.com/watch?v=8fOLVthaQFI. Metric scale from the upright machine height in https://www.steelflexfitness.com/leg-extension-leg-curl-pl2500.html. The frame and seat are schematic.",
+      "center_m": [
+        0.27343331277370453,
+        -0.17150019109249115,
+        0.08649653196334839
+      ],
+      "px_per_m": 698.4985492537988,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "9e897ac32db25da68f1b7ecde906112253fac0ba4d210e05dce420047163a2c1",
+          "world_geometry_sha256": "3f49754ae2872e7655a9e8da6f5e0658ccfb02329849254f499dafb78b435fa8"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "a48e7077e49dbf8e7294f4a514b6449f65583586a8d1ea604228a5bbf3e2ff0d",
+          "world_geometry_sha256": "580a52b29e5bf2a2645e2d9dbe8a9fa9008e6962cfbca8f84ddb6d1ad5356572"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "ced3244338365fb68fb2e5b59485d1d88f297fa12279d76fdd9541815c6019bd",
+          "world_geometry_sha256": "32c462655f814b3bfa5602339d17f1ca5c9626d3efe3463f751993ad327d396e"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "805684db36dad8affc7100875fa890baeeb0ef92ed63f5321219ed00333e6b1e",
+          "world_geometry_sha256": "d345e52811383dc689bb99686e715ee65a6a9a0b04c6f80d0ca31d4981cdae13"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "9fa735f12b57d3fa08b356ef456f81d18c0ea65af92e4c93a79b7a557282b011",
+          "world_geometry_sha256": "777118d50e46970ec53d62f29425e8b1d29c05cd2ad55ca0d88d361fbd1840af"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "d10049ab619d3a5c7e47728a85ab34507a161f249e58874457b45f6c21b5a1a8",
+          "world_geometry_sha256": "740852b69cbf3883b23f7e7c47ebaf14b8d185fc97541aa40404cc702633f41a"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "656410f021c730cebe4f93612032c3e07bb50b0385ed3a9d80ae5834e385612e",
+          "world_geometry_sha256": "1fac32771e032519a143621d27cdb596726d49d0969568cdad8518f844f17577"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "7e104681c52cac0cf58875f9a7536ab71c6afd11cff4f60e7e74bf688c88f3df",
+          "world_geometry_sha256": "9b39902ffea9ac399e3b472fd70e80c513bde8f9b65079a99dd3373ba286914c"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "300d79f80d992fbcfc29a71b9a48807af553bcf8b0313380e5b2ba4195c72154",
+          "world_geometry_sha256": "a080974f823da1fa4bbcae73068acb6458cbf7ff2e0ab482a53b5a5e3c61f0bd"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "afa4dd5983b64fb2ced4e1dca9dcaa06e20b0ccc90b2648a461f10896879de29",
+          "world_geometry_sha256": "466e224970fa843bde3f61359659594cc6e24ae9f933f0dc7a858c03cfb207c2"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "9a85bd5c0cd4e809e14d46182cde0f2003499a16c148747d7548de54067d8a5c",
+          "world_geometry_sha256": "540bc5cca831e72ae3e63e2f3c53d54347e06e76790a6ca079214cd05bdd4acb"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.3121699,
+            -0.1053171,
+            0.581813
+          ],
+          "plates": [
+            0.0736769,
+            -0.3979984,
+            -0.2024018
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.348201,
+            0.0030619,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.3121699,
+            -0.1053171,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.2947689,
+            -0.1471497,
+            0.581813
+          ],
+          "plates": [
+            0.1275839,
+            -0.3841267,
+            -0.2024018
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3308484,
+            -0.0611752,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.2947689,
+            -0.1471497,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.2788746,
+            -0.1754157,
+            0.581813
+          ],
+          "plates": [
+            0.1647295,
+            -0.3697231,
+            -0.2024018
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3238499,
+            -0.09024,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.2788746,
+            -0.1754157,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.249487,
+            -0.2151696,
+            0.581813
+          ],
+          "plates": [
+            0.2181976,
+            -0.3409117,
+            -0.2024018
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3025887,
+            -0.1435386,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.249487,
+            -0.2151696,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.1942251,
+            -0.2661171,
+            0.581813
+          ],
+          "plates": [
+            0.2897881,
+            -0.2825842,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.2592222,
+            -0.2105205,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.1942251,
+            -0.2661171,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.1197191,
+            -0.3069349,
+            0.581813
+          ],
+          "plates": [
+            0.3524132,
+            -0.1990876,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.2111496,
+            -0.2504312,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.1197191,
+            -0.3069349,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            -0.0347089,
+            -0.3276233,
+            0.581813
+          ],
+          "plates": [
+            0.3923886,
+            -0.0993083,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.1350789,
+            -0.2924952,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.0347089,
+            -0.3276233,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.0368023,
+            -0.3273947,
+            0.581813
+          ],
+          "plates": [
+            0.4045734,
+            -0.0123005,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.0483679,
+            -0.3306716,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.0368023,
+            -0.3273947,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.098659,
+            -0.3143376,
+            0.581813
+          ],
+          "plates": [
+            0.3994743,
+            0.0652018,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0165523,
+            -0.3384452,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.098659,
+            -0.3143376,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.1457672,
+            -0.295455,
+            0.581813
+          ],
+          "plates": [
+            0.3847202,
+            0.125783,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0580388,
+            -0.3455728,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.1457672,
+            -0.295455,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.1662594,
+            -0.2844284,
+            0.581813
+          ],
+          "plates": [
+            0.3748816,
+            0.1526262,
+            -0.2024018
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0872311,
+            -0.3332295,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.1662594,
+            -0.2844284,
+            0.581813
+          ],
+          "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths."
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.0736769,
+            -0.3979984,
+            -0.2024018
+          ],
+          "grip": [
+            -0.3121699,
+            -0.1053171,
+            0.581813
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.348201,
+            0.0030619,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.3121699,
+            -0.1053171,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1275839,
+            -0.3841267,
+            -0.2024018
+          ],
+          "grip": [
+            -0.2947689,
+            -0.1471497,
+            0.581813
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3308484,
+            -0.0611752,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.2947689,
+            -0.1471497,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.1647295,
+            -0.3697231,
+            -0.2024018
+          ],
+          "grip": [
+            -0.2788746,
+            -0.1754157,
+            0.581813
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3238499,
+            -0.09024,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.2788746,
+            -0.1754157,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2181976,
+            -0.3409117,
+            -0.2024018
+          ],
+          "grip": [
+            -0.249487,
+            -0.2151696,
+            0.581813
+          ],
+          "joint": [
+            0.0245437,
+            -0.001348,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.3025887,
+            -0.1435386,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.249487,
+            -0.2151696,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.2897881,
+            -0.2825842,
+            -0.2024018
+          ],
+          "grip": [
+            -0.1942251,
+            -0.2661171,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.2592222,
+            -0.2105205,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.1942251,
+            -0.2661171,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3524132,
+            -0.1990876,
+            -0.2024018
+          ],
+          "grip": [
+            -0.1197191,
+            -0.3069349,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.2111496,
+            -0.2504312,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.1197191,
+            -0.3069349,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3923886,
+            -0.0993083,
+            -0.2024018
+          ],
+          "grip": [
+            -0.0347089,
+            -0.3276233,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.1350789,
+            -0.2924952,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            -0.0347089,
+            -0.3276233,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.4045734,
+            -0.0123005,
+            -0.2024018
+          ],
+          "grip": [
+            0.0368023,
+            -0.3273947,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            -0.0483679,
+            -0.3306716,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.0368023,
+            -0.3273947,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3994743,
+            0.0652018,
+            -0.2024018
+          ],
+          "grip": [
+            0.098659,
+            -0.3143376,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0165523,
+            -0.3384452,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.098659,
+            -0.3143376,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3847202,
+            0.125783,
+            -0.2024018
+          ],
+          "grip": [
+            0.1457672,
+            -0.295455,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0580388,
+            -0.3455728,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.1457672,
+            -0.295455,
+            0.581813
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            0.3748816,
+            0.1526262,
+            -0.2024018
+          ],
+          "grip": [
+            0.1662594,
+            -0.2844284,
+            0.581813
+          ],
+          "joint": [
+            0.0204747,
+            -0.0009287,
+            0.581813
+          ],
+          "proximal": [
+            0.3745093,
+            -0.0768194,
+            0.581813
+          ],
+          "distal": [
+            0.0872311,
+            -0.3332295,
+            0.581813
+          ],
+          "scale_start": [
+            0.0,
+            -0.0,
+            0.581813
+          ],
+          "scale_end": [
+            0.1662594,
+            -0.2844284,
+            0.581813
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres with X toward the seat, Y up, Z along the axle toward the camera. Rotate the first pose clockwise around the pivot. Project [x,y,z,1] and divide by depth for native 1280 \u00d7 720 pixels. The two roller settings share the same camera. The stop bolt is on the far arm beyond the weight sleeve. The pivot bolt is stationary.",
+        "projection": [
+          [
+            317.97318685,
+            -17.38755228,
+            39.97495574,
+            475.14184482
+          ],
+          [
+            44.9951623,
+            -279.02657622,
+            -45.11290938,
+            387.8723683
+          ],
+          [
+            0.17581097,
+            -0.03524151,
+            -0.20778846,
+            1.0
+          ]
+        ],
+        "reference_m": {
+          "roller_cap": [
+            -0.3121699,
+            -0.1053171,
+            0.6832248
+          ],
+          "stop_bolt": [
+            0.0989977,
+            -0.573576,
+            -0.0744472
+          ],
+          "pivot_bolt": [
+            0.0,
+            -0.0,
+            0.1073626
+          ],
+          "plates": [
+            0.0736769,
+            -0.3979984,
+            -0.2024018
+          ],
+          "grip": [
+            -0.3121699,
+            -0.1053171,
+            0.581813
+          ]
+        },
+        "clockwise_deg": [
+          0.0,
+          -7.885621,
+          -13.527495,
+          -22.13315,
+          -35.233314,
+          -50.048955,
+          -65.309644,
+          -77.770748,
+          -88.782241,
+          -97.617204,
+          -101.665022
+        ],
+        "marks_px": [
+          {
+            "roller_cap": [
+              500.5,
+              460.4
+            ],
+            "joint": [
+              573.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              474.0,
+              422.0
+            ]
+          },
+          {
+            "roller_cap": [
+              505.4,
+              473.9
+            ],
+            "joint": [
+              573.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              479.0,
+              442.0
+            ]
+          },
+          {
+            "roller_cap": [
+              509.5,
+              483.0
+            ],
+            "joint": [
+              573.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              481.0,
+              451.0
+            ],
+            "stop_bolt": [
+              515.5,
+              511.5
+            ]
+          },
+          {
+            "roller_cap": [
+              518.0,
+              495.0
+            ],
+            "joint": [
+              573.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              487.0,
+              467.0
+            ]
+          },
+          {
+            "roller_cap": [
+              535.0,
+              507.5
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              499.0,
+              486.0
+            ],
+            "stop_bolt": [
+              553.0,
+              476.0
+            ]
+          },
+          {
+            "roller_cap": [
+              554.0,
+              516.0
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              512.0,
+              496.0
+            ]
+          },
+          {
+            "roller_cap": [
+              576.0,
+              517.0
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              532.0,
+              505.0
+            ]
+          },
+          {
+            "roller_cap": [
+              595.0,
+              512.0
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              554.0,
+              512.0
+            ]
+          },
+          {
+            "roller_cap": [
+              609.0,
+              506.0
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              570.0,
+              511.0
+            ],
+            "stop_bolt": [
+              587.0,
+              353.5
+            ]
+          },
+          {
+            "roller_cap": [
+              619.5,
+              498.5
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              580.0,
+              511.0
+            ],
+            "stop_bolt": [
+              583.0,
+              333.0
+            ]
+          },
+          {
+            "roller_cap": [
+              624.0,
+              495.5
+            ],
+            "joint": [
+              572.0,
+              411.0
+            ],
+            "proximal": [
+              653.0,
+              422.0
+            ],
+            "distal": [
+              587.0,
+              506.0
+            ],
+            "stop_bolt": [
+              581.0,
+              324.0
+            ]
+          }
+        ],
+        "pivot_bolt_px": [
+          490.0,
+          392.0
+        ],
+        "plate_radius_m": 0.208229,
+        "fit_reference": "https://dumbbellsdirect.com/products/steelflex-pl2500-leg-extension-leg-curl-machine"
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          360.47043547342435,
+          658.2086703304788
+        ],
+        "grip": [
+          90.95700543920373,
+          453.7712068867629
+        ],
+        "joint": [
+          326.1509665532276,
+          381.1489413695398
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          65.78933436118518,
+          378.0686326171855
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          90.95700543920373,
+          453.7712068867629
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.3294567316331843
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          398.1243967680489,
+          648.5193080047949
+        ],
+        "grip": [
+          103.11157869476904,
+          482.9912172982774
+        ],
+        "joint": [
+          326.1509665532276,
+          381.1489413695398
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          77.91010028696661,
+          422.93815377545667
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          103.11157869476904,
+          482.9912172982774
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945673254207447
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          424.0705444792108,
+          638.4584143007629
+        ],
+        "grip": [
+          114.21372418617375,
+          502.7349772914853
+        ],
+        "joint": [
+          326.1509665532276,
+          381.1489413695398
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          82.79854238391931,
+          443.23987440980846
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          114.21372418617375,
+          502.7349772914853
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.3294566896143558
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          461.41793476056785,
+          618.3336931987919
+        ],
+        "grip": [
+          134.74092015222465,
+          530.5030187686658
+        ],
+        "joint": [
+          326.1509665532276,
+          381.1489413695398
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          97.64945973931418,
+          480.46886918706696
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          134.74092015222465,
+          530.5030187686658
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945670418608874
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          511.42379515092193,
+          577.592019067191
+        ],
+        "grip": [
+          173.34127713123314,
+          566.0897736067737
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          127.94089707552911,
+          527.25562916333
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          173.34127713123314,
+          566.0897736067737
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.3294566745149049
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          555.167336647796,
+          519.2697650995663
+        ],
+        "grip": [
+          225.38361004193672,
+          594.6009476905054
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          161.51953843438724,
+          555.1331952130337
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          225.38361004193672,
+          594.6009476905054
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.3294566674736148
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          583.0900955536363,
+          449.5740688040067
+        ],
+        "grip": [
+          284.76311141371195,
+          609.0517650768878
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          214.65481202510819,
+          584.5148381888454
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          284.76311141371195,
+          609.0517650768878
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.3294567262055823
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          591.6011606765841,
+          388.799246730242
+        ],
+        "grip": [
+          334.7135808691103,
+          608.8920883085284
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          275.22231972945434,
+          611.1809982045781
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          334.7135808691103,
+          608.8920883085284
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945667222471
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          588.039446724084,
+          334.66400261640933
+        ],
+        "grip": [
+          377.9203960807377,
+          599.7717229010666
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          320.56898524672084,
+          616.6108465270574
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          377.9203960807377,
+          599.7717229010666
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945671195888543
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          577.7337292785385,
+          292.3481223043551
+        ],
+        "grip": [
+          410.8254054386955,
+          586.5822541949268
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          349.54724531033855,
+          621.5894647867188
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          410.8254054386955,
+          586.5822541949268
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945672495919703
+      },
+      {
+        "pivot": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "plates": [
+          570.8614814518501,
+          273.5981860470255
+        ],
+        "grip": [
+          425.1391774097142,
+          578.8801900917249
+        ],
+        "joint": [
+          323.3087759563139,
+          380.8560609278377
+        ],
+        "proximal": [
+          570.6014304419629,
+          433.86560477969294
+        ],
+        "distal": [
+          369.9380245097202,
+          612.9676876437144
+        ],
+        "scale_start": [
+          309.00722770990717,
+          380.20736532514564
+        ],
+        "scale_end": [
+          425.1391774097142,
+          578.8801900917249
+        ],
+        "scale_source": "Axle to roller centre in the knee plane. The upright thigh pad and floor under the post are assumed to span the listed 1.564 m height. Allow 0.30\u20130.36 m for the radius because the pad and floor are at different depths.",
+        "scale_m": 0.32945667820658914
+      }
+    ]
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.223631484514,
+      2.22686688471,
+      -0.791852143242,
+      -0.520768163869
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.005096
+  }
+}

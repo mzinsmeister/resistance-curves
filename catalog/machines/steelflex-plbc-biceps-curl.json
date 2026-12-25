@@ -2,228 +2,357 @@
   "name": "PLBC Plate-Loaded Biceps Curl",
   "manufacturer": "Steelflex",
   "movement": "elbow-flexion",
-  "kind": "Photo estimate",
+  "kind": "Reconstructed lever and swivel",
   "plate_kg": 20.0,
-  "source": "Steelflex PLBC manufacturer demo, 16.00\u201316.78 s (https://www.youtube.com/watch?v=438jL-pdJZw). Product and independent-arm specification: https://www.steelflexfitness.com/biceps-curl-machine-plbc.html. Left workarm per-side estimate. Plate centers projected into the grip plane.",
+  "plate_basis": "per_side",
+  "source": "Steelflex PLBC demonstration (https://www.youtube.com/watch?v=438jL-pdJZw), bilateral curl at 15.77 to 16.80 s. Reconstructed along the left axle using both arms and the PLBC manual (https://www.insportline.eu/upload/file/18250_manual_Bicep_Curl_Machine_Steelflex_PlateLoad_Line_PLBC_EN.pdf, steps 3 and 4). Each hand drives one independent arm. The reference is 20 kg per arm. Unloaded resistance is unknown.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Steelflex PLBC, filmed bilateral curl. Each arm has its own plate horn and handle. This estimate uses the demonstrator's left workarm, on the right of the image. Added plate mass means mass on that arm. The red workarm raises its green disc as the elbow flexes. The handle can pivot to accommodate the wrist. The five marked hand centers nevertheless follow a near-circular arc in this repetition, so the lever approximates this particular grip and setup. The opposite disc is strongly foreshortened. The modeled disc is nearly face-on, but its center projects outward from the grip plane along the machine axis. The obscured intersections of the axle with the two planes were estimated independently using least-squares circles fitted to the five visible plate centers and five hand centers. These gave [611,570] in the plate plane and [513,605] in the grip plane. The mechanics landmarks shift the visible plate centers by [-98,+36] to the grip plane. The original centers are preserved in observed_plate_center. The two independently tracked angles advance about 96 and 98 degrees, and their offset varies by about five degrees across the stroke. The projected plate center remains on the positive horizontal side of the axle, so gravity resists the upward curl. The source uses a fixed camera angle, with residual perspective and grip swivel contributing error. Elbow alignment and the assumed 0.23\u20130.29 m forearm length limit the anatomical estimates. The 20 kg reference normalizes plate resistance. Omitting each intermediate pose from the circle fits in turn gives start, peak and finish ranges of 0.35\u20130.40, 0.54\u20130.60 and 0.35\u20130.38 kgf per added kilogram. All variants peak near mid-stroke.",
+    "evidence": "The fixed bearing bolt A5 supports the red arm and its welded horn. The separate L-shaped handle turns on bolt A8 in the clevis, as shown in the PLBC assembly manual and confirmed by the changing handle angle. The clevis pin is the arm contact. The pull runs from there toward the hand. The plate stays in front of the bearing so gravity resists flexion throughout. Both sides of the filmed machine use the same rotating parts despite frame differences from the manual. The source camera is about 22\u00b0 off the left shaft. The plate, clevis and hand sit at different depths. The side coordinates come from one perspective fit to the plate rim in 23 frames, the room and base lines, and the mirrored bearing, horn, clevis and hand on the opposite side. The images are reconstructed views along the axle. The measured rim fits within 0.4 px RMS. Other marked features fit to about 2 px with isolated errors to 6 px in the source. The plate and pin radii are 1.04 and 1.61 times the disc radius. The weight sweeps from 60\u00b0 below horizontal at the low reversal to 54\u00b0 above it. At this setting the elbow remains about 35\u00b0 bent at the bottom. The shaft elevation reduces gravity in the arm plane by 1.7%. The solver includes this projection. Alternative camera fits put the force per added kg at 0.34\u20130.37 kgf at the start, 0.65\u20130.66 at the peak and 0.37\u20130.39 at the finish. The elbow and shoulder are triangulated assuming symmetric posture. The fitted hand circle agrees with the elbow within 1 cm. Elbow position and angle are approximate to 3 cm and 10\u00b0. The model excludes wrist torque, the weight of the moving parts and friction. The pin-to-hand span changes by less than 1% while the radius to the hand varies by 34%. Line force integrated along the hand path agrees within 2% with the plate rise after projecting gravity. The circles in the axial render check only the reconstructed geometry. The projection over both moving arms in the original footage provides the independent check.",
     "image_sources": [
-      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.00s (frame-16.00.jpg)",
-      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.17s (frame-16.17.jpg)",
-      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.33s (frame-16.33.jpg)",
-      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.50s (frame-16.50.jpg)",
-      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.78s (frame-16.78.jpg)"
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=15.77s (axial-15.77.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.10s (axial-16.10.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.20s (axial-16.20.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.30s (axial-16.30.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.40s (axial-16.40.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.50s (axial-16.50.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.63s (axial-16.63.png)",
+      "https://www.youtube.com/watch?v=438jL-pdJZw&t=16.80s (axial-16.80.png)"
     ],
     "poses": [
       {
         "pivot": [
-          513,
-          605
+          200,
+          430
         ],
         "plates": [
-          611,
-          716
+          288,
+          583
         ],
         "grip": [
-          753,
-          708
+          318,
+          678
         ],
-        "observed_plate_center": [
-          709,
-          680
+        "pull_toward": [
+          432,
+          525
         ],
         "joint": [
-          541,
-          609
+          183,
+          374
         ],
         "proximal": [
-          486,
-          477
+          97,
+          170
         ],
         "distal": [
-          701,
-          706
+          372,
+          488
         ],
         "scale_start": [
-          541,
-          609
+          60,
+          960
         ],
         "scale_end": [
-          701,
-          706
+          287,
+          960
         ],
-        "scale_m": 0.26,
-        "scale_source": "Assumed adult elbow-to-wrist length, 0.26 m, with a plausible range of 0.23\u20130.29 m. No measurement of the demonstrator."
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
       },
       {
         "pivot": [
-          513,
-          605
+          200,
+          430
         ],
         "plates": [
-          646,
-          682
+          319,
+          560
         ],
         "grip": [
-          775,
-          611
-        ],
-        "observed_plate_center": [
-          744,
+          369,
           646
         ],
+        "pull_toward": [
+          454,
+          475
+        ],
         "joint": [
-          545,
-          615
+          183,
+          374
         ],
         "proximal": [
-          486,
-          477
+          97,
+          170
         ],
         "distal": [
-          713,
-          634
+          389,
+          451
         ],
         "scale_start": [
-          545,
-          615
+          60,
+          960
         ],
         "scale_end": [
-          713,
-          634
+          287,
+          960
         ],
-        "scale_m": 0.26,
-        "scale_source": "Assumed adult elbow-to-wrist length, 0.26 m, with a plausible range of 0.23\u20130.29 m. No measurement of the demonstrator."
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
       },
       {
         "pivot": [
-          513,
-          605
+          200,
+          430
         ],
         "plates": [
-          662,
-          624
+          352,
+          521
         ],
         "grip": [
-          754,
-          516
+          424,
+          589
         ],
-        "observed_plate_center": [
-          760,
-          588
+        "pull_toward": [
+          468,
+          403
         ],
         "joint": [
-          546,
-          617
+          183,
+          374
         ],
         "proximal": [
-          488,
-          477
+          97,
+          170
         ],
         "distal": [
-          715,
-          557
+          400,
+          396
         ],
         "scale_start": [
-          546,
-          617
+          60,
+          960
         ],
         "scale_end": [
-          715,
-          557
+          287,
+          960
         ],
-        "scale_m": 0.26,
-        "scale_source": "Assumed adult elbow-to-wrist length, 0.26 m, with a plausible range of 0.23\u20130.29 m. No measurement of the demonstrator."
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
       },
       {
         "pivot": [
-          513,
-          605
+          200,
+          430
         ],
         "plates": [
-          648,
-          552
-        ],
-        "grip": [
-          688,
-          408
-        ],
-        "observed_plate_center": [
-          746,
-          516
-        ],
-        "joint": [
-          547,
-          617
-        ],
-        "proximal": [
-          488,
-          477
-        ],
-        "distal": [
-          642,
+          373,
           466
         ],
+        "grip": [
+          464,
+          506
+        ],
+        "pull_toward": [
+          459,
+          315
+        ],
+        "joint": [
+          183,
+          374
+        ],
+        "proximal": [
+          97,
+          170
+        ],
+        "distal": [
+          392,
+          329
+        ],
         "scale_start": [
-          547,
-          617
+          60,
+          960
         ],
         "scale_end": [
-          642,
-          466
+          287,
+          960
         ],
-        "scale_m": 0.26,
-        "scale_source": "Assumed adult elbow-to-wrist length, 0.26 m, with a plausible range of 0.23\u20130.29 m. No measurement of the demonstrator."
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
       },
       {
         "pivot": [
-          513,
-          605
+          200,
+          430
         ],
         "plates": [
-          615,
-          493
+          375,
+          406
         ],
         "grip": [
-          581,
+          474,
+          414
+        ],
+        "pull_toward": [
+          421,
+          230
+        ],
+        "joint": [
+          183,
+          374
+        ],
+        "proximal": [
+          97,
+          170
+        ],
+        "distal": [
+          364,
+          264
+        ],
+        "scale_start": [
+          60,
+          960
+        ],
+        "scale_end": [
+          287,
+          960
+        ],
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
+      },
+      {
+        "pivot": [
+          200,
+          430
+        ],
+        "plates": [
+          360,
           355
         ],
-        "observed_plate_center": [
-          713,
-          457
+        "grip": [
+          456,
+          333
+        ],
+        "pull_toward": [
+          364,
+          165
         ],
         "joint": [
-          548,
-          618
+          183,
+          374
         ],
         "proximal": [
-          489,
-          477
+          97,
+          170
         ],
         "distal": [
-          579,
-          421
+          321,
+          215
         ],
         "scale_start": [
-          548,
-          618
+          60,
+          960
         ],
         "scale_end": [
-          579,
-          421
+          287,
+          960
         ],
-        "scale_m": 0.26,
-        "scale_source": "Assumed adult elbow-to-wrist length, 0.26 m, with a plausible range of 0.23\u20130.29 m. No measurement of the demonstrator."
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
+      },
+      {
+        "pivot": [
+          200,
+          430
+        ],
+        "plates": [
+          329,
+          309
+        ],
+        "grip": [
+          414,
+          258
+        ],
+        "pull_toward": [
+          286,
+          115
+        ],
+        "joint": [
+          183,
+          374
+        ],
+        "proximal": [
+          97,
+          170
+        ],
+        "distal": [
+          262,
+          177
+        ],
+        "scale_start": [
+          60,
+          960
+        ],
+        "scale_end": [
+          287,
+          960
+        ],
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
+      },
+      {
+        "pivot": [
+          200,
+          430
+        ],
+        "plates": [
+          305,
+          288
+        ],
+        "grip": [
+          379,
+          223
+        ],
+        "pull_toward": [
+          235,
+          97
+        ],
+        "joint": [
+          183,
+          374
+        ],
+        "proximal": [
+          97,
+          170
+        ],
+        "distal": [
+          223,
+          163
+        ],
+        "scale_start": [
+          60,
+          960
+        ],
+        "scale_end": [
+          287,
+          960
+        ],
+        "scale_m": 0.3,
+        "scale_source": "0.30 m bar in the reconstructed view. Assumed 0.45 m plate diameter (0.43\u20130.47 m). At this scale the sleeve is 50 mm wide, the arm tube 55 mm and the clevis bolt 89 mm long including its head, consistent within several millimeters with the manual."
       }
-    ]
+    ],
+    "axle_inclination": {
+      "degrees": 10.707,
+      "source": "Perspective fit to 23 plate rims, room verticals and the mirrored arm in https://www.youtube.com/watch?v=438jL-pdJZw. The shaft rises outwards. In the reconstructed axial view the projection of gravity points down."
+    }
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.380314330136,
-      0.776852081607,
-      -0.783608269177
+      0.356131815503,
+      1.23220934319,
+      -1.34292160352,
+      0.131594191927
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -231,7 +360,7 @@
       1
     ],
     "output": "kgf_per_kg",
-    "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.002402
+    "sample_count": 8,
+    "max_sample_error_kgf_per_kg": 0.003846
   }
 }

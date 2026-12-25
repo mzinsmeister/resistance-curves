@@ -21,6 +21,37 @@ def check_pairs(points, y_min, x_max):
         prev = pair[0]
 
 
+def loading_options(record, profile):
+    """Recalculate the same two resisting stations at other mass splits."""
+    stations = record["loading_stations"]
+    obs = record.get("observation", {})
+    if (not isinstance(stations, list) or len(stations) != 2 or
+            not all(isinstance(s, str) and s.strip() for s in stations) or
+            stations[0].strip().lower() == stations[1].strip().lower() or
+            obs.get("mechanism") != "lever" or "secondary_plate_fraction" not in obs):
+        raise ValueError("loading_stations must name two different stations on one lever.")
+    # A counterweight cannot be treated as an alternative resisting load.
+    for pose in obs["poses"]:
+        origin = pose["pivot"][0]
+        if (pose["plates"][0] - origin) * (pose["secondary_plates"][0] - origin) <= 0:
+            raise ValueError("Both selectable stations must resist the stroke.")
+    first, second = stations
+    reference = obs["secondary_plate_fraction"]
+    choices = [(reference, "Reference"), (0, first + " only"),
+               (0.5, "Equal split"), (1, second + " only")]
+    options = []
+    for fraction, label in choices:
+        if options and fraction == reference:
+            continue
+        result = profile if not options else estimate(
+            dict(obs, secondary_plate_fraction=fraction), record["plate_kg"]
+        )
+        options.append(dict(label=label, secondary_fraction=fraction,
+                            resistance_curve=result["resistance_curve"],
+                            points=[[r["travel_pct"], r["force_kgf"]] for r in result["samples"]]))
+    return options
+
+
 def machine_view(record):
     for key in ("name", "manufacturer", "source", "kind", "movement"):
         if not isinstance(record.get(key), str) or not record[key].strip():
@@ -29,15 +60,35 @@ def machine_view(record):
     if not number(mass, 0.000001):
         raise ValueError("plate_kg must be positive.")
     view = {key: record[key] for key in ("name", "manufacturer", "source", "kind", "movement", "plate_kg")}
+    basis = record.get("plate_basis", "total")
+    if basis not in ("total", "per_side"):
+        raise ValueError("plate_basis must be total or per_side.")
+    view["plate_basis"] = basis
+    if "loading_stations" in record and "observation" not in record:
+        raise ValueError("loading_stations requires lever observations.")
     if sum(key in record for key in ("observation", "reference_kgf", "motion_observation")) != 1:
         raise ValueError("Choose one geometry observation, motion observation or reported curve.")
     geometry = []
     if "observation" in record:
         profile = estimate(record["observation"], mass)
         view["mechanism"] = profile["mechanism"]
+        if record["observation"].get("mount_only"):
+            view["mount_only"] = True
+        if profile["mechanism"] == "coupled_crank":
+            view["grip_radius_m"] = profile["poses"][0]["grip_radius_m"]
+            view["closure_deg"] = profile["poses"][-1]["closure_deg"]
+        if "pad_radius_m" in profile["poses"][0]:
+            first = profile["poses"][0]
+            view["grip_radius_m"] = first["grip_radius_m"]
+            view["pad_radius_m"] = first["pad_radius_m"]
+        if "loading_stations" in record:
+            view["loading_stations"] = record["loading_stations"]
+            view["loading_options"] = loading_options(record, profile)
         if "model_source" in record["observation"]:
             view["model_origin"] = record["observation"]["model_source"]["source"]
             view["model_evidence"] = record["observation"]["evidence"]
+        elif record["observation"].get("evidence"):
+            view["observation_evidence"] = record["observation"]["evidence"]
         points = [[s["travel_pct"], s["force_kgf"]] for s in profile["samples"]]
         for p in profile["poses"]:
             if "angle_deg" in p:
@@ -78,7 +129,13 @@ def machine_view(record):
             raise ValueError("Base resistance needs nonnegative starting_kgf and a source.")
         if "finish_kgf" in base and not number(base["finish_kgf"], 0):
             raise ValueError("finish_kgf must be finite and nonnegative.")
-        view["base_resistance"] = base
+        if type(base.get("reference_only", False)) is not bool:
+            raise ValueError("reference_only must be a JSON boolean.")
+        if "user_weight_fraction" in base and (
+            not base.get("reference_only") or not number(base["user_weight_fraction"], 0, 1)
+        ):
+            raise ValueError("A user weight fraction needs a reference-only rating between 0 and 1.")
+        view["base_rating" if base.get("reference_only") else "base_resistance"] = base
     if "motion_check" in record:
         check = record["motion_check"]
         view["motion_check"] = dict(motion_work_check(check["poses"]), url=check["url"],

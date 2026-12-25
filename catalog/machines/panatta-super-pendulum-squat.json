@@ -1,0 +1,4915 @@
+{
+  "name": "Super Pendulum Squat (1FW080)",
+  "manufacturer": "Panatta",
+  "movement": "compound",
+  "kind": "3D reconstruction",
+  "plate_kg": 40.0,
+  "plate_basis": "total",
+  "source": "Panatta Freeweight Special Super Pendulum Squat 1FW080 (https://www.youtube.com/watch?v=oIuN_ENKPfo). Total tangential force at the shoulders for the combined mass, split equally between the moving sleeves. The example uses 20 kg on each. Excludes user weight, springs, unloaded moving parts and friction.",
+  "observation": {
+    "mechanism": "linked_lever",
+    "evidence": "The upper shaft supports the backrest, shoulder pads and handles. A rod on each side connects this arm to a lower lever on a second fixed shaft. Both levers turn together. Only the two lower working sleeves lift the load. The three pairs of horns on the frame stay still. The discs read 20 kg each. The model puts the disc centre 261 mm inside the sleeve end. The lower rod eye lies behind the outer boss. The spring between the short upper bracket and frame counterbalances part of the assembly and is excluded from the per-kg result.\nThis covers the red 1FW080 with a two-position footplate. The deeper product still sets the start, 1.2\u00b0 below the reversal in the main clip. Other loaded shots reach within 0.4\u00b0 of that still. Poses 2\u20139 follow one lift from 29.36 to 30.44 s. The caption covers the early hub and the upper shaft is briefly cropped. Two stills and the other shots establish their positions. The range is the deepest squat through the most extended pose seen. Neither endpoint is a confirmed stop.\nThe model uses the listed 1.90 m height for scale, which cancels in force per kilogram. The shoulder travels 0.513 m over 17.9\u00b0 and the lower lever turns 35.1\u00b0. A 0.826 m rod keeps the instantaneous angular speed ratio between 1.94 and 2.05. Integrating tangential shoulder force gives 0.746 kgf/kg on average, matching the plate rise divided by the contact arc. Four separate checks based on hub pixels give 0.4\u20131.2% more work. Using measured shoulder positions as well gives 1.6\u20133.4% more.\nAcross 46 views, 628 marks project within 1.1 px RMS. The median error for bearings, pins and sleeve ends is 0.38 px. Leaving one shot out predicts the lever marks there within 2.7 px. Geometry alternatives move the endpoints by about 3%. Where the shoulder contacts the pad can change force another 5%. The curve assumes the shoulder pads supply the entire moment. Hand and backrest contributions cannot be separated from these images.",
+    "image_sources": [
+      "https://showmeweights.com/cdn/shop/products/panatta-super-pendulum-squat-2.jpg",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 29.36 s (decoded frame 735 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 29.48 s (decoded frame 738 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 29.64 s (decoded frame 742 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 29.80 s (decoded frame 746 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 29.96 s (decoded frame 750 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 30.12 s (decoded frame 754 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 30.28 s (decoded frame 758 of 1354, 25 fps)",
+      "https://www.youtube.com/watch?v=oIuN_ENKPfo @ 30.44 s (decoded frame 762 of 1354, 25 fps)"
+    ],
+    "model_source": {
+      "source": "Panatta 1FW080. Metric reconstruction of one side of the red two-position footplate version. The upper arm and lower lever are linked by the visible rod. Dimensions and spring assistance come from https://www.panattagymequipment.com.au/product/1FW080. Angles and local dimensions come from two product stills (https://showmeweights.com/cdn/shop/products/panatta-super-pendulum-squat-1.jpg, https://showmeweights.com/cdn/shop/products/panatta-super-pendulum-squat-2.jpg) and four shots in the demonstration (https://www.youtube.com/watch?v=oIuN_ENKPfo). The model shows the moving assembly, shaft supports and spring attachment. The footplate, base and storage are omitted.",
+      "center_m": [
+        0.8172955960035324,
+        -0.7926477752625942,
+        0.33308665081858635
+      ],
+      "px_per_m": 450.67738342314664,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "0345592783d779fe5f144478655a92374bdbd007ecb0709dda836a391768ae56",
+          "world_geometry_sha256": "49f78a4480030b93f3449ac82af143efc208aadb0c26eaf11f8f08097bf9010c"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "10687ea870dae275cce9bbe606bc8c2bcad9a8071eddc4d09006b4a787d940f5",
+          "world_geometry_sha256": "69e45c1298b4543db6610d987fd23c991cdf6dbbaecea6c2d9569cbcb95a7abb"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "f75faea6ee21e47ed38fe5bae2895cfab203d20f322065f292bffaf68da5faa8",
+          "world_geometry_sha256": "4dfaca5fd738c58679e76b4c10a0849a2b286aef37b879ff677d2d13c465cf63"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "21f89b122486170ca02b40610936c1c0b2421e28a03322e2f53006cc0e7a38b8",
+          "world_geometry_sha256": "0af18dc3e3d4dfba20c9f6e9ffa43fa72e060e0ea682e2c5559420449d52388f"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "e5f6bbe5e8972e7c340bb6dc7fdd6bba5abc83191220ffa2ffcccb98fbdc232c",
+          "world_geometry_sha256": "983a4d5daf128e18d64fc31edab93afab6831b20f81f47be187626887c25a953"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "12be6a07d08008e0bd25e3e6329d232514123e5c8ea60ea0c936f4084cbbd884",
+          "world_geometry_sha256": "f07918994739f59236dd8cf693f6ccf61927724c0309e77269441eaae94c6a86"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "615d3be98443acd7250f2661a77e6e87d49dee68bcb2dd213ce59e167a31a9d7",
+          "world_geometry_sha256": "49472ab25b3c022e5485386eb35b36ea164d7e80c784028ad870ea08c5eb19f9"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "5d3998889ce2f12c9800ff4b038a7c16fb10999ec50ca1d061fabff77ed57943",
+          "world_geometry_sha256": "3e9644b82993f07e3a3a548ebdf07a5a25b215f8331b582b6f96ce8c5a2c1960"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "567b2e032150f0701bfaae9c249ba17ba28e0d667c3ded267fd85caa992d601f",
+          "world_geometry_sha256": "70b4302da5e95564df7fbd796276aad21ca993796a6c1d1b44512665f862b55d"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4610016,
+            -0.7495799,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6542081,
+            -0.3917251,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1260995,
+            -1.0216444,
+            0.3169861
+          ],
+          "plates": [
+            0.3616938,
+            -1.2500303,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4764992,
+            -0.718572,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6623314,
+            -0.3778278,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1370927,
+            -1.0101421,
+            0.3169861
+          ],
+          "plates": [
+            0.3819506,
+            -1.2285669,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4841795,
+            -0.7025717,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6663763,
+            -0.3706471,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1425139,
+            -1.0041021,
+            0.3169861
+          ],
+          "plates": [
+            0.3919359,
+            -1.2173004,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5122769,
+            -0.639855,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6813015,
+            -0.3424398,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1621819,
+            -0.9797874,
+            0.3169861
+          ],
+          "plates": [
+            0.4281338,
+            -1.1719706,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5484261,
+            -0.5466006,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7008855,
+            -0.300327,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1870144,
+            -0.9419137,
+            0.3169861
+          ],
+          "plates": [
+            0.4737533,
+            -1.1014306,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5786232,
+            -0.4520446,
+            0.181965
+          ],
+          "rod_upper": [
+            0.717751,
+            -0.2574301,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.207119,
+            -0.9015978,
+            0.3169861
+          ],
+          "plates": [
+            0.5105746,
+            -1.0264158,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5997509,
+            -0.3703954,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7300218,
+            -0.2202383,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2205123,
+            -0.8652941,
+            0.3169861
+          ],
+          "plates": [
+            0.534994,
+            -0.9589212,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.6146877,
+            -0.2986292,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7391237,
+            -0.1874379,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2292565,
+            -0.8322111,
+            0.3169861
+          ],
+          "plates": [
+            0.5508278,
+            -0.8974547,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.6206695,
+            -0.264246,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7429402,
+            -0.1716875,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2324222,
+            -0.8159455,
+            0.3169861
+          ],
+          "plates": [
+            0.55651,
+            -0.8672473,
+            0.5032631
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4610016,
+            -0.7495799,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6542081,
+            -0.3917251,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1260995,
+            -1.0216444,
+            0.3169861
+          ],
+          "plates": [
+            0.3616938,
+            -1.2500303,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4764992,
+            -0.718572,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6623314,
+            -0.3778278,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1370927,
+            -1.0101421,
+            0.3169861
+          ],
+          "plates": [
+            0.3819506,
+            -1.2285669,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.4841795,
+            -0.7025717,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6663763,
+            -0.3706471,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1425139,
+            -1.0041021,
+            0.3169861
+          ],
+          "plates": [
+            0.3919359,
+            -1.2173004,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5122769,
+            -0.639855,
+            0.181965
+          ],
+          "rod_upper": [
+            0.6813015,
+            -0.3424398,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1621819,
+            -0.9797874,
+            0.3169861
+          ],
+          "plates": [
+            0.4281338,
+            -1.1719706,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5484261,
+            -0.5466006,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7008855,
+            -0.300327,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.1870144,
+            -0.9419137,
+            0.3169861
+          ],
+          "plates": [
+            0.4737533,
+            -1.1014306,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5786232,
+            -0.4520446,
+            0.181965
+          ],
+          "rod_upper": [
+            0.717751,
+            -0.2574301,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.207119,
+            -0.9015978,
+            0.3169861
+          ],
+          "plates": [
+            0.5105746,
+            -1.0264158,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.5997509,
+            -0.3703954,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7300218,
+            -0.2202383,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2205123,
+            -0.8652941,
+            0.3169861
+          ],
+          "plates": [
+            0.534994,
+            -0.9589212,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.6146877,
+            -0.2986292,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7391237,
+            -0.1874379,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2292565,
+            -0.8322111,
+            0.3169861
+          ],
+          "plates": [
+            0.5508278,
+            -0.8974547,
+            0.5032631
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grip": [
+            1.6206695,
+            -0.264246,
+            0.181965
+          ],
+          "rod_upper": [
+            0.7429402,
+            -0.1716875,
+            0.2336528
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ],
+          "rod_lower": [
+            0.2324222,
+            -0.8159455,
+            0.3169861
+          ],
+          "plates": [
+            0.55651,
+            -0.8672473,
+            0.5032631
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Body points in metres at zero angle with X right, Y up. Rotate each group counterclockwise about Z through its own pivot. Apply the 3 \u00d7 4 camera transform to [x,y,z,1], divide XY by depth and apply radial scale 1 + k1 r\u00b2 before focal length and pixel centre. S1 and S2 are 1000 px stills. Other IDs give shot and one-based frame number at 25 fps, 1280 \u00d7 720.",
+        "positions": [
+          "S2",
+          "B735",
+          "B738",
+          "B742",
+          "B746",
+          "B750",
+          "B754",
+          "B758",
+          "B762"
+        ],
+        "upper": [
+          "An",
+          "Ln",
+          "Lf",
+          "K",
+          "K2",
+          "Sn",
+          "Sf",
+          "Cn",
+          "Pr",
+          "Yn",
+          "grip"
+        ],
+        "lower": [
+          "Tn",
+          "Bo",
+          "Bf",
+          "Bn",
+          "plates"
+        ],
+        "reference_m": {
+          "P1n": [
+            0.0,
+            0.0,
+            0.198488
+          ],
+          "An": [
+            0.76252,
+            0.0,
+            0.233653
+          ],
+          "Ln": [
+            0.189509,
+            -0.313727,
+            0.179089
+          ],
+          "Lf": [
+            0.189509,
+            -0.313727,
+            -0.094825
+          ],
+          "K": [
+            0.855163,
+            -0.07759,
+            0.079987
+          ],
+          "K2": [
+            0.785067,
+            -0.072645,
+            0.06718
+          ],
+          "Sn": [
+            0.932664,
+            0.138944,
+            0.165359
+          ],
+          "Sf": [
+            0.932664,
+            0.138944,
+            -0.127627
+          ],
+          "Cn": [
+            1.598288,
+            0.206826,
+            0.307549
+          ],
+          "Pr": [
+            1.724525,
+            0.113336,
+            0.18042
+          ],
+          "Yn": [
+            1.819204,
+            0.209265,
+            0.171729
+          ],
+          "P2n": [
+            -0.145799,
+            -0.750776,
+            0.440296
+          ],
+          "P2f": [
+            -0.145799,
+            -0.750776,
+            -0.251928
+          ],
+          "Qn": [
+            0.592192,
+            -0.755761,
+            0.143007
+          ],
+          "Tn": [
+            0.557425,
+            -0.726045,
+            0.764069
+          ],
+          "Bo": [
+            0.225545,
+            -0.747716,
+            0.392935
+          ],
+          "Bf": [
+            0.237996,
+            -0.750776,
+            -0.316986
+          ],
+          "Bn": [
+            0.237996,
+            -0.750776,
+            0.316986
+          ],
+          "H1n": [
+            -0.15183,
+            -0.576277,
+            0.557573
+          ],
+          "G1f": [
+            -0.15183,
+            -0.591792,
+            -0.357924
+          ],
+          "H2n": [
+            -0.145997,
+            -0.942248,
+            0.60911
+          ],
+          "G2f": [
+            -0.145997,
+            -0.961768,
+            -0.357924
+          ],
+          "H3n": [
+            -0.138253,
+            -1.324241,
+            0.66261
+          ],
+          "G3f": [
+            -0.138253,
+            -1.347919,
+            -0.357924
+          ],
+          "grip": [
+            1.6385515,
+            0.107446,
+            0.181965
+          ],
+          "plates": [
+            0.5660882,
+            -0.7463021,
+            0.5032631
+          ],
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lever_pivot": [
+            -0.1457994,
+            -0.7507762,
+            0.0
+          ]
+        },
+        "intrinsics": {
+          "A": {
+            "f": 1025.2072,
+            "centre_px": [
+              766.6925,
+              396.6062
+            ],
+            "k1": -0.05753
+          },
+          "C": {
+            "f": 2504.6102,
+            "centre_px": [
+              648.3616,
+              372.9351
+            ],
+            "k1": -0.31161
+          },
+          "B": {
+            "f": 2489.9633,
+            "centre_px": [
+              655.4138,
+              379.8446
+            ],
+            "k1": -0.23873
+          },
+          "S": {
+            "f": 2212.0401,
+            "centre_px": [
+              477.9993,
+              422.0864
+            ],
+            "k1": -0.09155
+          },
+          "D": {
+            "f": 2480.5401,
+            "centre_px": [
+              643.8366,
+              359.6711
+            ],
+            "k1": -0.26463
+          }
+        },
+        "views": {
+          "A612": {
+            "body_to_camera": [
+              [
+                0.99315636,
+                0.0040603,
+                -0.11672174,
+                -0.993974
+              ],
+              [
+                0.01907238,
+                -0.99161816,
+                0.12778757,
+                -0.620132
+              ],
+              [
+                -0.11522455,
+                -0.1291392,
+                -0.98490932,
+                2.169217
+              ]
+            ],
+            "upper_deg": -28.487722314654814,
+            "lower_deg": -40.14114233255134,
+            "marks_px": {
+              "P1n": [
+                250.0,
+                94.12
+              ],
+              "Ln": [
+                271.05,
+                280.48
+              ],
+              "An": [
+                576.42,
+                281.01
+              ],
+              "K": [
+                620.44,
+                335.07
+              ],
+              "Sn": [
+                695.21,
+                259.07
+              ],
+              "Cn": [
+                1032.64,
+                410.35
+              ],
+              "P2n": [
+                121.0,
+                492.0
+              ],
+              "H1n": [
+                60.8,
+                407.0
+              ],
+              "H2n": [
+                59.5,
+                621.3
+              ],
+              "P2f": [
+                319.5,
+                433.2
+              ],
+              "G2f": [
+                346.5,
+                505.0
+              ],
+              "G3f": [
+                361.5,
+                643.8
+              ],
+              "Yn": [
+                1131.0,
+                451.0
+              ]
+            }
+          },
+          "A618": {
+            "body_to_camera": [
+              [
+                0.98521024,
+                0.00759407,
+                -0.17118153,
+                -0.988279
+              ],
+              [
+                0.02841072,
+                -0.99242919,
+                0.11948696,
+                -0.619653
+              ],
+              [
+                -0.16897815,
+                -0.12258317,
+                -0.97796715,
+                2.254227
+              ]
+            ],
+            "upper_deg": -23.043571179468373,
+            "lower_deg": -29.575748416472415,
+            "marks_px": {
+              "P1n": [
+                267.58,
+                105.58
+              ],
+              "Ln": [
+                301.87,
+                283.63
+              ],
+              "An": [
+                588.88,
+                252.12
+              ],
+              "K": [
+                639.83,
+                305.74
+              ],
+              "Sn": [
+                704.47,
+                220.5
+              ],
+              "Cn": [
+                1050.05,
+                333.96
+              ],
+              "P2n": [
+                140.54,
+                486.14
+              ],
+              "H1n": [
+                81.76,
+                404.55
+              ],
+              "H2n": [
+                78.62,
+                608.61
+              ],
+              "P2f": [
+                342.29,
+                432.48
+              ],
+              "G2f": [
+                368.58,
+                502.47
+              ]
+            }
+          },
+          "A624": {
+            "body_to_camera": [
+              [
+                0.97427904,
+                0.01591639,
+                -0.22478217,
+                -0.975599
+              ],
+              [
+                0.04332518,
+                -0.99212319,
+                0.11753511,
+                -0.615776
+              ],
+              [
+                -0.22114087,
+                -0.12425073,
+                -0.96729441,
+                2.338365
+              ]
+            ],
+            "upper_deg": -17.061747709758226,
+            "lower_deg": -17.902035943098785,
+            "marks_px": {
+              "P1n": [
+                287.76,
+                118.25
+              ],
+              "Ln": [
+                333.91,
+                286.8
+              ],
+              "An": [
+                600.95,
+                224.14
+              ],
+              "K": [
+                658.36,
+                276.52
+              ],
+              "Sn": [
+                712.03,
+                182.96
+              ],
+              "Cn": [
+                1062.39,
+                253.61
+              ],
+              "Lf": [
+                404.44,
+                283.7
+              ],
+              "Tn": [
+                358.43,
+                669.82
+              ],
+              "P2n": [
+                162.13,
+                482.51
+              ],
+              "H1n": [
+                105.24,
+                404.17
+              ],
+              "H2n": [
+                100.21,
+                598.45
+              ]
+            }
+          },
+          "A630": {
+            "body_to_camera": [
+              [
+                0.95958867,
+                0.01917469,
+                -0.2807524,
+                -0.959275
+              ],
+              [
+                0.05312077,
+                -0.99208187,
+                0.11380573,
+                -0.609608
+              ],
+              [
+                -0.27634718,
+                -0.12412047,
+                -0.9530091,
+                2.42143
+              ]
+            ],
+            "upper_deg": -13.489329443569055,
+            "lower_deg": -10.749471548206163,
+            "marks_px": {
+              "P1n": [
+                308.19,
+                130.98
+              ],
+              "Ln": [
+                358.93,
+                290.76
+              ],
+              "An": [
+                606.06,
+                210.51
+              ],
+              "K": [
+                668.14,
+                261.53
+              ],
+              "Sn": [
+                713.1,
+                163.9
+              ],
+              "Cn": [
+                1058.75,
+                205.68
+              ],
+              "Lf": [
+                430.35,
+                287.91
+              ],
+              "Tn": [
+                359.31,
+                616.2
+              ],
+              "P2n": [
+                184.55,
+                480.26
+              ],
+              "H1n": [
+                129.42,
+                405.29
+              ],
+              "H2n": [
+                123.04,
+                590.33
+              ]
+            }
+          },
+          "A636": {
+            "body_to_camera": [
+              [
+                0.94071659,
+                0.01533539,
+                -0.33884675,
+                -0.937395
+              ],
+              [
+                0.05612993,
+                -0.99224266,
+                0.11092311,
+                -0.609184
+              ],
+              [
+                -0.33451715,
+                -0.12336666,
+                -0.93427991,
+                2.495844
+              ]
+            ],
+            "upper_deg": -12.981848532874498,
+            "lower_deg": -9.714319149114962,
+            "marks_px": {
+              "P1n": [
+                327.77,
+                139.31
+              ],
+              "Ln": [
+                376.88,
+                293.51
+              ],
+              "An": [
+                606.93,
+                211.48
+              ],
+              "K": [
+                671.77,
+                261.06
+              ],
+              "Sn": [
+                711.49,
+                163.78
+              ],
+              "Cn": [
+                1046.33,
+                198.04
+              ],
+              "Lf": [
+                450.28,
+                290.37
+              ],
+              "Tn": [
+                355.68,
+                601.49
+              ],
+              "P2n": [
+                207.63,
+                476.04
+              ],
+              "H1n": [
+                154.96,
+                404.49
+              ],
+              "H2n": [
+                146.91,
+                581.52
+              ],
+              "Bo": [
+                354.5,
+                514.5
+              ],
+              "Pr": [
+                1109.5,
+                274.5
+              ]
+            }
+          },
+          "A642": {
+            "body_to_camera": [
+              [
+                0.91882522,
+                0.01470004,
+                -0.39439082,
+                -0.909954
+              ],
+              [
+                0.06181515,
+                -0.99233279,
+                0.10702578,
+                -0.614816
+              ],
+              [
+                -0.38979366,
+                -0.12271731,
+                -0.91268908,
+                2.574975
+              ]
+            ],
+            "upper_deg": -13.171502334073836,
+            "lower_deg": -10.101845733980541,
+            "marks_px": {
+              "P1n": [
+                349.21,
+                145.46
+              ],
+              "Ln": [
+                394.76,
+                294.58
+              ],
+              "An": [
+                608.93,
+                215.23
+              ],
+              "K": [
+                675.56,
+                264.08
+              ],
+              "Sn": [
+                711.2,
+                168.16
+              ],
+              "Cn": [
+                1032.39,
+                202.29
+              ],
+              "Lf": [
+                469.8,
+                291.92
+              ],
+              "Tn": [
+                355.22,
+                593.9
+              ],
+              "P2n": [
+                232.86,
+                469.57
+              ],
+              "H1n": [
+                188.91,
+                400.55
+              ],
+              "H2n": [
+                173.3,
+                570.06
+              ]
+            }
+          },
+          "A648": {
+            "body_to_camera": [
+              [
+                0.89314461,
+                0.00908008,
+                -0.44967796,
+                -0.880175
+              ],
+              [
+                0.06498821,
+                -0.99190962,
+                0.10904972,
+                -0.628469
+              ],
+              [
+                -0.44504971,
+                -0.12662094,
+                -0.88650882,
+                2.640274
+              ]
+            ],
+            "upper_deg": -16.28959213952923,
+            "lower_deg": -16.372728138575628,
+            "marks_px": {
+              "P1n": [
+                368.5,
+                147.0
+              ],
+              "Ln": [
+                406.5,
+                294.0
+              ],
+              "An": [
+                607.0,
+                232.0
+              ],
+              "K": [
+                673.0,
+                280.5
+              ],
+              "Sn": [
+                708.0,
+                190.0
+              ],
+              "Cn": [
+                1008.0,
+                250.0
+              ],
+              "Lf": [
+                483.0,
+                291.0
+              ],
+              "Tn": [
+                353.0,
+                620.0
+              ],
+              "P2n": [
+                256.94,
+                460.79
+              ],
+              "H2n": [
+                198.16,
+                557.1
+              ],
+              "Bo": [
+                381.0,
+                517.0
+              ],
+              "Pr": [
+                1079.5,
+                322.0
+              ]
+            }
+          },
+          "A654": {
+            "body_to_camera": [
+              [
+                0.86697731,
+                0.00693879,
+                -0.4982993,
+                -0.850119
+              ],
+              [
+                0.07258556,
+                -0.99099815,
+                0.11249003,
+                -0.644053
+              ],
+              [
+                -0.49303314,
+                -0.13369564,
+                -0.85967656,
+                2.711913
+              ]
+            ],
+            "upper_deg": -21.97652633005706,
+            "lower_deg": -27.50701353136028,
+            "marks_px": {
+              "P1n": [
+                388.35,
+                148.7
+              ],
+              "Ln": [
+                414.8,
+                294.11
+              ],
+              "An": [
+                601.76,
+                264.52
+              ],
+              "K": [
+                664.69,
+                312.72
+              ],
+              "Cn": [
+                970.7,
+                342.1
+              ],
+              "Lf": [
+                492.76,
+                290.49
+              ],
+              "H1n": [
+                231.43,
+                385.89
+              ],
+              "H2n": [
+                224.62,
+                543.92
+              ],
+              "H3n": [
+                217.34,
+                703.84
+              ],
+              "Bn": [
+                419.25,
+                531.3
+              ],
+              "Qn": [
+                589.23,
+                466.33
+              ],
+              "Sn": [
+                700.57,
+                233.44
+              ]
+            }
+          },
+          "A660": {
+            "body_to_camera": [
+              [
+                0.83678662,
+                0.00139324,
+                -0.54752736,
+                -0.810011
+              ],
+              [
+                0.07766215,
+                -0.99018825,
+                0.11617151,
+                -0.654987
+              ],
+              [
+                -0.54199331,
+                -0.13973292,
+                -0.82868448,
+                2.776524
+              ]
+            ],
+            "upper_deg": -26.93684394445319,
+            "lower_deg": -37.12261921149869,
+            "marks_px": {
+              "P1n": [
+                409.81,
+                151.31
+              ],
+              "Ln": [
+                427.71,
+                293.64
+              ],
+              "An": [
+                599.61,
+                290.87
+              ],
+              "K": [
+                661.0,
+                338.42
+              ],
+              "Cn": [
+                935.34,
+                415.38
+              ],
+              "Lf": [
+                506.79,
+                289.62
+              ],
+              "H1n": [
+                258.48,
+                382.09
+              ],
+              "H2n": [
+                252.57,
+                534.49
+              ],
+              "H3n": [
+                246.23,
+                688.8
+              ],
+              "P2n": [
+                309.1,
+                446.24
+              ],
+              "Bn": [
+                429.59,
+                543.22
+              ],
+              "Qn": [
+                600.3,
+                462.08
+              ],
+              "Sn": [
+                695.58,
+                270.3
+              ]
+            }
+          },
+          "A666": {
+            "body_to_camera": [
+              [
+                0.80325056,
+                -0.00701256,
+                -0.5956,
+                -0.763379
+              ],
+              [
+                0.07778827,
+                -0.99013196,
+                0.11656621,
+                -0.666927
+              ],
+              [
+                -0.59054003,
+                -0.13996257,
+                -0.79477856,
+                2.829049
+              ]
+            ],
+            "upper_deg": -29.967653626461065,
+            "lower_deg": -43.03511976125405,
+            "marks_px": {
+              "P1n": [
+                431.57,
+                152.25
+              ],
+              "Ln": [
+                445.39,
+                291.49
+              ],
+              "An": [
+                603.0,
+                302.57
+              ],
+              "K": [
+                663.85,
+                349.41
+              ],
+              "Cn": [
+                911.63,
+                451.55
+              ],
+              "Lf": [
+                525.22,
+                287.43
+              ],
+              "H1n": [
+                285.23,
+                377.54
+              ],
+              "H2n": [
+                279.69,
+                525.11
+              ],
+              "H3n": [
+                274.27,
+                674.41
+              ],
+              "P2n": [
+                334.96,
+                439.7
+              ],
+              "Bn": [
+                443.89,
+                544.23
+              ],
+              "Tn": [
+                346.55,
+                702.35
+              ],
+              "Qn": [
+                612.75,
+                456.95
+              ],
+              "Sn": [
+                695.6,
+                287.44
+              ],
+              "Sf": [
+                772.85,
+                283.68
+              ],
+              "Pr": [
+                973.3,
+                520.8
+              ],
+              "Yn": [
+                1043.0,
+                512.0
+              ]
+            }
+          },
+          "A672": {
+            "body_to_camera": [
+              [
+                0.77132472,
+                -0.01104835,
+                -0.63634591,
+                -0.721966
+              ],
+              [
+                0.08003953,
+                -0.99022716,
+                0.11420964,
+                -0.676049
+              ],
+              [
+                -0.63138883,
+                -0.13902555,
+                -0.76290238,
+                2.878668
+              ]
+            ],
+            "upper_deg": -30.584973855676104,
+            "lower_deg": -44.247259346026254,
+            "marks_px": {
+              "P1n": [
+                450.6,
+                153.58
+              ],
+              "Ln": [
+                463.88,
+                289.97
+              ],
+              "An": [
+                609.09,
+                303.47
+              ],
+              "K": [
+                670.5,
+                349.57
+              ],
+              "Cn": [
+                899.41,
+                456.28
+              ],
+              "Lf": [
+                544.19,
+                285.64
+              ],
+              "H1n": [
+                307.9,
+                374.1
+              ],
+              "H2n": [
+                302.5,
+                517.5
+              ],
+              "H3n": [
+                297.1,
+                662.5
+              ],
+              "P2n": [
+                356.9,
+                434.9
+              ],
+              "Bn": [
+                459.5,
+                539.1
+              ],
+              "Tn": [
+                356.5,
+                693.1
+              ],
+              "Qn": [
+                624.5,
+                452.0
+              ],
+              "Sn": [
+                698.3,
+                289.5
+              ],
+              "Sf": [
+                780.8,
+                285.8
+              ]
+            }
+          },
+          "A678": {
+            "body_to_camera": [
+              [
+                0.74058012,
+                -0.0077905,
+                -0.67192291,
+                -0.693318
+              ],
+              [
+                0.08573005,
+                -0.99066615,
+                0.10597609,
+                -0.678584
+              ],
+              [
+                -0.66647689,
+                -0.13608777,
+                -0.73299978,
+                2.944828
+              ]
+            ],
+            "upper_deg": -26.731934278061782,
+            "lower_deg": -36.72462054022271,
+            "marks_px": {
+              "P1n": [
+                466.0,
+                157.96
+              ],
+              "Ln": [
+                483.25,
+                291.24
+              ],
+              "An": [
+                617.94,
+                285.93
+              ],
+              "K": [
+                682.24,
+                331.57
+              ],
+              "Cn": [
+                899.45,
+                404.04
+              ],
+              "Lf": [
+                563.62,
+                287.49
+              ],
+              "H1n": [
+                325.92,
+                372.41
+              ],
+              "H2n": [
+                319.66,
+                511.61
+              ],
+              "H3n": [
+                313.5,
+                652.2
+              ],
+              "P2n": [
+                373.68,
+                431.91
+              ],
+              "Bn": [
+                475.99,
+                522.85
+              ],
+              "Tn": [
+                372.23,
+                657.11
+              ],
+              "Qn": [
+                629.29,
+                451.19
+              ],
+              "Sn": [
+                703.89,
+                264.77
+              ],
+              "Sf": [
+                790.46,
+                264.91
+              ]
+            }
+          },
+          "A684": {
+            "body_to_camera": [
+              [
+                0.71082833,
+                -0.00419987,
+                -0.70335301,
+                -0.671647
+              ],
+              [
+                0.08835413,
+                -0.99152805,
+                0.09521379,
+                -0.672833
+              ],
+              [
+                -0.69779412,
+                -0.1298248,
+                -0.70443515,
+                3.002438
+              ]
+            ],
+            "upper_deg": -21.132467090017354,
+            "lower_deg": -25.86820339142612,
+            "marks_px": {
+              "P1n": [
+                477.72,
+                164.14
+              ],
+              "Ln": [
+                500.44,
+                293.52
+              ],
+              "An": [
+                624.83,
+                260.6
+              ],
+              "K": [
+                692.55,
+                305.3
+              ],
+              "Cn": [
+                898.81,
+                322.47
+              ],
+              "Lf": [
+                581.28,
+                290.65
+              ],
+              "H1n": [
+                339.39,
+                372.91
+              ],
+              "H2n": [
+                332.09,
+                508.43
+              ],
+              "H3n": [
+                325.06,
+                645.38
+              ],
+              "P2n": [
+                385.95,
+                431.36
+              ],
+              "Qn": [
+                629.77,
+                452.97
+              ],
+              "Sn": [
+                706.74,
+                229.7
+              ],
+              "Sf": [
+                797.72,
+                234.51
+              ]
+            }
+          },
+          "A690": {
+            "body_to_camera": [
+              [
+                0.68984705,
+                -0.00305176,
+                -0.72394871,
+                -0.650319
+              ],
+              [
+                0.0898809,
+                -0.99189329,
+                0.08982831,
+                -0.669422
+              ],
+              [
+                -0.718354,
+                -0.12703696,
+                -0.68398036,
+                3.05409
+              ]
+            ],
+            "upper_deg": -16.429124892752096,
+            "lower_deg": -16.649655895973243,
+            "marks_px": {
+              "P1n": [
+                489.66,
+                168.85
+              ],
+              "Ln": [
+                516.12,
+                294.24
+              ],
+              "An": [
+                632.42,
+                238.52
+              ],
+              "K": [
+                702.63,
+                281.72
+              ],
+              "Cn": [
+                899.26,
+                249.5
+              ],
+              "Lf": [
+                595.67,
+                291.15
+              ],
+              "H1n": [
+                352.94,
+                373.94
+              ],
+              "H2n": [
+                344.94,
+                506.59
+              ],
+              "H3n": [
+                337.51,
+                640.77
+              ],
+              "P2n": [
+                398.67,
+                431.34
+              ],
+              "Qn": [
+                634.27,
+                454.25
+              ],
+              "Sn": [
+                710.34,
+                200.46
+              ],
+              "Sf": [
+                804.58,
+                207.45
+              ],
+              "Pr": [
+                987.5,
+                325.8
+              ],
+              "Yn": [
+                1050.8,
+                284.5
+              ]
+            },
+            "shoulder_px": [
+              950,
+              314
+            ]
+          },
+          "C1058": {
+            "body_to_camera": [
+              [
+                0.999839,
+                -0.00425471,
+                -0.01743174,
+                -0.906125
+              ],
+              [
+                -0.0042725,
+                -0.99999039,
+                -0.00098376,
+                -0.537206
+              ],
+              [
+                -0.01742738,
+                0.00105808,
+                -0.99984757,
+                5.192904
+              ]
+            ],
+            "upper_deg": -13.245287828666019,
+            "lower_deg": -10.252394503929914,
+            "marks_px": {
+              "P2n": [
+                100.6,
+                483.92
+              ],
+              "H1n": [
+                84.69,
+                392.43
+              ],
+              "H2n": [
+                80.84,
+                589.64
+              ],
+              "G1f": [
+                180.34,
+                397.67
+              ],
+              "Bo": [
+                291.48,
+                515.84
+              ],
+              "Tn": [
+                441.99,
+                548.59
+              ],
+              "Ln": [
+                254.49,
+                279.39
+              ],
+              "An": [
+                563.46,
+                188.1
+              ],
+              "K": [
+                603.12,
+                239.92
+              ],
+              "Sn": [
+                663.5,
+                142.67
+              ],
+              "Cn": [
+                1002.55,
+                177.81
+              ],
+              "Yn": [
+                1101.07,
+                209.73
+              ]
+            }
+          },
+          "C1062": {
+            "body_to_camera": [
+              [
+                0.99983953,
+                -0.00403737,
+                -0.01745304,
+                -0.905169
+              ],
+              [
+                -0.0040553,
+                -0.99999129,
+                -0.000992,
+                -0.536246
+              ],
+              [
+                -0.01744888,
+                0.00106262,
+                -0.99984719,
+                5.193983
+              ]
+            ],
+            "upper_deg": -13.0043199853097,
+            "lower_deg": -9.760278902983954,
+            "marks_px": {
+              "P2n": [
+                101.15,
+                484.46
+              ],
+              "H1n": [
+                85.13,
+                393.05
+              ],
+              "H2n": [
+                81.24,
+                590.21
+              ],
+              "G1f": [
+                180.8,
+                398.18
+              ],
+              "Bo": [
+                292.33,
+                514.79
+              ],
+              "Tn": [
+                442.86,
+                545.67
+              ],
+              "Ln": [
+                255.64,
+                279.66
+              ],
+              "An": [
+                564.31,
+                187.14
+              ],
+              "K": [
+                604.22,
+                238.8
+              ],
+              "K2": [
+                571.61,
+                229.74
+              ],
+              "Sn": [
+                664.12,
+                141.36
+              ],
+              "Cn": [
+                1003.09,
+                175.42
+              ],
+              "Yn": [
+                1101.74,
+                207.31
+              ]
+            }
+          },
+          "C1068": {
+            "body_to_camera": [
+              [
+                0.99983842,
+                -0.00385318,
+                -0.01755832,
+                -0.904523
+              ],
+              [
+                -0.00385087,
+                -0.99999257,
+                0.00016519,
+                -0.541371
+              ],
+              [
+                -0.01755883,
+                -9.755e-05,
+                -0.99984583,
+                5.193299
+              ]
+            ],
+            "upper_deg": -13.061075272283237,
+            "lower_deg": -9.876305929749378,
+            "marks_px": {
+              "P2n": [
+                101.37,
+                482.04
+              ],
+              "H1n": [
+                85.37,
+                390.58
+              ],
+              "H2n": [
+                81.66,
+                587.82
+              ],
+              "G1f": [
+                181.05,
+                395.69
+              ],
+              "Bo": [
+                292.47,
+                512.93
+              ],
+              "Tn": [
+                443.01,
+                544.05
+              ],
+              "Ln": [
+                255.7,
+                277.27
+              ],
+              "An": [
+                564.49,
+                185.2
+              ],
+              "K": [
+                604.36,
+                236.8
+              ],
+              "K2": [
+                571.89,
+                227.51
+              ],
+              "Sn": [
+                664.32,
+                139.58
+              ],
+              "Cn": [
+                1003.38,
+                174.04
+              ],
+              "Yn": [
+                1102.06,
+                205.77
+              ]
+            }
+          },
+          "C1074": {
+            "body_to_camera": [
+              [
+                0.99983325,
+                -0.00405188,
+                -0.01780616,
+                -0.903977
+              ],
+              [
+                -0.0040342,
+                -0.99999133,
+                0.0010287,
+                -0.548336
+              ],
+              [
+                -0.01781017,
+                -0.0009567,
+                -0.99984093,
+                5.192401
+              ]
+            ],
+            "upper_deg": -13.231914175772364,
+            "lower_deg": -10.225116496797826,
+            "marks_px": {
+              "P2n": [
+                101.6,
+                478.61
+              ],
+              "H1n": [
+                85.74,
+                387.19
+              ],
+              "H2n": [
+                81.84,
+                584.15
+              ],
+              "G1f": [
+                181.3,
+                392.49
+              ],
+              "Bo": [
+                292.59,
+                510.41
+              ],
+              "Tn": [
+                442.93,
+                543.04
+              ],
+              "Ln": [
+                255.53,
+                274.0
+              ],
+              "An": [
+                564.49,
+                182.84
+              ],
+              "K": [
+                604.24,
+                234.64
+              ],
+              "K2": [
+                571.74,
+                225.23
+              ],
+              "Sn": [
+                664.51,
+                137.45
+              ],
+              "Cn": [
+                1003.44,
+                172.72
+              ],
+              "Yn": [
+                1102.17,
+                204.33
+              ]
+            }
+          },
+          "C1080": {
+            "body_to_camera": [
+              [
+                0.99982672,
+                -0.0019358,
+                -0.01851426,
+                -0.902363
+              ],
+              [
+                -0.0016127,
+                -0.99984643,
+                0.01745049,
+                -0.634343
+              ],
+              [
+                -0.0185452,
+                -0.01741761,
+                -0.9996763,
+                5.191244
+              ]
+            ],
+            "upper_deg": -14.018334981470428,
+            "lower_deg": -11.822658921729579,
+            "marks_px": {
+              "P2n": [
+                102.28,
+                437.21
+              ],
+              "P2f": [
+                175.88,
+                424.14
+              ],
+              "H1n": [
+                86.1,
+                346.45
+              ],
+              "H2n": [
+                82.66,
+                542.34
+              ],
+              "G1f": [
+                182.03,
+                351.52
+              ],
+              "G3f": [
+                192.57,
+                685.12
+              ],
+              "Bo": [
+                292.19,
+                474.29
+              ],
+              "Tn": [
+                441.7,
+                512.64
+              ],
+              "Ln": [
+                253.55,
+                233.84
+              ],
+              "An": [
+                563.85,
+                148.07
+              ],
+              "K": [
+                603.04,
+                199.86
+              ],
+              "K2": [
+                570.74,
+                190.13
+              ],
+              "Sn": [
+                664.75,
+                103.74
+              ],
+              "Cn": [
+                1002.45,
+                144.05
+              ],
+              "Yn": [
+                1101.45,
+                177.22
+              ]
+            }
+          },
+          "C1086": {
+            "body_to_camera": [
+              [
+                0.99982167,
+                -0.00155563,
+                -0.01882038,
+                -0.900495
+              ],
+              [
+                -0.00068691,
+                -0.99893767,
+                0.04607669,
+                -0.78264
+              ],
+              [
+                -0.01887206,
+                -0.04605555,
+                -0.9987606,
+                5.163892
+              ]
+            ],
+            "upper_deg": -16.67872200102606,
+            "lower_deg": -17.144381033976465,
+            "marks_px": {
+              "P2n": [
+                102.46,
+                366.62
+              ],
+              "P2f": [
+                175.86,
+                353.19
+              ],
+              "H1n": [
+                85.94,
+                275.58
+              ],
+              "H2n": [
+                83.0,
+                471.57
+              ],
+              "H3n": [
+                81.7,
+                680.9
+              ],
+              "G1f": [
+                181.99,
+                280.54
+              ],
+              "G3f": [
+                193.16,
+                614.3
+              ],
+              "Bo": [
+                288.42,
+                420.65
+              ],
+              "Tn": [
+                434.42,
+                477.09
+              ],
+              "Ln": [
+                245.81,
+                164.93
+              ],
+              "An": [
+                559.86,
+                93.2
+              ],
+              "K": [
+                596.87,
+                146.26
+              ],
+              "K2": [
+                565.16,
+                135.38
+              ],
+              "Sn": [
+                663.0,
+                53.15
+              ],
+              "Qn": [
+                495.26,
+                361.34
+              ],
+              "Cn": [
+                999.32,
+                110.79
+              ],
+              "Yn": [
+                1096.93,
+                147.5
+              ]
+            }
+          },
+          "C1092": {
+            "body_to_camera": [
+              [
+                0.99980009,
+                -0.00211878,
+                -0.01988217,
+                -0.897382
+              ],
+              [
+                -0.00073234,
+                -0.9975829,
+                0.06948258,
+                -0.902283
+              ],
+              [
+                -0.01998133,
+                -0.06945413,
+                -0.99738502,
+                5.135147
+              ]
+            ],
+            "upper_deg": -21.318898383420574,
+            "lower_deg": -26.230411171566786,
+            "marks_px": {
+              "P2n": [
+                103.37,
+                309.08
+              ],
+              "P2f": [
+                176.74,
+                295.38
+              ],
+              "H1n": [
+                86.54,
+                217.94
+              ],
+              "H2n": [
+                84.21,
+                414.54
+              ],
+              "H3n": [
+                83.38,
+                624.59
+              ],
+              "G1f": [
+                182.83,
+                222.67
+              ],
+              "G3f": [
+                194.42,
+                557.52
+              ],
+              "Bo": [
+                278.54,
+                391.44
+              ],
+              "Tn": [
+                414.81,
+                478.6
+              ],
+              "Ln": [
+                232.51,
+                109.95
+              ],
+              "An": [
+                551.06,
+                63.43
+              ],
+              "K": [
+                584.43,
+                118.95
+              ],
+              "K2": [
+                553.67,
+                105.03
+              ],
+              "Sn": [
+                657.49,
+                31.09
+              ],
+              "Qn": [
+                496.23,
+                303.64
+              ],
+              "Cn": [
+                988.64,
+                117.22
+              ],
+              "Yn": [
+                1083.32,
+                160.16
+              ]
+            }
+          },
+          "C1098": {
+            "body_to_camera": [
+              [
+                0.99980027,
+                -0.00331659,
+                -0.01970838,
+                -0.897343
+              ],
+              [
+                -0.00181602,
+                -0.9971309,
+                0.07567473,
+                -0.937896
+              ],
+              [
+                -0.01990281,
+                -0.07562383,
+                -0.99693777,
+                5.121816
+              ]
+            ],
+            "upper_deg": -25.52242298942812,
+            "lower_deg": -34.378141191306625,
+            "marks_px": {
+              "P2n": [
+                103.1,
+                291.92
+              ],
+              "P2f": [
+                176.5,
+                278.3
+              ],
+              "H1n": [
+                86.03,
+                200.42
+              ],
+              "H2n": [
+                84.05,
+                397.65
+              ],
+              "H3n": [
+                83.45,
+                608.31
+              ],
+              "G1f": [
+                182.49,
+                205.36
+              ],
+              "G3f": [
+                194.55,
+                541.03
+              ],
+              "Bo": [
+                265.35,
+                397.42
+              ],
+              "Tn": [
+                389.36,
+                510.21
+              ],
+              "Ln": [
+                219.53,
+                93.92
+              ],
+              "An": [
+                540.02,
+                70.89
+              ],
+              "K": [
+                569.71,
+                128.05
+              ],
+              "K2": [
+                540.24,
+                111.8
+              ],
+              "Sn": [
+                648.87,
+                45.68
+              ],
+              "Qn": [
+                496.08,
+                286.39
+              ],
+              "Cn": [
+                972.65,
+                157.31
+              ],
+              "Yn": [
+                1064.26,
+                205.69
+              ]
+            }
+          },
+          "C1104": {
+            "body_to_camera": [
+              [
+                0.99982744,
+                -0.00327716,
+                -0.0182854,
+                -0.89814
+              ],
+              [
+                -0.00187314,
+                -0.99708477,
+                0.07627881,
+                -0.941735
+              ],
+              [
+                -0.01848207,
+                -0.07623139,
+                -0.99691885,
+                5.123686
+              ]
+            ],
+            "upper_deg": -28.087375144777013,
+            "lower_deg": -39.36073923806437,
+            "marks_px": {
+              "P2n": [
+                102.8,
+                290.0
+              ],
+              "P2f": [
+                176.3,
+                276.3
+              ],
+              "H1n": [
+                85.8,
+                198.5
+              ],
+              "H2n": [
+                83.8,
+                395.8
+              ],
+              "H3n": [
+                83.3,
+                606.5
+              ],
+              "G1f": [
+                182.3,
+                203.5
+              ],
+              "G3f": [
+                194.3,
+                539.3
+              ],
+              "Bf": [
+                313.3,
+                385.3
+              ],
+              "Bo": [
+                255.5,
+                408.8
+              ],
+              "Tn": [
+                370.0,
+                536.3
+              ],
+              "Ln": [
+                211.3,
+                92.5
+              ],
+              "An": [
+                532.0,
+                84.5
+              ],
+              "K": [
+                559.5,
+                142.5
+              ],
+              "K2": [
+                530.8,
+                124.5
+              ],
+              "Sn": [
+                642.0,
+                64.0
+              ],
+              "Qn": [
+                495.8,
+                284.5
+              ],
+              "Cn": [
+                959.8,
+                190.8
+              ],
+              "Yn": [
+                1049.5,
+                242.5
+              ],
+              "Pr": [
+                987.0,
+                262.0
+              ]
+            },
+            "shoulder_px": [
+              945,
+              243
+            ]
+          },
+          "C1112": {
+            "body_to_camera": [
+              [
+                0.99983036,
+                -0.00432155,
+                -0.01790451,
+                -0.900644
+              ],
+              [
+                -0.00309144,
+                -0.9976689,
+                0.06817043,
+                -0.904948
+              ],
+              [
+                -0.01815737,
+                -0.06810352,
+                -0.99751302,
+                5.124484
+              ]
+            ],
+            "upper_deg": -29.001743045204766,
+            "lower_deg": -41.144569221805114,
+            "marks_px": {
+              "P2n": [
+                101.57,
+                307.83
+              ],
+              "P2f": [
+                175.13,
+                294.13
+              ],
+              "H1n": [
+                84.71,
+                216.34
+              ],
+              "H2n": [
+                82.56,
+                413.94
+              ],
+              "H3n": [
+                82.02,
+                625.33
+              ],
+              "G1f": [
+                181.04,
+                221.26
+              ],
+              "G3f": [
+                193.09,
+                557.69
+              ],
+              "Bf": [
+                309.21,
+                406.97
+              ],
+              "Bo": [
+                251.05,
+                431.0
+              ],
+              "Tn": [
+                362.56,
+                563.05
+              ],
+              "Ln": [
+                207.64,
+                110.19
+              ],
+              "An": [
+                527.98,
+                107.18
+              ],
+              "K": [
+                554.82,
+                165.45
+              ],
+              "K2": [
+                526.36,
+                146.99
+              ],
+              "Sn": [
+                638.32,
+                88.18
+              ],
+              "Qn": [
+                494.56,
+                302.41
+              ],
+              "Cn": [
+                954.12,
+                220.03
+              ],
+              "Yn": [
+                1043.1,
+                272.41
+              ]
+            }
+          },
+          "B722": {
+            "body_to_camera": [
+              [
+                0.99988312,
+                -0.00437883,
+                -0.01464855,
+                -0.911484
+              ],
+              [
+                -0.00366018,
+                -0.99880523,
+                0.04873107,
+                -0.800864
+              ],
+              [
+                -0.01484444,
+                -0.04867176,
+                -0.99870451,
+                5.142386
+              ]
+            ],
+            "upper_deg": -25.277056253661186,
+            "lower_deg": -33.90256748910176,
+            "marks_px": {
+              "An": [
+                542.35,
+                143.89
+              ],
+              "K": [
+                571.77,
+                201.33
+              ],
+              "K2": [
+                541.97,
+                184.85
+              ],
+              "Sn": [
+                650.52,
+                117.9
+              ],
+              "Cn": [
+                972.93,
+                229.06
+              ],
+              "Yn": [
+                1063.83,
+                273.56
+              ],
+              "H1n": [
+                87.54,
+                273.51
+              ],
+              "G1f": [
+                184.26,
+                278.74
+              ],
+              "P2n": [
+                104.89,
+                364.95
+              ],
+              "P2f": [
+                179.1,
+                351.26
+              ],
+              "Qn": [
+                497.91,
+                359.31
+              ]
+            }
+          },
+          "B726": {
+            "body_to_camera": [
+              [
+                0.99987902,
+                -0.00468991,
+                -0.01483069,
+                -0.910804
+              ],
+              [
+                -0.00389544,
+                -0.99857886,
+                0.05315146,
+                -0.821536
+              ],
+              [
+                -0.01505889,
+                -0.05308726,
+                -0.99847633,
+                5.136304
+              ]
+            ],
+            "upper_deg": -27.52024476653273,
+            "lower_deg": -38.2567184361216,
+            "marks_px": {
+              "An": [
+                536.09,
+                147.27
+              ],
+              "K": [
+                563.57,
+                205.39
+              ],
+              "K2": [
+                534.52,
+                187.4
+              ],
+              "Sn": [
+                645.35,
+                125.11
+              ],
+              "Cn": [
+                963.03,
+                249.53
+              ],
+              "Yn": [
+                1052.17,
+                296.56
+              ],
+              "H1n": [
+                87.57,
+                263.6
+              ],
+              "G1f": [
+                184.52,
+                268.7
+              ],
+              "P2n": [
+                105.08,
+                355.27
+              ],
+              "P2f": [
+                179.24,
+                341.44
+              ],
+              "Qn": [
+                498.02,
+                349.31
+              ],
+              "Ln": [
+                214.88,
+                158.13
+              ]
+            }
+          },
+          "B731": {
+            "body_to_camera": [
+              [
+                0.99986746,
+                -0.00380001,
+                -0.01583117,
+                -0.910293
+              ],
+              [
+                -0.00289659,
+                -0.99838688,
+                0.05670311,
+                -0.840166
+              ],
+              [
+                -0.0160211,
+                -0.05664974,
+                -0.99826556,
+                5.132634
+              ]
+            ],
+            "upper_deg": -29.1753386971431,
+            "lower_deg": -41.48384228820002,
+            "marks_px": {
+              "An": [
+                530.73,
+                148.2
+              ],
+              "K": [
+                557.07,
+                206.82
+              ],
+              "K2": [
+                528.34,
+                187.83
+              ],
+              "Sn": [
+                640.76,
+                129.13
+              ],
+              "Cn": [
+                954.27,
+                263.28
+              ],
+              "Yn": [
+                1042.2,
+                312.59
+              ],
+              "H1n": [
+                87.5,
+                254.5
+              ],
+              "G1f": [
+                184.5,
+                259.8
+              ],
+              "P2n": [
+                104.8,
+                346.3
+              ],
+              "P2f": [
+                179.0,
+                332.5
+              ],
+              "Qn": [
+                498.0,
+                340.3
+              ],
+              "Ln": [
+                209.8,
+                149.5
+              ],
+              "Tn": [
+                362.8,
+                603.8
+              ],
+              "Pr": [
+                980.8,
+                333.3
+              ]
+            },
+            "shoulder_px": [
+              938,
+              309
+            ]
+          },
+          "B735": {
+            "body_to_camera": [
+              [
+                0.99988071,
+                -0.00390329,
+                -0.01494416,
+                -0.9116
+              ],
+              [
+                -0.00304492,
+                -0.99836747,
+                0.05703623,
+                -0.841856
+              ],
+              [
+                -0.01514239,
+                -0.05698392,
+                -0.99826026,
+                5.13318
+              ]
+            ],
+            "upper_deg": -29.702654699880576,
+            "lower_deg": -42.51574566292591,
+            "marks_px": {
+              "An": [
+                528.48,
+                150.54
+              ],
+              "K": [
+                554.26,
+                209.34
+              ],
+              "K2": [
+                525.67,
+                190.05
+              ],
+              "Sn": [
+                638.57,
+                132.55
+              ],
+              "Cn": [
+                951.21,
+                269.51
+              ],
+              "Yn": [
+                1038.65,
+                319.35
+              ],
+              "H1n": [
+                87.17,
+                253.63
+              ],
+              "G1f": [
+                184.29,
+                258.9
+              ],
+              "P2n": [
+                104.28,
+                345.59
+              ],
+              "Qn": [
+                497.64,
+                339.58
+              ],
+              "Ln": [
+                207.68,
+                148.6
+              ]
+            }
+          },
+          "B738": {
+            "body_to_camera": [
+              [
+                0.99995608,
+                -0.00346454,
+                -0.00870794,
+                -0.91321
+              ],
+              [
+                -0.00297027,
+                -0.99841813,
+                0.05614635,
+                -0.834243
+              ],
+              [
+                -0.00888869,
+                -0.05611802,
+                -0.99838457,
+                5.128433
+              ]
+            ],
+            "upper_deg": -29.083377175693425,
+            "lower_deg": -41.304088063760844,
+            "marks_px": {
+              "An": [
+                530.01,
+                150.6
+              ],
+              "K": [
+                556.23,
+                209.31
+              ],
+              "K2": [
+                527.46,
+                190.34
+              ],
+              "Sn": [
+                639.89,
+                131.65
+              ],
+              "Cn": [
+                954.4,
+                265.02
+              ],
+              "Yn": [
+                1042.12,
+                314.19
+              ],
+              "H1n": [
+                86.74,
+                257.32
+              ],
+              "P2n": [
+                104.04,
+                349.35
+              ],
+              "Qn": [
+                497.19,
+                343.34
+              ],
+              "Ln": [
+                209.05,
+                151.81
+              ]
+            }
+          },
+          "B742": {
+            "body_to_camera": [
+              [
+                0.99995565,
+                -0.00441908,
+                -0.00831653,
+                -0.914751
+              ],
+              [
+                -0.00399363,
+                -0.9987163,
+                0.05049549,
+                -0.805097
+              ],
+              [
+                -0.008529,
+                -0.05046004,
+                -0.99868966,
+                5.131239
+              ]
+            ],
+            "upper_deg": -26.685292522476644,
+            "lower_deg": -36.63404974627318,
+            "marks_px": {
+              "An": [
+                536.9,
+                150.22
+              ],
+              "K": [
+                565.3,
+                208.03
+              ],
+              "K2": [
+                535.85,
+                190.55
+              ],
+              "Sn": [
+                645.82,
+                126.71
+              ],
+              "Cn": [
+                965.64,
+                245.89
+              ],
+              "Yn": [
+                1055.51,
+                292.04
+              ],
+              "H1n": [
+                86.43,
+                270.97
+              ],
+              "P2n": [
+                103.54,
+                363.33
+              ],
+              "Qn": [
+                496.85,
+                357.37
+              ],
+              "Ln": [
+                215.67,
+                165.34
+              ]
+            }
+          },
+          "B746": {
+            "body_to_camera": [
+              [
+                0.99995715,
+                -0.00307436,
+                -0.00873138,
+                -0.915232
+              ],
+              [
+                -0.00278013,
+                -0.99943444,
+                0.03351223,
+                -0.747293
+              ],
+              [
+                -0.00882947,
+                -0.03348652,
+                -0.99940017,
+                5.148385
+              ]
+            ],
+            "upper_deg": -23.194963459581896,
+            "lower_deg": -29.86908335774757,
+            "marks_px": {
+              "An": [
+                546.41,
+                157.23
+              ],
+              "K": [
+                577.52,
+                213.94
+              ],
+              "K2": [
+                547.3,
+                198.61
+              ],
+              "Sn": [
+                653.49,
+                127.91
+              ],
+              "Cn": [
+                979.58,
+                226.48
+              ],
+              "Yn": [
+                1072.1,
+                268.41
+              ],
+              "H1n": [
+                86.52,
+                299.3
+              ],
+              "Qn": [
+                496.72,
+                385.7
+              ],
+              "Ln": [
+                226.2,
+                192.18
+              ],
+              "Bo": [
+                273.54,
+                481.29
+              ]
+            }
+          },
+          "B750": {
+            "body_to_camera": [
+              [
+                0.99994498,
+                -0.00386635,
+                -0.00975165,
+                -0.915958
+              ],
+              [
+                -0.00365595,
+                -0.99976212,
+                0.02150189,
+                -0.682311
+              ],
+              [
+                -0.00983247,
+                -0.02146506,
+                -0.99972125,
+                5.15787
+              ]
+            ],
+            "upper_deg": -19.7309912067731,
+            "lower_deg": -23.139713887538594,
+            "marks_px": {
+              "An": [
+                554.61,
+                166.75
+              ],
+              "K": [
+                588.7,
+                222.13
+              ],
+              "K2": [
+                557.52,
+                208.92
+              ],
+              "Sn": [
+                659.5,
+                131.41
+              ],
+              "Cn": [
+                990.71,
+                208.89
+              ],
+              "Yn": [
+                1085.38,
+                246.36
+              ],
+              "H1n": [
+                86.67,
+                330.11
+              ],
+              "Qn": [
+                496.49,
+                416.89
+              ],
+              "Ln": [
+                236.72,
+                221.71
+              ],
+              "Bo": [
+                282.64,
+                492.5
+              ]
+            }
+          },
+          "B754": {
+            "body_to_camera": [
+              [
+                0.99990098,
+                -0.00387118,
+                -0.01352944,
+                -0.916731
+              ],
+              [
+                -0.00371295,
+                -0.99992465,
+                0.01170118,
+                -0.617906
+              ],
+              [
+                -0.01357372,
+                -0.01164979,
+                -0.99984001,
+                5.172331
+              ]
+            ],
+            "upper_deg": -16.787895079967576,
+            "lower_deg": -17.360519744768364,
+            "marks_px": {
+              "An": [
+                559.96,
+                179.52
+              ],
+              "K": [
+                596.45,
+                233.68
+              ],
+              "K2": [
+                564.61,
+                222.21
+              ],
+              "Sn": [
+                662.67,
+                139.15
+              ],
+              "Cn": [
+                997.67,
+                198.58
+              ],
+              "Yn": [
+                1093.8,
+                232.06
+              ],
+              "H1n": [
+                86.32,
+                361.35
+              ],
+              "Qn": [
+                496.13,
+                448.26
+              ],
+              "Bo": [
+                288.24,
+                505.99
+              ]
+            }
+          },
+          "B758": {
+            "body_to_camera": [
+              [
+                0.99989026,
+                -0.00307905,
+                -0.01449099,
+                -0.916983
+              ],
+              [
+                -0.00302289,
+                -0.99998784,
+                0.00389546,
+                -0.566487
+              ],
+              [
+                -0.01450281,
+                -0.00385123,
+                -0.99988741,
+                5.182437
+              ]
+            ],
+            "upper_deg": -14.229925725291116,
+            "lower_deg": -12.25033662245934,
+            "marks_px": {
+              "An": [
+                564.39,
+                188.49
+              ],
+              "K": [
+                602.86,
+                241.47
+              ],
+              "K2": [
+                570.4,
+                231.35
+              ],
+              "Sn": [
+                664.96,
+                144.15
+              ],
+              "Cn": [
+                1001.64,
+                187.65
+              ],
+              "Yn": [
+                1099.0,
+                217.69
+              ],
+              "Bo": [
+                291.89,
+                514.01
+              ],
+              "Tn": [
+                442.52,
+                554.92
+              ],
+              "P1n": [
+                201.25,
+                100.34
+              ],
+              "Bf": [
+                349.23,
+                498.45
+              ],
+              "G1f": [
+                182.0,
+                391.8
+              ]
+            }
+          },
+          "B762": {
+            "body_to_camera": [
+              [
+                0.99986033,
+                -0.00459983,
+                -0.01606715,
+                -0.917283
+              ],
+              [
+                -0.00456899,
+                -0.99998765,
+                0.00195548,
+                -0.543646
+              ],
+              [
+                -0.01607594,
+                -0.00188179,
+                -0.999869,
+                5.184432
+              ]
+            ],
+            "upper_deg": -13.012171009439697,
+            "lower_deg": -9.7763334682857,
+            "marks_px": {
+              "An": [
+                566.39,
+                190.98
+              ],
+              "K": [
+                605.66,
+                243.45
+              ],
+              "K2": [
+                573.08,
+                233.93
+              ],
+              "Sn": [
+                665.8,
+                144.51
+              ],
+              "Cn": [
+                1002.64,
+                180.38
+              ],
+              "Yn": [
+                1100.61,
+                208.8
+              ],
+              "Bo": [
+                293.5,
+                517.62
+              ],
+              "Tn": [
+                444.85,
+                549.42
+              ],
+              "P1n": [
+                200.95,
+                111.39
+              ],
+              "Ln": [
+                257.6,
+                283.81
+              ],
+              "Bf": [
+                350.73,
+                502.09
+              ]
+            }
+          },
+          "B766": {
+            "body_to_camera": [
+              [
+                0.99987063,
+                -0.00404718,
+                -0.01556725,
+                -0.916456
+              ],
+              [
+                -0.00406738,
+                -0.99999093,
+                -0.00126647,
+                -0.526659
+              ],
+              [
+                -0.01556199,
+                0.00132962,
+                -0.99987802,
+                5.180745
+              ]
+            ],
+            "upper_deg": -13.264863336631597,
+            "lower_deg": -10.292315157736482,
+            "marks_px": {
+              "An": [
+                566.14,
+                200.99
+              ],
+              "K": [
+                605.26,
+                253.49
+              ],
+              "K2": [
+                572.64,
+                243.76
+              ],
+              "Sn": [
+                665.93,
+                155.15
+              ],
+              "Cn": [
+                1003.84,
+                192.09
+              ],
+              "Yn": [
+                1101.35,
+                220.83
+              ],
+              "Bo": [
+                293.37,
+                527.95
+              ],
+              "Tn": [
+                444.46,
+                561.42
+              ],
+              "P1n": [
+                201.05,
+                119.26
+              ],
+              "Ln": [
+                257.06,
+                291.66
+              ],
+              "Bf": [
+                350.69,
+                511.79
+              ],
+              "G1f": [
+                182.3,
+                409.5
+              ]
+            }
+          },
+          "B770": {
+            "body_to_camera": [
+              [
+                0.9998537,
+                -0.00411138,
+                -0.01660326,
+                -0.914788
+              ],
+              [
+                -0.00408347,
+                -0.99999019,
+                0.00171447,
+                -0.544161
+              ],
+              [
+                -0.01661015,
+                -0.00164642,
+                -0.99986069,
+                5.185067
+              ]
+            ],
+            "upper_deg": -13.155696657691882,
+            "lower_deg": -10.069580632249867,
+            "marks_px": {
+              "An": [
+                567.28,
+                191.98
+              ],
+              "K": [
+                606.36,
+                244.41
+              ],
+              "K2": [
+                573.72,
+                234.83
+              ],
+              "Sn": [
+                666.82,
+                145.96
+              ],
+              "Cn": [
+                1004.31,
+                182.87
+              ],
+              "Yn": [
+                1102.03,
+                211.33
+              ],
+              "Bo": [
+                294.54,
+                518.7
+              ],
+              "Tn": [
+                445.73,
+                550.64
+              ],
+              "P1n": [
+                201.64,
+                111.35
+              ],
+              "Ln": [
+                258.35,
+                283.18
+              ],
+              "Bf": [
+                352.41,
+                502.29
+              ]
+            }
+          },
+          "B774": {
+            "body_to_camera": [
+              [
+                0.99986007,
+                -0.00318037,
+                -0.01642326,
+                -0.912714
+              ],
+              [
+                -0.00299491,
+                -0.99993162,
+                0.01130449,
+                -0.59494
+              ],
+              [
+                -0.01645809,
+                -0.01125372,
+                -0.99980122,
+                5.180733
+              ]
+            ],
+            "upper_deg": -13.262660086795842,
+            "lower_deg": -10.287822459058551,
+            "marks_px": {
+              "An": [
+                567.9,
+                168.72
+              ],
+              "K": [
+                607.06,
+                221.12
+              ],
+              "K2": [
+                574.44,
+                211.47
+              ],
+              "Sn": [
+                667.89,
+                122.87
+              ],
+              "Cn": [
+                1005.54,
+                160.3
+              ],
+              "Yn": [
+                1103.27,
+                189.21
+              ],
+              "Bo": [
+                295.25,
+                495.27
+              ],
+              "Tn": [
+                446.37,
+                528.16
+              ],
+              "P1n": [
+                202.55,
+                87.53
+              ],
+              "Ln": [
+                258.86,
+                259.34
+              ],
+              "Bf": [
+                353.11,
+                479.0
+              ],
+              "P2n": [
+                105.07,
+                462.94
+              ],
+              "P2f": [
+                179.19,
+                449.44
+              ],
+              "H1n": [
+                87.48,
+                372.34
+              ],
+              "H2n": [
+                84.01,
+                568.72
+              ],
+              "G1f": [
+                184.66,
+                377.02
+              ],
+              "G2f": [
+                189.01,
+                540.64
+              ]
+            }
+          },
+          "B777": {
+            "body_to_camera": [
+              [
+                0.99986139,
+                -0.00320376,
+                -0.01633822,
+                -0.912675
+              ],
+              [
+                -0.00289405,
+                -0.99981634,
+                0.01894509,
+                -0.635729
+              ],
+              [
+                -0.01639592,
+                -0.01889518,
+                -0.99968702,
+                5.174158
+              ]
+            ],
+            "upper_deg": -13.348858214274166,
+            "lower_deg": -10.463511161656973,
+            "marks_px": {
+              "An": [
+                567.69,
+                149.48
+              ],
+              "K": [
+                606.83,
+                201.98
+              ],
+              "K2": [
+                574.3,
+                192.35
+              ],
+              "Sn": [
+                667.9,
+                103.86
+              ],
+              "Cn": [
+                1005.64,
+                141.82
+              ],
+              "Yn": [
+                1103.25,
+                170.87
+              ],
+              "Bo": [
+                295.03,
+                476.34
+              ],
+              "Tn": [
+                446.19,
+                509.68
+              ],
+              "P1n": [
+                202.28,
+                67.65
+              ],
+              "Ln": [
+                258.43,
+                239.85
+              ],
+              "Bf": [
+                352.86,
+                459.94
+              ],
+              "P2n": [
+                105.01,
+                443.62
+              ],
+              "P2f": [
+                179.0,
+                430.27
+              ],
+              "H1n": [
+                87.26,
+                353.0
+              ],
+              "H2n": [
+                84.04,
+                549.48
+              ],
+              "G1f": [
+                184.48,
+                357.45
+              ],
+              "G2f": [
+                189.07,
+                521.38
+              ]
+            }
+          },
+          "B780": {
+            "body_to_camera": [
+              [
+                0.99986434,
+                -0.00330475,
+                -0.01613611,
+                -0.913131
+              ],
+              [
+                -0.00289018,
+                -0.99966686,
+                0.02564792,
+                -0.66697
+              ],
+              [
+                -0.0162155,
+                -0.0255978,
+                -0.9995408,
+                5.170929
+              ]
+            ],
+            "upper_deg": -13.30238972763685,
+            "lower_deg": -10.368819608065902,
+            "marks_px": {
+              "An": [
+                567.7,
+                134.0
+              ],
+              "K": [
+                606.9,
+                186.6
+              ],
+              "K2": [
+                574.1,
+                177.1
+              ],
+              "Sn": [
+                667.7,
+                88.3
+              ],
+              "Cn": [
+                1005.5,
+                126.5
+              ],
+              "Yn": [
+                1103.3,
+                155.3
+              ],
+              "Bo": [
+                294.8,
+                461.0
+              ],
+              "Tn": [
+                446.1,
+                493.9
+              ],
+              "P1n": [
+                202.0,
+                52.4
+              ],
+              "Ln": [
+                258.3,
+                224.6
+              ],
+              "Bf": [
+                352.8,
+                444.5
+              ],
+              "P2n": [
+                104.8,
+                428.5
+              ],
+              "P2f": [
+                178.8,
+                415.3
+              ],
+              "H1n": [
+                87.0,
+                337.8
+              ],
+              "H2n": [
+                84.0,
+                534.5
+              ],
+              "G1f": [
+                184.3,
+                342.5
+              ],
+              "G2f": [
+                189.0,
+                506.5
+              ],
+              "Pr": [
+                1045.8,
+                190.8
+              ]
+            },
+            "shoulder_px": [
+              1003,
+              183
+            ]
+          },
+          "B784": {
+            "body_to_camera": [
+              [
+                0.99986159,
+                -0.00307373,
+                -0.01635066,
+                -0.912875
+              ],
+              [
+                -0.00255376,
+                -0.99949328,
+                0.03172778,
+                -0.70279
+              ],
+              [
+                -0.01643989,
+                -0.03168164,
+                -0.9993628,
+                5.163492
+              ]
+            ],
+            "upper_deg": -13.33822770008265,
+            "lower_deg": -10.441852922930234,
+            "marks_px": {
+              "An": [
+                567.61,
+                116.89
+              ],
+              "K": [
+                606.76,
+                169.58
+              ],
+              "Sn": [
+                667.69,
+                71.11
+              ],
+              "Cn": [
+                1005.49,
+                109.56
+              ],
+              "Yn": [
+                1103.44,
+                138.68
+              ],
+              "Bo": [
+                294.77,
+                444.24
+              ],
+              "Tn": [
+                445.85,
+                477.36
+              ],
+              "P1n": [
+                201.67,
+                35.22
+              ],
+              "Ln": [
+                258.0,
+                207.59
+              ],
+              "Bf": [
+                352.6,
+                427.66
+              ],
+              "P2n": [
+                104.76,
+                411.71
+              ],
+              "P2f": [
+                178.72,
+                398.36
+              ],
+              "H1n": [
+                86.88,
+                320.98
+              ],
+              "H2n": [
+                83.83,
+                517.85
+              ],
+              "G1f": [
+                184.13,
+                325.55
+              ],
+              "G2f": [
+                188.85,
+                489.39
+              ]
+            }
+          },
+          "B787": {
+            "body_to_camera": [
+              [
+                0.99985905,
+                -0.00311651,
+                -0.0164972,
+                -0.912538
+              ],
+              [
+                -0.0025308,
+                -0.99936981,
+                0.03540577,
+                -0.723245
+              ],
+              [
+                -0.01659715,
+                -0.03535903,
+                -0.99923685,
+                5.160175
+              ]
+            ],
+            "upper_deg": -13.400083873162908,
+            "lower_deg": -10.567841921998438,
+            "marks_px": {
+              "An": [
+                567.61,
+                107.35
+              ],
+              "K": [
+                606.81,
+                160.06
+              ],
+              "Sn": [
+                667.83,
+                61.64
+              ],
+              "Cn": [
+                1005.52,
+                100.38
+              ],
+              "Yn": [
+                1103.49,
+                129.73
+              ],
+              "Bo": [
+                294.78,
+                434.72
+              ],
+              "Tn": [
+                445.87,
+                468.34
+              ],
+              "P1n": [
+                201.67,
+                25.22
+              ],
+              "Ln": [
+                257.99,
+                197.71
+              ],
+              "Bf": [
+                352.67,
+                418.17
+              ],
+              "P2n": [
+                104.76,
+                401.94
+              ],
+              "P2f": [
+                178.79,
+                388.67
+              ],
+              "H1n": [
+                86.92,
+                311.21
+              ],
+              "H2n": [
+                84.1,
+                508.12
+              ],
+              "G1f": [
+                184.22,
+                315.85
+              ],
+              "G2f": [
+                189.07,
+                479.71
+              ]
+            }
+          },
+          "S1": {
+            "body_to_camera": [
+              [
+                0.99956622,
+                -1.092e-05,
+                0.02945107,
+                -0.649823
+              ],
+              [
+                -0.00026258,
+                -0.99996349,
+                0.00854119,
+                -0.598846
+              ],
+              [
+                0.0294499,
+                -0.00854522,
+                -0.99952973,
+                5.360336
+              ]
+            ],
+            "upper_deg": -14.258479665692501,
+            "lower_deg": -12.307985073503993,
+            "marks_px": {
+              "P1n": [
+                202.8,
+                167.3
+              ],
+              "Ln": [
+                248.3,
+                317.3
+              ],
+              "An": [
+                519.3,
+                246.3
+              ],
+              "K": [
+                545.3,
+                292.0
+              ],
+              "K2": [
+                517.3,
+                282.5
+              ],
+              "Sn": [
+                602.3,
+                209.0
+              ],
+              "Sf": [
+                591.5,
+                217.5
+              ],
+              "Cn": [
+                891.3,
+                248.3
+              ],
+              "Yn": [
+                969.0,
+                275.8
+              ],
+              "P2n": [
+                127.5,
+                492.0
+              ],
+              "H1n": [
+                118.7,
+                412.5
+              ],
+              "H2n": [
+                117.7,
+                582.1
+              ],
+              "H3n": [
+                118.8,
+                766.2
+              ],
+              "Tn": [
+                439.0,
+                557.7
+              ],
+              "Bo": [
+                290.7,
+                524.9
+              ],
+              "Pr": [
+                923.3,
+                302.0
+              ]
+            },
+            "shoulder_px": [
+              890,
+              297
+            ]
+          },
+          "S2": {
+            "body_to_camera": [
+              [
+                0.99950853,
+                -0.00089407,
+                0.03133519,
+                -0.656258
+              ],
+              [
+                -0.00113477,
+                -0.99996998,
+                0.00766464,
+                -0.596049
+              ],
+              [
+                0.0313274,
+                -0.00769643,
+                -0.99947954,
+                5.370498
+              ]
+            ],
+            "upper_deg": -30.91222658034464,
+            "lower_deg": -44.891198655946184,
+            "marks_px": {
+              "P1n": [
+                200.8,
+                168.8
+              ],
+              "Ln": [
+                201.8,
+                325.0
+              ],
+              "An": [
+                481.0,
+                334.3
+              ],
+              "K": [
+                494.5,
+                384.0
+              ],
+              "K2": [
+                470.3,
+                367.3
+              ],
+              "Sn": [
+                571.3,
+                323.8
+              ],
+              "Qn": [
+                452.7,
+                489.2
+              ],
+              "Cn": [
+                836.5,
+                443.0
+              ],
+              "Yn": [
+                903.8,
+                488.3
+              ],
+              "P2n": [
+                125.5,
+                493.0
+              ],
+              "P2f": [
+                160.3,
+                482.8
+              ],
+              "H1n": [
+                116.3,
+                414.3
+              ],
+              "H2n": [
+                115.5,
+                585.0
+              ],
+              "H3n": [
+                114.8,
+                764.3
+              ],
+              "Tn": [
+                352.8,
+                727.3
+              ],
+              "Bo": [
+                248.8,
+                606.3
+              ],
+              "Pr": [
+                852.0,
+                503.3
+              ]
+            },
+            "shoulder_px": [
+              818,
+              484
+            ]
+          },
+          "D1310": {
+            "body_to_camera": [
+              [
+                0.99983797,
+                -0.00470262,
+                -0.01737587,
+                -0.906515
+              ],
+              [
+                -0.0049209,
+                -0.99990925,
+                -0.01254086,
+                -0.471027
+              ],
+              [
+                -0.01731532,
+                0.01262433,
+                -0.99977038,
+                5.16528
+              ]
+            ],
+            "upper_deg": -13.143433433700945,
+            "lower_deg": -10.044543078172364,
+            "marks_px": {
+              "P2n": [
+                96.0,
+                502.0
+              ],
+              "P2f": [
+                169.8,
+                488.8
+              ],
+              "H1n": [
+                79.5,
+                412.0
+              ],
+              "H2n": [
+                77.5,
+                609.0
+              ],
+              "G1f": [
+                176.3,
+                416.0
+              ],
+              "G2f": [
+                180.8,
+                580.3
+              ],
+              "Bf": [
+                344.3,
+                516.8
+              ],
+              "Bo": [
+                287.0,
+                533.3
+              ],
+              "Tn": [
+                438.0,
+                566.0
+              ],
+              "An": [
+                559.5,
+                206.3
+              ],
+              "K": [
+                598.8,
+                258.8
+              ],
+              "Cn": [
+                997.5,
+                195.8
+              ],
+              "Yn": [
+                1095.8,
+                225.8
+              ],
+              "Pr": [
+                1035.8,
+                260.8
+              ]
+            }
+          },
+          "D1348": {
+            "body_to_camera": [
+              [
+                0.99984803,
+                -0.00510477,
+                -0.01666922,
+                -0.901743
+              ],
+              [
+                -0.00421875,
+                -0.99859819,
+                0.05276226,
+                -0.822349
+              ],
+              [
+                -0.01691519,
+                -0.05268392,
+                -0.99846797,
+                5.103457
+              ]
+            ],
+            "upper_deg": -30.54334842820771,
+            "lower_deg": -44.16542217713912,
+            "marks_px": {
+              "P2n": [
+                97.3,
+                334.5
+              ],
+              "P2f": [
+                171.0,
+                320.8
+              ],
+              "H1n": [
+                79.5,
+                245.0
+              ],
+              "H2n": [
+                78.3,
+                440.8
+              ],
+              "H3n": [
+                76.5,
+                650.8
+              ],
+              "G1f": [
+                177.0,
+                247.8
+              ],
+              "G3f": [
+                188.8,
+                584.0
+              ],
+              "Bf": [
+                299.0,
+                440.3
+              ],
+              "Bo": [
+                241.5,
+                465.0
+              ],
+              "Tn": [
+                345.0,
+                605.3
+              ],
+              "Ln": [
+                198.8,
+                137.8
+              ],
+              "An": [
+                518.3,
+                143.5
+              ],
+              "K": [
+                544.0,
+                201.8
+              ],
+              "K2": [
+                516.0,
+                183.0
+              ],
+              "Sn": [
+                628.8,
+                127.5
+              ],
+              "Qn": [
+                490.3,
+                327.8
+              ],
+              "Cn": [
+                940.8,
+                267.5
+              ],
+              "Yn": [
+                1028.3,
+                320.8
+              ],
+              "Pr": [
+                966.0,
+                338.0
+              ]
+            }
+          }
+        },
+        "checks": [
+          {
+            "pair": "S2->S1",
+            "plate_hub_rise_m": 0.3546489904572778,
+            "contact_arc_m": 0.47728868400817914,
+            "mean_force_from_rise": 0.7430492327599376,
+            "mean_force_from_linkage": 0.7372247167032865,
+            "contact_chord_from_shoulder_marks_m": 0.47195572193420526,
+            "mean_force_from_marked_contact": 0.7488030257907834
+          },
+          {
+            "pair": "B731->B780",
+            "plate_hub_rise_m": 0.3484680081794238,
+            "contact_arc_m": 0.4549113760290904,
+            "mean_force_from_rise": 0.7660129566800286,
+            "mean_force_from_linkage": 0.7572428449373763,
+            "contact_chord_from_shoulder_marks_m": 0.44352753208115997,
+            "mean_force_from_marked_contact": 0.7831638433933391
+          },
+          {
+            "pair": "D1348->D1310",
+            "plate_hub_rise_m": 0.37459741988595063,
+            "contact_arc_m": 0.49867351606476523,
+            "mean_force_from_rise": 0.7511877166488621,
+            "mean_force_from_linkage": 0.7480306047538657
+          },
+          {
+            "pair": "B731->B762",
+            "plate_hub_rise_m": 0.3545400754335575,
+            "contact_arc_m": 0.46322891026284224,
+            "mean_force_from_rise": 0.7653669008533744,
+            "mean_force_from_linkage": 0.7593104484279483
+          }
+        ]
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          790.1037375748975,
+          480.59028266705957
+        ],
+        "rod_upper": [
+          426.5001540320951,
+          319.3132177576461
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          188.493552020834,
+          603.2035996493862
+        ],
+        "plates": [
+          294.6705746942418,
+          706.1319594721267
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          797.0881553922361,
+          466.61572342961296
+        ],
+        "rod_upper": [
+          430.16114162085637,
+          313.0500189569996
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          193.44793863228125,
+          598.0197731820382
+        ],
+        "plates": [
+          303.7998563147678,
+          696.4588905207622
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          800.5494929001409,
+          459.40475009162765
+        ],
+        "rod_upper": [
+          431.9840865690647,
+          309.81383986985304
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          195.89115086329485,
+          595.2976817861625
+        ],
+        "plates": [
+          308.3000051914629,
+          691.3813337804254
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          813.2123556131345,
+          431.13975183869314
+        ],
+        "rod_upper": [
+          438.7105366521318,
+          297.1014477124213
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          204.75507364046132,
+          584.3395964114436
+        ],
+        "plates": [
+          324.61358004887563,
+          670.9522181253309
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          829.5039824819744,
+          389.11210285399767
+        ],
+        "rod_upper": [
+          447.5366025290907,
+          278.12216119979905
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          215.94651976431658,
+          567.2707763948904
+        ],
+        "plates": [
+          345.1732569419479,
+          639.1614354986621
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          843.1131324969415,
+          346.49785218703863
+        ],
+        "rod_upper": [
+          455.1375019392138,
+          258.78949855083465
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          225.00720828708563,
+          549.1013120725411
+        ],
+        "plates": [
+          361.76778408018663,
+          605.3539617166515
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          852.6349090506908,
+          309.7004043724454
+        ],
+        "rod_upper": [
+          460.66767397572255,
+          242.02799544203765
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          231.0432656864868,
+          532.7400555479622
+        ],
+        "plates": [
+          372.77305537694974,
+          574.9356719934596
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          859.3665869914056,
+          277.35700113822315
+        ],
+        "rod_upper": [
+          464.7696944519017,
+          227.24559699480506
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          234.9840788626155,
+          517.8302956721743
+        ],
+        "plates": [
+          379.9089909305952,
+          547.2341106052808
+        ]
+      },
+      {
+        "pivot": [
+          131.66335930986685,
+          142.77157466847564
+        ],
+        "grip": [
+          862.0624489635662,
+          261.86127052850844
+        ],
+        "rod_upper": [
+          466.4897046857361,
+          220.14724793493713
+        ],
+        "lever_pivot": [
+          65.95486721320214,
+          481.1294280208487
+        ],
+        "rod_lower": [
+          236.41078825531815,
+          510.49975762436674
+        ],
+        "plates": [
+          382.46982995868217,
+          533.6203186132643
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 30.0,
+    "reference_only": true,
+    "url": "https://www.panattagymequipment.com.au/product/1FW080",
+    "source": "Panatta Australia lists a 30 kg empty load for the 1FW080. Its measurement point and variation with position are unspecified."
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.608603109076,
+      0.265957285598
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 0.008031
+  }
+}

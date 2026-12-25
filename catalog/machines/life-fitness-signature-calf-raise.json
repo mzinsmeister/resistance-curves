@@ -1,0 +1,2985 @@
+{
+  "name": "Signature Series Plate-Loaded Calf Raise (SPLCALF)",
+  "manufacturer": "Life Fitness",
+  "movement": "ankle-plantarflexion",
+  "kind": "3D reconstruction",
+  "plate_kg": 9.0718474,
+  "plate_basis": "total",
+  "source": "Life Fitness Signature SPLCALF (https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/life-fitness-calf-raise). Demonstration (https://www.youtube.com/watch?v=pDkfpqOOA_M), also distributed by Life Fitness (https://www.youtube.com/watch?v=Pw0O0fIIG-g). Equivalent tangential force summed over both knees for the total added mass, with the entire moment assigned to the pad. The reference assumes one 10 lb disc per side based on apparent diameter. The labels are unreadable. Body weight, lever weight, friction and starting resistance are excluded.",
+  "observation": {
+    "mechanism": "lever",
+    "evidence": "The transverse shaft sits below the seat. Both front sleeves, the seat rails and the upright that carries the thigh-pad hinge turn together. The height pin locks the pad to that assembly for the lift. The bar under the forefeet stays on the base. The lever drawing on page 6 locates the shaft, mounting holes and sleeves. The owner\u2019s plan and underside edge of the pad set its contact radius at about 518 mm for this setting. Both discs act at a radius of 1,137 mm. The small silver highlights track the sleeves, about 125 mm outboard of the modelled disc centres. Disc thickness has no effect on this transverse axle.\nSeven positions from several repetitions span 11.14\u00b0 of rotation. The arm is parked about 5.3\u00b0 above the deepest heel drop. Tile 93 is the deepest sampled position and two other lows are within 0.2\u00b0. The highest lift occurs as the user clears the catch at tile 72. Her last full rise reaches within 0.21\u00b0 of that height. Neither endpoint proves a mechanical limit.\nAcross 33 low-resolution frames, 77 tracked or marked points fit to 0.72 px RMS. Fitting the disc outlines separately from the visible sleeve ends gives about 1.2 px RMS on 49 directions over the motion. The parts views fit to 0.2\u20133.7 px RMS per group. The product image has a different pad setting and larger plates. Its contact point is uncertain by 21 px on a 1,200 px image. The sleeve track rises 220 mm over 101 mm of pad travel, within 1% of the lever prediction. Camera refits give 2.17\u20132.21 kgf/kg at peak. Shifting pressure by 25 mm along the pad changes the force by roughly 5%. A vertical pad force would be about 6% higher at the bottom and 16% higher at the top. Ankle torque and the division of effort between the seat, hands and knees cannot be determined from these images.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 93 (sheet 10, slot 3, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 82 (sheet 9, slot 1, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 78 (sheet 8, slot 6, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 84 (sheet 9, slot 3, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 92 (sheet 10, slot 2, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 77 (sheet 8, slot 5, zero-based)",
+      "https://www.youtube.com/watch?v=pDkfpqOOA_M \u2022 storyboard sb0, tile 72 (sheet 8, slot 0, zero-based)"
+    ],
+    "model_source": {
+      "source": "Life Fitness SPLCALF. Reconstructed from the Signature Series owner\u2019s plan (https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=27), the parts list (https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF), a loaded product view (https://www.fitnessforlifemx.com/cdn/shop/products/Calfraise.png?v=1680795701&width=1200) and 320 \u00d7 180 frames (https://www.youtube.com/watch?v=pDkfpqOOA_M). The catches, gas spring, upholstery and frame sections are simplified. The plate mass and the person are separate.",
+      "center_m": [
+        0.6302390843629837,
+        0.035732269287109375,
+        0.0
+      ],
+      "px_per_m": 599.4964975251883,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "28a1c9324c0f12fd2333dcf1747985ec6b029bca2e07cb12961dbabf262213b3",
+          "world_geometry_sha256": "237e13aec1dc237dd3c154f968996b3c8e02196d1fa57bcd6d74147f998e74e9"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "9f807aac30f8703dfdc6267fb21f5079cbbb037beac5bcf0671e57327f8f9849",
+          "world_geometry_sha256": "ecc0a445b29d61f24d47af89c542f82d31621066d7b0e39a64fc8b1ed6b85e03"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "b3451ccfadefc401569f01ba618bf052aa24e6d60059a88adc2421ae25081cc9",
+          "world_geometry_sha256": "9617d444815979fc574830a32d76ec2fdaf947f4be119d05512aeb17d6c5779b"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "8680dc9425bc1de8c389468bc292679139a088124ca22c83e81e7787088790aa",
+          "world_geometry_sha256": "b16f342de4d57b71b4c8ff6199fc4dbc12c26989e4a5e0231b8244bba649047a"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "082dd8607eddcd55af41abf61da8da2046112e7b142f53a2e2fb3a11553c3ee4",
+          "world_geometry_sha256": "a3018985bac1e0d7c269c11134e8730b1fcf81104d262ec5bd9e4a3308132a8b"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "05877c8d7be0cf4fc9df162f07bb37152938736057377020362b4e6b45420cc6",
+          "world_geometry_sha256": "bc0af3e626d1c787b6f68ad8bbd05df0009c2dafa1a2720c0c3c70342eb293b6"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "22702c376ae5cb2f7ec05114e058cbaeba81038273d711951b4bd41bbf75aa0a",
+          "world_geometry_sha256": "f7a0ba6b45cede3ba8f84e8451215788ccb193318edd444067fcd5eb278aaeb3"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.488157,
+            0.1742603,
+            0.0
+          ],
+          "plates": [
+            1.1350906,
+            -0.0710195,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4833187,
+            0.1872618,
+            0.0
+          ],
+          "plates": [
+            1.1365846,
+            -0.0406172,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4741153,
+            0.2094721,
+            0.0
+          ],
+          "plates": [
+            1.1372454,
+            0.0121306,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4673141,
+            0.2242352,
+            0.0
+          ],
+          "plates": [
+            1.1363059,
+            0.0477834,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4600564,
+            0.2387719,
+            0.0
+          ],
+          "plates": [
+            1.13425,
+            0.0833748,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4540899,
+            0.2499326,
+            0.0
+          ],
+          "plates": [
+            1.1318764,
+            0.1110417,
+            0.1160864
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "grip": [
+            0.4452767,
+            0.2653161,
+            0.0
+          ],
+          "plates": [
+            1.1274167,
+            0.1496864,
+            0.1160864
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1350906,
+            -0.0710195,
+            0.1160864
+          ],
+          "grip": [
+            0.488157,
+            0.1742603,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1365846,
+            -0.0406172,
+            0.1160864
+          ],
+          "grip": [
+            0.4833187,
+            0.1872618,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1372454,
+            0.0121306,
+            0.1160864
+          ],
+          "grip": [
+            0.4741153,
+            0.2094721,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1363059,
+            0.0477834,
+            0.1160864
+          ],
+          "grip": [
+            0.4673141,
+            0.2242352,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.13425,
+            0.0833748,
+            0.1160864
+          ],
+          "grip": [
+            0.4600564,
+            0.2387719,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1318764,
+            0.1110417,
+            0.1160864
+          ],
+          "grip": [
+            0.4540899,
+            0.2499326,
+            0.0
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "plates": [
+            1.1274167,
+            0.1496864,
+            0.1160864
+          ],
+          "grip": [
+            0.4452767,
+            0.2653161,
+            0.0
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Frame numbers are zero-based sb0 tiles, nine per sheet, 320 \u00d7 180 pixels. Rotate the moving points clockwise in the XY plane with Y up, apply the camera matrix and divide by depth. The bearing is the visible axle cap. The moving highlight on the near sleeve is separate from the end and the hub. Rim supports are mean extents in registered image coordinates. The exploded drawings use native raster pixels (page 6 then page 3), the plan and angled view use PDF points and the product image uses pixels. Each drawing uses its own assembly coordinates.",
+        "projection": [
+          [
+            [
+              55.200223495,
+              -3.644899281,
+              -95.535150823,
+              127.177989929
+            ],
+            [
+              -8.420483938,
+              -105.761949404,
+              -8.708105607,
+              122.61071972
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              54.445312655,
+              -3.753866138,
+              -96.582244668,
+              132.684328124
+            ],
+            [
+              -8.287368019,
+              -105.863773361,
+              -8.554202838,
+              121.814272159
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              54.289598153,
+              -3.752343168,
+              -96.442556491,
+              132.725182332
+            ],
+            [
+              -8.62256203,
+              -105.696964912,
+              -8.94091915,
+              123.877449083
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              54.57752924,
+              -3.743645952,
+              -96.530226037,
+              132.124363548
+            ],
+            [
+              -8.207513185,
+              -105.919256742,
+              -8.461929461,
+              121.332886881
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              55.18552049,
+              -3.659744793,
+              -95.74410236,
+              127.86570842
+            ],
+            [
+              -8.430886231,
+              -105.889816428,
+              -8.718888728,
+              122.76039371
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              54.592107603,
+              -3.746477142,
+              -96.583149056,
+              132.243201566
+            ],
+            [
+              -8.685384383,
+              -106.026415534,
+              -9.0100953,
+              124.496338989
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ],
+          [
+            [
+              54.934497947,
+              -3.676559507,
+              -95.804494017,
+              128.810720784
+            ],
+            [
+              -9.256216011,
+              -105.845579877,
+              -9.667723627,
+              128.076364438
+            ],
+            [
+              -0.152483974,
+              -0.019550395,
+              -0.175048364,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "support": [
+            0.0,
+            -0.0,
+            0.0915167
+          ],
+          "foot": [
+            0.6041983,
+            -0.341345,
+            0.2657286
+          ],
+          "shoe": [
+            0.6041983,
+            -0.3389586,
+            0.28142
+          ],
+          "bolt": [
+            1.35641,
+            -0.3807868,
+            0.2079624
+          ],
+          "railEnd": [
+            1.35641,
+            -0.3807868,
+            0.0
+          ],
+          "supportFar": [
+            0.0,
+            -0.0,
+            -0.0915167
+          ],
+          "footFar": [
+            0.6041983,
+            -0.341345,
+            -0.2657286
+          ],
+          "shoeFar": [
+            0.6041983,
+            -0.3389586,
+            -0.28142
+          ],
+          "boltFar": [
+            1.35641,
+            -0.3807868,
+            -0.2079624
+          ],
+          "leg": [
+            -0.023114,
+            -0.033528,
+            0.279908
+          ],
+          "ground": [
+            -0.08509,
+            -0.45847,
+            0.279908
+          ],
+          "legFar": [
+            -0.023114,
+            -0.033528,
+            -0.279908
+          ],
+          "groundFar": [
+            -0.08509,
+            -0.45847,
+            -0.279908
+          ],
+          "bearing": [
+            0.0,
+            -0.0,
+            0.0827687
+          ],
+          "sleeveHighlight": [
+            1.1347587,
+            0.076139,
+            0.240572
+          ],
+          "sleeve": [
+            1.1347587,
+            0.076139,
+            0.2688067
+          ],
+          "hinge": [
+            0.9314759,
+            0.3645047,
+            0.0827687
+          ],
+          "hingeBolt": [
+            0.9314759,
+            0.3645047,
+            0.1035741
+          ],
+          "eye": [
+            0.5187754,
+            0.4201128,
+            0.020066
+          ],
+          "eye2": [
+            0.5187754,
+            0.2445939,
+            0.020066
+          ],
+          "front": [
+            0.2141003,
+            0.0634305,
+            0.1045552
+          ],
+          "rear": [
+            -0.0521062,
+            0.0634305,
+            0.1045552
+          ],
+          "inner": [
+            1.1347587,
+            0.076139,
+            0.0986761
+          ],
+          "face": [
+            1.1347587,
+            0.076139,
+            0.1334968
+          ],
+          "plates": [
+            1.1347587,
+            0.076139,
+            0.1160864
+          ],
+          "pivotFar": [
+            0.0,
+            -0.0,
+            -0.0827687
+          ],
+          "sleeveHighlightFar": [
+            1.1347587,
+            0.076139,
+            -0.240572
+          ],
+          "sleeveFar": [
+            1.1347587,
+            0.076139,
+            -0.2688067
+          ],
+          "hingeFar": [
+            0.9314759,
+            0.3645047,
+            -0.0827687
+          ],
+          "hingeBoltFar": [
+            0.9314759,
+            0.3645047,
+            -0.1035741
+          ],
+          "eyeFar": [
+            0.5187754,
+            0.4201128,
+            -0.020066
+          ],
+          "eye2Far": [
+            0.5187754,
+            0.2445939,
+            -0.020066
+          ],
+          "frontFar": [
+            0.2141003,
+            0.0634305,
+            -0.1045552
+          ],
+          "rearFar": [
+            -0.0521062,
+            0.0634305,
+            -0.1045552
+          ],
+          "innerFar": [
+            1.1347587,
+            0.076139,
+            -0.0986761
+          ],
+          "faceFar": [
+            1.1347587,
+            0.076139,
+            -0.1334968
+          ],
+          "platesFar": [
+            1.1347587,
+            0.076139,
+            -0.1160864
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "boltCentre": [
+            0.9314759,
+            0.3645047,
+            0.0
+          ],
+          "ear": [
+            0.9314759,
+            0.3645047,
+            0.093576
+          ],
+          "button": [
+            0.4490842,
+            0.3482526,
+            0.1057264
+          ],
+          "buttonCenter": [
+            0.4490842,
+            0.3482526,
+            0.0
+          ],
+          "padNear": [
+            0.4665451,
+            0.3075451,
+            0.2423504
+          ],
+          "padFar": [
+            0.4665451,
+            0.3075451,
+            -0.2423504
+          ],
+          "foam": [
+            0.4665451,
+            0.3075451,
+            0.2423504
+          ],
+          "gripEnd": [
+            0.451411,
+            0.483966,
+            0.1390268
+          ],
+          "grip": [
+            0.4615699,
+            0.2358329,
+            0.0
+          ],
+          "earFar": [
+            0.9314759,
+            0.3645047,
+            -0.093576
+          ],
+          "buttonFar": [
+            0.4490842,
+            0.3482526,
+            -0.1057264
+          ],
+          "foamFar": [
+            0.4665451,
+            0.3075451,
+            -0.2423504
+          ],
+          "gripEndFar": [
+            0.451411,
+            0.483966,
+            -0.1390268
+          ]
+        },
+        "rotating": [
+          "bearing",
+          "sleeveHighlight",
+          "sleeve",
+          "hinge",
+          "hingeBolt",
+          "eye",
+          "eye2",
+          "front",
+          "rear",
+          "inner",
+          "face",
+          "plates",
+          "pivotFar",
+          "sleeveHighlightFar",
+          "sleeveFar",
+          "hingeFar",
+          "hingeBoltFar",
+          "eyeFar",
+          "eye2Far",
+          "frontFar",
+          "rearFar",
+          "innerFar",
+          "faceFar",
+          "platesFar",
+          "pivot",
+          "boltCentre",
+          "ear",
+          "button",
+          "buttonCenter",
+          "padNear",
+          "padFar",
+          "foam",
+          "gripEnd",
+          "grip",
+          "earFar",
+          "buttonFar",
+          "foamFar",
+          "gripEndFar"
+        ],
+        "clockwise_deg": [
+          7.418797,
+          5.885287,
+          3.227491,
+          1.430668,
+          -0.36543,
+          -1.764398,
+          -3.724268
+        ],
+        "marks_px": [
+          {
+            "hingeBolt": [
+              205.4651,
+              106.0417
+            ],
+            "sleeveHighlight": [
+              212.8318,
+              150.6842
+            ]
+          },
+          {
+            "hingeBolt": [
+              210.0124,
+              102.053
+            ],
+            "sleeveHighlight": [
+              218.4752,
+              145.8966
+            ]
+          },
+          {
+            "hingeBolt": [
+              208.5376,
+              98.3378
+            ],
+            "sleeveHighlight": [
+              218.5204,
+              141.1289
+            ]
+          },
+          {
+            "hingeBolt": [
+              206.9393,
+              92.0446
+            ],
+            "sleeveHighlight": [
+              217.7412,
+              133.8717
+            ]
+          },
+          {
+            "hingeBolt": [
+              201.6159,
+              89.6204
+            ],
+            "sleeveHighlight": [
+              213.2728,
+              130.6418
+            ]
+          },
+          {
+            "hingeBolt": [
+              204.917,
+              88.6036
+            ],
+            "sleeveHighlight": [
+              217.2732,
+              128.6411
+            ]
+          },
+          {
+            "hingeBolt": [
+              200.075,
+              88.2287
+            ],
+            "sleeveHighlight": [
+              213.3892,
+              127.0429
+            ]
+          }
+        ],
+        "frame": [
+          93,
+          82,
+          78,
+          84,
+          92,
+          77,
+          72
+        ],
+        "controls": [
+          {
+            "frame": 67,
+            "clockwise_deg": 2.150284,
+            "projection": [
+              [
+                55.736415464,
+                -3.572088183,
+                -94.859379074,
+                123.476175079
+              ],
+              [
+                -9.799406954,
+                -105.899063642,
+                -10.291443251,
+                131.628243538
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                198.4326,
+                104.0027
+              ],
+              "sleeveHighlight": [
+                209.194,
+                145.9738
+              ]
+            }
+          },
+          {
+            "frame": 68,
+            "clockwise_deg": 2.113033,
+            "projection": [
+              [
+                55.594381744,
+                -3.594927832,
+                -95.091034055,
+                124.618836513
+              ],
+              [
+                -9.716607807,
+                -105.933642062,
+                -10.195977807,
+                131.11433483
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                199.8916,
+                103.3346
+              ],
+              "sleeveHighlight": [
+                210.5353,
+                145.3483
+              ]
+            }
+          },
+          {
+            "frame": 69,
+            "clockwise_deg": 2.164054,
+            "projection": [
+              [
+                55.259588707,
+                -3.61986616,
+                -95.20881104,
+                125.99383291
+              ],
+              [
+                -9.620319713,
+                -105.745693971,
+                -10.08704887,
+                130.369827925
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                201.2819,
+                102.636
+              ],
+              "sleeveHighlight": [
+                211.9365,
+                144.7727
+              ]
+            }
+          },
+          {
+            "frame": 70,
+            "clockwise_deg": 2.0888,
+            "projection": [
+              [
+                55.250088767,
+                -3.642949568,
+                -95.543761377,
+                127.053703949
+              ],
+              [
+                -9.512667302,
+                -105.945364983,
+                -9.961511708,
+                129.80125853
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                202.0446,
+                101.9806
+              ],
+              "sleeveHighlight": [
+                212.8545,
+                144.0297
+              ]
+            }
+          },
+          {
+            "frame": 71,
+            "clockwise_deg": -1.256011,
+            "projection": [
+              [
+                55.101827823,
+                -3.659063532,
+                -95.67105818,
+                127.893930469
+              ],
+              [
+                -9.359989952,
+                -105.897525843,
+                -9.786500127,
+                128.781795613
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                200.7881,
+                94.029
+              ],
+              "sleeveHighlight": [
+                213.0693,
+                134.2142
+              ]
+            }
+          },
+          {
+            "frame": 73,
+            "clockwise_deg": -3.388973,
+            "projection": [
+              [
+                54.878703888,
+                -3.698198091,
+                -96.08321283,
+                129.837477639
+              ],
+              [
+                -9.159565309,
+                -105.974606832,
+                -9.555475898,
+                127.533560249
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                201.4264,
+                88.3536
+              ],
+              "sleeveHighlight": [
+                214.3653,
+                127.3778
+              ]
+            }
+          },
+          {
+            "frame": 74,
+            "clockwise_deg": -3.025825,
+            "projection": [
+              [
+                54.73564597,
+                -3.716629496,
+                -96.248767414,
+                130.779746506
+              ],
+              [
+                -9.030609562,
+                -105.958947342,
+                -9.407429434,
+                126.68842274
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                202.5077,
+                88.2243
+              ],
+              "sleeveHighlight": [
+                215.4292,
+                127.5353
+              ]
+            }
+          },
+          {
+            "frame": 75,
+            "clockwise_deg": -2.896732,
+            "projection": [
+              [
+                54.640009719,
+                -3.723728504,
+                -96.282043489,
+                131.171392583
+              ],
+              [
+                -8.842656463,
+                -105.884444731,
+                -9.192124754,
+                125.423366201
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                203.0945,
+                87.1509
+              ],
+              "sleeveHighlight": [
+                215.868,
+                126.6338
+              ]
+            }
+          },
+          {
+            "frame": 76,
+            "clockwise_deg": -2.830435,
+            "projection": [
+              [
+                54.585543895,
+                -3.737441432,
+                -96.444303275,
+                131.83561426
+              ],
+              [
+                -8.722518397,
+                -105.934744167,
+                -9.053607257,
+                124.67778851
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                203.6813,
+                86.631
+              ],
+              "sleeveHighlight": [
+                216.4081,
+                126.0387
+              ]
+            }
+          },
+          {
+            "frame": 79,
+            "clockwise_deg": 5.135939,
+            "projection": [
+              [
+                54.451039569,
+                -3.757220241,
+                -96.636259792,
+                132.833295131
+              ],
+              [
+                -8.541946123,
+                -105.936328554,
+                -8.846087648,
+                123.509507274
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                210.0313,
+                102.1125
+              ],
+              "sleeveHighlight": [
+                218.9328,
+                145.6399
+              ]
+            }
+          },
+          {
+            "frame": 80,
+            "clockwise_deg": -3.024772,
+            "projection": [
+              [
+                54.450183858,
+                -3.756460502,
+                -96.624356865,
+                132.799239711
+              ],
+              [
+                -8.437211055,
+                -105.91441165,
+                -8.725931732,
+                122.817183325
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                204.5472,
+                84.2966
+              ],
+              "sleeveHighlight": [
+                217.3921,
+                123.6913
+              ],
+              "button": [
+                159.0095,
+                87.9978
+              ],
+              "gripEnd": [
+                155.8097,
+                71.4987
+              ],
+              "gripEndFar": [
+                175.2086,
+                68.2989
+              ],
+              "face": [
+                224.7057,
+                122.3958
+              ],
+              "shoe": [
+                162.2093,
+                175.4927
+              ],
+              "leg": [
+                111.6123,
+                130.7453
+              ],
+              "ground": [
+                109.0124,
+                173.9928
+              ],
+              "bearing": [
+                126.6614,
+                124.1457
+              ]
+            }
+          },
+          {
+            "frame": 81,
+            "clockwise_deg": 0.347139,
+            "projection": [
+              [
+                54.499179135,
+                -3.754324065,
+                -96.629545825,
+                132.667051255
+              ],
+              [
+                -8.383348383,
+                -105.947977456,
+                -8.663727986,
+                122.490001767
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                206.7757,
+                90.9441
+              ],
+              "sleeveHighlight": [
+                218.2632,
+                132.1817
+              ]
+            }
+          },
+          {
+            "frame": 83,
+            "clockwise_deg": -2.838987,
+            "projection": [
+              [
+                54.44202858,
+                -3.749826128,
+                -96.519901758,
+                132.502336872
+              ],
+              [
+                -8.165264233,
+                -105.804564338,
+                -8.414429047,
+                120.985469975
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                204.233,
+                82.9656
+              ],
+              "sleeveHighlight": [
+                217.0115,
+                122.3251
+              ]
+            }
+          },
+          {
+            "frame": 85,
+            "clockwise_deg": 7.24598,
+            "projection": [
+              [
+                54.593361452,
+                -3.735992231,
+                -96.428705989,
+                131.763957647
+              ],
+              [
+                -8.22502804,
+                -105.866596524,
+                -8.48253884,
+                121.412405149
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                209.788,
+                104.5954
+              ],
+              "sleeveHighlight": [
+                217.7347,
+                149.0051
+              ]
+            }
+          },
+          {
+            "frame": 86,
+            "clockwise_deg": -3.056778,
+            "projection": [
+              [
+                54.594745023,
+                -3.732840099,
+                -96.383032092,
+                131.619166827
+              ],
+              [
+                -8.289934963,
+                -105.84587581,
+                -8.557316511,
+                121.819373037
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                203.2301,
+                83.2728
+              ],
+              "sleeveHighlight": [
+                216.0719,
+                122.6421
+              ]
+            }
+          },
+          {
+            "frame": 87,
+            "clockwise_deg": 2.761368,
+            "projection": [
+              [
+                54.629061275,
+                -3.719239364,
+                -96.207279881,
+                130.97434147
+              ],
+              [
+                -8.300404194,
+                -105.757388539,
+                -8.570157411,
+                121.830203706
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                206.6204,
+                95.2523
+              ],
+              "sleeveHighlight": [
+                216.914,
+                137.8952
+              ]
+            }
+          },
+          {
+            "frame": 88,
+            "clockwise_deg": 7.401201,
+            "projection": [
+              [
+                54.702338712,
+                -3.705210406,
+                -96.054485331,
+                130.282371805
+              ],
+              [
+                -8.289752741,
+                -105.71078223,
+                -8.558343975,
+                121.731227366
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                208.5793,
+                105.2154
+              ],
+              "sleeveHighlight": [
+                215.9518,
+                149.6644
+              ],
+              "button": [
+                163.0345,
+                97.3542
+              ],
+              "gripEnd": [
+                159.441,
+                78.7881
+              ],
+              "face": [
+                222.9253,
+                148.3612
+              ]
+            }
+          },
+          {
+            "frame": 89,
+            "clockwise_deg": -2.474065,
+            "projection": [
+              [
+                54.864269878,
+                -3.694901772,
+                -96.023505179,
+                129.697316633
+              ],
+              [
+                -8.318572827,
+                -105.816530851,
+                -8.59049446,
+                121.985927746
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                201.6761,
+                84.6391
+              ],
+              "sleeveHighlight": [
+                214.4158,
+                124.3311
+              ]
+            }
+          },
+          {
+            "frame": 90,
+            "clockwise_deg": 5.204377,
+            "projection": [
+              [
+                54.882855962,
+                -3.681576905,
+                -95.840010167,
+                129.07622343
+              ],
+              [
+                -8.341509022,
+                -105.712645073,
+                -8.617802786,
+                122.067575911
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                206.2698,
+                100.7663
+              ],
+              "sleeveHighlight": [
+                215.2216,
+                144.3953
+              ]
+            }
+          },
+          {
+            "frame": 91,
+            "clockwise_deg": 2.799193,
+            "projection": [
+              [
+                55.087609048,
+                -3.675750401,
+                -95.907662792,
+                128.6653145
+              ],
+              [
+                -8.392212248,
+                -105.918561122,
+                -8.674183243,
+                122.528463398
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                204.4889,
+                96.1426
+              ],
+              "sleeveHighlight": [
+                214.4483,
+                138.5889
+              ]
+            }
+          },
+          {
+            "frame": 94,
+            "clockwise_deg": -1.437133,
+            "projection": [
+              [
+                55.27620762,
+                -3.628274828,
+                -95.345926911,
+                126.365687567
+              ],
+              [
+                -8.423203866,
+                -105.695105587,
+                -8.711843216,
+                122.585302387
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                199.3618,
+                87.4118
+              ],
+              "sleeveHighlight": [
+                211.6058,
+                127.5116
+              ]
+            }
+          },
+          {
+            "frame": 95,
+            "clockwise_deg": -3.51851,
+            "projection": [
+              [
+                55.41930028,
+                -3.612382401,
+                -95.218026035,
+                125.5392304
+              ],
+              [
+                -8.409277987,
+                -105.717277531,
+                -8.695637257,
+                122.509397992
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                197.0232,
+                83.0583
+              ],
+              "sleeveHighlight": [
+                210.1701,
+                122.0125
+              ]
+            }
+          },
+          {
+            "frame": 96,
+            "clockwise_deg": -3.016735,
+            "projection": [
+              [
+                55.604376376,
+                -3.601004285,
+                -95.188604218,
+                124.888981847
+              ],
+              [
+                -8.419019349,
+                -105.839110267,
+                -8.705716116,
+                122.650907573
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                196.7773,
+                84.1743
+              ],
+              "sleeveHighlight": [
+                209.6324,
+                123.4945
+              ]
+            }
+          },
+          {
+            "frame": 97,
+            "clockwise_deg": -2.540776,
+            "projection": [
+              [
+                55.664497968,
+                -3.590162189,
+                -95.07314398,
+                124.351729211
+              ],
+              [
+                -8.423502677,
+                -105.809090171,
+                -8.711142996,
+                122.66061424
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                196.5707,
+                85.1403
+              ],
+              "sleeveHighlight": [
+                209.3241,
+                124.758
+              ]
+            }
+          },
+          {
+            "frame": 98,
+            "clockwise_deg": -1.307444,
+            "projection": [
+              [
+                55.779947586,
+                -3.57379098,
+                -94.917356371,
+                123.523015952
+              ],
+              [
+                -8.296569572,
+                -105.777496569,
+                -8.565566744,
+                121.81831692
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                196.6001,
+                86.9119
+              ],
+              "sleeveHighlight": [
+                208.9519,
+                127.0781
+              ]
+            }
+          },
+          {
+            "frame": 99,
+            "clockwise_deg": 1.615523,
+            "projection": [
+              [
+                55.968341076,
+                -3.555728768,
+                -94.791371526,
+                122.56546671
+              ],
+              [
+                -8.23761916,
+                -105.829417374,
+                -8.497348356,
+                121.470005464
+              ],
+              [
+                -0.152483974,
+                -0.019550395,
+                -0.175048364,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                197.5594,
+                92.6181
+              ],
+              "sleeveHighlight": [
+                208.477,
+                134.4234
+              ]
+            }
+          }
+        ],
+        "plates_radius_m": 0.1255577,
+        "plate_thickness_m": 0.0348207,
+        "source_views": [
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=6",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -175.311065076,
+                0.0,
+                175.311065076,
+                372.778231709
+              ],
+              [
+                101.215890613,
+                -202.431781227,
+                101.215890613,
+                229.441569918
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "support": [
+                388.9,
+                238.7
+              ],
+              "supportFar": [
+                356.82,
+                220.12
+              ],
+              "bolt": [
+                171.49,
+                464.9
+              ],
+              "boltFar": [
+                98.73,
+                422.98
+              ],
+              "foot": [
+                313.59,
+                386.5
+              ],
+              "footFar": [
+                220.41,
+                332.7
+              ]
+            },
+            "reference_m": {
+              "support": [
+                0.0,
+                -0.0,
+                0.0915167
+              ],
+              "supportFar": [
+                0.0,
+                -0.0,
+                -0.0915167
+              ],
+              "bolt": [
+                1.35641,
+                -0.3807868,
+                0.2079624
+              ],
+              "boltFar": [
+                1.35641,
+                -0.3807868,
+                -0.2079624
+              ],
+              "foot": [
+                0.6041983,
+                -0.341345,
+                0.2657286
+              ],
+              "footFar": [
+                0.6041983,
+                -0.341345,
+                -0.2657286
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=6",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -175.311065076,
+                0.0,
+                175.311065076,
+                372.778231709
+              ],
+              [
+                101.215890613,
+                -202.431781227,
+                101.215890613,
+                168.727874433
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                387.48,
+                177.8
+              ],
+              "tip": [
+                221.0,
+                295.5
+              ],
+              "tipFar": [
+                126.1,
+                241.0
+              ],
+              "hinge": [
+                223.89,
+                197.79
+              ],
+              "eye": [
+                285.42,
+                138.3
+              ],
+              "eye2": [
+                285.35,
+                173.7
+              ],
+              "front": [
+                354.0,
+                187.8
+              ],
+              "frontFar": [
+                316.74,
+                166.4
+              ],
+              "rear": [
+                400.21,
+                161.19
+              ],
+              "rearFar": [
+                362.88,
+                139.76
+              ]
+            },
+            "reference_m": {
+              "pivot": [
+                0.0,
+                -0.0,
+                0.0827687
+              ],
+              "tip": [
+                1.1347587,
+                0.076139,
+                0.2688067
+              ],
+              "tipFar": [
+                1.1347587,
+                0.076139,
+                -0.2688067
+              ],
+              "hinge": [
+                0.9314759,
+                0.3645047,
+                0.0827687
+              ],
+              "eye": [
+                0.5187754,
+                0.4201128,
+                0.020066
+              ],
+              "eye2": [
+                0.5187754,
+                0.2445939,
+                0.020066
+              ],
+              "front": [
+                0.2141003,
+                0.0634305,
+                0.1045552
+              ],
+              "frontFar": [
+                0.2141003,
+                0.0634305,
+                -0.1045552
+              ],
+              "rear": [
+                -0.0521062,
+                0.0634305,
+                0.1045552
+              ],
+              "rearFar": [
+                -0.0521062,
+                0.0634305,
+                -0.1045552
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=6",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -175.311065076,
+                0.0,
+                175.311065076,
+                209.939948526
+              ],
+              [
+                101.215890613,
+                -202.431781227,
+                101.215890613,
+                107.910038018
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "ear": [
+                226.45,
+                117.31
+              ],
+              "earFar": [
+                193.66,
+                98.21
+              ],
+              "button": [
+                312.95,
+                62.12
+              ],
+              "buttonFar": [
+                275.7,
+                40.86
+              ],
+              "foam": [
+                334.32,
+                86.84
+              ],
+              "foamFar": [
+                249.7,
+                37.96
+              ],
+              "gripEnd": [
+                314.9,
+                39.6
+              ],
+              "gripEndFar": [
+                267.24,
+                12.58
+              ]
+            },
+            "reference_m": {
+              "ear": [
+                0.0,
+                -0.0,
+                0.093576
+              ],
+              "earFar": [
+                0.0,
+                -0.0,
+                -0.093576
+              ],
+              "button": [
+                -0.4812378,
+                0.0370961,
+                0.1057264
+              ],
+              "buttonFar": [
+                -0.4812378,
+                0.0370961,
+                -0.1057264
+              ],
+              "foam": [
+                -0.4683771,
+                -0.0052901,
+                0.2423504
+              ],
+              "foamFar": [
+                -0.4683771,
+                -0.0052901,
+                -0.2423504
+              ],
+              "gripEnd": [
+                -0.4639444,
+                0.1717233,
+                0.1390268
+              ],
+              "gripEndFar": [
+                -0.4639444,
+                0.1717233,
+                -0.1390268
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=3",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -210.871950418,
+                -5.509113304,
+                153.416635612,
+                335.91697149
+              ],
+              [
+                46.173073753,
+                -247.461234183,
+                54.578919087,
+                314.289616593
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                347.5,
+                317.25
+              ],
+              "tip": [
+                137.37,
+                362.31
+              ],
+              "hinge": [
+                149.65,
+                270.8
+              ],
+              "front": [
+                306.8,
+                315.65
+              ],
+              "frontFar": [
+                273.99,
+                303.51
+              ],
+              "rear": [
+                363.15,
+                302.02
+              ],
+              "rearFar": [
+                331.89,
+                290.75
+              ]
+            },
+            "reference_m": {
+              "pivot": [
+                0.0,
+                -0.0,
+                0.0827687
+              ],
+              "tip": [
+                1.1347587,
+                0.076139,
+                0.2688067
+              ],
+              "hinge": [
+                0.9314759,
+                0.3645047,
+                0.0827687
+              ],
+              "front": [
+                0.2141003,
+                0.0634305,
+                0.1045552
+              ],
+              "frontFar": [
+                0.2141003,
+                0.0634305,
+                -0.1045552
+              ],
+              "rear": [
+                -0.0521062,
+                0.0634305,
+                0.1045552
+              ],
+              "rearFar": [
+                -0.0521062,
+                0.0634305,
+                -0.1045552
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=3",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -210.871950418,
+                -5.509113304,
+                153.416635612,
+                133.431452352
+              ],
+              [
+                46.173073753,
+                -247.461234183,
+                54.578919087,
+                136.378060067
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "ear": [
+                148.61,
+                142.45
+              ],
+              "earFar": [
+                121.0,
+                132.32
+              ],
+              "gripEndFar": [
+                209.13,
+                65.53
+              ],
+              "foam": [
+                268.3,
+                129.0
+              ],
+              "foamFar": [
+                192.0,
+                99.0
+              ]
+            },
+            "reference_m": {
+              "ear": [
+                0.0,
+                -0.0,
+                0.093576
+              ],
+              "earFar": [
+                0.0,
+                -0.0,
+                -0.093576
+              ],
+              "gripEndFar": [
+                -0.4639444,
+                0.1717233,
+                -0.1390268
+              ],
+              "foam": [
+                -0.4683771,
+                -0.0052901,
+                0.2423504
+              ],
+              "foamFar": [
+                -0.4683771,
+                -0.0052901,
+                -0.2423504
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=3",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                195.474163694,
+                3.344713808,
+                -147.329390637,
+                621.821078046
+              ],
+              [
+                40.601919976,
+                -248.327106197,
+                48.232353503,
+                309.97221667
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "pivot": [
+                609.45,
+                313.43
+              ],
+              "tip": [
+                803.93,
+                350.6
+              ],
+              "hinge": [
+                791.66,
+                260.87
+              ],
+              "front": [
+                651.8,
+                307.1
+              ],
+              "frontFar": [
+                679.0,
+                298.0
+              ],
+              "rear": [
+                598.0,
+                296.8
+              ],
+              "rearFar": [
+                626.0,
+                288.9
+              ]
+            },
+            "reference_m": {
+              "pivot": [
+                0.0,
+                -0.0,
+                0.0827687
+              ],
+              "tip": [
+                1.1347587,
+                0.076139,
+                0.2688067
+              ],
+              "hinge": [
+                0.9314759,
+                0.3645047,
+                0.0827687
+              ],
+              "front": [
+                0.2141003,
+                0.0634305,
+                0.1045552
+              ],
+              "frontFar": [
+                0.2141003,
+                0.0634305,
+                -0.1045552
+              ],
+              "rear": [
+                -0.0521062,
+                0.0634305,
+                0.1045552
+              ],
+              "rearFar": [
+                -0.0521062,
+                0.0634305,
+                -0.1045552
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.gympart.com/PdfViewer.aspx?file=TSBV%2fSPLCALF_Calf-Raise+Diagram+and+Parts+List.PDF#page=3",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                195.474163694,
+                3.344713808,
+                -147.329390637,
+                802.196734694
+              ],
+              [
+                40.601919976,
+                -248.327106197,
+                48.232353503,
+                126.350608479
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "ear": [
+                790.04,
+                131.35
+              ],
+              "earFar": [
+                820.64,
+                122.04
+              ],
+              "foam": [
+                669.0,
+                120.1
+              ],
+              "foamFar": [
+                743.71,
+                96.4
+              ],
+              "gripEnd": [
+                692.0,
+                71.42
+              ]
+            },
+            "reference_m": {
+              "ear": [
+                0.0,
+                -0.0,
+                0.093576
+              ],
+              "earFar": [
+                0.0,
+                -0.0,
+                -0.093576
+              ],
+              "foam": [
+                -0.4683771,
+                -0.0052901,
+                0.2423504
+              ],
+              "foamFar": [
+                -0.4683771,
+                -0.0052901,
+                -0.2423504
+              ],
+              "gripEnd": [
+                -0.4639444,
+                0.1717233,
+                0.1390268
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=27",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                171.604985196,
+                0.0,
+                0.0,
+                107.297369515
+              ],
+              [
+                0.0,
+                0.0,
+                171.736211478,
+                312.068898295
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "bolt": [
+                340.16,
+                347.8
+              ],
+              "boltFar": [
+                340.16,
+                276.33
+              ],
+              "shoe": [
+                210.92,
+                360.33
+              ],
+              "shoeFar": [
+                210.92,
+                263.8
+              ],
+              "sleeve": [
+                301.87,
+                358.09
+              ],
+              "sleeveFar": [
+                301.87,
+                266.05
+              ],
+              "button": [
+                184.66,
+                330.29
+              ],
+              "buttonFar": [
+                184.66,
+                293.84
+              ],
+              "buttonCenter": [
+                184.66,
+                312.07
+              ],
+              "railEnd": [
+                340.17,
+                312.07
+              ],
+              "wide0": [
+                174.45,
+                312.07
+              ],
+              "wide1": [
+                194.54,
+                312.07
+              ]
+            },
+            "reference_m": {
+              "bolt": [
+                1.35641,
+                -0.3807868,
+                0.2079624
+              ],
+              "boltFar": [
+                1.35641,
+                -0.3807868,
+                -0.2079624
+              ],
+              "shoe": [
+                0.6041983,
+                -0.3389586,
+                0.28142
+              ],
+              "shoeFar": [
+                0.6041983,
+                -0.3389586,
+                -0.28142
+              ],
+              "sleeve": [
+                1.1347883,
+                0.0756962,
+                0.2688067
+              ],
+              "sleeveFar": [
+                1.1347883,
+                0.0756962,
+                -0.2688067
+              ],
+              "button": [
+                0.4507305,
+                0.4055311,
+                0.1057264
+              ],
+              "buttonFar": [
+                0.4507305,
+                0.4055311,
+                -0.1057264
+              ],
+              "buttonCenter": [
+                0.4507305,
+                0.4055311,
+                0.0
+              ],
+              "railEnd": [
+                1.35641,
+                -0.3807868,
+                0.0
+              ],
+              "wide0": [
+                0.3902873,
+                0.2929551,
+                0.0
+              ],
+              "wide1": [
+                0.5091546,
+                0.2918941,
+                0.0
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=28",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                194.521850376,
+                14.748654477,
+                169.178970205,
+                218.585314894
+              ],
+              [
+                -80.110491346,
+                -213.118265606,
+                110.690168232,
+                348.645668835
+              ],
+              [
+                0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hingeBolt": [
+                421.76,
+                204.13
+              ],
+              "sleeve": [
+                485.27,
+                266.05
+              ],
+              "shoe": [
+                381.2,
+                403.97
+              ],
+              "button": [
+                325.42,
+                236.39
+              ],
+              "buttonFar": [
+                291.31,
+                214.07
+              ],
+              "padNear": [
+                349.0,
+                257.24
+              ],
+              "padFar": [
+                264.4,
+                201.91
+              ],
+              "gripEnd": [
+                341.6,
+                210.7
+              ],
+              "gripEndFar": [
+                291.0,
+                179.6
+              ],
+              "lowFar": [
+                255.87,
+                225.92
+              ],
+              "lowNear": [
+                340.46,
+                281.27
+              ]
+            },
+            "reference_m": {
+              "hingeBolt": [
+                0.9228625,
+                0.3857924,
+                0.1035741
+              ],
+              "sleeve": [
+                1.1327117,
+                0.1021694,
+                0.2688067
+              ],
+              "shoe": [
+                0.6041983,
+                -0.3389586,
+                0.28142
+              ],
+              "button": [
+                0.4410965,
+                0.4152445,
+                0.1057264
+              ],
+              "buttonFar": [
+                0.4410965,
+                0.4152445,
+                -0.1057264
+              ],
+              "padNear": [
+                0.4546284,
+                0.3730678,
+                0.2423504
+              ],
+              "padFar": [
+                0.4546284,
+                0.3730678,
+                -0.2423504
+              ],
+              "gripEnd": [
+                0.4562505,
+                0.5501293,
+                0.1390268
+              ],
+              "gripEndFar": [
+                0.4562505,
+                0.5501293,
+                -0.1390268
+              ],
+              "lowFar": [
+                0.3834636,
+                0.3012043,
+                -0.2491994
+              ],
+              "lowNear": [
+                0.3834636,
+                0.3012043,
+                0.2491994
+              ]
+            },
+            "rotating": []
+          },
+          {
+            "image": "https://www.fitnessforlifemx.com/cdn/shop/products/Calfraise.png?v=1680795701&width=1200",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                253.872685364,
+                -117.96330599,
+                -606.757402594,
+                231.185417529
+              ],
+              [
+                -6.160243823,
+                -668.02758541,
+                -14.913888268,
+                407.294347246
+              ],
+              [
+                -0.303966642,
+                -0.205237246,
+                -0.324300274,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "bolt": [
+                825.0,
+                1086.0
+              ],
+              "boltFar": [
+                1018.0,
+                895.0
+              ],
+              "shoe": [
+                322.0,
+                790.0
+              ],
+              "hingeBolt": [
+                596.0,
+                261.0
+              ],
+              "sleeve": [
+                625.0,
+                625.0
+              ],
+              "face": [
+                685.0,
+                598.0
+              ],
+              "gripEnd": [
+                280.0,
+                53.0
+              ],
+              "grip": [
+                380.0,
+                276.0
+              ]
+            },
+            "reference_m": {
+              "bolt": [
+                1.35641,
+                -0.3807868,
+                0.2079624
+              ],
+              "boltFar": [
+                1.35641,
+                -0.3807868,
+                -0.2079624
+              ],
+              "shoe": [
+                0.6041983,
+                -0.3389586,
+                0.28142
+              ],
+              "hingeBolt": [
+                0.9322676,
+                0.3624751,
+                0.1035741
+              ],
+              "sleeve": [
+                1.1349218,
+                0.0736673,
+                0.2688067
+              ],
+              "face": [
+                1.1349218,
+                0.0736673,
+                0.1861512
+              ],
+              "gripEnd": [
+                0.4724007,
+                0.5448369,
+                0.1390268
+              ],
+              "grip": [
+                0.4494069,
+                0.2975626,
+                0.0
+              ]
+            },
+            "rotating": []
+          }
+        ],
+        "rim_directions": 96,
+        "rim_mean_px": [
+          {
+            "24": 147.9718,
+            "25": 132.7272,
+            "26": 117.465,
+            "27": 101.2536,
+            "28": 84.6636,
+            "29": 67.7674,
+            "30": 50.6391,
+            "31": 33.8537,
+            "32": 16.4873,
+            "33": -1.3835,
+            "34": -18.182,
+            "35": -35.3318,
+            "36": -52.2568,
+            "37": -68.3819,
+            "38": -84.6334,
+            "39": -100.4393,
+            "40": -116.2293,
+            "41": -130.436,
+            "42": -144.4943
+          },
+          {
+            "87": 144.2549,
+            "88": 159.2565,
+            "89": 174.1362,
+            "90": 188.332,
+            "91": 201.7842,
+            "92": 214.4362,
+            "93": 226.2343,
+            "94": 237.1282,
+            "95": 247.071,
+            "0": 256.0194,
+            "1": 264.934,
+            "2": 271.7798,
+            "3": 277.5256,
+            "4": 282.145,
+            "5": 286.1162,
+            "6": 288.4222,
+            "7": 289.5509,
+            "8": 289.4952,
+            "9": 289.2532,
+            "10": 285.828,
+            "11": 282.228,
+            "12": 277.4668,
+            "13": 270.5629,
+            "14": 264.5401,
+            "15": 256.4271,
+            "16": 246.7573,
+            "17": 237.0689,
+            "18": 227.4048,
+            "19": 213.812,
+            "20": 200.342
+          }
+        ],
+        "registered_projection": [
+          [
+            54.4562054,
+            -3.75631189,
+            -96.62668351,
+            132.788193
+          ],
+          [
+            -8.437263,
+            -105.92050492,
+            -8.72593564,
+            122.82144223
+          ],
+          [
+            -0.15248397,
+            -0.0195504,
+            -0.17504836,
+            1.0
+          ]
+        ]
+      }
+    },
+    "poses": [
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          802.6567153946742,
+          563.9973117922391
+        ],
+        "grip": [
+          414.82228806331295,
+          416.95293077856036
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          803.5523631619767,
+          545.771239425529
+        ],
+        "grip": [
+          411.9217441593368,
+          409.1585770659866
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          803.9485104475414,
+          514.1491180733699
+        ],
+        "grip": [
+          406.4043380940135,
+          395.84358000700297
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          803.3852834881164,
+          492.77538934640387
+        ],
+        "grip": [
+          402.3270425150452,
+          386.99315326438887
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          802.1527786388544,
+          471.43846970438585
+        ],
+        "grip": [
+          397.9760767849566,
+          378.27845252881446
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          800.7298137523285,
+          454.8522600570062
+        ],
+        "grip": [
+          394.39918093247263,
+          371.5876519688851
+        ]
+      },
+      {
+        "pivot": [
+          122.17387632090964,
+          521.4213702862489
+        ],
+        "plates": [
+          798.0562392223155,
+          431.6848977590946
+        ],
+        "grip": [
+          389.11569840048367,
+          362.3652975992063
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 43.0,
+    "url": "https://www.lftechsupport.com/c/document_library/get_file?folderId=1625922&name=DLFE-91973.pdf&p_l_id=1691375#page=26",
+    "reference_only": true,
+    "source": "Life Fitness lists 95 lb (43 kg) for the SPLCALF. The table adds this to the plate capacity and gives no contact point. It cannot be treated as measured pad force."
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      2.18990785731,
+      0.0266287080911,
+      -0.0414338143179
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 101,
+    "max_sample_error_kgf_per_kg": 5.699e-06
+  }
+}

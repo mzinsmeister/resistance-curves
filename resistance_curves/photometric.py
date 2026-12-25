@@ -83,11 +83,13 @@ def _sample_rigid_arm(raws, pyr1, init_pivot, pl0, gr0, shifts, max_samples=3000
     tp = np.clip(((xx - init_pivot[0]) * vx + (yy - init_pivot[1]) * vy) / (vx * vx + vy * vy + 1e-6), 0.12, 1.05)
     d_pbar = np.hypot(xx - (init_pivot[0] + tp * vx), yy - (init_pivot[1] + tp * vy))
 
-    gx_v, gy_v = gr0[0] - init_pivot[0], gr0[1] - init_pivot[1]
-    tg = np.clip(((xx - init_pivot[0]) * gx_v + (yy - init_pivot[1]) * gy_v) / (gx_v * gx_v + gy_v * gy_v + 1e-6), 0.12, 0.72)
-    d_gbar = np.hypot(xx - (init_pivot[0] + tg * gx_v), yy - (init_pivot[1] + tg * gy_v))
-
-    roi = (d_plate <= min(120.0, max(45.0, 0.70 * r_p))) | (d_pbar <= 34.0) | (d_gbar <= 26.0)
+    roi = (d_plate <= min(120.0, max(45.0, 0.70 * r_p))) | (d_pbar <= 34.0)
+    if gr0 is not None:
+        gx_v, gy_v = gr0 - init_pivot
+        tg = np.clip(((xx - init_pivot[0]) * gx_v + (yy - init_pivot[1]) * gy_v) /
+                     (gx_v * gx_v + gy_v * gy_v + 1e-6), 0.12, 0.72)
+        d_gbar = np.hypot(xx - (init_pivot[0] + tg * gx_v), yy - (init_pivot[1] + tg * gy_v))
+        roi |= d_gbar <= 26.0
     gmag0 = np.hypot(pyr1[0][1], pyr1[0][2])
     if not np.any(roi):
         raise ValueError("Empty rigid-arm ROI for photometric pivot refinement.")
@@ -110,6 +112,22 @@ def refine_pivot_photometric(observation, views, *, search_radius=60, stabilize_
     Models the moving plates and steel workarm in frames 1..N-1 as pure 2D rigid rotations
     around a single pivot (x_p, y_p) (with optional per-frame background camera-pan compensation).
     """
+    result = _fit_rotation(observation, views, search_radius, stabilize_camera, use_grip=True)
+    if observation["mechanism"] == "lever" and not result["radii_consistent"]:
+        # A limb across the workarm can dominate the gradients. Independently
+        # track the steel and plates, then validate against BOTH marked radii.
+        try:
+            load = _fit_rotation(observation, views, search_radius, stabilize_camera, use_grip=False)
+        except ValueError:
+            return result
+        if load["radii_consistent"]:
+            load["rejected_pivot"] = result["pivot"]
+            load["rejected_radius_ratio"] = result["radius_ratio_after"]
+            return load
+    return result
+
+
+def _fit_rotation(observation, views, search_radius, stabilize_camera, *, use_grip):
     mechanism = observation.get("mechanism")
     poses = observation.get("poses") or []
     if mechanism not in ("lever", "belt_cam") or len(poses) < 2:
@@ -127,7 +145,9 @@ def refine_pivot_photometric(observation, views, *, search_radius=60, stabilize_
 
     init_pivot = np.asarray(poses[0]["pivot"], dtype=float)
     pl0 = np.asarray(poses[0]["plates"], dtype=float)
-    gr0 = np.asarray(poses[0]["grip"], dtype=float)
+    # A belt cam's handle rotates about another axle. Sample only the load arm
+    # when fitting its bearing, even if the cam and handle are also moving.
+    gr0 = np.asarray(poses[0]["grip"], dtype=float) if mechanism == "lever" and use_grip else None
 
     if stabilize_camera:
         diff_raw = np.max([np.abs(r - raws[0]) for r in raws[1:]], axis=0)
@@ -141,12 +161,13 @@ def refine_pivot_photometric(observation, views, *, search_radius=60, stabilize_
 
     def angles_for_pivot(xp, yp):
         a_p0 = math.atan2(pl0[1] - yp, pl0[0] - xp)
-        a_g0 = math.atan2(gr0[1] - yp, gr0[0] - xp)
+        if gr0 is not None:
+            a_g0 = math.atan2(gr0[1] - yp, gr0[0] - xp)
         ths = []
         for k in range(1, len(poses)):
             plk = np.asarray(poses[k]["plates"], dtype=float) - shifts[k]
             dp = math.remainder(math.atan2(plk[1] - yp, plk[0] - xp) - a_p0, 2 * math.pi)
-            if mechanism == "lever":
+            if gr0 is not None:
                 grk = np.asarray(poses[k]["grip"], dtype=float) - shifts[k]
                 dg = math.remainder(math.atan2(grk[1] - yp, grk[0] - xp) - a_g0, 2 * math.pi)
                 ths.append(0.5 * (dp + dg))
@@ -257,6 +278,10 @@ def refine_pivot_photometric(observation, views, *, search_radius=60, stabilize_
             ratios.append(max(rg) / max(1e-6, min(rg)))
         return round(max(ratios), 4)
 
+    before = _max_radius_ratio([q["pivot"] for q in poses])
+    after = _max_radius_ratio(per_pose_pivots)
+    limit = 1.18 if mechanism == "lever" else 1.15
+    consistent = after <= limit and after <= before + 0.05
     return {
         "pivot": piv0,
         "pivots": per_pose_pivots,
@@ -265,9 +290,11 @@ def refine_pivot_photometric(observation, views, *, search_radius=60, stabilize_
         "camera_shifts": [[round(float(sx), 2), round(float(sy), 2)] for sx, sy in shifts],
         "max_camera_shift_px": round(max_cam_shift, 2),
         "camera_stable": camera_stable,
-        "reliable": bool(camera_stable and sweep_deg >= 14.0 and not offset_plane),
-        "radius_ratio_before": _max_radius_ratio([q["pivot"] for q in poses]),
-        "radius_ratio_after": _max_radius_ratio(per_pose_pivots),
+        "reliable": bool(camera_stable and sweep_deg >= 14.0 and not offset_plane and consistent),
+        "tracked_grip": gr0 is not None,
+        "radii_consistent": consistent,
+        "radius_ratio_before": before,
+        "radius_ratio_after": after,
         "shift_px": round(math.hypot(params[0] - init_pivot[0], params[1] - init_pivot[1]), 2),
         "initial_loss": round(init_cauchy, 5),
         "final_loss": round(final_cauchy, 5),

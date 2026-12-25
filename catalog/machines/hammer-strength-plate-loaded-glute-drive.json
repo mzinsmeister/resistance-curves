@@ -2,103 +2,4347 @@
   "name": "Plate-Loaded Glute Drive (PL-GLD)",
   "manufacturer": "Hammer Strength",
   "movement": "compound",
-  "kind": "Photo estimate",
-  "plate_kg": 40.8233133,
-  "source": "Official Life Fitness / Hammer Strength exercise demonstration (https://www.youtube.com/watch?v=EAdDjw-k3ow, 24.05\u201324.56 s). Two 45 lb plates on the shared workarm, one per horn. Combined tangential force at the pelvic belt across the observed hip thrust. The rear bearing is partly obscured by the storage plates.",
+  "kind": "3D reconstruction",
+  "plate_kg": 40.82331,
+  "plate_basis": "total",
+  "source": "Hammer Strength Plate-Loaded Glute Drive PL-GLD (https://www.youtube.com/watch?v=EAdDjw-k3ow). The two moving horns each carry one 45 lb disc. Enter their combined mass. The result is the total equivalent tangential force at the two belt pins. The arm weight, friction and optional bands are excluded.",
   "observation": {
     "mechanism": "lever",
-    "evidence": "Official Hammer Strength footage shows the hip belt attached to both sides of one rigid U-shaped workarm. The PL-GLD assembly instructions, document 1028244-0001 step 5 (https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf), locate its axle on the rear frame above and inboard of the top storage horn. The near storage stack partly hides the axle. The marked pivot uses that mounting location and a circular fit to the near moving plate hubs registered against the fixed top storage hub. The low plate near the hips rises clockwise against gravity. The upper and lower rear plates stay stationary. The frontal shot near 31.5 s shows a single moving 45 lb plate per side on the shared arm, with no visible resistance bands in the analyzed lift. The grip landmark is the loaded belt contact at the front of the pelvis. The curve estimates the combined equivalent tangential force from both horns at that contact. Actual belt force direction and contact position depend on belt fit and how the two legs share the effort. The final pose is near full hip extension in the demonstrated stroke. Shifting the inferred axle horizontally by 12 px in either direction changes the fitted ratio by less than 0.014 kgf/kg and preserves the ascending shape.",
-    "inputs": [
-      "YouTube EAdDjw-k3ow at 24.05 s (review-lift-24.05.jpg)",
-      "YouTube EAdDjw-k3ow at 24.27 s (review-lift-24.27.jpg)",
-      "YouTube EAdDjw-k3ow at 24.36 s (review-lift-24.36.jpg)",
-      "YouTube EAdDjw-k3ow at 24.45 s (review-lift-24.45.jpg)",
-      "YouTube EAdDjw-k3ow at 24.56 s (review-lift-24.56.jpg)"
+    "evidence": "The two curved side members, plate sleeves and belt attachment posts form one rigid arm with a crossbar. The waist belt pulls the two pins upward. The handles move the separate parking catches. Both pairs of rear plate stacks stay on the frame. The upper stack hides the bearing in the side shot. The axle sits between the upper two bolt holes, above the storage sleeve. Its position comes from the mounting flange in steps 4\u20135, checked against both bearings in the front view. The arm is rotated for installation in the step 4 drawing. Steps 9\u201310 show the straight and bent belt pins.\nOne loaded repetition runs from the low reversal at 24.066 s to the held top at 24.650 s. It turns 25.0\u00b0, starting about 14\u00b0 below the parked position. A later lowering finishes about a degree higher. Fitting the camera to two independent side photos gives endpoints within 1\u00b0. These are demonstrated limits.\nThe moving camera fit gives 1.19 px RMS over 204 marks on this lift and 1.51 px including the adjacent positions. The median working rim error is 0.75 px. Three other video views give 5.36 px RMS, with an 18 px miss at the partly hidden top of the belt post. The two side photographs give 3.37 px RMS. Reconstructing the moving hub face at its measured depth gives 274 mm of plate rise against 271 mm from the arm. The pins travel 332 mm.\nThe near plate centre is 0.697 m from the shaft and 0.20 m inboard of the sleeve tip. The strap wraps the pins about 0.760 m from the shaft. Sliding it 25 mm forward or back changes force by about 3%. A purely vertical force through those pins would be 13% higher at the bottom and nearly identical at the top. Actual belt tension, pelvic pressure and left/right sharing depend on the fit of the belt and the lifter.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.066 s (01-frame-24.066s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.149 s (02-frame-24.149s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.191 s (03-frame-24.191s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.233 s (04-frame-24.233s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.274 s (05-frame-24.274s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.316 s (06-frame-24.316s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.358 s (07-frame-24.358s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.399 s (08-frame-24.399s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.441 s (09-frame-24.441s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.483 s (10-frame-24.483s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.524 s (11-frame-24.524s.jpg)",
+      "https://www.youtube.com/watch?v=EAdDjw-k3ow @ 24.650 s (12-frame-24.650s.jpg)"
     ],
+    "model_source": {
+      "source": "Hammer Strength PL-GLD. Measured from the moving arm and belt hardware on pp. 9, 13\u201317 of the assembly manual (https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf) and the demonstration (https://www.youtube.com/watch?v=EAdDjw-k3ow). The two side members turn together. The drawing shows the common crossbar and belt attachment points, with a straight span to locate the belt. The webbing conforms to the lifter under load.",
+      "center_m": [
+        -0.4214788246899843,
+        -0.29612642899155617,
+        0.0
+      ],
+      "px_per_m": 640.3707308408301,
+      "right": "x",
+      "up": "y",
+      "assets": [
+        {
+          "file": "measured-001.glb",
+          "units": "m",
+          "sha256": "bf432900a3e20a120db894035f052713c8875f623c11f5a98abd5e77ad318e71",
+          "world_geometry_sha256": "07f122aec067babe06a3423ea9aed47d7f468d725573f85587660d33f85b8cac"
+        },
+        {
+          "file": "measured-002.glb",
+          "units": "m",
+          "sha256": "3bc56a9440e812f67ea9fa60bbedda9cc7fbe7711b075c6687150430daefe96e",
+          "world_geometry_sha256": "e95c8623b6e81ab522f37ed961d267550f8ee1607f2bca4bb77191e84fdea1db"
+        },
+        {
+          "file": "measured-003.glb",
+          "units": "m",
+          "sha256": "f31fb92aed4783feccf008a79025e46f478b6d229a80dcc473cd944b9f526d24",
+          "world_geometry_sha256": "ad828327fcabfd749d1bd063bda972e1294e1a52435dab08dc06b0fdd11fd425"
+        },
+        {
+          "file": "measured-004.glb",
+          "units": "m",
+          "sha256": "e59a9e5aad088dfe90576d6ec724e7d51ef698a45acb36ee75a7166923be35ad",
+          "world_geometry_sha256": "3a4592df9a2157e574777346729c5baa93ee561491452cb0aa6f4e96c8ee25c1"
+        },
+        {
+          "file": "measured-005.glb",
+          "units": "m",
+          "sha256": "0e4aa644a3a81ff42b429354a31e1f4ee3d9699472261f7e992654cf43a9873e",
+          "world_geometry_sha256": "f7fea0af2e7a07725593febd2ac09fff910541133e0d95ccb3a6dc151321d35a"
+        },
+        {
+          "file": "measured-006.glb",
+          "units": "m",
+          "sha256": "4d66c4a10d6885f4cc9a66a49b4824ca286793c0ccdeaab07935336f697eff9a",
+          "world_geometry_sha256": "d354601d5775bafd6a5e41d5fad60c528e05235f4666b83a2eaa08d67f9cbe7b"
+        },
+        {
+          "file": "measured-007.glb",
+          "units": "m",
+          "sha256": "2d18ae2818d08e823268b7b40b43ad332e1aed67603837a3edecdeed16ac4047",
+          "world_geometry_sha256": "b9630c9ba600dedf43b7450efb9919f9bcc5b5fe379ed26b9176a722669048bd"
+        },
+        {
+          "file": "measured-008.glb",
+          "units": "m",
+          "sha256": "a1bfb15dfd1522339c970ea6fb33d1b828c597321e580c4223e05881f6acb88a",
+          "world_geometry_sha256": "f3d3499ac4145416dfce4c14b3a7ec2a7f88a71d345aba0ccb4f0f6872621484"
+        },
+        {
+          "file": "measured-009.glb",
+          "units": "m",
+          "sha256": "78e9acbc3832cea6a95bb97c7c0177d4c85c6c5d2db64c2fe097767a151dadaf",
+          "world_geometry_sha256": "fc1827dadc372c6ea31777cb13f30cf6d163dfcafbd415171c3aeb1da22805c3"
+        },
+        {
+          "file": "measured-010.glb",
+          "units": "m",
+          "sha256": "5e1d4fd6375922657a0204da60339e146ad17a47484e543a6b16179dc9782002",
+          "world_geometry_sha256": "089216d8cfeb3f95f06e4cf8234e861e391a1b182cb8f47e77f9a3bcc5b2f36c"
+        },
+        {
+          "file": "measured-011.glb",
+          "units": "m",
+          "sha256": "1438afc92ab6f7efa18de6224b5c5e2dea4424fe78d4e54387225d7e024cbb17",
+          "world_geometry_sha256": "2f1cbdce315a92b41d72243fab11c71d94d343794afb49acd6e36014161196aa"
+        },
+        {
+          "file": "measured-012.glb",
+          "units": "m",
+          "sha256": "12a8eb7aabf92f9b043688046fb25c537b74b2f91f759cf90b3a4fe5631aa3c1",
+          "world_geometry_sha256": "35bc4c5239f977e2cf64715ffc8a2fc0ac2a91268caf84a46560d0f37ce84f04"
+        }
+      ],
+      "space": "world_m",
+      "landmarks": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5469205,
+            -0.4318302,
+            0.5267659
+          ],
+          "grip": [
+            -0.6732159,
+            -0.3533401,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5553693,
+            -0.4209089,
+            0.5267659
+          ],
+          "grip": [
+            -0.6800847,
+            -0.3399318,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5673813,
+            -0.4045711,
+            0.5267659
+          ],
+          "grip": [
+            -0.6896877,
+            -0.3199995,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5778346,
+            -0.3894952,
+            0.5267659
+          ],
+          "grip": [
+            -0.6978724,
+            -0.3017333,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5967551,
+            -0.359837,
+            0.5267659
+          ],
+          "grip": [
+            -0.7122108,
+            -0.2661289,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6105072,
+            -0.3359766,
+            0.5267659
+          ],
+          "grip": [
+            -0.7221701,
+            -0.2377797,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6307209,
+            -0.2962945,
+            0.5267659
+          ],
+          "grip": [
+            -0.7358835,
+            -0.1911657,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6429059,
+            -0.2688333,
+            0.5267659
+          ],
+          "grip": [
+            -0.7434394,
+            -0.1592695,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6581081,
+            -0.2291137,
+            0.5267659
+          ],
+          "grip": [
+            -0.7517707,
+            -0.1136211,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6654474,
+            -0.206831,
+            0.5267659
+          ],
+          "grip": [
+            -0.7551693,
+            -0.0882511,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6731347,
+            -0.1802471,
+            0.5267659
+          ],
+          "grip": [
+            -0.7580777,
+            -0.0581983,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6781327,
+            -0.1604227,
+            0.5267659
+          ],
+          "grip": [
+            -0.7594587,
+            -0.0359345,
+            0.3463577
+          ]
+        }
+      ],
+      "world_m": [
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5469205,
+            -0.4318302,
+            0.5267659
+          ],
+          "grip": [
+            -0.6732159,
+            -0.3533401,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5553693,
+            -0.4209089,
+            0.5267659
+          ],
+          "grip": [
+            -0.6800847,
+            -0.3399318,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5673813,
+            -0.4045711,
+            0.5267659
+          ],
+          "grip": [
+            -0.6896877,
+            -0.3199995,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5778346,
+            -0.3894952,
+            0.5267659
+          ],
+          "grip": [
+            -0.6978724,
+            -0.3017333,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.5967551,
+            -0.359837,
+            0.5267659
+          ],
+          "grip": [
+            -0.7122108,
+            -0.2661289,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6105072,
+            -0.3359766,
+            0.5267659
+          ],
+          "grip": [
+            -0.7221701,
+            -0.2377797,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6307209,
+            -0.2962945,
+            0.5267659
+          ],
+          "grip": [
+            -0.7358835,
+            -0.1911657,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6429059,
+            -0.2688333,
+            0.5267659
+          ],
+          "grip": [
+            -0.7434394,
+            -0.1592695,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6581081,
+            -0.2291137,
+            0.5267659
+          ],
+          "grip": [
+            -0.7517707,
+            -0.1136211,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6654474,
+            -0.206831,
+            0.5267659
+          ],
+          "grip": [
+            -0.7551693,
+            -0.0882511,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6731347,
+            -0.1802471,
+            0.5267659
+          ],
+          "grip": [
+            -0.7580777,
+            -0.0581983,
+            0.3463577
+          ]
+        },
+        {
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "plates": [
+            -0.6781327,
+            -0.1604227,
+            0.5267659
+          ],
+          "grip": [
+            -0.7594587,
+            -0.0359345,
+            0.3463577
+          ]
+        }
+      ],
+      "calibration": {
+        "method": "Metres about the midpoint of the two bearings, Y up. Rotate the listed points clockwise about Z then project with the corresponding camera and divide by depth. Video frames start at zero at 24000/1001 fps, 1920 \u00d7 1080. The near working plate and far counterpart are identical. Front and oblique views include the empty parked arm at frame 145 and the loaded arm at 310. The two photographs are 1500 \u00d7 1000. Drawing coordinates refer to the unscaled embedded illustrations at 2491 \u00d7 2490 on p. 13 and 3009 \u00d7 1519 on p. 17. The last two views use different orthographic projections of the same assembly.",
+        "projection": [
+          [
+            [
+              406.679733055,
+              -15.787040795,
+              -158.757880634,
+              1121.784329111
+            ],
+            [
+              1.364519956,
+              -403.205985633,
+              -74.297268211,
+              543.075397018
+            ],
+            [
+              0.010834082,
+              -0.013447427,
+              -0.189220687,
+              1.0
+            ]
+          ],
+          [
+            [
+              406.261858895,
+              -15.708117893,
+              -160.534825566,
+              1121.932181757
+            ],
+            [
+              1.052072873,
+              -403.585464915,
+              -74.139223288,
+              543.728492484
+            ],
+            [
+              0.009880927,
+              -0.013433168,
+              -0.189035657,
+              1.0
+            ]
+          ],
+          [
+            [
+              406.033432913,
+              -15.697474743,
+              -161.44764436,
+              1121.920285107
+            ],
+            [
+              0.86907674,
+              -403.772157053,
+              -74.045307422,
+              544.148396594
+            ],
+            [
+              0.009392734,
+              -0.013433435,
+              -0.188941138,
+              1.0
+            ]
+          ],
+          [
+            [
+              405.794128529,
+              -15.704730899,
+              -162.374232396,
+              1122.031520096
+            ],
+            [
+              0.670858894,
+              -403.956394912,
+              -73.944074829,
+              544.427982737
+            ],
+            [
+              0.008899923,
+              -0.013438549,
+              -0.188848992,
+              1.0
+            ]
+          ],
+          [
+            [
+              405.544619638,
+              -15.729484652,
+              -163.314081918,
+              1121.9734693
+            ],
+            [
+              0.457952348,
+              -404.137823692,
+              -73.837578922,
+              544.873846438
+            ],
+            [
+              0.008403585,
+              -0.013448063,
+              -0.188760955,
+              1.0
+            ]
+          ],
+          [
+            [
+              405.286039766,
+              -15.770346222,
+              -164.264852301,
+              1122.082504698
+            ],
+            [
+              0.231688527,
+              -404.315984654,
+              -73.728083702,
+              545.188115889
+            ],
+            [
+              0.007905258,
+              -0.013461139,
+              -0.188677907,
+              1.0
+            ]
+          ],
+          [
+            [
+              405.015689416,
+              -15.826154471,
+              -165.226995515,
+              1122.096102421
+            ],
+            [
+              -0.008230932,
+              -404.488665687,
+              -73.616978712,
+              545.581028787
+            ],
+            [
+              0.007403878,
+              -0.013476558,
+              -0.188598177,
+              1.0
+            ]
+          ],
+          [
+            [
+              404.735026175,
+              -15.894811269,
+              -166.1999887,
+              1122.20341525
+            ],
+            [
+              -0.260719237,
+              -404.656486153,
+              -73.507198209,
+              545.951881965
+            ],
+            [
+              0.006899861,
+              -0.013492956,
+              -0.188522172,
+              1.0
+            ]
+          ],
+          [
+            [
+              404.442751354,
+              -15.974743074,
+              -167.18180866,
+              1122.221510187
+            ],
+            [
+              -0.525354857,
+              -404.817676634,
+              -73.400113965,
+              546.291706263
+            ],
+            [
+              0.006393216,
+              -0.013509044,
+              -0.188447977,
+              1.0
+            ]
+          ],
+          [
+            [
+              404.139724635,
+              -16.062077038,
+              -168.167704286,
+              1122.245982181
+            ],
+            [
+              -0.798469061,
+              -404.97123232,
+              -73.296784667,
+              546.633923325
+            ],
+            [
+              0.005885659,
+              -0.013523866,
+              -0.188374337,
+              1.0
+            ]
+          ],
+          [
+            [
+              403.823347336,
+              -16.153734843,
+              -169.153242555,
+              1122.206916335
+            ],
+            [
+              -1.077652275,
+              -405.113853199,
+              -73.196582253,
+              546.996952479
+            ],
+            [
+              0.00537759,
+              -0.01353656,
+              -0.188297572,
+              1.0
+            ]
+          ],
+          [
+            [
+              402.817071258,
+              -16.40990538,
+              -172.047759462,
+              1122.691516188
+            ],
+            [
+              -1.904828834,
+              -405.472333621,
+              -72.926517421,
+              548.154139207
+            ],
+            [
+              0.003876051,
+              -0.013553534,
+              -0.188040843,
+              1.0
+            ]
+          ]
+        ],
+        "reference_m": {
+          "axis": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "shaft": [
+            0.0,
+            -0.0,
+            0.331978
+          ],
+          "bearing": [
+            0.0,
+            -0.0,
+            0.38735
+          ],
+          "outside": [
+            -0.016925,
+            0.0465837,
+            0.4674399
+          ],
+          "brace": [
+            0.096061,
+            -0.2626705,
+            0.4684559
+          ],
+          "lowerA": [
+            0.1402005,
+            -0.5593212,
+            0.4062259
+          ],
+          "lowerB": [
+            0.1402005,
+            -0.6741395,
+            0.4062259
+          ],
+          "b1": [
+            -0.1420702,
+            -0.8725729,
+            0.3607622
+          ],
+          "b2": [
+            -0.2567219,
+            -0.8725729,
+            0.3607622
+          ],
+          "b3": [
+            -0.4935206,
+            -0.8725729,
+            0.3607622
+          ],
+          "b4": [
+            -0.5916824,
+            -0.8725729,
+            0.3607622
+          ],
+          "b5": [
+            -0.6573642,
+            -0.8725729,
+            0.3607622
+          ],
+          "b6": [
+            -0.7722379,
+            -0.8725729,
+            0.3607622
+          ],
+          "barCap": [
+            -0.715162,
+            -0.8724619,
+            0.43561
+          ],
+          "hiTip": [
+            0.0365699,
+            -0.0877858,
+            0.6755999
+          ],
+          "hiFace": [
+            0.0365699,
+            -0.0927318,
+            0.5811039
+          ],
+          "hiStack": [
+            0.0365699,
+            -0.0950397,
+            0.5370092
+          ],
+          "hiCollar": [
+            0.0365699,
+            -0.0977678,
+            0.484886
+          ],
+          "loTip": [
+            0.1402005,
+            -0.604107,
+            0.6755999
+          ],
+          "loFace": [
+            0.1402005,
+            -0.6093557,
+            0.5753191
+          ],
+          "loStack": [
+            0.1402005,
+            -0.6105096,
+            0.5532718
+          ],
+          "loCollar": [
+            0.1402005,
+            -0.614089,
+            0.484886
+          ],
+          "post": [
+            -0.5110165,
+            0.1210453,
+            0.4267522
+          ],
+          "postElbow": [
+            -0.5093509,
+            -0.0916016,
+            0.4267522
+          ],
+          "postJoint": [
+            -0.3699922,
+            -0.2126383,
+            0.4267522
+          ],
+          "shaftFar": [
+            0.0,
+            -0.0,
+            -0.331978
+          ],
+          "bearingFar": [
+            0.0,
+            -0.0,
+            -0.38735
+          ],
+          "outsideFar": [
+            -0.016925,
+            0.0465837,
+            -0.4674399
+          ],
+          "braceFar": [
+            0.096061,
+            -0.2626705,
+            -0.4684559
+          ],
+          "lowerAFar": [
+            0.1402005,
+            -0.5593212,
+            -0.4062259
+          ],
+          "lowerBFar": [
+            0.1402005,
+            -0.6741395,
+            -0.4062259
+          ],
+          "b1Far": [
+            -0.1420702,
+            -0.8725729,
+            -0.3607622
+          ],
+          "b2Far": [
+            -0.2567219,
+            -0.8725729,
+            -0.3607622
+          ],
+          "b3Far": [
+            -0.4935206,
+            -0.8725729,
+            -0.3607622
+          ],
+          "b4Far": [
+            -0.5916824,
+            -0.8725729,
+            -0.3607622
+          ],
+          "b5Far": [
+            -0.6573642,
+            -0.8725729,
+            -0.3607622
+          ],
+          "b6Far": [
+            -0.7722379,
+            -0.8725729,
+            -0.3607622
+          ],
+          "barCapFar": [
+            -0.715162,
+            -0.8724619,
+            -0.43561
+          ],
+          "hiTipFar": [
+            0.0365699,
+            -0.0877858,
+            -0.6755999
+          ],
+          "hiFaceFar": [
+            0.0365699,
+            -0.0927318,
+            -0.5811039
+          ],
+          "hiStackFar": [
+            0.0365699,
+            -0.0950397,
+            -0.5370092
+          ],
+          "hiCollarFar": [
+            0.0365699,
+            -0.0977678,
+            -0.484886
+          ],
+          "loTipFar": [
+            0.1402005,
+            -0.604107,
+            -0.6755999
+          ],
+          "loFaceFar": [
+            0.1402005,
+            -0.6093557,
+            -0.5753191
+          ],
+          "loStackFar": [
+            0.1402005,
+            -0.6105096,
+            -0.5532718
+          ],
+          "loCollarFar": [
+            0.1402005,
+            -0.614089,
+            -0.484886
+          ],
+          "postFar": [
+            -0.5110165,
+            0.1210453,
+            -0.4267522
+          ],
+          "postElbowFar": [
+            -0.5093509,
+            -0.0916016,
+            -0.4267522
+          ],
+          "postJointFar": [
+            -0.3699922,
+            -0.2126383,
+            -0.4267522
+          ],
+          "upperHole": [
+            -0.0172426,
+            0.0473288,
+            0.3463577
+          ],
+          "lowerHole": [
+            0.0167702,
+            -0.047043,
+            0.3463577
+          ],
+          "pivot": [
+            0.0,
+            -0.0,
+            0.3463577
+          ],
+          "grip": [
+            -0.7366159,
+            -0.1883241,
+            0.3463577
+          ],
+          "pegTip": [
+            -0.8368477,
+            -0.2126656,
+            0.3463577
+          ],
+          "beltNut": [
+            -0.7924669,
+            -0.1854932,
+            0.3463577
+          ],
+          "crown": [
+            -0.6352583,
+            -0.1252331,
+            0.3463577
+          ],
+          "latch": [
+            -0.7321401,
+            -0.4413084,
+            0.324358
+          ],
+          "lock": [
+            -0.7321401,
+            -0.4413084,
+            0.435356
+          ],
+          "plates": [
+            -0.6318598,
+            -0.293858,
+            0.5267659
+          ],
+          "tip": [
+            -0.6318598,
+            -0.293858,
+            0.7261419
+          ],
+          "face": [
+            -0.6318598,
+            -0.293858,
+            0.5488133
+          ],
+          "collar": [
+            -0.6318598,
+            -0.293858,
+            0.5047186
+          ],
+          "pin": [
+            -0.6318598,
+            -0.293858,
+            0.3158777
+          ],
+          "gripFar": [
+            -0.7366159,
+            -0.1883241,
+            -0.3463577
+          ],
+          "pegTipFar": [
+            -0.8368477,
+            -0.2126656,
+            -0.3463577
+          ],
+          "beltNutFar": [
+            -0.7924669,
+            -0.1854932,
+            -0.3463577
+          ],
+          "crownFar": [
+            -0.6352583,
+            -0.1252331,
+            -0.3463577
+          ],
+          "latchFar": [
+            -0.7321401,
+            -0.4413084,
+            -0.324358
+          ],
+          "lockFar": [
+            -0.7321401,
+            -0.4413084,
+            -0.435356
+          ],
+          "platesFar": [
+            -0.6318598,
+            -0.293858,
+            -0.5267659
+          ],
+          "tipFar": [
+            -0.6318598,
+            -0.293858,
+            -0.7261419
+          ],
+          "faceFar": [
+            -0.6318598,
+            -0.293858,
+            -0.5488133
+          ],
+          "collarFar": [
+            -0.6318598,
+            -0.293858,
+            -0.5047186
+          ],
+          "pinFar": [
+            -0.6318598,
+            -0.293858,
+            -0.3158777
+          ],
+          "latchEnd": [
+            -0.7321401,
+            -0.4413084,
+            0.375158
+          ],
+          "bend": [
+            -0.7871329,
+            -0.1842232,
+            0.3463577
+          ]
+        },
+        "rotating": [
+          "grip",
+          "pegTip",
+          "beltNut",
+          "crown",
+          "latch",
+          "lock",
+          "plates",
+          "tip",
+          "face",
+          "collar",
+          "pin",
+          "gripFar",
+          "pegTipFar",
+          "beltNutFar",
+          "crownFar",
+          "latchFar",
+          "lockFar",
+          "platesFar",
+          "tipFar",
+          "faceFar",
+          "collarFar",
+          "pinFar",
+          "latchEnd",
+          "bend"
+        ],
+        "clockwise_deg": [
+          -13.351804,
+          -12.216483,
+          -10.54912,
+          -9.040694,
+          -6.147888,
+          -3.883386,
+          -0.221142,
+          2.24923,
+          5.746594,
+          7.675615,
+          9.951079,
+          11.632131
+        ],
+        "marks_px": [
+          {
+            "b1": [
+              1083.4799,
+              922.6894
+            ],
+            "b2": [
+              1035.3265,
+              922.9686
+            ],
+            "b3": [
+              935.4068,
+              924.4408
+            ],
+            "b4": [
+              893.9091,
+              925.7029
+            ],
+            "b5": [
+              865.962,
+              925.5571
+            ],
+            "b6": [
+              817.0489,
+              926.1803
+            ],
+            "b6Far": [
+              820.0425,
+              859.3456
+            ],
+            "b5Far": [
+              862.2589,
+              859.2468
+            ],
+            "b4Far": [
+              887.5175,
+              859.3479
+            ],
+            "lowerAFar": [
+              1152.4201,
+              735.019
+            ],
+            "lowerBFar": [
+              1153.0929,
+              776.6527
+            ],
+            "hiTip": [
+              1178.5891,
+              605.7786
+            ],
+            "hiFace": [
+              1171.7185,
+              601.6917
+            ],
+            "loTip": [
+              1227.1427,
+              836.1263
+            ],
+            "loFace": [
+              1218.3402,
+              828.5948
+            ],
+            "face": [
+              914.7737,
+              754.9692
+            ],
+            "tip": [
+              917.4059,
+              765.5671
+            ]
+          },
+          {
+            "b1": [
+              1082.7518,
+              923.8548
+            ],
+            "b2": [
+              1034.5705,
+              923.9414
+            ],
+            "b3": [
+              934.4889,
+              925.1972
+            ],
+            "b4": [
+              893.0687,
+              926.3987
+            ],
+            "b5": [
+              864.9693,
+              926.3156
+            ],
+            "b6": [
+              816.1043,
+              926.7496
+            ],
+            "b6Far": [
+              820.332,
+              859.8292
+            ],
+            "b5Far": [
+              862.7366,
+              859.826
+            ],
+            "b4Far": [
+              888.1558,
+              859.2667
+            ],
+            "lowerAFar": [
+              1153.4123,
+              735.9325
+            ],
+            "lowerBFar": [
+              1154.0487,
+              777.6345
+            ],
+            "hiTip": [
+              1177.2685,
+              606.5991
+            ],
+            "hiFace": [
+              1170.6113,
+              602.5588
+            ],
+            "loTip": [
+              1225.9798,
+              837.1899
+            ],
+            "loFace": [
+              1217.248,
+              829.6373
+            ],
+            "face": [
+              909.2147,
+              750.2586
+            ],
+            "tip": [
+              911.7823,
+              760.7916
+            ]
+          },
+          {
+            "b1": [
+              1082.5114,
+              924.4146
+            ],
+            "b2": [
+              1034.244,
+              924.4422
+            ],
+            "b3": [
+              934.1842,
+              925.6856
+            ],
+            "b4": [
+              892.5854,
+              926.8928
+            ],
+            "b5": [
+              864.4482,
+              926.7881
+            ],
+            "b6": [
+              815.6025,
+              927.1873
+            ],
+            "b6Far": [
+              820.5793,
+              860.1741
+            ],
+            "b5Far": [
+              862.978,
+              860.1073
+            ],
+            "b4Far": [
+              888.6333,
+              859.7612
+            ],
+            "lowerAFar": [
+              1154.0491,
+              736.2966
+            ],
+            "lowerBFar": [
+              1154.5872,
+              778.0297
+            ],
+            "hiTip": [
+              1176.08,
+              606.9519
+            ],
+            "hiFace": [
+              1169.5442,
+              602.8777
+            ],
+            "loTip": [
+              1225.3525,
+              837.815
+            ],
+            "loFace": [
+              1216.6433,
+              830.2556
+            ],
+            "face": [
+              902.5278,
+              743.2099
+            ],
+            "tip": [
+              904.8244,
+              753.7791
+            ]
+          },
+          {
+            "b1": [
+              1082.1736,
+              924.7612
+            ],
+            "b2": [
+              1033.7995,
+              924.7337
+            ],
+            "b3": [
+              933.6848,
+              925.9429
+            ],
+            "b4": [
+              892.1174,
+              927.0462
+            ],
+            "b5": [
+              864.108,
+              926.9563
+            ],
+            "b6": [
+              815.2491,
+              927.2601
+            ],
+            "b6Far": [
+              820.6638,
+              860.474
+            ],
+            "b5Far": [
+              863.2238,
+              860.4295
+            ],
+            "b4Far": [
+              888.7121,
+              860.0658
+            ],
+            "lowerAFar": [
+              1154.5284,
+              736.8029
+            ],
+            "lowerBFar": [
+              1155.0016,
+              778.6216
+            ],
+            "hiTip": [
+              1175.8001,
+              607.5208
+            ],
+            "hiFace": [
+              1169.2802,
+              603.4328
+            ],
+            "loTip": [
+              1224.9557,
+              838.2926
+            ],
+            "loFace": [
+              1216.2641,
+              830.7398
+            ],
+            "face": [
+              897.1647,
+              736.9797
+            ],
+            "tip": [
+              899.1782,
+              747.4545
+            ]
+          },
+          {
+            "b1": [
+              1081.7539,
+              925.4126
+            ],
+            "b2": [
+              1033.3077,
+              925.2374
+            ],
+            "b3": [
+              933.1871,
+              926.442
+            ],
+            "b4": [
+              891.652,
+              927.5333
+            ],
+            "b5": [
+              863.6066,
+              927.3556
+            ],
+            "b6": [
+              814.6744,
+              927.6877
+            ],
+            "b6Far": [
+              820.9022,
+              860.8383
+            ],
+            "b5Far": [
+              863.5086,
+              860.8542
+            ],
+            "b4Far": [
+              889.1539,
+              860.3493
+            ],
+            "lowerAFar": [
+              1154.9866,
+              737.3732
+            ],
+            "lowerBFar": [
+              1155.6091,
+              779.0999
+            ],
+            "hiTip": [
+              1174.7372,
+              607.9308
+            ],
+            "hiFace": [
+              1168.3361,
+              603.9005
+            ],
+            "loTip": [
+              1224.3205,
+              838.9265
+            ],
+            "loFace": [
+              1215.6543,
+              831.3308
+            ],
+            "face": [
+              887.6097,
+              724.3443
+            ],
+            "tip": [
+              889.1254,
+              734.8656
+            ]
+          },
+          {
+            "b1": [
+              1081.2772,
+              925.9326
+            ],
+            "b2": [
+              1032.8893,
+              925.8695
+            ],
+            "b3": [
+              932.6961,
+              926.9261
+            ],
+            "b4": [
+              891.1671,
+              928.0153
+            ],
+            "b5": [
+              863.0915,
+              927.7803
+            ],
+            "b6": [
+              814.2214,
+              928.0132
+            ],
+            "b6Far": [
+              820.8837,
+              861.1323
+            ],
+            "b5Far": [
+              863.6794,
+              861.2286
+            ],
+            "b4Far": [
+              889.3301,
+              860.7851
+            ],
+            "lowerAFar": [
+              1155.5368,
+              737.6669
+            ],
+            "lowerBFar": [
+              1156.0244,
+              779.3377
+            ],
+            "hiTip": [
+              1174.3407,
+              608.3075
+            ],
+            "hiFace": [
+              1167.9693,
+              604.2746
+            ],
+            "loTip": [
+              1223.8462,
+              839.4884
+            ],
+            "loFace": [
+              1215.2063,
+              831.9057
+            ],
+            "face": [
+              880.9279,
+              714.3407
+            ],
+            "tip": [
+              882.0274,
+              724.8042
+            ]
+          },
+          {
+            "b1": [
+              1081.0457,
+              926.4382
+            ],
+            "b2": [
+              1032.5842,
+              926.2676
+            ],
+            "b3": [
+              932.4246,
+              927.4012
+            ],
+            "b4": [
+              890.8897,
+              928.2884
+            ],
+            "b5": [
+              862.7847,
+              928.0975
+            ],
+            "b6": [
+              813.861,
+              928.4623
+            ],
+            "b6Far": [
+              821.2845,
+              861.4066
+            ],
+            "b5Far": [
+              864.1469,
+              861.5465
+            ],
+            "b4Far": [
+              889.8682,
+              861.1
+            ],
+            "lowerAFar": [
+              1155.9098,
+              738.1974
+            ],
+            "lowerBFar": [
+              1156.4025,
+              779.7008
+            ],
+            "hiTip": [
+              1173.2287,
+              608.8036
+            ],
+            "hiFace": [
+              1166.9702,
+              604.7612
+            ],
+            "loTip": [
+              1223.1077,
+              839.9521
+            ],
+            "loFace": [
+              1214.4829,
+              832.3589
+            ],
+            "face": [
+              871.0352,
+              697.4111
+            ],
+            "tip": [
+              871.4337,
+              707.802
+            ]
+          },
+          {
+            "b1": [
+              1080.605,
+              926.934
+            ],
+            "b2": [
+              1032.0883,
+              926.728
+            ],
+            "b3": [
+              931.9286,
+              927.6691
+            ],
+            "b4": [
+              890.3201,
+              928.7751
+            ],
+            "b5": [
+              862.2362,
+              928.3756
+            ],
+            "b6": [
+              813.3934,
+              928.73
+            ],
+            "b6Far": [
+              821.3611,
+              861.814
+            ],
+            "b5Far": [
+              864.3379,
+              861.8983
+            ],
+            "b4Far": [
+              890.0609,
+              861.4366
+            ],
+            "lowerAFar": [
+              1156.5886,
+              738.6829
+            ],
+            "lowerBFar": [
+              1156.9851,
+              780.2125
+            ],
+            "hiTip": [
+              1173.0377,
+              609.3434
+            ],
+            "hiFace": [
+              1166.8834,
+              605.2948
+            ],
+            "loTip": [
+              1222.7295,
+              840.5138
+            ],
+            "loFace": [
+              1214.1409,
+              832.9427
+            ],
+            "face": [
+              865.0288,
+              685.875
+            ],
+            "tip": [
+              864.8685,
+              696.26
+            ]
+          },
+          {
+            "b1": [
+              1080.3166,
+              927.3316
+            ],
+            "b2": [
+              1031.8923,
+              927.1289
+            ],
+            "b3": [
+              931.6668,
+              928.1616
+            ],
+            "b4": [
+              890.1616,
+              929.0339
+            ],
+            "b5": [
+              862.0896,
+              928.8455
+            ],
+            "b6": [
+              813.1842,
+              929.0576
+            ],
+            "b6Far": [
+              821.823,
+              862.0733
+            ],
+            "b5Far": [
+              864.8486,
+              862.3413
+            ],
+            "b4Far": [
+              890.6464,
+              861.9042
+            ],
+            "lowerAFar": [
+              1157.0944,
+              739.1816
+            ],
+            "lowerBFar": [
+              1157.4748,
+              780.6288
+            ],
+            "hiTip": [
+              1171.9645,
+              609.8513
+            ],
+            "hiFace": [
+              1165.896,
+              605.813
+            ],
+            "loTip": [
+              1222.0444,
+              841.0297
+            ],
+            "loFace": [
+              1213.489,
+              833.4414
+            ],
+            "face": [
+              857.2622,
+              668.9078
+            ],
+            "tip": [
+              856.244,
+              679.2615
+            ]
+          },
+          {
+            "b1": [
+              1079.854,
+              927.9835
+            ],
+            "b2": [
+              1031.4405,
+              927.6558
+            ],
+            "b3": [
+              931.055,
+              928.5503
+            ],
+            "b4": [
+              889.499,
+              929.4639
+            ],
+            "b5": [
+              861.5539,
+              929.1722
+            ],
+            "b6": [
+              812.6154,
+              929.4782
+            ],
+            "b6Far": [
+              821.8603,
+              862.3843
+            ],
+            "b5Far": [
+              865.0632,
+              862.6126
+            ],
+            "b4Far": [
+              890.8266,
+              862.3006
+            ],
+            "lowerAFar": [
+              1157.4479,
+              739.6398
+            ],
+            "lowerBFar": [
+              1157.8648,
+              781.142
+            ],
+            "hiTip": [
+              1171.594,
+              610.1453
+            ],
+            "hiFace": [
+              1165.5928,
+              606.0868
+            ],
+            "loTip": [
+              1221.5882,
+              841.708
+            ],
+            "loFace": [
+              1213.0518,
+              834.0988
+            ],
+            "face": [
+              853.4619,
+              659.0865
+            ],
+            "tip": [
+              851.8349,
+              669.4246
+            ]
+          },
+          {
+            "b1": [
+              1079.7381,
+              928.2913
+            ],
+            "b2": [
+              1031.1944,
+              928.0857
+            ],
+            "b3": [
+              930.7921,
+              928.8166
+            ],
+            "b4": [
+              889.2448,
+              929.6942
+            ],
+            "b5": [
+              861.2127,
+              929.348
+            ],
+            "b6": [
+              812.4,
+              929.7157
+            ],
+            "b6Far": [
+              822.191,
+              862.7086
+            ],
+            "b5Far": [
+              865.5614,
+              862.9722
+            ],
+            "b4Far": [
+              891.2899,
+              862.6191
+            ],
+            "lowerAFar": [
+              1158.1816,
+              740.1737
+            ],
+            "lowerBFar": [
+              1158.4245,
+              781.5088
+            ],
+            "hiTip": [
+              1170.7471,
+              610.8496
+            ],
+            "hiFace": [
+              1164.7538,
+              606.7521
+            ],
+            "loTip": [
+              1221.0737,
+              842.203
+            ],
+            "loFace": [
+              1212.5818,
+              834.627
+            ],
+            "face": [
+              848.9145,
+              648.0126
+            ],
+            "tip": [
+              846.4242,
+              658.244
+            ]
+          },
+          {
+            "b1": [
+              1079.19,
+              929.7894
+            ],
+            "b2": [
+              1030.5986,
+              929.423
+            ],
+            "b3": [
+              930.2718,
+              929.9416
+            ],
+            "b4": [
+              888.7098,
+              930.7306
+            ],
+            "b5": [
+              860.6107,
+              930.3785
+            ],
+            "b6": [
+              811.7924,
+              930.5275
+            ],
+            "b6Far": [
+              823.3273,
+              863.5697
+            ],
+            "b5Far": [
+              866.6279,
+              864.062
+            ],
+            "b4Far": [
+              892.6347,
+              863.6257
+            ],
+            "lowerAFar": [
+              1159.882,
+              741.6725
+            ],
+            "lowerBFar": [
+              1159.8609,
+              782.749
+            ],
+            "hiTip": [
+              1169.1694,
+              612.1547
+            ],
+            "hiFace": [
+              1163.3987,
+              608.1002
+            ],
+            "loTip": [
+              1219.8874,
+              843.7596
+            ],
+            "loFace": [
+              1211.5154,
+              836.1566
+            ],
+            "face": [
+              845.4281,
+              640.5139
+            ],
+            "tip": [
+              841.043,
+              650.3127
+            ]
+          }
+        ],
+        "frame": [
+          577,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          591
+        ],
+        "controls": [
+          {
+            "frame": 562,
+            "clockwise_deg": 0.393386,
+            "projection": [
+              [
+                409.206970018,
+                -17.563558543,
+                -145.371798763,
+                1121.561043181
+              ],
+              [
+                2.485891335,
+                -400.647554406,
+                -74.091996776,
+                538.311080551
+              ],
+              [
+                0.017361379,
+                -0.013835677,
+                -0.189263505,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1091.0055,
+                915.9103
+              ],
+              "b2": [
+                1043.1446,
+                916.6254
+              ],
+              "b3": [
+                943.911,
+                919.3188
+              ],
+              "b4": [
+                902.6595,
+                920.8558
+              ],
+              "b5": [
+                874.6572,
+                921.1386
+              ],
+              "b6": [
+                825.7299,
+                922.2943
+              ],
+              "b6Far": [
+                818.2476,
+                855.5063
+              ],
+              "b5Far": [
+                863.1399,
+                855.543
+              ],
+              "b4Far": [
+                885.281,
+                854.2557
+              ],
+              "lowerAFar": [
+                1146.5149,
+                728.4939
+              ],
+              "lowerBFar": [
+                1147.2369,
+                769.9732
+              ],
+              "hiTip": [
+                1188.2965,
+                599.7574
+              ],
+              "hiFace": [
+                1180.4207,
+                595.7523
+              ],
+              "loTip": [
+                1236.327,
+                828.2127
+              ],
+              "loFace": [
+                1227.2389,
+                820.8451
+              ],
+              "face": [
+                886.2674,
+                687.7635
+              ],
+              "tip": [
+                885.3339,
+                698.1843
+              ]
+            }
+          },
+          {
+            "frame": 567,
+            "clockwise_deg": -5.968619,
+            "projection": [
+              [
+                408.498099605,
+                -16.860278859,
+                -149.958535238,
+                1121.477700005
+              ],
+              [
+                2.254132147,
+                -401.508242093,
+                -74.365430304,
+                539.822151987
+              ],
+              [
+                0.015271934,
+                -0.013691928,
+                -0.189541302,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1088.2571,
+                918.1296
+              ],
+              "b2": [
+                1040.3519,
+                918.6533
+              ],
+              "b3": [
+                940.7839,
+                920.8908
+              ],
+              "b4": [
+                899.4593,
+                922.3851
+              ],
+              "b5": [
+                871.4595,
+                922.4335
+              ],
+              "b6": [
+                822.5319,
+                923.4953
+              ],
+              "b6Far": [
+                818.5664,
+                856.7075
+              ],
+              "b5Far": [
+                862.3621,
+                856.7434
+              ],
+              "b4Far": [
+                885.5642,
+                855.5969
+              ],
+              "lowerAFar": [
+                1148.2786,
+                730.6041
+              ],
+              "lowerBFar": [
+                1148.8309,
+                772.1831
+              ],
+              "hiTip": [
+                1185.2666,
+                601.8064
+              ],
+              "hiFace": [
+                1177.6768,
+                597.7172
+              ],
+              "loTip": [
+                1233.2751,
+                830.8375
+              ],
+              "loFace": [
+                1224.2572,
+                823.392
+              ],
+              "face": [
+                899.0484,
+                719.1886
+              ],
+              "tip": [
+                899.8028,
+                729.7931
+              ]
+            }
+          },
+          {
+            "frame": 572,
+            "clockwise_deg": -11.215406,
+            "projection": [
+              [
+                407.568287393,
+                -16.25062099,
+                -154.466624292,
+                1121.539035366
+              ],
+              [
+                1.879384621,
+                -402.284200334,
+                -74.466873478,
+                541.571905331
+              ],
+              [
+                0.013075926,
+                -0.013550474,
+                -0.189532045,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1086.0009,
+                920.411
+              ],
+              "b2": [
+                1037.9959,
+                920.7013
+              ],
+              "b3": [
+                938.1997,
+                922.6595
+              ],
+              "b4": [
+                896.877,
+                923.9673
+              ],
+              "b5": [
+                868.7688,
+                923.978
+              ],
+              "b6": [
+                819.9409,
+                924.8597
+              ],
+              "b6Far": [
+                819.658,
+                857.9529
+              ],
+              "b5Far": [
+                862.1999,
+                857.8942
+              ],
+              "b4Far": [
+                886.8442,
+                857.171
+              ],
+              "lowerAFar": [
+                1150.3242,
+                732.946
+              ],
+              "lowerBFar": [
+                1150.907,
+                774.4236
+              ],
+              "hiTip": [
+                1181.6992,
+                604.0199
+              ],
+              "hiFace": [
+                1174.4217,
+                599.9324
+              ],
+              "loTip": [
+                1230.0309,
+                833.5547
+              ],
+              "loFace": [
+                1221.1088,
+                826.0844
+              ],
+              "face": [
+                911.0527,
+                743.9856
+              ],
+              "tip": [
+                912.9767,
+                754.5606
+              ]
+            }
+          },
+          {
+            "frame": 575,
+            "clockwise_deg": -12.962743,
+            "projection": [
+              [
+                407.055042446,
+                -15.93551748,
+                -157.034746149,
+                1121.65772365
+              ],
+              [
+                1.608764378,
+                -402.829158921,
+                -74.408151799,
+                542.460906971
+              ],
+              [
+                0.011752534,
+                -0.013479249,
+                -0.189383652,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1084.4988,
+                921.9027
+              ],
+              "b2": [
+                1036.3782,
+                922.0826
+              ],
+              "b3": [
+                936.4655,
+                923.7459
+              ],
+              "b4": [
+                895.0568,
+                925.0125
+              ],
+              "b5": [
+                867.0102,
+                924.9686
+              ],
+              "b6": [
+                818.1973,
+                925.6348
+              ],
+              "b6Far": [
+                819.8906,
+                858.7792
+              ],
+              "b5Far": [
+                862.0637,
+                858.7243
+              ],
+              "b4Far": [
+                887.2388,
+                858.4767
+              ],
+              "lowerAFar": [
+                1151.6062,
+                734.2037
+              ],
+              "lowerBFar": [
+                1152.0676,
+                775.7134
+              ],
+              "hiTip": [
+                1179.9193,
+                605.0198
+              ],
+              "hiFace": [
+                1172.884,
+                600.9701
+              ],
+              "loTip": [
+                1228.2271,
+                835.0643
+              ],
+              "loFace": [
+                1219.3847,
+                827.5587
+              ],
+              "face": [
+                915.0001,
+                752.7171
+              ],
+              "tip": [
+                917.4409,
+                763.3055
+              ]
+            }
+          },
+          {
+            "frame": 576,
+            "clockwise_deg": -13.336357,
+            "projection": [
+              [
+                406.871049602,
+                -15.853852765,
+                -157.891940819,
+                1121.786460993
+              ],
+              [
+                1.494048779,
+                -403.016106718,
+                -74.358986233,
+                542.791006044
+              ],
+              [
+                0.011297239,
+                -0.013461436,
+                -0.18930625,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1084.0991,
+                922.1527
+              ],
+              "b2": [
+                1035.904,
+                922.469
+              ],
+              "b3": [
+                936.0053,
+                924.1524
+              ],
+              "b4": [
+                894.6613,
+                925.3411
+              ],
+              "b5": [
+                866.6142,
+                925.2642
+              ],
+              "b6": [
+                817.7477,
+                925.8982
+              ],
+              "b6Far": [
+                820.1738,
+                859.0482
+              ],
+              "b5Far": [
+                862.3598,
+                858.9081
+              ],
+              "b4Far": [
+                887.71,
+                859.0422
+              ],
+              "lowerAFar": [
+                1152.1237,
+                734.5716
+              ],
+              "lowerBFar": [
+                1152.6198,
+                776.1767
+              ],
+              "hiTip": [
+                1179.0458,
+                605.4954
+              ],
+              "hiFace": [
+                1172.1372,
+                601.4437
+              ],
+              "loTip": [
+                1227.6208,
+                835.5612
+              ],
+              "loFace": [
+                1218.7923,
+                828.0514
+              ],
+              "face": [
+                915.5219,
+                754.6505
+              ],
+              "tip": [
+                918.182,
+                765.2341
+              ]
+            }
+          },
+          {
+            "frame": 578,
+            "clockwise_deg": -12.843209,
+            "projection": [
+              [
+                406.476702524,
+                -15.738064969,
+                -159.638368939,
+                1121.858843942
+              ],
+              [
+                1.217299139,
+                -403.396041709,
+                -74.223430874,
+                543.376710138
+              ],
+              [
+                0.010361586,
+                -0.013437894,
+                -0.189129322,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1083.2032,
+                923.1534
+              ],
+              "b2": [
+                1035.0554,
+                923.2336
+              ],
+              "b3": [
+                934.97,
+                924.8073
+              ],
+              "b4": [
+                893.5402,
+                925.9836
+              ],
+              "b5": [
+                865.4767,
+                925.8353
+              ],
+              "b6": [
+                816.6688,
+                926.3952
+              ],
+              "b6Far": [
+                820.384,
+                859.567
+              ],
+              "b5Far": [
+                862.5821,
+                859.3368
+              ],
+              "b4Far": [
+                887.9273,
+                859.2587
+              ],
+              "lowerAFar": [
+                1153.1514,
+                735.4331
+              ],
+              "lowerBFar": [
+                1153.5998,
+                777.1332
+              ],
+              "hiTip": [
+                1177.8427,
+                606.2538
+              ],
+              "hiFace": [
+                1171.0447,
+                602.1685
+              ],
+              "loTip": [
+                1226.4215,
+                836.6063
+              ],
+              "loFace": [
+                1217.6496,
+                829.0701
+              ],
+              "face": [
+                912.3475,
+                753.0414
+              ],
+              "tip": [
+                914.9585,
+                763.5947
+              ]
+            }
+          },
+          {
+            "frame": 589,
+            "clockwise_deg": 10.903117,
+            "projection": [
+              [
+                403.496160125,
+                -16.244669731,
+                -170.130054421,
+                1122.509296295
+              ],
+              [
+                -1.357477366,
+                -405.24462878,
+                -73.100575651,
+                547.373946103
+              ],
+              [
+                0.004872398,
+                -0.01354613,
+                -0.18821623,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1079.7387,
+                928.7977
+              ],
+              "b2": [
+                1031.2015,
+                928.4114
+              ],
+              "b3": [
+                930.8362,
+                929.0849
+              ],
+              "b4": [
+                889.2739,
+                929.9692
+              ],
+              "b5": [
+                861.1946,
+                929.6467
+              ],
+              "b6": [
+                812.3206,
+                930.0085
+              ],
+              "b6Far": [
+                822.6282,
+                863.036
+              ],
+              "b5Far": [
+                865.9816,
+                863.3418
+              ],
+              "b4Far": [
+                891.8845,
+                863.0983
+              ],
+              "lowerAFar": [
+                1158.8208,
+                740.6763
+              ],
+              "lowerBFar": [
+                1158.9147,
+                781.8962
+              ],
+              "hiTip": [
+                1170.4072,
+                611.3369
+              ],
+              "hiFace": [
+                1164.5092,
+                607.2299
+              ],
+              "loTip": [
+                1220.831,
+                842.6882
+              ],
+              "loFace": [
+                1212.3794,
+                835.1278
+              ],
+              "face": [
+                847.2558,
+                643.408
+              ],
+              "tip": [
+                844.1702,
+                653.5149
+              ]
+            }
+          },
+          {
+            "frame": 590,
+            "clockwise_deg": 11.613439,
+            "projection": [
+              [
+                403.159988993,
+                -16.331034879,
+                -171.095315561,
+                1122.504346593
+              ],
+              [
+                -1.634258224,
+                -405.36383254,
+                -73.010073499,
+                547.769853424
+              ],
+              [
+                0.00437144,
+                -0.013551871,
+                -0.188130179,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1079.4749,
+                929.3013
+              ],
+              "b2": [
+                1030.93,
+                928.9096
+              ],
+              "b3": [
+                930.5169,
+                929.5704
+              ],
+              "b4": [
+                888.9721,
+                930.462
+              ],
+              "b5": [
+                860.8687,
+                930.1095
+              ],
+              "b6": [
+                812.0637,
+                930.2654
+              ],
+              "b6Far": [
+                823.0066,
+                863.3008
+              ],
+              "b5Far": [
+                866.3282,
+                863.6088
+              ],
+              "b4Far": [
+                892.3898,
+                863.3559
+              ],
+              "lowerAFar": [
+                1159.3884,
+                741.1672
+              ],
+              "lowerBFar": [
+                1159.4751,
+                782.2974
+              ],
+              "hiTip": [
+                1169.4976,
+                611.6756
+              ],
+              "hiFace": [
+                1163.6604,
+                607.5979
+              ],
+              "loTip": [
+                1220.2731,
+                843.2127
+              ],
+              "loFace": [
+                1211.8485,
+                835.6345
+              ],
+              "face": [
+                845.7146,
+                640.2435
+              ],
+              "tip": [
+                841.8596,
+                650.1925
+              ]
+            }
+          },
+          {
+            "frame": 592,
+            "clockwise_deg": 11.389867,
+            "projection": [
+              [
+                402.467291304,
+                -16.481127425,
+                -172.991550354,
+                1122.783648809
+              ],
+              [
+                -2.169298429,
+                -405.570883246,
+                -72.851072638,
+                548.480871808
+              ],
+              [
+                0.0033853,
+                -0.013551286,
+                -0.187950463,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1078.8959,
+                930.2737
+              ],
+              "b2": [
+                1030.4404,
+                929.9135
+              ],
+              "b3": [
+                929.9878,
+                930.3639
+              ],
+              "b4": [
+                888.4464,
+                931.2501
+              ],
+              "b5": [
+                860.3584,
+                930.8046
+              ],
+              "b6": [
+                811.5056,
+                930.8349
+              ],
+              "b6Far": [
+                823.7526,
+                863.8316
+              ],
+              "b5Far": [
+                867.1782,
+                864.3986
+              ],
+              "b4Far": [
+                893.3218,
+                863.9847
+              ],
+              "lowerAFar": [
+                1160.6295,
+                742.0786
+              ],
+              "lowerBFar": [
+                1160.4593,
+                783.0187
+              ],
+              "hiTip": [
+                1168.3703,
+                612.4516
+              ],
+              "hiFace": [
+                1162.6317,
+                608.3836
+              ],
+              "loTip": [
+                1219.3014,
+                844.2593
+              ],
+              "loFace": [
+                1210.9284,
+                836.6643
+              ],
+              "face": [
+                845.5592,
+                642.3346
+              ],
+              "tip": [
+                840.4571,
+                651.8492
+              ]
+            }
+          },
+          {
+            "frame": 596,
+            "clockwise_deg": 11.066575,
+            "projection": [
+              [
+                401.015115198,
+                -16.685793338,
+                -176.707983466,
+                1123.314386073
+              ],
+              [
+                -3.155236073,
+                -405.87716516,
+                -72.646735814,
+                550.093265757
+              ],
+              [
+                0.001474739,
+                -0.013509664,
+                -0.187621371,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1078.0868,
+                932.2671
+              ],
+              "b2": [
+                1029.4484,
+                931.7004
+              ],
+              "b3": [
+                929.0236,
+                931.9469
+              ],
+              "b4": [
+                887.4892,
+                932.5614
+              ],
+              "b5": [
+                859.5055,
+                932.1429
+              ],
+              "b6": [
+                810.6926,
+                932.0735
+              ],
+              "b6Far": [
+                825.4436,
+                865.0557
+              ],
+              "b5Far": [
+                869.0174,
+                865.8324
+              ],
+              "b4Far": [
+                895.421,
+                865.526
+              ],
+              "lowerAFar": [
+                1163.1144,
+                743.9313
+              ],
+              "lowerBFar": [
+                1162.3883,
+                784.6773
+              ],
+              "hiTip": [
+                1166.1224,
+                614.306
+              ],
+              "hiFace": [
+                1160.5822,
+                610.3113
+              ],
+              "loTip": [
+                1217.4752,
+                846.4905
+              ],
+              "loFace": [
+                1209.2174,
+                838.8783
+              ],
+              "face": [
+                844.6365,
+                645.9172
+              ],
+              "tip": [
+                837.8344,
+                654.8214
+              ]
+            }
+          },
+          {
+            "frame": 600,
+            "clockwise_deg": 10.744753,
+            "projection": [
+              [
+                399.570935514,
+                -16.770725756,
+                -180.244169677,
+                1123.91929118
+              ],
+              [
+                -4.013803305,
+                -406.117105362,
+                -72.537767064,
+                551.735023408
+              ],
+              [
+                -0.000330184,
+                -0.01343203,
+                -0.18730959,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1077.4406,
+                934.1163
+              ],
+              "b2": [
+                1028.8215,
+                933.3817
+              ],
+              "b3": [
+                928.3195,
+                933.4216
+              ],
+              "b4": [
+                886.822,
+                934.0384
+              ],
+              "b5": [
+                858.7598,
+                933.501
+              ],
+              "b6": [
+                809.9962,
+                933.3144
+              ],
+              "b6Far": [
+                827.2334,
+                866.3563
+              ],
+              "b5Far": [
+                870.7687,
+                867.2459
+              ],
+              "b4Far": [
+                897.4195,
+                866.9464
+              ],
+              "lowerAFar": [
+                1165.5,
+                745.9434
+              ],
+              "lowerBFar": [
+                1164.5417,
+                786.4085
+              ],
+              "hiTip": [
+                1163.8586,
+                616.2478
+              ],
+              "hiFace": [
+                1158.5696,
+                612.2336
+              ],
+              "loTip": [
+                1215.7433,
+                848.5708
+              ],
+              "loFace": [
+                1207.6301,
+                840.9374
+              ],
+              "face": [
+                843.2529,
+                649.6113
+              ],
+              "tip": [
+                835.5094,
+                658.0698
+              ]
+            }
+          },
+          {
+            "frame": 609,
+            "clockwise_deg": -0.495849,
+            "projection": [
+              [
+                396.729139522,
+                -16.538645863,
+                -187.456984131,
+                1125.504397881
+              ],
+              [
+                -5.356468,
+                -406.630251117,
+                -72.681847586,
+                555.223161104
+              ],
+              [
+                -0.003836764,
+                -0.013212393,
+                -0.186993347,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1076.1565,
+                938.3686
+              ],
+              "b2": [
+                1027.2675,
+                937.3491
+              ],
+              "b3": [
+                926.6622,
+                936.6566
+              ],
+              "b4": [
+                885.2597,
+                937.1018
+              ],
+              "b5": [
+                857.2186,
+                936.4327
+              ],
+              "b6": [
+                808.4803,
+                935.8814
+              ],
+              "b6Far": [
+                830.6771,
+                869.1191
+              ],
+              "b5Far": [
+                874.5119,
+                870.1253
+              ],
+              "b4Far": [
+                901.043,
+                869.8025
+              ],
+              "lowerAFar": [
+                1170.502,
+                749.9841
+              ],
+              "lowerBFar": [
+                1168.9818,
+                789.5821
+              ],
+              "hiTip": [
+                1159.751,
+                620.0348
+              ],
+              "hiFace": [
+                1155.037,
+                615.9479
+              ],
+              "loTip": [
+                1212.2987,
+                853.1344
+              ],
+              "loFace": [
+                1204.5324,
+                845.4916
+              ],
+              "face": [
+                861.9061,
+                708.4563
+              ],
+              "tip": [
+                854.0594,
+                717.263
+              ]
+            }
+          },
+          {
+            "frame": 619,
+            "clockwise_deg": -9.294442,
+            "projection": [
+              [
+                394.109518337,
+                -16.134199529,
+                -193.45068707,
+                1126.630880995
+              ],
+              [
+                -6.352660362,
+                -406.925083618,
+                -72.869298167,
+                559.03370411
+              ],
+              [
+                -0.006793298,
+                -0.012964537,
+                -0.186583803,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1074.6699,
+                942.4897
+              ],
+              "b2": [
+                1025.7634,
+                941.2683
+              ],
+              "b3": [
+                925.1385,
+                940.1971
+              ],
+              "b4": [
+                883.7697,
+                940.437
+              ],
+              "b5": [
+                855.7399,
+                939.7248
+              ],
+              "b6": [
+                807.2097,
+                938.9459
+              ],
+              "b6Far": [
+                833.8607,
+                872.4846
+              ],
+              "b5Far": [
+                878.1704,
+                873.3705
+              ],
+              "b4Far": [
+                904.062,
+                872.778
+              ],
+              "lowerAFar": [
+                1174.8126,
+                754.1303
+              ],
+              "lowerBFar": [
+                1172.3679,
+                791.8364
+              ],
+              "hiTip": [
+                1155.4401,
+                623.9087
+              ],
+              "hiFace": [
+                1151.3787,
+                619.9399
+              ],
+              "loTip": [
+                1208.6018,
+                857.5902
+              ],
+              "loFace": [
+                1201.1168,
+                849.9579
+              ],
+              "face": [
+                882.8419,
+                751.536
+              ],
+              "tip": [
+                876.6864,
+                761.5617
+              ]
+            }
+          },
+          {
+            "frame": 624,
+            "clockwise_deg": -12.515708,
+            "projection": [
+              [
+                393.151375041,
+                -15.636886912,
+                -195.31884276,
+                1126.751781663
+              ],
+              [
+                -6.457742748,
+                -406.947556032,
+                -73.024330002,
+                560.730788855
+              ],
+              [
+                -0.007810694,
+                -0.012763972,
+                -0.18619125,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1073.4267,
+                944.3772
+              ],
+              "b2": [
+                1024.5687,
+                943.0475
+              ],
+              "b3": [
+                923.8421,
+                941.7465
+              ],
+              "b4": [
+                882.5024,
+                941.8718
+              ],
+              "b5": [
+                854.6362,
+                941.0109
+              ],
+              "b6": [
+                806.1604,
+                940.1065
+              ],
+              "b6Far": [
+                834.8893,
+                873.7751
+              ],
+              "b5Far": [
+                878.6493,
+                875.5904
+              ],
+              "b4Far": [
+                904.988,
+                874.5614
+              ],
+              "lowerAFar": [
+                1175.8768,
+                756.1697
+              ],
+              "lowerBFar": [
+                1172.8798,
+                793.3223
+              ],
+              "hiTip": [
+                1153.7424,
+                625.4662
+              ],
+              "hiFace": [
+                1150.0002,
+                621.5652
+              ],
+              "loTip": [
+                1206.7121,
+                859.7548
+              ],
+              "loFace": [
+                1199.3533,
+                852.0536
+              ],
+              "face": [
+                891.7691,
+                766.5371
+              ],
+              "tip": [
+                886.5996,
+                777.1363
+              ]
+            }
+          },
+          {
+            "frame": 625,
+            "clockwise_deg": -12.441973,
+            "projection": [
+              [
+                392.964478061,
+                -15.533014538,
+                -195.665748943,
+                1126.883262179
+              ],
+              [
+                -6.471965474,
+                -406.948821416,
+                -73.050763328,
+                561.051171041
+              ],
+              [
+                -0.008005456,
+                -0.012723169,
+                -0.186102201,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1073.3421,
+                944.597
+              ],
+              "b2": [
+                1024.4691,
+                943.2768
+              ],
+              "b3": [
+                923.8159,
+                941.9976
+              ],
+              "b4": [
+                882.4906,
+                942.1209
+              ],
+              "b5": [
+                854.5486,
+                941.2679
+              ],
+              "b6": [
+                806.0778,
+                940.404
+              ],
+              "b6Far": [
+                835.0072,
+                873.9807
+              ],
+              "b5Far": [
+                878.8835,
+                875.8543
+              ],
+              "b4Far": [
+                905.0354,
+                874.7017
+              ],
+              "lowerAFar": [
+                1176.0757,
+                756.6077
+              ],
+              "lowerBFar": [
+                1172.9987,
+                793.6264
+              ],
+              "hiTip": [
+                1153.5297,
+                625.9063
+              ],
+              "hiFace": [
+                1149.8534,
+                621.9455
+              ],
+              "loTip": [
+                1206.4507,
+                860.0476
+              ],
+              "loFace": [
+                1199.0963,
+                852.3639
+              ],
+              "face": [
+                891.4278,
+                766.5345
+              ],
+              "tip": [
+                886.2182,
+                777.1345
+              ]
+            }
+          },
+          {
+            "frame": 626,
+            "clockwise_deg": -11.694955,
+            "projection": [
+              [
+                392.777930758,
+                -15.428761912,
+                -196.010873968,
+                1126.802441418
+              ],
+              [
+                -6.485515614,
+                -406.950005055,
+                -73.077122066,
+                561.372116013
+              ],
+              [
+                -0.00819933,
+                -0.012682444,
+                -0.186012851,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "b1": [
+                1072.9767,
+                945.0116
+              ],
+              "b2": [
+                1024.0789,
+                943.5435
+              ],
+              "b3": [
+                923.5473,
+                942.2738
+              ],
+              "b4": [
+                882.2338,
+                942.3886
+              ],
+              "b5": [
+                854.2316,
+                941.5175
+              ],
+              "b6": [
+                805.8396,
+                940.4886
+              ],
+              "b6Far": [
+                835.3016,
+                874.1303
+              ],
+              "b5Far": [
+                878.9834,
+                876.0998
+              ],
+              "b4Far": [
+                904.9782,
+                874.8063
+              ],
+              "lowerAFar": [
+                1176.2681,
+                756.9152
+              ],
+              "lowerBFar": [
+                1172.94,
+                793.9967
+              ],
+              "hiTip": [
+                1152.9839,
+                626.1932
+              ],
+              "hiFace": [
+                1149.4384,
+                622.2882
+              ],
+              "loTip": [
+                1206.0002,
+                860.5383
+              ],
+              "loFace": [
+                1198.6905,
+                852.8354
+              ],
+              "face": [
+                888.4577,
+                763.4827
+              ],
+              "tip": [
+                883.3135,
+                774.0779
+              ]
+            }
+          }
+        ],
+        "yaw_deg": 0.0,
+        "auxiliary": [
+          {
+            "frame": 310,
+            "clockwise_deg": 0.650885,
+            "projection": [
+              [
+                818.041338307,
+                -99.12802581,
+                529.278170879,
+                1272.54679983
+              ],
+              [
+                -155.209901857,
+                -926.370175911,
+                150.659034961,
+                108.126304058
+              ],
+              [
+                0.20299124,
+                -0.113258029,
+                -0.178897585,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "shaftFar": [
+                1033.0,
+                55.0
+              ],
+              "bearing": [
+                1582.0,
+                175.0
+              ],
+              "hiTip": [
+                1863.0,
+                319.8
+              ],
+              "hiFace": [
+                1774.0,
+                301.0
+              ],
+              "loTip": [
+                1849.0,
+                765.5
+              ],
+              "loFace": [
+                1761.7,
+                742.0
+              ],
+              "face": [
+                1329.0,
+                696.0
+              ],
+              "tip": [
+                1504.0,
+                754.0
+              ],
+              "crown": [
+                1168.0,
+                442.0
+              ],
+              "crownFar": [
+                612.0,
+                284.0
+              ],
+              "gripFar": [
+                542.0,
+                363.0
+              ],
+              "beltNutFar": [
+                496.8,
+                372.8
+              ],
+              "latchFar": [
+                561.0,
+                594.0
+              ],
+              "lockFar": [
+                496.0,
+                576.0
+              ],
+              "pegTip": [
+                1001.0,
+                596.0
+              ],
+              "grip": [
+                1072.0,
+                542.0
+              ]
+            }
+          },
+          {
+            "frame": 145,
+            "clockwise_deg": 0.432491,
+            "projection": [
+              [
+                915.385527837,
+                -70.417688363,
+                902.540338047,
+                1333.684314294
+              ],
+              [
+                -78.344260748,
+                -1241.590840408,
+                77.239379084,
+                76.874236014
+              ],
+              [
+                0.346242793,
+                -0.104970384,
+                -0.184080813,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "tipFar": [
+                125.0,
+                457.0
+              ],
+              "collarFar": [
+                350.0,
+                493.0
+              ],
+              "pinFar": [
+                563.0,
+                524.0
+              ],
+              "beltNutFar": [
+                381.0,
+                415.0
+              ],
+              "gripFar": [
+                434.0,
+                407.0
+              ],
+              "crownFar": [
+                526.0,
+                288.0
+              ],
+              "crown": [
+                1474.0,
+                415.0
+              ],
+              "lockFar": [
+                347.0,
+                744.0
+              ],
+              "latchFar": [
+                463.0,
+                760.0
+              ],
+              "lock": [
+                1526.0,
+                1003.0
+              ],
+              "collar": [
+                1710.0,
+                728.0
+              ],
+              "pegTip": [
+                1340.0,
+                638.0
+              ],
+              "grip": [
+                1398.0,
+                555.0
+              ],
+              "latchEnd": [
+                1425.0,
+                977.0
+              ]
+            }
+          },
+          {
+            "frame": 741,
+            "clockwise_deg": -5.116622,
+            "projection": [
+              [
+                182.703200702,
+                -117.094692421,
+                803.48231701,
+                906.386463857
+              ],
+              [
+                -261.068201637,
+                -760.2973713,
+                -3.865146781,
+                326.827168688
+              ],
+              [
+                0.235991498,
+                -0.133478866,
+                0.014981861,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hiTipFar": [
+                377.0,
+                380.0
+              ],
+              "hiTip": [
+                1421.0,
+                372.0
+              ],
+              "loTipFar": [
+                417.0,
+                682.0
+              ],
+              "postFar": [
+                534.0,
+                432.0
+              ],
+              "post": [
+                1308.0,
+                422.0
+              ],
+              "crownFar": [
+                615.3,
+                723.0
+              ],
+              "crown": [
+                1232.0,
+                709.0
+              ],
+              "beltNutFar": [
+                612.5,
+                857.0
+              ],
+              "pegTip": [
+                1256.0,
+                884.0
+              ],
+              "gripFar": [
+                612.0,
+                822.0
+              ],
+              "grip": [
+                1240.0,
+                808.0
+              ],
+              "lock": [
+                1302.0,
+                975.0
+              ],
+              "shaft": [
+                1167.0,
+                321.0
+              ],
+              "shaftFar": [
+                647.0,
+                331.0
+              ],
+              "tipFar": [
+                280.0,
+                843.0
+              ],
+              "tip": [
+                1556.0,
+                816.0
+              ],
+              "bearingFar": [
+                593.0,
+                329.0
+              ],
+              "bearing": [
+                1222.0,
+                325.0
+              ],
+              "lockFar": [
+                550.0,
+                993.0
+              ]
+            }
+          }
+        ],
+        "photos": [
+          {
+            "image": "https://www.360fitnesssuperstore.com/cdn/shop/files/hammer-strength-plate-loaded-glute-drive-4_1024x1024%402x.jpg?v=1741269473",
+            "clockwise_deg": -12.436375,
+            "projection": [
+              [
+                620.123163674,
+                -15.20666845,
+                -119.166506338,
+                1087.775547457
+              ],
+              [
+                -0.866593922,
+                -613.408215457,
+                -83.966980915,
+                336.413135468
+              ],
+              [
+                0.017523222,
+                -0.010362189,
+                -0.222956724,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hiTip": [
+                1205.0,
+                394.0
+              ],
+              "hiFace": [
+                1194.0,
+                393.0
+              ],
+              "lowerAFar": [
+                1120.0,
+                647.0
+              ],
+              "lowerBFar": [
+                1120.0,
+                712.0
+              ],
+              "b1": [
+                1050.0,
+                913.0
+              ],
+              "b2": [
+                975.0,
+                914.0
+              ],
+              "b3": [
+                817.0,
+                916.0
+              ],
+              "b4": [
+                752.0,
+                917.0
+              ],
+              "b5": [
+                709.0,
+                917.0
+              ],
+              "b6": [
+                632.0,
+                918.0
+              ],
+              "b6Far": [
+                619.0,
+                838.0
+              ],
+              "b5Far": [
+                682.0,
+                838.0
+              ],
+              "b4Far": [
+                721.0,
+                836.0
+              ],
+              "tip": [
+                799.0,
+                637.0
+              ],
+              "face": [
+                788.0,
+                632.0
+              ]
+            }
+          },
+          {
+            "image": "https://www.360fitnesssuperstore.com/cdn/shop/files/hammer-strength-plate-loaded-glute-drive-2_1024x1024%402x.jpg?v=1741269473",
+            "clockwise_deg": 11.280881,
+            "projection": [
+              [
+                626.555097092,
+                -16.522139436,
+                -123.098522551,
+                1096.276658494
+              ],
+              [
+                -1.21648907,
+                -620.651194283,
+                -81.029257373,
+                313.571497853
+              ],
+              [
+                0.017246205,
+                -0.012236636,
+                -0.226857855,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "hiTip": [
+                1214.0,
+                369.0
+              ],
+              "hiFace": [
+                1203.0,
+                370.0
+              ],
+              "lowerAFar": [
+                1128.0,
+                630.0
+              ],
+              "lowerBFar": [
+                1129.0,
+                693.0
+              ],
+              "b1": [
+                1057.0,
+                896.0
+              ],
+              "b2": [
+                981.0,
+                897.0
+              ],
+              "b3": [
+                823.0,
+                899.0
+              ],
+              "b4": [
+                757.0,
+                900.0
+              ],
+              "b5": [
+                714.0,
+                900.0
+              ],
+              "b6": [
+                635.0,
+                902.0
+              ],
+              "b6Far": [
+                621.0,
+                818.0
+              ],
+              "b5Far": [
+                687.0,
+                818.0
+              ],
+              "b4Far": [
+                726.0,
+                818.0
+              ],
+              "tip": [
+                713.0,
+                430.0
+              ],
+              "face": [
+                701.0,
+                432.0
+              ]
+            }
+          }
+        ],
+        "drawings": [
+          {
+            "image": "https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf#page=13",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                -1297.817124953,
+                1248.863375453,
+                0.0,
+                1319.514997573
+              ],
+              [
+                -1248.863375453,
+                -1297.817124953,
+                0.0,
+                452.890462247
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "upperHole": [
+                1401,
+                413
+              ],
+              "lowerHole": [
+                1239,
+                493
+              ],
+              "plates": [
+                1772.0,
+                1619.6
+              ],
+              "latch": [
+                1718.0,
+                1936.2
+              ],
+              "crown": [
+                1987.0,
+                1405.0
+              ],
+              "bend": [
+                2111.0,
+                1675.0
+              ],
+              "pegTip": [
+                2140.0,
+                1774.0
+              ]
+            }
+          },
+          {
+            "image": "https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf#page=17",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                0.0,
+                0.0,
+                556.514200737,
+                414.3
+              ],
+              [
+                0.0,
+                -556.514200737,
+                0.0,
+                997.224277294
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                414.0,
+                997.5
+              ],
+              "plates": [
+                706.0,
+                1160.5
+              ],
+              "grip": [
+                608.0,
+                1101.0
+              ],
+              "lock": [
+                654.0,
+                1241.8
+              ],
+              "hiTip": [
+                790.0,
+                1047.0
+              ],
+              "loTip": [
+                790.0,
+                1332.0
+              ]
+            }
+          },
+          {
+            "image": "https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf#page=17",
+            "clockwise_deg": 0.0,
+            "projection": [
+              [
+                0.0,
+                0.0,
+                556.514200737,
+                2248.3
+              ],
+              [
+                556.514200737,
+                0.0,
+                0.0,
+                1393.266924624
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "marks_px": {
+              "axis": [
+                2248.0,
+                1394.0
+              ],
+              "plates": [
+                2542.0,
+                1041.0
+              ],
+              "grip": [
+                2442.0,
+                981.0
+              ],
+              "lock": [
+                2491.0,
+                984.0
+              ],
+              "hiTip": [
+                2629.0,
+                1410.0
+              ],
+              "loTip": [
+                2629.0,
+                1471.0
+              ]
+            }
+          }
+        ],
+        "working_radius_m": 0.2174597,
+        "disc_thickness_m": 0.0440947
+      }
+    },
+    "mount_only": true,
     "poses": [
       {
         "pivot": [
-          774,
-          378
+          769.9027030006594,
+          310.36930224539196
         ],
         "plates": [
-          529,
-          583
+          419.6708227038271,
+          586.9007230185339
         ],
         "grip": [
-          461,
-          466
+          338.7949451039922,
+          536.6379603177639
         ]
       },
       {
         "pivot": [
-          770,
-          380
+          769.9027030006594,
+          310.36930224539196
         ],
         "plates": [
-          500,
-          546
+          414.26045847309916,
+          579.9070421558018
         ],
         "grip": [
-          449,
-          425
+          334.3963666279927,
+          528.0516774474308
         ]
       },
       {
         "pivot": [
-          767,
-          381
+          769.9027030006594,
+          310.36930224539196
         ],
         "plates": [
-          473,
-          501
+          406.5683252542391,
+          569.4447932294705
         ],
         "grip": [
-          442,
-          371
+          328.2468864997282,
+          515.2876159290922
         ]
       },
       {
         "pivot": [
-          764,
-          382
+          769.9027030006594,
+          310.36930224539196
         ],
         "plates": [
-          458,
-          470
+          399.87433789354066,
+          559.7906281283873
         ],
         "grip": [
-          444,
-          344
+          323.0056441790153,
+          503.59047608540743
         ]
       },
       {
         "pivot": [
-          763,
-          383
+          769.9027030006594,
+          310.36930224539196
         ],
         "plates": [
-          451,
-          451
+          387.75820348066674,
+          540.7983849189638
         ],
         "grip": [
-          443,
-          328
+          313.82375249192705,
+          480.7904604362582
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          378.9517611530705,
+          525.5188831328093
+        ],
+        "grip": [
+          307.446108272264,
+          462.6364625135053
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          366.0074993110732,
+          500.10762775451036
+        ],
+        "grip": [
+          298.6644482919513,
+          432.7862212660909
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          358.2045819557777,
+          482.52227904074414
+        ],
+        "grip": [
+          293.82587108679115,
+          412.3608283610456
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          348.4695380313893,
+          457.0870097600387
+        ],
+        "grip": [
+          288.4907504169369,
+          383.12892909133103
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          343.76966512652916,
+          442.8178208759317
+        ],
+        "grip": [
+          286.31438645110126,
+          366.88272364989916
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          338.8469432073365,
+          425.79426940433217
+        ],
+        "grip": [
+          284.45193221752385,
+          347.6377901500859
+        ]
+      },
+      {
+        "pivot": [
+          769.9027030006594,
+          310.36930224539196
+        ],
+        "plates": [
+          335.64637029459396,
+          413.09930388785125
+        ],
+        "grip": [
+          283.5675802382326,
+          333.38070427279183
         ]
       }
     ]
   },
   "base_resistance": {
-    "starting_kgf": 20.0,
-    "source": "Hammer Strength PL-GLD commercial specifications list 45 lb (20 kg) unloaded starting resistance for the single workarm shared by both legs.",
-    "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/hammer-strength-plate-loaded-glute-drive"
+    "starting_kgf": 20.4,
+    "source": "The PL-GLD manual lists 45 lb (20.4 kg) starting resistance for the shared arm. The contact point and direction are unspecified. The product page rounds to 20 kg.",
+    "url": "https://kb.cybexintl.com/Assembly_Manuals/Strength/1028244-0001.pdf#page=17",
+    "reference_only": true
   },
   "resistance_curve": {
     "type": "polynomial",
     "coefficients": [
-      0.75289803267,
-      0.283455149508,
-      -0.0857759245061
+      0.719340324346,
+      0.250671851576,
+      -0.0780942777969
     ],
     "input": "stroke_fraction",
     "domain": [
@@ -107,6 +4351,6 @@
     ],
     "output": "kgf_per_kg",
     "sample_count": 101,
-    "max_sample_error_kgf_per_kg": 0.000326
+    "max_sample_error_kgf_per_kg": 0.0002745
   }
 }

@@ -1,0 +1,93 @@
+{
+  "name": "Pure Strength Linear Leg Press (MG75)",
+  "manufacturer": "Technogym",
+  "movement": "compound",
+  "kind": "Photo estimate",
+  "plate_kg": 40.8,
+  "plate_basis": "total",
+  "source": "Woodside Health Club demonstration (https://www.youtube.com/watch?v=2erFU1XWOJE), 17.67 to 18.71 s. Combined force along the straight rails for both feet on the shared carriage. Two 20.4 kg reference plates. Short filmed press from the lowest reversal to extension. Guide angle measured from this side view. Starting load from Technogym (https://www.technogym.com/en-US/product/pure-strength-linear-leg-press_MG75.html).",
+  "observation": {
+    "mechanism": "sled",
+    "evidence": "The near 45 lb disc slides with the angled footboard on the upper chrome guide. The seat and the rear rack of plates stay fixed. The hub and shoe against the board advance up and right as the knees extend. The exposed short pin above and to the right of the loaded plate is empty. The load opposes both legs along the guide. The near shoe is partly obscured by the disc, so its board contact is located from the visible upper edge. Three presses show similar turnarounds. The deepest observed reversal still has limited knee bend. The measured plate displacement is 45 units horizontally and 37 vertically (39.4 degrees), consistent with the guide at 40.2 degrees. A two-degree angle error changes the ratio by about 0.027 kgf/kg.",
+    "image_sources": [
+      "https://www.youtube.com/watch?v=2erFU1XWOJE @ 17.670 s (01-frame-17.670s.jpg)",
+      "https://www.youtube.com/watch?v=2erFU1XWOJE @ 18.385 s (02-frame-18.385s.jpg)",
+      "https://www.youtube.com/watch?v=2erFU1XWOJE @ 18.726 s (03-frame-18.726s.jpg)"
+    ],
+    "poses": [
+      {
+        "rail_low": [
+          478,
+          591
+        ],
+        "rail_high": [
+          693,
+          409
+        ],
+        "plates": [
+          495,
+          539
+        ],
+        "grip": [
+          457,
+          489
+        ]
+      },
+      {
+        "rail_low": [
+          478,
+          591
+        ],
+        "rail_high": [
+          693,
+          409
+        ],
+        "plates": [
+          522,
+          517
+        ],
+        "grip": [
+          484,
+          467
+        ]
+      },
+      {
+        "rail_low": [
+          478,
+          591
+        ],
+        "rail_high": [
+          693,
+          409
+        ],
+        "plates": [
+          540,
+          502
+        ],
+        "grip": [
+          501,
+          452
+        ]
+      }
+    ]
+  },
+  "base_resistance": {
+    "starting_kgf": 46,
+    "source": "Technogym MG75 lists 46 kg (101 lb) without plates. Used as 46 kgf for the empty shared footboard throughout the stroke.",
+    "url": "https://www.technogym.com/en-US/product/pure-strength-linear-leg-press_MG75.html"
+  },
+  "resistance_curve": {
+    "type": "polynomial",
+    "coefficients": [
+      0.646101365698
+    ],
+    "input": "stroke_fraction",
+    "domain": [
+      0,
+      1
+    ],
+    "output": "kgf_per_kg",
+    "sample_count": 2,
+    "max_sample_error_kgf_per_kg": 0.0
+  }
+}
