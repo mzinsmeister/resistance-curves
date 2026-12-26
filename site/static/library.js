@@ -18,6 +18,13 @@
   const examplesToggle = el('toggle-examples');
   const emptyState = el('empty-state');
 
+  const filterToggle = el('filter-toggle');
+  filterToggle.addEventListener('click', () => {
+    const open = filterToggle.getAttribute('aria-expanded') === 'true';
+    filterToggle.setAttribute('aria-expanded', String(!open));
+    filterToggle.textContent = open ? 'Filters and load' : 'Hide filters';
+  });
+
   let activeMovement = '';
 
   function readLoadPref() {
@@ -105,6 +112,7 @@
     return statsBySlug;
   }
 
+  let lastLoad, stats;
   function applyFilters() {
     const q = searchInput.value.trim().toLowerCase();
     const brand = brandSelect.value;
@@ -112,7 +120,10 @@
     const showExamples = examplesToggle ? examplesToggle.checked : false;
     const loadKg = Math.max(0, Number.isFinite(loadInput.valueAsNumber) ? loadInput.valueAsNumber : DEFAULT_LOAD);
 
-    const stats = updateCardMetrics(loadKg);
+    if (lastLoad !== loadKg) {
+      stats = updateCardMetrics(loadKg);
+      lastLoad = loadKg;
+    }
     const visible = [];
 
     for (const card of cards) {
@@ -138,7 +149,7 @@
     });
     for (const card of visible) grid.append(card);
 
-    el('result-count').textContent = `${visible.length} machine${visible.length === 1 ? '' : 's'}`;
+    el('result-count').textContent = `${visible.length} profile${visible.length === 1 ? '' : 's'}`;
     el('stat-visible').textContent = String(visible.length);
     emptyState.hidden = visible.length > 0;
   }
@@ -167,17 +178,20 @@
     }
   });
 
-  el('reset-filters')?.addEventListener('click', () => {
+  function clearFilters() {
     searchInput.value = '';
     brandSelect.value = '';
     shapeSelect.value = '';
     sortSelect.value = 'name';
+    if (examplesToggle) examplesToggle.checked = false;
     activeMovement = '';
     for (const p of pillsWrap.querySelectorAll('.pill')) {
       p.classList.toggle('is-active', (p.dataset.movement || '') === '');
     }
     applyFilters();
-  });
+  }
+  el('reset-filters').addEventListener('click', clearFilters);
+  el('clear-search').addEventListener('click', clearFilters);
 
   // Initialize load from last-used preference (default 20 kg)
   const initialLoad = readLoadPref();

@@ -18,6 +18,7 @@
       {{ if $m.is_example }}<span class="meta-chip warn-chip">Example model</span>{{ end }}
     </div>
     <h1>{{ .Title }}</h1>
+    {{ with $m.evidence_images }}<a class="jump-evidence" href="#mechanism">Inspect {{ len . }} pose{{ if gt (len .) 1 }}s{{ end }} and sources ↓</a>{{ end }}
     <p class="page-subtitle">{{ $m.manufacturer }} · Reference load of {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side · Force per side{{ else }}total · Combined {{ $force }}{{ end }}</p>
     {{ if $m.mount_only }}
     <p class="help-text">The curve shows the force component along the mount’s path. Force against the body depends on the angle and fit of the pad or belt.</p>
@@ -274,11 +275,11 @@
 </section>
 
 {{ if gt (len $m.evidence_images) 0 }}
-<section class="evidence-section" aria-label="Annotated force diagrams">
+<section id="mechanism" class="evidence-section" aria-label="Annotated force diagrams">
   <div class="section-head">
     <div>
-      <h2>Visual evidence &amp; force diagrams</h2>
-      <p>Diagrams show how the load reaches the contact point. Where shown, dotted paths connect the sampled positions.{{ if $m.loading_options }} The diagrams, fitted function and sample table use the reference split.{{ end }}{{ if $m.pad_radius_m }} The diagrams, fitted function and sample table use the hand bar.{{ end }}</p>
+      <h2>Inspect the mechanism</h2>
+      <p>{{ if hasPrefix .Params.slugid "body-solid-glce365-" }}The illustrated side view uses the measured pivot, roller and plate centre. The frame and unused pad are approximate. Check the original video at the indicated time.{{ else if $m.model_origin }}The model shows the measured geometry. Use the original sources below to check the fit.{{ else }}The lines show the estimated force arms. Check the original sources below for the machine geometry.{{ end }} Dotted paths connect sampled positions.{{ if $m.loading_options }} The diagrams, fitted function and sample table use the reference split.{{ end }}{{ if $m.pad_radius_m }} The diagrams, fitted function and sample table use the hand bar.{{ end }}</p>
     </div>
     <div class="diagram-legend" aria-label="Diagram color key">
       <span><i class="swatch swatch-load"></i>Load arm &amp; Mg</span>
@@ -287,20 +288,37 @@
       <span><i class="swatch swatch-anat"></i>Joint anatomy</span>
     </div>
   </div>
-  <div class="evidence-grid">
-    {{ range $idx, $img := $m.evidence_images }}
-    <figure class="evidence-card">
-      <button type="button" class="evidence-trigger" data-lightbox-src="{{ $img.src | relURL }}" data-lightbox-label="{{ $.Title }} · {{ $img.label }}">
-        <img src="{{ $img.src | relURL }}" loading="lazy" alt="Annotated force diagram of {{ $.Title }} — {{ $img.label }}">
-      </button>
-      <figcaption>{{ $img.label }}</figcaption>
-    </figure>
-    {{ end }}
+  {{ $first := index $m.evidence_images 0 }}
+  <div class="pose-viewer">
+    <button type="button" class="pose-main" id="pose-main" data-lightbox-src="{{ $first.src | relURL }}" data-lightbox-label="{{ .Title }} · {{ $first.label }}">
+      <img id="pose-image" src="{{ $first.src | relURL }}" loading="lazy" alt="{{ .Title }} · {{ $first.label }}">
+      <span>Enlarge ↗</span>
+    </button>
+    <div class="pose-panel">
+      <span class="eyebrow">Reference setup · {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side{{ else }}total{{ end }}</span>
+      <h3 id="pose-label" aria-live="polite">{{ $first.label }}</h3>
+      {{ if gt (len $m.evidence_images) 1 }}
+      <div class="pose-controls">
+        <button type="button" id="pose-prev" aria-label="Previous pose">←</button>
+        <input type="range" min="0" max="{{ sub (len $m.evidence_images) 1 }}" value="0" id="pose-range" aria-label="Select pose">
+        <button type="button" id="pose-next" aria-label="Next pose">→</button>
+      </div>
+      {{ end }}
+      <a id="pose-video" target="_blank" rel="noopener" {{ if $first.video }}href="{{ $first.video }}"{{ else }}hidden{{ end }}>Watch source video ↗</a>
+      <div class="pose-list" aria-label="Recorded positions">
+        {{ range $idx, $img := $m.evidence_images }}
+        <a href="{{ $img.src | relURL }}" class="pose-thumb" aria-current="{{ if eq $idx 0 }}true{{ else }}false{{ end }}" aria-label="{{ $img.label }}">
+          <img loading="lazy" src="{{ $img.src | relURL }}" alt=""><span>{{ add $idx 1 }}</span>
+        </a>
+        {{ end }}
+      </div>
+      <a class="notes-link" href="#sources">Read sources and assumptions ↓</a>
+    </div>
   </div>
 </section>
 {{ end }}
 
-<section class="details-grid">
+<section id="sources" class="details-grid">
   <div class="detail-card">
     <h2>Evidence &amp; assumptions</h2>
     <p>{{ partial "sources.html" $m.source }}</p>

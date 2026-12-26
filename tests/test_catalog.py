@@ -8,6 +8,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogTests(unittest.TestCase):
+    def test_video_links_follow_the_pose_source(self):
+        from scripts.build_site import pose_source
+
+        url = "https://www.youtube.com/watch?v=buNrUoBzJH0"
+        for source in (url + " @ 3.403 s", url + "&t=3.403s", "buNrUoBzJH0 @ 3.403 s"):
+            self.assertEqual(pose_source(source), {"video": url + "&t=3s", "time": "3.403"})
+        self.assertEqual(pose_source(url + " (frame 42)"), {"video": url})
+        self.assertEqual(pose_source("illustrated side view at 42 s"), {})
+
     def test_unspecified_rating_is_visible_but_excluded_from_calculations(self):
         path = ROOT / "catalog/machines/hammer-strength-plate-loaded-abdominal-oblique-crunch.json"
         data = json.loads(path.read_text())

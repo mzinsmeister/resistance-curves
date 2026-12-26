@@ -763,6 +763,45 @@
   el('force').addEventListener('click', () => { comparing = false; render(); });
   el('compare')?.addEventListener('click', () => { comparing = true; render(); });
 
+  const thumbnails = [...document.querySelectorAll('.pose-thumb')];
+  if (thumbnails.length) {
+    const range = el('pose-range');
+    const main = el('pose-main');
+    const source = el('pose-video');
+    let current = 0;
+    function selectPose(index) {
+      current = index;
+      const pose = reference.evidence_images[index];
+      const thumb = thumbnails[index];
+      for (const item of thumbnails) item.setAttribute('aria-current', String(item === thumb));
+      const label = reference.name + ' · ' + pose.label;
+      el('pose-label').textContent = pose.label;
+      el('pose-image').src = main.dataset.lightboxSrc = thumb.href;
+      el('pose-image').alt = main.dataset.lightboxLabel = label;
+      source.hidden = !pose.video;
+      if (pose.video) source.href = pose.video;
+      else source.removeAttribute('href');
+      source.textContent = pose.time ? 'Watch video near ' + pose.time + ' s ↗' : 'Watch source video ↗';
+      if (range) {
+        range.value = index;
+        range.setAttribute('aria-valuetext', pose.label);
+        el('pose-prev').disabled = index === 0;
+        el('pose-next').disabled = index === thumbnails.length - 1;
+        const list = thumb.parentElement;
+        list.scrollLeft = thumb.offsetLeft - (list.clientWidth - thumb.offsetWidth) / 2;
+      }
+    }
+    thumbnails.forEach((thumb, i) => thumb.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      selectPose(i);
+    }));
+    range?.addEventListener('input', () => selectPose(range.valueAsNumber));
+    el('pose-prev')?.addEventListener('click', () => selectPose(current - 1));
+    el('pose-next')?.addEventListener('click', () => selectPose(current + 1));
+    selectPose(0);
+  }
+
   // Lightbox for annotated force diagrams
   const lightbox = el('lightbox');
   if (lightbox) {

@@ -71,6 +71,19 @@ def spark_geometry(points):
     return line, area, peak_xy
 
 
+def pose_source(description):
+    """Only link a timestamp when the record associates it with this clip."""
+    match = re.search(r"(?:youtube\.com/watch\?v=|youtu\.be/|^(?=[\w-]{11} @ ))([\w-]{11})(?![\w-])", description)
+    if not match:
+        return {}
+    url = "https://www.youtube.com/watch?v=" + match[1]
+    time = re.match(r"(?:&t=|\s+(?:@|at)\s+)(\d+(?:\.\d+)?)\s*s\b", description[match.end():])
+    if time:
+        # Seek to the preceding whole second, retaining the exact mark in the UI.
+        return {"video": f"{url}&t={int(float(time[1]))}s", "time": time[1]}
+    return {"video": url}
+
+
 def discover_evidence(slug, raw):
     folder = ROOT / "site/static/evidence" / slug
     if not folder.is_dir():
@@ -92,6 +105,7 @@ def discover_evidence(slug, raw):
     images = []
     poses = raw.get("observation", {}).get("poses", [])
     n = len(files)
+    sources = raw.get("observation", {}).get("image_sources", [])
     for idx, img in enumerate(files):
         pct = pose_travel[idx] if idx < len(pose_travel) and pose_travel[idx] is not None else None
         if pct is not None and abs(pct) < 0.05:
@@ -108,7 +122,8 @@ def discover_evidence(slug, raw):
             label += " · Unoccupied"
         elif idx < len(poses) and poses[idx].get("setup_only"):
             label += " · Setup only"
-        images.append({"src": f"evidence/{slug}/{img.name}", "label": label})
+        source = pose_source(sources[idx]) if len(sources) == n else {}
+        images.append({"src": f"evidence/{slug}/{img.name}", "label": label, **source})
     return images
 
 

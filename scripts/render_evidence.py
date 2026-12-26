@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT))
 
 from resistance_curves.mechanics import estimate
 from resistance_curves.report import draw_force_diagram
+from scripts.glce365 import side_view
 
 
 def find_pose_views(slug, pose_count):
@@ -61,6 +62,9 @@ def render_all(force=False, *, slugs=(), schematic=False, paths=False):
         # Replace an evidence set only after every new pose rendered successfully.
         with TemporaryDirectory(dir=out_dir) as temporary:
             for idx, (pose, view, meta) in enumerate(zip(poses, views, result["poses"]), 1):
+                if schematic and slug in ("body-solid-glce365-leg-extension", "body-solid-glce365-lying-leg-curl"):
+                    view = Path(temporary) / "assembly.png"
+                    side_view(pose, seated=slug.endswith("extension")).save(view)
                 draw_force_diagram(
                     pose, result["mechanism"], view, Path(temporary) / f"pose-{idx:03}.jpg",
                     pose_index=idx, pose_meta=meta, jpeg_quality=88,
