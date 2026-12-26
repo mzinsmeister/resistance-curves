@@ -7,12 +7,14 @@ from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from resistance_curves.mechanics import estimate
-from resistance_curves.report import draw_force_diagram
-from scripts.illustrations import ILLUSTRATED, prepare_illustrations
+from resistance_curves.report import draw_force_diagram, stroke_viewport
+from scripts.illustrations import ILLUSTRATED, prepare_illustrations, register_illustrations
 
 
 def find_pose_views(slug, pose_count):
@@ -37,6 +39,14 @@ def find_pose_views(slug, pose_count):
     if pose_count == 1 and model_view.is_file():
         return [model_view]
     return [None] * pose_count
+
+
+def image_bounds(path):
+    """Ignore white letterboxing without recentering each pose individually."""
+    with Image.open(path) as image:
+        mask = image.convert("L").point(lambda value: 255 if value < 248 else 0)
+        box = mask.getbbox() or (0, 0, image.width, image.height)
+        return tuple(v * 1000 / size for v, size in zip(box, image.size * 2))
 
 
 def render_all(force=False, *, slugs=(), schematic=False, paths=False):
@@ -64,7 +74,10 @@ def render_all(force=False, *, slugs=(), schematic=False, paths=False):
         with TemporaryDirectory(dir=out_dir) as temporary:
             viewport = None
             if illustrated:
+                poses = register_illustrations(poses)
                 views, viewport = prepare_illustrations(slug, poses, Path(temporary))
+            elif len(poses) > 1:
+                viewport = stroke_viewport(poses, (image_bounds(v) for v in views if v))
             for idx, (pose, view, meta) in enumerate(zip(poses, views, result["poses"]), 1):
                 draw_force_diagram(
                     pose, result["mechanism"], view, Path(temporary) / f"pose-{idx:03}.jpg",

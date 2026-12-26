@@ -17,6 +17,7 @@ from resistance_curves.curves import evaluate_curve
 from resistance_curves.catalog import check_pairs, machine_view
 from resistance_curves.mechanics import estimate as estimate_mechanics
 from scripts.illustrations import ILLUSTRATED
+from scripts.photo_framing import align_photos
 
 DEFAULT_LOAD_KG = 20.0
 
@@ -136,6 +137,7 @@ def build(out):
         stage = Path(temporary)
         for item in ("layouts", "static"):
             shutil.copytree(ROOT / "site" / item, stage / item)
+        align_photos(stage / "static/evidence")
         shutil.copy(ROOT / "site/hugo.toml", stage)
         content = stage / "content/machines"
         content.mkdir(parents=True)

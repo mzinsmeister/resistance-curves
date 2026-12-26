@@ -64,7 +64,13 @@ their displacement in metres (`travel_m`) and percent of the stroke.
 
 To publish a path diagram from registered poses, run
 `python scripts/render_evidence.py --paths --schematic MACHINE-ID`.
-The dotted paths connect the recorded positions. Profiles listed in
+The dotted paths connect the recorded positions. All poses share one crop
+and scale. Keep the camera and projection fixed when preparing model views.
+For the older photo diagrams listed in `scripts/photo_framing.py`, the site
+build aligns the published crops on their marked bearings. Remove a sequence
+from that list when replacing it with fixed-camera renders.
+
+Profiles listed in
 `scripts/illustrations.py` always render a side-view illustration from the
 saved landmarks. The hardware outlines provide context only. Verify the
 points against the original footage before publishing. To regenerate all

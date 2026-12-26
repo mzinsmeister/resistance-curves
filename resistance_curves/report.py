@@ -88,6 +88,43 @@ def _detect_viewport(photo_arr, active_points):
     return x0, x1, y0, y1
 
 
+def stroke_viewport(poses, image_bounds):
+    """Frame the union of the artwork and landmarks once, in 1000 px coordinates.
+
+    Input boxes are (left, top, right, bottom). Return Matplotlib axis limits.
+    Keeping both limits fixed also fixes the scale inside a square output image.
+    """
+    boxes = list(image_bounds)
+    keys = set(LANDMARKS).union(*FIELDS.values(), ("pull_toward", "secondary_plates",
+                                                  "observed_plate_center", "arm_pad"))
+    for pose in poses:
+        for key in keys.intersection(pose):
+            x, y = pose[key]
+            boxes.append((x, y, x, y))
+    left, top, right, bottom = zip(*boxes)
+    span = min(max(right) - min(left), max(bottom) - min(top))
+    # Reserve room for arrows across the entire stroke. A swivel's force
+    # arrow lies between the mount and the hand, already inside the drawing.
+    reach = .22 * span
+    for pose in poses:
+        if "grip" in pose and "pull_toward" not in pose:
+            x, y = pose["grip"]
+            boxes.append((x - reach, y - reach, x + reach, y + reach))
+        if "roller" in pose:
+            x, y = pose["roller"]
+            radius = reach * dist(pose["pivot"], pose["grip"]) / dist(pose["pivot"], pose["roller"])
+            boxes.append((x - radius, y - radius, x + radius, y + radius))
+        for key in ("plates", "secondary_plates", "observed_plate_center"):
+            if key in pose:
+                x, y = pose[key]
+                boxes.append((x, y, x, y + reach))
+    left, top, right, bottom = zip(*boxes)
+    margin = .06 * span
+    viewport = (min(left) - margin, max(right) + margin,
+                min(top) - 2 * margin, max(bottom) + 2 * margin)
+    return viewport
+
+
 def _box_overlap_area(a, b):
     ix0, iy0 = max(a[0], b[0]), max(a[1], b[1])
     ix1, iy1 = min(a[2], b[2]), min(a[3], b[3])
@@ -269,7 +306,7 @@ def _review_details(fig, photo, points, radius):
                         backgroundcolor="#0f172a", pad=2)
 
 
-def _register_rail(source, target, point):
+def register_rail(source, target, point):
     """Map a point between views using both ends of a fixed rail."""
     along, across = rail_coordinates(source, point)
     dx, dy = np.subtract(target["rail_high"], target["rail_low"])
@@ -285,7 +322,7 @@ def _stroke_paths(poses, pose):
         if key not in pose:
             continue
         if "rail_low" in pose:
-            path = [_register_rail(p, pose, p[key]) for p in poses]
+            path = [register_rail(p, pose, p[key]) for p in poses]
         elif "lever_pivot" in pose and key in ("plates", "rod_lower"):
             path = [np.subtract(p[key], p["lever_pivot"]) + pose["lever_pivot"] for p in poses]
         elif key == "plates" and "observed_plate_center" in pose:
@@ -779,7 +816,7 @@ def draw_rail_check(poses, views, out_path):
         return
     with Image.open(views[0]) as first, Image.open(views[-1]) as last:
         # Pillow samples the source (finish) in the output (start) coordinate system.
-        origin, right, bottom = [_register_rail(poses[0], poses[-1], point) * last.size / 1000
+        origin, right, bottom = [register_rail(poses[0], poses[-1], point) * last.size / 1000
                                  for point in [(0, 0), (1000, 0), (0, 1000)]]
         affine = np.column_stack(((right - origin) / first.width, (bottom - origin) / first.height, origin))
         finish = last.convert("RGB").transform(first.size, Image.Transform.AFFINE,

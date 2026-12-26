@@ -6,7 +6,7 @@ from unittest.mock import patch
 from matplotlib.figure import Figure
 from PIL import Image
 
-from resistance_curves.report import draw_force_diagram, draw_pivot_check, draw_rail_check
+from resistance_curves.report import draw_force_diagram, draw_pivot_check, draw_rail_check, stroke_viewport
 
 
 class LandmarkReviewTests(unittest.TestCase):
@@ -136,6 +136,21 @@ class LandmarkReviewTests(unittest.TestCase):
             ax = zooms[title]
             self.assertGreaterEqual(ax.get_position().x0, main.get_position().x1)
             self.assertEqual(list(ax.collections[0].get_offsets()[0]), pose[key])
+
+    def test_shared_view_preserves_position_and_scale_at_both_extremes(self):
+        poses = [dict(pivot=[450, 400], plates=[300, 990], grip=[100, 25]),
+                 dict(pivot=[450, 400], plates=[950, 450], grip=[750, 650])]
+        bounds = [(80, 10, 500, 1000), (410, 350, 980, 710)]
+        viewport = stroke_viewport(poses, bounds)
+        transforms = []
+        for pose in poses:
+            with patch.object(Figure, "savefig", autospec=True) as save:
+                draw_force_diagram(pose, "lever", self.photo, self.output,
+                                   viewport=viewport, stroke=poses)
+            ax = save.call_args.args[0].axes[0]
+            ax.apply_aspect()
+            transforms.append(ax.transData.get_matrix().tolist())
+        self.assertEqual(transforms[0], transforms[1])
 
     def test_force_arrows_remain_physical_at_frame_edges(self):
         pose = dict(pivot=[600, 400], plates=[300, 990], grip=[100, 25])

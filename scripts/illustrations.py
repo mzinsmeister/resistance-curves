@@ -12,6 +12,8 @@ from math import pi
 
 from PIL import Image, ImageDraw, ImageOps
 
+from resistance_curves.anatomy import LANDMARKS
+from resistance_curves.report import register_rail, stroke_viewport
 from scripts.glce365 import side_view
 
 STEEL = "#8498aa", "#c5d2dc"
@@ -58,8 +60,7 @@ class Assembly:
         return self.image.resize((1000, 1000), Image.Resampling.LANCZOS)
 
 
-# Fixed context in the first pose. The rail transform follows small framing
-# changes between video frames. The moving equipment follows the contact.
+# Fixed parts use the first pose’s coordinate system. Moving parts follow the contact.
 @dataclass(frozen=True)
 class Sled:
     contact: str
@@ -107,23 +108,18 @@ SLEDS = {
 }
 
 
-def draw_sled(canvas, spec, pose, start):
+def draw_sled(canvas, spec, pose):
     low, high = complex(*pose["rail_low"]), complex(*pose["rail_high"])
-    origin = complex(*start["rail_low"])
-    transform = (high - low) / (complex(*start["rail_high"]) - origin)
-    width = spec.width * abs(transform)
+    width = spec.width
     uphill = unit(high - low)
     above = uphill * (1j if uphill.real < 0 else -1j)
 
-    def fixed(line):
-        return [low + (point - origin) * transform for point in line]
-
     beam = canvas.tube
-    beam(width, *fixed(spec.base))
+    beam(width, *spec.base)
     for support in spec.supports:
-        beam(width, *fixed(support))
+        beam(width, *support)
     for pad in spec.pads:
-        beam(width * 1.5, *fixed(pad), finish=PAD)
+        beam(width * 1.5, *pad, finish=PAD)
     beam(width * 1.7, low - width * above, high - width * above)
     beam(width * .65, low, high, finish=CHROME)
     for stop in (low, high):
@@ -144,15 +140,15 @@ def draw_sled(canvas, spec, pose, start):
     else:
         # The Precor hip cushion has an upright back. The calf sled carries
         # a short horizontal seat with the footrest fixed across the base.
-        beam(1.28 * width, contact - 2.1 * spec.width * transform, contact + 1.6 * spec.width * transform, finish=PAD)
+        beam(1.28 * width, contact - 2.1 * width, contact + 1.6 * width, finish=PAD)
         if spec.contact == "hip":
-            corner = contact + 1.5 * spec.width * transform
-            beam(1.45 * width, corner, corner - 4.7j * spec.width * transform, finish=PAD)
+            corner = contact + 1.5 * width
+            beam(1.45 * width, corner, corner - 4.7j * width, finish=PAD)
     if "secondary_plates" in pose:
         other = complex(*pose["secondary_plates"])
         beam(width * 1.4, hub, other, finish=BEAM)
-        canvas.plate(other, spec.disc_radius * abs(transform))
-    canvas.plate(hub, spec.disc_radius * abs(transform))
+        canvas.plate(other, spec.disc_radius)
+    canvas.plate(hub, spec.disc_radius)
     if spec.contact == "foot":
         # Show the contact face even when a nearer stack obscures the shoe.
         beam(1.1 * width, contact - 3.2 * width * above, contact + 3.2 * width * above, finish=PAD)
@@ -212,16 +208,15 @@ LEVERS = {
 def draw_lever(canvas, spec, pose, start):
     pivot, grip = complex(*pose["pivot"]), complex(*pose["grip"])
     hub = complex(*pose.get("observed_plate_center", pose["plates"]))
-    shift = pivot - complex(*start["pivot"])
     radial = unit(grip - pivot)
     rotation = radial / unit(complex(*start["grip"]) - complex(*start["pivot"]))
     width = spec.width
     kind = spec.contact
     beam = canvas.tube
     for line in spec.supports:
-        beam(width, *(p + shift for p in line))
+        beam(width, *line)
     for pad in spec.pads:
-        beam(1.7 * width, *(p + shift for p in pad), finish=PAD)
+        beam(1.7 * width, *pad, finish=PAD)
 
     if kind == "board":
         # IL-LP: the loading pins run obliquely across the axle view.
@@ -286,10 +281,34 @@ def illustrate(slug, pose, start):
         return side_view(pose, seated=slug.endswith("extension"))
     canvas = Assembly()
     if slug in SLEDS:
-        draw_sled(canvas, SLEDS[slug], pose, start)
+        draw_sled(canvas, SLEDS[slug], pose)
     else:
         draw_lever(canvas, LEVERS[slug], pose, start)
     return canvas.finish()
+
+
+def register_illustrations(poses):
+    """Remove camera motion in display coordinates only, after estimating forces."""
+    first = poses[0]
+    aligned = []
+    for pose in poses:
+        view = pose.copy()
+        if "rail_low" in pose:
+            for key in ("grip", "plates", "secondary_plates"):
+                if key in pose:
+                    view[key] = register_rail(pose, first, pose[key]).tolist()
+            for key in ("rail_low", "rail_high"):
+                view[key] = first[key]
+        else:
+            dx, dy = (a - b for a, b in zip(first["pivot"], pose["pivot"]))
+            for key in ("pivot", "plates", "observed_plate_center", "secondary_plates",
+                        "grip", "pull_toward", *LANDMARKS):
+                if key in pose:
+                    x, y = pose[key]
+                    view[key] = [x + dx, y + dy]
+        aligned.append(view)
+    return aligned
+
 
 def prepare_illustrations(slug, poses, directory):
     """Use one crop across the stroke so the viewer doesn't zoom between poses."""
@@ -301,25 +320,4 @@ def prepare_illustrations(slug, poses, directory):
         image.save(path)
         views.append(path)
         boxes.append(ImageOps.invert(image).getbbox())
-        for key in ("joint", "distal", "proximal", "scale_start", "scale_end"):
-            if key in pose:
-                x, y = pose[key]
-                boxes.append((x, y, x, y))
-    left, top, right, bottom = zip(*boxes)
-    span = min(max(right) - min(left), max(bottom) - min(top))
-    # Reserve room for arrows across the entire stroke. A swivel's force
-    # arrow lies between the mount and the hand, already inside the drawing.
-    reach = .22 * span
-    for pose in poses:
-        if "pull_toward" not in pose:
-            x, y = pose["grip"]
-            boxes.append((x - reach, y - reach, x + reach, y + reach))
-        for key in ("plates", "secondary_plates", "observed_plate_center"):
-            if key in pose:
-                x, y = pose[key]
-                boxes.append((x, y, x, y + reach))
-    left, top, right, bottom = zip(*boxes)
-    margin = .06 * span
-    viewport = (min(left) - margin, max(right) + margin,
-                min(top) - 2 * margin, max(bottom) + 2 * margin)
-    return views, viewport
+    return views, stroke_viewport(poses, boxes)

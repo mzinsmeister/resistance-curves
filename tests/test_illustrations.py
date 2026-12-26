@@ -1,11 +1,13 @@
 import json
 from pathlib import Path
+import shutil
 import tempfile
 import unittest
 
 from PIL import Image
 
-from scripts.illustrations import ILLUSTRATED, prepare_illustrations
+from scripts.illustrations import prepare_illustrations, register_illustrations
+from scripts.photo_framing import PHOTO_FRAMES, align_photos
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,9 +15,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class IllustrationTests(unittest.TestCase):
     def test_published_sequences_match_recorded_poses(self):
-        for slug in ILLUSTRATED:
-            record = json.loads((ROOT / "catalog/machines" / f"{slug}.json").read_text())
-            folder = ROOT / "site/static/evidence" / slug
+        evidence = ROOT / "site/static/evidence"
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        stage = Path(tmp.name)
+        for slug in PHOTO_FRAMES:
+            shutil.copytree(evidence / slug, stage / slug)
+        align_photos(stage)
+        for file in (ROOT / "catalog/machines").glob("*.json"):
+            slug = file.stem
+            record = json.loads(file.read_text())
+            folder = (stage if slug in PHOTO_FRAMES else evidence) / slug
             poses = record["observation"]["poses"]
             with self.subTest(slug=slug):
                 self.assertEqual(sorted(folder.glob("pose-*.jpg")),
@@ -26,6 +36,24 @@ class IllustrationTests(unittest.TestCase):
                         sizes.add(image.size)
                 self.assertEqual(len(sizes), 1)
 
+    def test_registration_removes_camera_motion_only_in_display_coordinates(self):
+        sleds = [
+            dict(rail_low=[100, 550], rail_high=[400, 150], grip=[150, 400], plates=[200, 500]),
+            dict(rail_low=[150, 375], rail_high=[300, 175], grip=[205, 260], plates=[230, 310]),
+        ]
+        start, end = register_illustrations(sleds)
+        self.assertEqual(start["rail_low"], end["rail_low"])
+        self.assertEqual(start["rail_high"], end["rail_high"])
+        self.assertEqual(end["grip"], [210, 320])
+        self.assertEqual(end["plates"], [260, 420])
+        self.assertEqual(sleds[1]["plates"], [230, 310])
+        levers = [dict(pivot=[400, 500], grip=[500, 500]),
+                  dict(pivot=[435, 520], grip=[435, 420], pull_toward=[450, 440])]
+        start, end = register_illustrations(levers)
+        self.assertEqual(start["pivot"], end["pivot"])
+        self.assertEqual(end["grip"], [400, 400])
+        self.assertEqual(end["pull_toward"], [415, 420])
+
     def test_background_follows_landmarks_before_annotations(self):
         # Include a moving camera, secondary stacks, and a swivel with the
         # photographed hub offset from the mechanically equivalent point.
@@ -33,7 +61,7 @@ class IllustrationTests(unittest.TestCase):
                      "hammer-strength-iso-lateral-leg-press",
                      "steelflex-clpbc-plate-loaded-biceps-curl"):
             record = json.loads((ROOT / "catalog/machines" / f"{slug}.json").read_text())
-            poses = record["observation"]["poses"]
+            poses = register_illustrations(record["observation"]["poses"])
             with tempfile.TemporaryDirectory() as tmp:
                 views, (left, right, top, bottom) = prepare_illustrations(slug, poses, Path(tmp))
                 for pose, view in zip(poses, views, strict=True):
