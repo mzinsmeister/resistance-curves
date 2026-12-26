@@ -64,8 +64,14 @@ their displacement in metres (`travel_m`) and percent of the stroke.
 
 To publish a path diagram from registered poses, run
 `python scripts/render_evidence.py --paths --schematic MACHINE-ID`.
-The dotted paths connect the recorded positions. Omit `--schematic` only for
-views cleared for redistribution. The renderer looks in
+The dotted paths connect the recorded positions. Profiles listed in
+`scripts/illustrations.py` always render a side-view illustration from the
+saved landmarks. The hardware outlines provide context only. Verify the
+points against the original footage before publishing. To regenerate all
+illustrated profiles, pass the IDs in `ILLUSTRATED` to the same command.
+
+For other profiles, omit `--schematic` only for views cleared for
+redistribution. The renderer looks in
 `work/MACHINE-ID/reviewed-poses` first. Keep original footage, identifying
 photos and private review overlays in the ignored work directory.
 

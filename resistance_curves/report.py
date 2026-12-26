@@ -307,7 +307,7 @@ def _crank_links(pose):
 
 def draw_force_diagram(pose, mechanism, view_path, out_path, *,
                        pose_index=None, pose_meta=None, jpeg_quality=88, review_zoom=False,
-                       stroke=()):
+                       stroke=(), viewport=None):
     """Render a clean, collision-free free-body / force diagram over a prepared pose image."""
     photo_arr = None
     if view_path is not None and Path(view_path).is_file():
@@ -355,7 +355,9 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
     paths = list(_stroke_paths(stroke, pose)) if len(stroke) > 1 else []
     for path, _ in paths:
         active.extend(path)
-    if photo_arr is not None:
+    if viewport is not None:
+        x0, x1, y0, y1 = viewport
+    elif photo_arr is not None:
         x0, x1, y0, y1 = _detect_viewport(photo_arr, active)
     elif paths:
         left, top = np.min(active, axis=0)
@@ -416,7 +418,7 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
         ax.scatter(*path.T, facecolors="white", edgecolors=color, linewidths=1.3, s=22, zorder=3)
         segments.extend(zip(path, path[1:]))
 
-    arrow_len = span * 0.155
+    arrow_len = span * (0.12 if viewport is not None else 0.155)
 
     if mechanism == "sled":
         low, high = pose["rail_low"], pose["rail_high"]
@@ -691,7 +693,10 @@ def draw_force_diagram(pose, mechanism, view_path, out_path, *,
 
     # Pad the viewport around the actual vectors. Clamping their components
     # separately would rotate a tangent or even point gravity upward near an edge.
-    if dots:
+    if viewport is not None:
+        if any(not (x0 <= x <= x1 and y0 <= y <= y1) for x, y in active + dots):
+            raise ValueError("Fixed viewport clips a diagram landmark or force vector.")
+    elif dots:
         left, top = np.min(active + dots, axis=0)
         right, bottom = np.max(active + dots, axis=0)
         x0, x1 = min(x0, left - vw * .05), max(x1, right + vw * .05)

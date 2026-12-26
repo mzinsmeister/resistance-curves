@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT))
 from resistance_curves.curves import evaluate_curve
 from resistance_curves.catalog import check_pairs, machine_view
 from resistance_curves.mechanics import estimate as estimate_mechanics
+from scripts.illustrations import ILLUSTRATED
 
 DEFAULT_LOAD_KG = 20.0
 
@@ -211,6 +212,7 @@ def build(out):
             data["is_example"] = is_example_record(raw, data)
             data["default_share"] = 100 if data["plate_basis"] == "per_side" else 50
             data["evidence_images"] = discover_evidence(path.stem, raw)
+            data["illustrated"] = path.stem in ILLUSTRATED
 
             if data["mechanism"] == "motion_intervals":
                 knots = curve["knots"]

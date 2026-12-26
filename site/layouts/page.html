@@ -279,7 +279,20 @@
   <div class="section-head">
     <div>
       <h2>Inspect the mechanism</h2>
-      <p>{{ if hasPrefix .Params.slugid "body-solid-glce365-" }}The illustrated side view uses the measured pivot, roller and plate centre. The frame and unused pad are approximate. Check the original video at the indicated time.{{ else if $m.model_origin }}The model shows the measured geometry. Use the original sources below to check the fit.{{ else }}The lines show the estimated force arms. Check the original sources below for the machine geometry.{{ end }} Dotted paths connect sampled positions.{{ if $m.loading_options }} The diagrams, fitted function and sample table use the reference split.{{ end }}{{ if $m.pad_radius_m }} The diagrams, fitted function and sample table use the hand bar.{{ end }}</p>
+      <p>
+        {{ if $m.illustrated }}
+          {{ if $m.is_example }}
+            This illustration shows a synthetic lever with a 30 cm handle radius.
+          {{ else }}
+            This side-view illustration places the load and contact at the recorded points.
+            Hardware outlines are approximate. Use the source footage to check the geometry.
+          {{ end }}
+        {{ else if $m.model_origin }}
+          The model shows the measured geometry. Use the original sources below to check the fit.
+        {{ else }}
+          The lines show the estimated force arms. Check the original sources below for the machine geometry.
+        {{ end }}
+        Dotted paths connect sampled positions.{{ if $m.loading_options }} The diagrams, fitted function and sample table use the reference split.{{ end }}{{ if $m.pad_radius_m }} The diagrams, fitted function and sample table use the hand bar.{{ end }}</p>
     </div>
     <div class="diagram-legend" aria-label="Diagram color key">
       <span><i class="swatch swatch-load"></i>Load arm &amp; Mg</span>
@@ -295,7 +308,7 @@
       <span>Enlarge ↗</span>
     </button>
     <div class="pose-panel">
-      <span class="eyebrow">Reference setup · {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side{{ else }}total{{ end }}</span>
+      <span class="eyebrow">{{ if $m.illustrated }}Illustration{{ else }}Reference setup{{ end }} · {{ printf "%.1f" (float $m.plate_kg) }} kg {{ if $perSide }}per side{{ else }}total{{ end }}</span>
       <h3 id="pose-label" aria-live="polite">{{ $first.label }}</h3>
       {{ if gt (len $m.evidence_images) 1 }}
       <div class="pose-controls">
