@@ -4,17 +4,22 @@ A Git catalog of plate-loaded gym machines, rendered as a static website by **Hu
 
 ## Build and browse
 
-Use Python 3.10+, Node for the comparison tests, and Hugo 0.146 or newer. Run from the repository root:
+Use Python 3.10+, Node for the browser logic tests, and Hugo 0.146 or newer. Run from the repository root:
 
 ```sh
 python -m pip install .
 python -m unittest discover -s tests
-node --test tests/model.test.cjs
+node --test tests/*.test.cjs
 python scripts/build_site.py
 python -m http.server 8080 --directory site/public
 ```
 
 Open <http://localhost:8080/>. Deploy the contents of `site/public/` to any static host, including a subdirectory. Each machine page ships HTML, a reference chart, sample table and the source record. JavaScript adjusts load, overlays strength and estimates the limiting position entirely in the browser. The build uses a temporary Hugo content tree and checks all records. Set `HUGO` to an executable path if needed.
+
+Search accepts words in any order, including brand, model code, exercise,
+movement and curve shape. Try `hammer biceps`, `hammer preacher` or `PLBI`.
+When direct matches run out, search checks for single-letter typos and then
+looks for words in the source and evidence notes. Filters apply before search.
 
 ## GitHub Pages
 

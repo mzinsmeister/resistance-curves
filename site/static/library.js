@@ -9,6 +9,7 @@
   const index = JSON.parse(el('catalog-index').textContent);
   const bySlug = new Map(index.map(item => [item.slug, item]));
 
+  const searchIndex = cards.map(card => [card, AtlasSearch.index(card.dataset)]);
   const searchInput = el('filter-search');
   const brandSelect = el('filter-brand');
   const shapeSelect = el('filter-shape');
@@ -114,7 +115,6 @@
 
   let lastLoad, stats;
   function applyFilters() {
-    const q = searchInput.value.trim().toLowerCase();
     const brand = brandSelect.value;
     const shape = shapeSelect.value;
     const showExamples = examplesToggle ? examplesToggle.checked : false;
@@ -124,24 +124,21 @@
       stats = updateCardMetrics(loadKg);
       lastLoad = loadKg;
     }
-    const visible = [];
-
-    for (const card of cards) {
+    const candidates = searchIndex.filter(([card]) => {
       const isExample = card.dataset.example === 'true';
       const matchesExample = showExamples || !isExample;
       const matchesMove = !activeMovement || card.dataset.movement === activeMovement;
       const matchesBrand = !brand || card.dataset.brand === brand;
       const matchesShape = !shape || card.dataset.shape === shape;
-      const haystack = `${card.dataset.name} ${card.dataset.brand} ${card.dataset.movementLabel} ${card.dataset.shape}`.toLowerCase();
-      const matchesSearch = !q || haystack.includes(q);
-
-      const show = matchesExample && matchesMove && matchesBrand && matchesShape && matchesSearch;
-      card.hidden = !show;
-      if (show) visible.push(card);
-    }
+      return matchesExample && matchesMove && matchesBrand && matchesShape;
+    });
+    const results = AtlasSearch.search(candidates, searchInput.value);
+    const visible = [...results.keys()];
+    for (const card of cards) card.hidden = !results.has(card);
 
     const sortBy = sortSelect.value;
     visible.sort((a, b) => {
+      if (sortBy === 'relevance' && results.get(a) !== results.get(b)) return results.get(b) - results.get(a);
       if (sortBy === 'peak-desc') return (stats.get(b.dataset.slug)?.peak ?? 0) - (stats.get(a.dataset.slug)?.peak ?? 0);
       if (sortBy === 'peak-asc') return (stats.get(a.dataset.slug)?.peak ?? 0) - (stats.get(b.dataset.slug)?.peak ?? 0);
       if (sortBy === 'ratio-desc') return (stats.get(b.dataset.slug)?.ratio ?? 0) - (stats.get(a.dataset.slug)?.ratio ?? 0);
@@ -182,7 +179,7 @@
     searchInput.value = '';
     brandSelect.value = '';
     shapeSelect.value = '';
-    sortSelect.value = 'name';
+    sortSelect.value = 'relevance';
     if (examplesToggle) examplesToggle.checked = false;
     activeMovement = '';
     for (const p of pillsWrap.querySelectorAll('.pill')) {

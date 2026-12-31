@@ -52,6 +52,7 @@
       <label class="inline-field">
         <span>Sort</span>
         <select id="filter-sort">
+          <option value="relevance">Best match</option>
           <option value="name">Name (A–Z)</option>
           <option value="peak-desc">Highest peak force</option>
           <option value="peak-asc">Lowest peak force</option>
@@ -76,7 +77,7 @@
         <span>Show example models ({{ $exampleCount }})</span>
       </label>
       {{ end }}
-      <span class="result-count" id="result-count">{{ $realCount }} profiles</span>
+      <span class="result-count" id="result-count" role="status">{{ $realCount }} profiles</span>
     </div>
   </div>
 </section>
@@ -91,6 +92,9 @@
      data-brand="{{ $m.manufacturer }}"
      data-movement="{{ $m.movement }}"
      data-movement-label="{{ humanize $m.movement }}"
+     data-kind="{{ $m.kind }}"
+     data-mechanism="{{ $m.mechanism }}"
+     data-notes="{{ .Params.search_notes }}"
      data-shape="{{ $m.curve_shape }}"
      data-example="{{ if $m.is_example }}true{{ else }}false{{ end }}"
      {{ if $m.is_example }}hidden{{ end }}>
@@ -161,8 +165,9 @@
 </section>
 
 <script type="application/json" id="catalog-index">[
-{{ range $idx, $page := .Site.RegularPages.ByTitle }}{{ $m := $page.Params.machine }}{{ if $idx }},{{ end }}{"slug":{{ $page.Params.slugid | jsonify }},"plate_kg":{{ $m.plate_kg }},"resistance_curve":{{ $m.resistance_curve | jsonify }},"base_resistance":{{ with $m.base_resistance }}{{ . | jsonify }}{{ else }}null{{ end }},"reference_includes_base":{{ if $m.reference_includes_base }}true{{ else }}false{{ end }},"is_example":{{ if $m.is_example }}true{{ else }}false{{ end }}}{{ end }}
+{{ range $idx, $page := .Site.RegularPages.ByTitle }}{{ $m := $page.Params.machine }}{{ if $idx }},{{ end }}{"slug":{{ $page.Params.slugid | jsonify | safeJS }},"plate_kg":{{ $m.plate_kg }},"resistance_curve":{{ $m.resistance_curve | jsonify | safeJS }},"base_resistance":{{ with $m.base_resistance }}{{ . | jsonify | safeJS }}{{ else }}null{{ end }},"reference_includes_base":{{ if $m.reference_includes_base }}true{{ else }}false{{ end }},"is_example":{{ if $m.is_example }}true{{ else }}false{{ end }}}{{ end }}
 ]</script>
 <script defer src="{{ "model.js" | relURL }}"></script>
+<script defer src="{{ "search.js" | relURL }}"></script>
 <script defer src="{{ "library.js" | relURL }}"></script>
 {{ end }}

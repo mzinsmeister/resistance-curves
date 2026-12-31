@@ -29,6 +29,15 @@ def read_records(folder):
         yield path, json.loads(path.read_text())
 
 
+def search_notes(data):
+    """Keep distinct descriptive words, excluding URLs and measurement noise."""
+    text = " ".join(data.get(field, "") for field in (
+        "source", "observation_evidence", "model_origin", "model_evidence",
+    ))
+    text = re.sub(r"https?://\S+", " ", text.lower())
+    return " ".join(sorted(set(re.findall(r"\b[a-z]{4,}\b", text))))
+
+
 def classify_shape(ratios):
     r_min, r_max = min(ratios), max(ratios)
     if r_max - r_min <= 0.04 * max(r_max, 1e-6):
@@ -224,7 +233,9 @@ def build(out):
                     bands.append([100 * a, 100 * b, force])
                 data["bands"] = bands
 
-            metadata = {"title": data["name"], "params": {"machine": data, "slugid": path.stem}}
+            metadata = {"title": data["name"], "params": {
+                "machine": data, "slugid": path.stem, "search_notes": search_notes(data),
+            }}
             (content / f"{path.stem}.md").write_text(json.dumps(metadata, allow_nan=False) + "\n")
             (downloads / path.name).write_text(json.dumps(dict(raw, resistance_curve=curve), indent=2) + "\n")
 

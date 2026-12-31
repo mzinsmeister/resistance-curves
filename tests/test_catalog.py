@@ -8,6 +8,14 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogTests(unittest.TestCase):
+    def test_search_notes_combine_evidence_and_exclude_urls(self):
+        from scripts.build_site import search_notes
+
+        self.assertEqual(search_notes({
+            "source": "Hinged yoke, https://example.com/counterweight",
+            "model_evidence": "Two plates on a shared yoke.",
+        }), "hinged plates shared yoke")
+
     def test_video_links_follow_the_pose_source(self):
         from scripts.build_site import pose_source
 
